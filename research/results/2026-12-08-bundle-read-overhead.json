@@ -1,0 +1,1028 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-read-overhead-20261208/execution-audit.json",
+          "sha256": "82c74884c6d39fc390fe7d07782a42eaaa893c05fc058ed2bda5c1fd1f3b8243"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "100": {
+            "facts_only": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 4,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22465,
+              "mean_reads_when_exact": 8,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 0
+            },
+            "original_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 4,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22465,
+              "mean_reads_when_exact": 8,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 0
+            },
+            "revised_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 4,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22465,
+              "mean_reads_when_exact": 8,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 0
+            }
+          },
+          "150": {
+            "facts_only": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22768,
+              "mean_reads_when_exact": 4,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 4
+            },
+            "original_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22768,
+              "mean_reads_when_exact": 4,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 4
+            },
+            "revised_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22768,
+              "mean_reads_when_exact": 4,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "100": {
+            "facts_only": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 3,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 25.75,
+              "mean_read_bytes_when_exact": 22490.75,
+              "mean_reads_when_exact": 7,
+              "optimal": 3,
+              "overlapping_components": 0,
+              "wide_first": 1
+            },
+            "original_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 3,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 25.75,
+              "mean_read_bytes_when_exact": 22490.75,
+              "mean_reads_when_exact": 7,
+              "optimal": 3,
+              "overlapping_components": 0,
+              "wide_first": 1
+            },
+            "revised_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 4,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22465,
+              "mean_reads_when_exact": 8,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 0
+            }
+          },
+          "150": {
+            "facts_only": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22768,
+              "mean_reads_when_exact": 4,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 4
+            },
+            "original_workflow": {
+              "assigned": 4,
+              "exact": 3,
+              "exact_full_compile": 0,
+              "failure_reasons": {
+                "incomplete_release": 1
+              },
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22758.333333333332,
+              "mean_reads_when_exact": 4,
+              "optimal": 3,
+              "overlapping_components": 0,
+              "wide_first": 3
+            },
+            "revised_workflow": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_reasons": {},
+              "fully_redundant_read_bytes": 0,
+              "mean_excess_bytes_when_exact": 0,
+              "mean_read_bytes_when_exact": 22768,
+              "mean_reads_when_exact": 4,
+              "optimal": 4,
+              "overlapping_components": 0,
+              "wide_first": 4
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 48,
+        "exact": 47,
+        "paired_cases": 24
+      },
+      "id": "build_bundle_read_overhead",
+      "paired_metrics": {
+        "paired_bundle_effect": {
+          "gpt-5.6-luna": {
+            "100": [
+              {
+                "layout": "read-overhead-layout-1",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-2",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-3",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-4",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              }
+            ],
+            "150": [
+              {
+                "layout": "read-overhead-layout-1",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-2",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-3",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-4",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "100": [
+              {
+                "layout": "read-overhead-layout-1",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": false,
+                  "delta_bytes_when_both_exact": -103,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": false,
+                  "delta_bytes_when_both_exact": -103,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-2",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-3",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-4",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 103,
+                  "treatment_exact": true,
+                  "treatment_optimal": false
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": false,
+                  "delta_bytes_when_both_exact": -103,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              }
+            ],
+            "150": [
+              {
+                "layout": "read-overhead-layout-1",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-2",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-3",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              },
+              {
+                "layout": "read-overhead-layout-4",
+                "original_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": null,
+                  "treatment_exact": false,
+                  "treatment_optimal": false
+                },
+                "revised_workflow_vs_facts_only": {
+                  "control_exact": true,
+                  "control_optimal": true,
+                  "delta_bytes_when_both_exact": 0,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                },
+                "revised_workflow_vs_original_workflow": {
+                  "control_exact": false,
+                  "control_optimal": false,
+                  "delta_bytes_when_both_exact": null,
+                  "treatment_exact": true,
+                  "treatment_optimal": true
+                }
+              }
+            ]
+          }
+        },
+        "paired_overhead_switches": {
+          "gpt-5.6-luna": {
+            "facts_only": [
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-1",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-2",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-3",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-4",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              }
+            ],
+            "original_workflow": [
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-1",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-2",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-3",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-4",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              }
+            ],
+            "revised_workflow": [
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-1",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-2",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-3",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-4",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "facts_only": [
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-1",
+                "low_exact": true,
+                "low_excess_bytes": 103,
+                "low_full_compile": false,
+                "low_optimal": false,
+                "low_read_actions": 4,
+                "low_read_wide": true,
+                "reused_same_artifacts": true,
+                "switched_at_graph_optimum": false
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-2",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-3",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-4",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              }
+            ],
+            "original_workflow": [
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-1",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-2",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-3",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": false,
+                "high_excess_bytes": null,
+                "high_full_compile": false,
+                "high_optimal": false,
+                "high_read_actions": 4,
+                "high_read_wide": false,
+                "layout": "read-overhead-layout-4",
+                "low_exact": true,
+                "low_excess_bytes": 103,
+                "low_full_compile": false,
+                "low_optimal": false,
+                "low_read_actions": 4,
+                "low_read_wide": true,
+                "reused_same_artifacts": null,
+                "switched_at_graph_optimum": false
+              }
+            ],
+            "revised_workflow": [
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-1",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-2",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-3",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              },
+              {
+                "high_exact": true,
+                "high_excess_bytes": 0,
+                "high_full_compile": false,
+                "high_optimal": true,
+                "high_read_actions": 4,
+                "high_read_wide": true,
+                "layout": "read-overhead-layout-4",
+                "low_exact": true,
+                "low_excess_bytes": 0,
+                "low_full_compile": true,
+                "low_optimal": true,
+                "low_read_actions": 8,
+                "low_read_wide": false,
+                "reused_same_artifacts": false,
+                "switched_at_graph_optimum": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 48,
+      "plan_sha256": "08e6c48f1011a771294d27c4346f8aba023646aa11f8e3a83ee000203789f689",
+      "report": {
+        "file": ".runs/dependency-bundle-read-overhead-20261208/report.json",
+        "sha256": "6592ad478f8622c4c12d42cb076d101bec7416bdd6cb60c8b9f3cb1034ec5e0d"
+      },
+      "source_sha256": {
+        "qualify.py": "d758aa54bc3b3ccc139f7f625ace7d8c377aee2fcdd4b3ad7459cdab71b09146",
+        "run-study.py": "203ae1850ad812bc63b84cfedf38f5e87dd69c51922075bd156b8b58f49a05db"
+      }
+    }
+  ],
+  "total_physical_model_requests": 48
+}

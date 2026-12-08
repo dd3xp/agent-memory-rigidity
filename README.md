@@ -55,4 +55,9 @@ The [overlapping bundle checkpoint](research/results/2026-12-08-bundle-transfer.
     python -B research/dependency_bundles.py --output .runs/bundle-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-08-bundle-transfer.json
 
+The [per-read cost checkpoint](research/results/2026-12-08-bundle-read-overhead.json) holds the same catalog and release constant within each price pair. Adding 100 bytes to each file favors eight source reads. Adding 150 bytes favors a wide bundle and three source reads. Of 48 builds, 47 produced the exact release and 45 reached the minimum byte cost. In 22 of 24 matched pairs, both prices elicited their respective optimal route.
+
+    python -B research/bundle_overhead.py --output .runs/bundle-overhead-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-08-bundle-read-overhead.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
