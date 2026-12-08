@@ -36,4 +36,12 @@ python -B research/build_reuse.py --output .runs/build-reuse-reproduction
 python -B research/checkpoint.py verify research/results/2026-12-08.json
 ```
 
+The [memory revision checkpoint](research/results/2026-12-08-memory-revision.json) tracks the actual model-written update, four independent held-out layouts, and a separate expanded-cache control. Its continuation audit records which artifacts agents tried to reuse after skipping the catalog.
+
+The mixed-cache qualification adds two update cases and four held-out cases. Some valid cache reads cost more than recompiling, while others cost less. It computes the catalog fee at which an agent switches between checking the catalog and compiling every component. Each priced catalog is a real file with the same decoded evidence at either fee.
+
+```powershell
+python -B research/build_mixed_cost.py --output .runs/mixed-cost-reproduction
+```
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

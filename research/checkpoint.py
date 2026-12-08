@@ -9,15 +9,19 @@ import re
 PROJECT = Path(__file__).resolve().parent.parent
 ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
-SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit")
+SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
+                      "guarantee_handoff_diagnostic")
 PAIRED_METRICS = (
     "paired_on_jointly_exact_layouts",
     "paired_first",
     "paired_procedure_vs_facts",
     "paired_scope_effect",
+    "paired_revision_effect",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
-          "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training")
+          "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
+          "update_exact", "mixed_count", "mixed_exact", "legacy_count", "legacy_exact",
+          "skipped_catalog_decisions", "blind_adoption_attempts_after_skip", "stale_rejections_after_skip")
 
 
 def read(path):

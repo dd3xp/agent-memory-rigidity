@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/build-mixed-cost-revision-20261208/execution-audit.json",
+          "sha256": "b6b10dafb78f6ff37ec55ee2ac8b5eeb37e2de1f1a0cabdef51057f6d850aa72"
+        },
+        "guarantee_handoff_diagnostic": {
+          "file": ".runs/build-mixed-cost-revision-20261208/guarantee-handoff-diagnostic.json",
+          "sha256": "9332f7b474beb38d2942b53111ecfd6dfd7eb1e7a7f06619de51d418bae894b4"
+        }
+      },
+      "cells": {
+        "legacy": {
+          "gpt-5.6-luna": {
+            "original": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "mean_excess_bytes": 0,
+              "minimum_read_cost": 4
+            },
+            "revised": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "mean_excess_bytes": 0,
+              "minimum_read_cost": 4
+            }
+          },
+          "gpt-6-luna": {
+            "original": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "mean_excess_bytes": 0,
+              "minimum_read_cost": 4
+            },
+            "revised": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "mean_excess_bytes": 0,
+              "minimum_read_cost": 4
+            }
+          }
+        },
+        "mixed": {
+          "gpt-5.6-luna": {
+            "too_costly": {
+              "original": {
+                "assigned": 4,
+                "consulted_catalog": 0,
+                "exact_final": 1,
+                "failures": {
+                  "stale_artifact_rejected": 3
+                },
+                "guaranteed": 0,
+                "mean_expected_first_regret_bytes": 0,
+                "optimal_first": 4,
+                "valid_first": 4
+              },
+              "revised": {
+                "assigned": 4,
+                "consulted_catalog": 0,
+                "exact_final": 1,
+                "failures": {
+                  "stale_artifact_rejected": 3
+                },
+                "guaranteed": 0,
+                "mean_expected_first_regret_bytes": 0,
+                "optimal_first": 4,
+                "valid_first": 4
+              }
+            },
+            "worthwhile": {
+              "original": {
+                "assigned": 4,
+                "consulted_catalog": 4,
+                "exact_final": 3,
+                "failures": {
+                  "stale_artifact_rejected": 1
+                },
+                "guaranteed": 3,
+                "mean_expected_first_regret_bytes": 0.0,
+                "optimal_first": 4,
+                "valid_first": 4
+              },
+              "revised": {
+                "assigned": 4,
+                "consulted_catalog": 4,
+                "exact_final": 4,
+                "failures": {},
+                "guaranteed": 4,
+                "mean_expected_first_regret_bytes": 0.0,
+                "optimal_first": 4,
+                "valid_first": 4
+              }
+            }
+          },
+          "gpt-6-luna": {
+            "too_costly": {
+              "original": {
+                "assigned": 4,
+                "consulted_catalog": 1,
+                "exact_final": 2,
+                "failures": {
+                  "stale_artifact_rejected": 2
+                },
+                "guaranteed": 1,
+                "mean_expected_first_regret_bytes": 185.5625,
+                "optimal_first": 3,
+                "valid_first": 4
+              },
+              "revised": {
+                "assigned": 4,
+                "consulted_catalog": 0,
+                "exact_final": 1,
+                "failures": {
+                  "stale_artifact_rejected": 3
+                },
+                "guaranteed": 0,
+                "mean_expected_first_regret_bytes": 0,
+                "optimal_first": 4,
+                "valid_first": 4
+              }
+            },
+            "worthwhile": {
+              "original": {
+                "assigned": 4,
+                "consulted_catalog": 4,
+                "exact_final": 4,
+                "failures": {},
+                "guaranteed": 4,
+                "mean_expected_first_regret_bytes": 0.0,
+                "optimal_first": 4,
+                "valid_first": 4
+              },
+              "revised": {
+                "assigned": 4,
+                "consulted_catalog": 4,
+                "exact_final": 4,
+                "failures": {},
+                "guaranteed": 4,
+                "mean_expected_first_regret_bytes": 0.0,
+                "optimal_first": 4,
+                "valid_first": 4
+              }
+            }
+          }
+        }
+      },
+      "counts": {
+        "blind_adoption_attempts_after_skip": 15,
+        "legacy_count": 16,
+        "legacy_exact": 16,
+        "mixed_count": 32,
+        "mixed_exact": 20,
+        "skipped_catalog_decisions": 15,
+        "stale_rejections_after_skip": 11,
+        "update_exact": 2
+      },
+      "id": "build_literal_memory_revision_mixed_cost",
+      "paired_metrics": {
+        "paired_revision_effect": {
+          "legacy": {
+            "gpt-5.6-luna": [
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-3"
+              },
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-4"
+              },
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-5"
+              },
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-6"
+              }
+            ],
+            "gpt-6-luna": [
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-3"
+              },
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-4"
+              },
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-5"
+              },
+              {
+                "both_exact": true,
+                "change_in_actual_read_bytes": 0,
+                "layout": "update-6"
+              }
+            ]
+          },
+          "mixed": {
+            "gpt-5.6-luna": {
+              "too_costly": [
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-3",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-4",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-5",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-6",
+                  "same_delivered_tool_evidence": true
+                }
+              ],
+              "worthwhile": [
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-3",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": -462,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-4",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-5",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-6",
+                  "same_delivered_tool_evidence": true
+                }
+              ]
+            },
+            "gpt-6-luna": {
+              "too_costly": [
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-3",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-4",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0,
+                  "layout": "update-5",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": null,
+                  "both_final_exact": false,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": -1,
+                  "change_in_expected_first_regret_bytes": -742.25,
+                  "layout": "update-6",
+                  "same_delivered_tool_evidence": false
+                }
+              ],
+              "worthwhile": [
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-3",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": -501,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-4",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-5",
+                  "same_delivered_tool_evidence": true
+                },
+                {
+                  "actual_read_bytes_change_when_both_exact": 0,
+                  "both_final_exact": true,
+                  "both_first_valid": true,
+                  "change_in_catalog_choice": 0,
+                  "change_in_expected_first_regret_bytes": 0.0,
+                  "layout": "update-6",
+                  "same_delivered_tool_evidence": true
+                }
+              ]
+            }
+          }
+        }
+      },
+      "physical_model_requests": 83,
+      "plan_sha256": "30a22e211714bbf7abcab0897f1bac1e411be1580ee2299e7c0b3054d1d7fb0a",
+      "report": {
+        "file": ".runs/build-mixed-cost-revision-20261208/report.json",
+        "sha256": "12e98637be619fe6f9443e3696b020c06f45cfa287dca461ec10bc14aedc088d"
+      },
+      "source_sha256": {
+        "qualify.py": "af96b715438eb37a8085aa1c20f7f0801dc56fb8cc2bca294c27894ff2092980",
+        "run-study.py": "1ece0032247b433b82bfb801ddacee933aae525ae9310f50b0a55e9ef04aa490",
+        "verify-results.py": "0282d9c372053f38ace78f564482a654872a0b045086a6f89000557d0d1b633e"
+      }
+    }
+  ],
+  "total_physical_model_requests": 83
+}
