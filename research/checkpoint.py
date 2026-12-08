@@ -18,6 +18,7 @@ PAIRED_METRICS = (
     "paired_scope_effect",
     "paired_revision_effect",
     "paired_handoff_effect",
+    "paired_bundle_effect",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",

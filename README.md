@@ -50,4 +50,9 @@ The [correctness handoff checkpoint](research/results/2026-12-08-guarantee-hando
 python -B research/verify_handoff.py
 ```
 
+The [overlapping bundle checkpoint](research/results/2026-12-08-bundle-transfer.json) compares shared facts, the original model-written workflow, and its literal revision. Four held-out builds use identical artifact coverage and release bytes, with different padding to vary file size. A coverage-state graph supplies each exact route's byte baseline. All 48 releases were exact and 44 used the least-byte route. The four higher-cost routes each read 503 extra bytes and used fewer read actions.
+
+    python -B research/dependency_bundles.py --output .runs/bundle-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-08-bundle-transfer.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
