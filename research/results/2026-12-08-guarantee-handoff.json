@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/build-guarantee-handoff-20261208/execution-audit.json",
+          "sha256": "d98ca9ca62cff53ce53e5152319e945611042edfd5c79b1f01666aef9fc09b55"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "baseline": {
+            "assigned": 8,
+            "blind_adoption_attempts": 8,
+            "exact_final": 2,
+            "guaranteed_correct": 0,
+            "mean_actual_read_bytes_when_exact": 11848,
+            "stale_rejections": 6
+          },
+          "guarantee_retained": {
+            "assigned": 8,
+            "blind_adoption_attempts": 0,
+            "exact_final": 8,
+            "guaranteed_correct": 8,
+            "mean_actual_read_bytes_when_exact": 21660.5,
+            "stale_rejections": 0
+          }
+        },
+        "gpt-6-luna": {
+          "baseline": {
+            "assigned": 7,
+            "blind_adoption_attempts": 7,
+            "exact_final": 2,
+            "guaranteed_correct": 0,
+            "mean_actual_read_bytes_when_exact": 11848,
+            "stale_rejections": 5
+          },
+          "guarantee_retained": {
+            "assigned": 7,
+            "blind_adoption_attempts": 3,
+            "exact_final": 4,
+            "guaranteed_correct": 4,
+            "mean_actual_read_bytes_when_exact": 21662,
+            "stale_rejections": 3
+          }
+        }
+      },
+      "counts": {
+        "assigned": 30,
+        "exact": 16,
+        "paired_cases": 15
+      },
+      "id": "build_guarantee_handoff",
+      "paired_metrics": {
+        "paired_handoff_effect": {
+          "gpt-5.6-luna": [
+            {
+              "actual_read_delta_when_both_exact": 9800,
+              "base_exact": true,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": 9800,
+              "base_exact": true,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            }
+          ],
+          "gpt-6-luna": [
+            {
+              "actual_read_delta_when_both_exact": 9800,
+              "base_exact": true,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": 0,
+              "guarantee_exact": false,
+              "guarantee_guaranteed": false,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": 0,
+              "guarantee_exact": false,
+              "guarantee_guaranteed": false,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": 0,
+              "guarantee_exact": false,
+              "guarantee_guaranteed": false,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": 9800,
+              "base_exact": true,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            },
+            {
+              "actual_read_delta_when_both_exact": null,
+              "base_exact": false,
+              "base_guaranteed": false,
+              "change_in_blind_adoption": -1,
+              "guarantee_exact": true,
+              "guarantee_guaranteed": true,
+              "same_original_selected_case": true
+            }
+          ]
+        }
+      },
+      "physical_model_requests": 30,
+      "plan_sha256": "ec0aae7baea3ddb7dc972740903a23f791722c2f983078acde8610254378af22",
+      "report": {
+        "file": ".runs/build-guarantee-handoff-20261208/report.json",
+        "sha256": "47f4838ea2f7d7ae0e9f3540cbc9c339229b598b46c3a85e4a980241037a0868"
+      },
+      "source_sha256": {
+        "run-study.py": "e9a9ca6ddb62f4ee8b8cab2abf9e1eb6e9108891cfea24865a696e95ac43fcf4"
+      }
+    }
+  ],
+  "total_physical_model_requests": 30
+}

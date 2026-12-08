@@ -44,4 +44,10 @@ The mixed-cache qualification adds two update cases and four held-out cases. Som
 python -B research/build_mixed_cost.py --output .runs/mixed-cost-reproduction
 ```
 
+The [correctness handoff checkpoint](research/results/2026-12-08-guarantee-handoff.json) pairs the exact baseline request with a continuation that carries forward one correctness requirement. Both outcomes use the same prior decision to skip the catalog. The archive verifier checks the 15 pairs directly.
+
+```powershell
+python -B research/verify_handoff.py
+```
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
