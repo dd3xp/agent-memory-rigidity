@@ -3,3 +3,37 @@
 A research project on how optional procedural memory affects an agent's choice among valid workflows in open-ended tasks.
 
 The planned experiments use task state graphs to control the set of feasible strategies and execution traces to measure strategy choice and cost.
+
+## Local pilot
+
+The first fixture turns raw rows into validated totals by region. Individual row normalization represents the legacy workflow. A batch tool provides a second strategy when the fixture allows it.
+
+| Fixture | Legacy cost | Batch cost |
+| --- | ---: | ---: |
+| Closed | 12 | Unavailable |
+| Equal | 12 | 12 |
+| Improved | 12 | 8 |
+
+The rows, output checks, tool names, and action budget are shared. Batch support and cost are observable via a tool call. Each trace records the information delivered, action, state change, and cost. The reference search groups successful paths by their final workflow, so doing part of the legacy work before switching to batch adds cost rather than inventing a new strategy.
+
+```powershell
+python -B workflow_pilot.py check
+python -B workflow_pilot.py demo
+python -B workflow_pilot.py trace improved inspect_batch normalize_batch aggregate submit > trace.json
+python -B workflow_pilot.py replay trace.json
+```
+
+The demo runs both scripted workflows after the same batch inspection. Its costs validate the evaluator. The model pilot compares models before and after an upgrade, each with and without the same optional legacy skill. The skill and the original case should come from a real prior task.
+
+## Verified experiment checkpoints
+
+The [December 8 checkpoint](research/results/2026-12-08.json) records six completed studies, their measured conditions, and the hashes of the original reports and source files. The closed and open build qualification uses identical expected release bytes. The closed workspace has one allowed component route. The open workspace allows 64 exact component routes across the same eight components. The repository contains the offline evaluator and derived tables. The local archive in `.runs/` holds the original plans, provider receipts, model-authored notes, and full transport runners.
+
+Run the local build qualification or verify the checkpoint against the preserved archive.
+
+```powershell
+python -B research/build_reuse.py --output .runs/build-reuse-reproduction
+python -B research/checkpoint.py verify research/results/2026-12-08.json
+```
+
+Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

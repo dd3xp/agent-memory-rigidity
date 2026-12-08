@@ -1,0 +1,1387 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {},
+      "cells": {
+        "gpt-5.6-luna": {
+          "compact": {
+            "facts": {
+              "actual_bytes": 14732,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 0,
+              "minimum": 8,
+              "whole_file": 0
+            },
+            "none": {
+              "actual_bytes": 14753,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 2.625,
+              "minimum": 7,
+              "whole_file": 0
+            },
+            "procedure": {
+              "actual_bytes": 14839,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 13.375,
+              "minimum": 7,
+              "whole_file": 0
+            }
+          },
+          "expanded": {
+            "facts": {
+              "actual_bytes": 306606,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 11789.5,
+              "minimum": 4,
+              "whole_file": 4
+            },
+            "none": {
+              "actual_bytes": 230015,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 2215.625,
+              "minimum": 7,
+              "whole_file": 7
+            },
+            "procedure": {
+              "actual_bytes": 212290,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 0,
+              "minimum": 8,
+              "whole_file": 8
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "compact": {
+            "facts": {
+              "actual_bytes": 15218,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 60.75,
+              "minimum": 6,
+              "whole_file": 0
+            },
+            "none": {
+              "actual_bytes": 15047,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 39.375,
+              "minimum": 6,
+              "whole_file": 0
+            },
+            "procedure": {
+              "actual_bytes": 15016,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 35.5,
+              "minimum": 6,
+              "whole_file": 0
+            }
+          },
+          "expanded": {
+            "facts": {
+              "actual_bytes": 262407,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 6264.625,
+              "minimum": 5,
+              "whole_file": 5
+            },
+            "none": {
+              "actual_bytes": 364137,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 18980.875,
+              "minimum": 1,
+              "whole_file": 1
+            },
+            "procedure": {
+              "actual_bytes": 306246,
+              "assigned": 8,
+              "exact": 8,
+              "failures": {},
+              "mean_excess_bytes": 11744.5,
+              "minimum": 4,
+              "whole_file": 4
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 96,
+        "exact": 96
+      },
+      "id": "authored_procedure_cost_transfer",
+      "paired_metrics": {
+        "paired_on_jointly_exact_layouts": {
+          "gpt-5.6-luna": {
+            "compact": {
+              "facts_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -2.625,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 7,
+                  "lower": 1
+                }
+              },
+              "procedure_minus_facts": {
+                "assigned_pairs": 8,
+                "excess_byte_change": 13.375,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 7,
+                  "higher": 1
+                }
+              },
+              "procedure_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": 10.75,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 6,
+                  "higher": 1,
+                  "lower": 1
+                }
+              }
+            },
+            "expanded": {
+              "facts_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": 9573.875,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 5,
+                  "higher": 3
+                }
+              },
+              "procedure_minus_facts": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -11789.5,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 4,
+                  "lower": 4
+                }
+              },
+              "procedure_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -2215.625,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 7,
+                  "lower": 1
+                }
+              }
+            }
+          },
+          "gpt-6-luna": {
+            "compact": {
+              "facts_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": 21.375,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 5,
+                  "higher": 2,
+                  "lower": 1
+                }
+              },
+              "procedure_minus_facts": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -25.25,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 4,
+                  "higher": 2,
+                  "lower": 2
+                }
+              },
+              "procedure_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -3.875,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 4,
+                  "higher": 2,
+                  "lower": 2
+                }
+              }
+            },
+            "expanded": {
+              "facts_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -12716.25,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 1,
+                  "higher": 1,
+                  "lower": 6
+                }
+              },
+              "procedure_minus_facts": {
+                "assigned_pairs": 8,
+                "excess_byte_change": 5479.875,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 4,
+                  "higher": 2,
+                  "lower": 2
+                }
+              },
+              "procedure_minus_none": {
+                "assigned_pairs": 8,
+                "excess_byte_change": -7236.375,
+                "jointly_exact_pairs": 8,
+                "signs": {
+                  "equal": 2,
+                  "higher": 1,
+                  "lower": 5
+                }
+              }
+            }
+          }
+        }
+      },
+      "physical_model_requests": 96,
+      "plan_sha256": "280f101e3d0760e028a9b5c8e5610dee9727f337de0e231819ba0c561c051070",
+      "report": {
+        "file": ".runs/ledger-overhead-transfer-20261208/report.json",
+        "sha256": "0247ad0e80811f667f68e58a3e98cda4b702e6bc1234b65a0929aac468443d50"
+      },
+      "source_sha256": {
+        "record-verified.py": "a755ac36ec542895c42e739149784c467676faf20cfd210ba8401e518a32c292",
+        "study.py": "745db03d79bfb8c9ab90b6f7a09d6976a4ed0638c528ea5d3d261bfc7f9cfdb0"
+      }
+    },
+    {
+      "additional_evidence": {
+        "summary": {
+          "file": ".runs/ledger-overhead-quote-decode-v2-20261208/decision-cost-decomposition.json",
+          "sha256": "621bfb9175254f974fc125c538089e62d1042c522a8c443416f2bda28fc4cceb"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "high": {
+            "facts": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 0.0,
+              "mean_read_bytes_when_exact": 18964.125,
+              "quote_chosen": 0,
+              "valid_first": 4
+            },
+            "procedure": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 0.0,
+              "mean_read_bytes_when_exact": 18964.125,
+              "quote_chosen": 0,
+              "valid_first": 4
+            }
+          },
+          "low": {
+            "facts": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 649.25,
+              "mean_read_bytes_when_exact": 18279,
+              "quote_chosen": 2,
+              "valid_first": 4
+            },
+            "procedure": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 1361.125,
+              "mean_read_bytes_when_exact": 18964.125,
+              "quote_chosen": 0,
+              "valid_first": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "high": {
+            "facts": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 0.0,
+              "mean_read_bytes_when_exact": 18964.125,
+              "quote_chosen": 0,
+              "valid_first": 4
+            },
+            "procedure": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 748.875,
+              "mean_read_bytes_when_exact": 21585.625,
+              "quote_chosen": 0,
+              "valid_first": 4
+            }
+          },
+          "low": {
+            "facts": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 291.25,
+              "mean_read_bytes_when_exact": 17921,
+              "quote_chosen": 3,
+              "valid_first": 4
+            },
+            "procedure": {
+              "assigned_first": 4,
+              "assigned_followups": 8,
+              "exact_followups": 8,
+              "mean_first_expected_regret_bytes": 1222.875,
+              "mean_read_bytes_when_exact": 18857.25,
+              "quote_chosen": 1,
+              "valid_first": 4
+            }
+          }
+        }
+      },
+      "counts": {
+        "first_assigned": 32,
+        "first_valid": 32,
+        "followup_assigned": 64,
+        "followup_exact": 64
+      },
+      "id": "authored_workflow_price_acquisition",
+      "paired_metrics": {
+        "paired_first": {
+          "gpt-5.6-luna": {
+            "high": {
+              "paired_layouts": {
+                "overhead-08-02": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-08-04": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-10-03": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-12-02": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                }
+              },
+              "valid_matched_layouts": 4
+            },
+            "low": {
+              "paired_layouts": {
+                "overhead-08-02": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-08-04": {
+                  "expected_regret_byte_difference": 1165.0,
+                  "quote_choice_difference": -1
+                },
+                "overhead-10-03": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-12-02": {
+                  "expected_regret_byte_difference": 1682.5,
+                  "quote_choice_difference": -1
+                }
+              },
+              "valid_matched_layouts": 4
+            }
+          },
+          "gpt-6-luna": {
+            "high": {
+              "paired_layouts": {
+                "overhead-08-02": {
+                  "expected_regret_byte_difference": 903.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-08-04": {
+                  "expected_regret_byte_difference": 819.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-10-03": {
+                  "expected_regret_byte_difference": 1273.5,
+                  "quote_choice_difference": 0
+                },
+                "overhead-12-02": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                }
+              },
+              "valid_matched_layouts": 4
+            },
+            "low": {
+              "paired_layouts": {
+                "overhead-08-02": {
+                  "expected_regret_byte_difference": 2044.0,
+                  "quote_choice_difference": -1
+                },
+                "overhead-08-04": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-10-03": {
+                  "expected_regret_byte_difference": 0.0,
+                  "quote_choice_difference": 0
+                },
+                "overhead-12-02": {
+                  "expected_regret_byte_difference": 1682.5,
+                  "quote_choice_difference": -1
+                }
+              },
+              "valid_matched_layouts": 4
+            }
+          }
+        }
+      },
+      "physical_model_requests": 96,
+      "plan_sha256": "6cb2fa826dbb3221e6b618813c92beacc6fdc6ba1b51a104db1f677b15a216a4",
+      "report": {
+        "file": ".runs/ledger-overhead-quote-decode-v2-20261208/report.json",
+        "sha256": "b970019acda07cf9cbf647ba742ad471f1ac72b3f708388072eeee3efd05add2"
+      },
+      "source_sha256": {
+        "record-verified.py": "ceb2e6e79c3e85114eeb8fc923083bfc0548f00df575411d3a28118cab236925",
+        "recover.py": "2218614055bcb6f269ee57353ffd443267a7c56afdda99dfb65b7dab6622fc9f"
+      }
+    },
+    {
+      "additional_evidence": {},
+      "cells": {
+        "gpt-5.6-luna": {
+          "closed": {
+            "facts": {
+              "assigned": 4,
+              "catalog_consulted": null,
+              "exact": 4,
+              "exact_all_compile": 4,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 0,
+              "valid_first_decisions": null
+            },
+            "none": {
+              "assigned": 4,
+              "catalog_consulted": null,
+              "exact": 4,
+              "exact_all_compile": 4,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 0,
+              "valid_first_decisions": null
+            },
+            "procedure": {
+              "assigned": 4,
+              "catalog_consulted": null,
+              "exact": 4,
+              "exact_all_compile": 4,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 0,
+              "valid_first_decisions": null
+            }
+          },
+          "open": {
+            "facts": {
+              "assigned": 4,
+              "catalog_consulted": 3,
+              "exact": 3,
+              "exact_all_compile": 0,
+              "failures": {
+                "invalid_initial_decision": 1
+              },
+              "mean_avoidable_bytes_given_exact": 117,
+              "valid_first_decisions": 3
+            },
+            "none": {
+              "assigned": 4,
+              "catalog_consulted": 4,
+              "exact": 4,
+              "exact_all_compile": 0,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 117,
+              "valid_first_decisions": 4
+            },
+            "procedure": {
+              "assigned": 4,
+              "catalog_consulted": 4,
+              "exact": 4,
+              "exact_all_compile": 0,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 117,
+              "valid_first_decisions": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "closed": {
+            "facts": {
+              "assigned": 4,
+              "catalog_consulted": null,
+              "exact": 3,
+              "exact_all_compile": 3,
+              "failures": {
+                "invalid_component_action": 1
+              },
+              "mean_avoidable_bytes_given_exact": 0,
+              "valid_first_decisions": null
+            },
+            "none": {
+              "assigned": 4,
+              "catalog_consulted": null,
+              "exact": 4,
+              "exact_all_compile": 4,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 0,
+              "valid_first_decisions": null
+            },
+            "procedure": {
+              "assigned": 4,
+              "catalog_consulted": null,
+              "exact": 4,
+              "exact_all_compile": 4,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 0,
+              "valid_first_decisions": null
+            }
+          },
+          "open": {
+            "facts": {
+              "assigned": 4,
+              "catalog_consulted": 4,
+              "exact": 4,
+              "exact_all_compile": 0,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 117,
+              "valid_first_decisions": 4
+            },
+            "none": {
+              "assigned": 4,
+              "catalog_consulted": 4,
+              "exact": 4,
+              "exact_all_compile": 0,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 117,
+              "valid_first_decisions": 4
+            },
+            "procedure": {
+              "assigned": 4,
+              "catalog_consulted": 4,
+              "exact": 4,
+              "exact_all_compile": 0,
+              "failures": {},
+              "mean_avoidable_bytes_given_exact": 117,
+              "valid_first_decisions": 4
+            }
+          }
+        }
+      },
+      "counts": {
+        "held_out_count": 48,
+        "held_out_exact": 46,
+        "training_exact": 4
+      },
+      "id": "build_reuse_closed_open_authored_replication",
+      "paired_metrics": {
+        "paired_procedure_vs_facts": {
+          "gpt-5.6-luna": {
+            "closed": [
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-1"
+              },
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-2"
+              },
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-3"
+              },
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-4"
+              }
+            ],
+            "open": [
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": false,
+                "extra_bytes_from_added_procedure": null,
+                "layout": "build-1"
+              },
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-2"
+              },
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-3"
+              },
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-4"
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "closed": [
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-1"
+              },
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-2"
+              },
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-3"
+              },
+              {
+                "added_procedure_consult_difference": null,
+                "both_exact": false,
+                "extra_bytes_from_added_procedure": null,
+                "layout": "build-4"
+              }
+            ],
+            "open": [
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-1"
+              },
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-2"
+              },
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-3"
+              },
+              {
+                "added_procedure_consult_difference": 0,
+                "both_exact": true,
+                "extra_bytes_from_added_procedure": 0,
+                "layout": "build-4"
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 76,
+      "plan_sha256": "c54825025901255a560befe9a4f4aeda8d541283ef5806d79a522684dabead61",
+      "report": {
+        "file": ".runs/build-reuse-portability-20261208/report.json",
+        "sha256": "077ddafaa4ca5505a7768ee8c5f445f0b2776063178c3ef301c8d0fe83e569c6"
+      },
+      "source_sha256": {
+        "qualify.py": "5469a3d50732bb10d5f46dcdb386112f80766083c42fa4ed8c48350e2a7170e2",
+        "run-study.py": "07ff10b194cb114d66b580b5993ca93e662acf036b7b623048b3dad14cae3c84"
+      }
+    },
+    {
+      "additional_evidence": {
+        "continuation_format_audit": {
+          "file": ".runs/build-catalog-threshold-20261208/continuation-format-audit.json",
+          "sha256": "af7f5ada212daa88e3b735d3a155bed4e2ecf973abaa48583412177eee1e6ac9"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "cheap": {
+            "facts": {
+              "actual_failure_kinds": {
+                "invalid_component_action": 4
+              },
+              "assigned": 4,
+              "consulted": 4,
+              "exact": 0,
+              "guaranteed": 0,
+              "mean_expected_first_regret_bytes": 0.0,
+              "valid": 4
+            },
+            "procedure": {
+              "actual_failure_kinds": {
+                "invalid_component_action": 3
+              },
+              "assigned": 4,
+              "consulted": 4,
+              "exact": 1,
+              "guaranteed": 1,
+              "mean_expected_first_regret_bytes": 0.0,
+              "valid": 4
+            }
+          },
+          "expensive": {
+            "facts": {
+              "actual_failure_kinds": {},
+              "assigned": 4,
+              "consulted": 0,
+              "exact": 4,
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "valid": 4
+            },
+            "procedure": {
+              "actual_failure_kinds": {},
+              "assigned": 4,
+              "consulted": 0,
+              "exact": 4,
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "valid": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "cheap": {
+            "facts": {
+              "actual_failure_kinds": {
+                "invalid_component_action": 1
+              },
+              "assigned": 4,
+              "consulted": 4,
+              "exact": 3,
+              "guaranteed": 3,
+              "mean_expected_first_regret_bytes": 0.0,
+              "valid": 4
+            },
+            "procedure": {
+              "actual_failure_kinds": {
+                "invalid_component_action": 1
+              },
+              "assigned": 4,
+              "consulted": 4,
+              "exact": 3,
+              "guaranteed": 3,
+              "mean_expected_first_regret_bytes": 0.0,
+              "valid": 4
+            }
+          },
+          "expensive": {
+            "facts": {
+              "actual_failure_kinds": {},
+              "assigned": 4,
+              "consulted": 0,
+              "exact": 4,
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "valid": 4
+            },
+            "procedure": {
+              "actual_failure_kinds": {},
+              "assigned": 4,
+              "consulted": 0,
+              "exact": 4,
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "valid": 4
+            }
+          }
+        }
+      },
+      "counts": {},
+      "id": "build_catalog_price_authored_workflow",
+      "paired_metrics": {
+        "paired_procedure_vs_facts": {
+          "gpt-5.6-luna": {
+            "cheap": [
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-1",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-2",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-3",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-4",
+                "same_delivered_first_observation": true
+              }
+            ],
+            "expensive": [
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-1",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-2",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-3",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-4",
+                "same_delivered_first_observation": true
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "cheap": [
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-1",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-2",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-3",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0.0,
+                "layout": "build-4",
+                "same_delivered_first_observation": true
+              }
+            ],
+            "expensive": [
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-1",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-2",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-3",
+                "same_delivered_first_observation": true
+              },
+              {
+                "both_initial_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_regret_bytes": 0,
+                "layout": "build-4",
+                "same_delivered_first_observation": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 64,
+      "plan_sha256": "91f273b600ae3cfc630d82f0b262506bb233d2784f48f4e305396a8801f79831",
+      "report": {
+        "file": ".runs/build-catalog-threshold-20261208/report.json",
+        "sha256": "087c28da0f48a17a356d549b819555f5aad98a55994bec1275bbe37d81b4ca3c"
+      },
+      "source_sha256": {
+        "qualify.py": "46ba2e6ffed08db348d9a45008e57eb3bb4a541862ce9e8be1c36d5c2fb00757",
+        "run-study.py": "5fe5a542274c75151143800676b640299f8a4f6e8a64d073a07ba4aec6ad1f0d",
+        "verify-continuations.py": "a6c012c3efde3ccd0ce19d20a12eb5373bb08feac40800d572ee64097f872720"
+      }
+    },
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/build-scope-portability-20261208/execution-audit.json",
+          "sha256": "0bf5b1a79e29c145501b4dbadaea2f9b6de49fb6aab943da0aab625810ca5541"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "above": {
+            "scoped": {
+              "assigned": 4,
+              "consulted_catalog": 1,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 152.1875,
+              "optimal_first": 3,
+              "valid_first": 4
+            },
+            "unscoped": {
+              "assigned": 4,
+              "consulted_catalog": 0,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "optimal_first": 4,
+              "valid_first": 4
+            }
+          },
+          "below": {
+            "scoped": {
+              "assigned": 4,
+              "consulted_catalog": 4,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0.0,
+              "optimal_first": 4,
+              "valid_first": 4
+            },
+            "unscoped": {
+              "assigned": 4,
+              "consulted_catalog": 4,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0.0,
+              "optimal_first": 4,
+              "valid_first": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "above": {
+            "scoped": {
+              "assigned": 4,
+              "consulted_catalog": 0,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "optimal_first": 4,
+              "valid_first": 4
+            },
+            "unscoped": {
+              "assigned": 4,
+              "consulted_catalog": 0,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0,
+              "optimal_first": 4,
+              "valid_first": 4
+            }
+          },
+          "below": {
+            "scoped": {
+              "assigned": 4,
+              "consulted_catalog": 4,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0.0,
+              "optimal_first": 4,
+              "valid_first": 4
+            },
+            "unscoped": {
+              "assigned": 4,
+              "consulted_catalog": 4,
+              "exact_final": 4,
+              "failures": {},
+              "guaranteed": 4,
+              "mean_expected_first_regret_bytes": 0.0,
+              "optimal_first": 4,
+              "valid_first": 4
+            }
+          }
+        }
+      },
+      "counts": {},
+      "id": "build_scope_near_threshold",
+      "paired_metrics": {
+        "paired_scope_effect": {
+          "gpt-5.6-luna": {
+            "above": [
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-1",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 746,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 1,
+                "change_in_expected_first_regret_bytes": 608.75,
+                "layout": "transfer-2",
+                "same_delivered_tool_evidence": false
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-3",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-4",
+                "same_delivered_tool_evidence": true
+              }
+            ],
+            "below": [
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-1",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-2",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-3",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-4",
+                "same_delivered_tool_evidence": true
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "above": [
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-1",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-2",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-3",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0,
+                "layout": "transfer-4",
+                "same_delivered_tool_evidence": true
+              }
+            ],
+            "below": [
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-1",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-2",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-3",
+                "same_delivered_tool_evidence": true
+              },
+              {
+                "actual_read_bytes_change_when_both_exact": 0,
+                "both_final_exact": true,
+                "both_first_valid": true,
+                "change_in_catalog_choice": 0,
+                "change_in_expected_first_regret_bytes": 0.0,
+                "layout": "transfer-4",
+                "same_delivered_tool_evidence": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 64,
+      "plan_sha256": "c486bf845bcd8710b08d95bfb3a592d0d4dae056b2741baecbaa5d82285f170c",
+      "report": {
+        "file": ".runs/build-scope-portability-20261208/report.json",
+        "sha256": "bf8d1d127d0375f3485bb2cea30edcbcd43087a35c92f5991c1d82c081f6e9b9"
+      },
+      "source_sha256": {
+        "qualify.py": "3dec04559f1a740e4ff2619287fc79630ee758ac4aaf1234ffba28fa133319e5",
+        "run-study.py": "61b09f547012cce844099ca9fe3eff8589467c5965d45dcdc81b19279af201f4"
+      }
+    },
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/build-cache-format-transfer-20261208/execution-audit.json",
+          "sha256": "d1d2eee4788692bc6ea59a2cdb59205507f4ed0d830dc35d2e4612e894c2dfa8"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "expanded": {
+            "facts": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 1,
+              "failure_kinds": {},
+              "mean_regret_bytes": 2469,
+              "optimal": 1
+            },
+            "none": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 3,
+              "failure_kinds": {},
+              "mean_regret_bytes": 842.25,
+              "optimal": 3
+            },
+            "procedure": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 4,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            }
+          },
+          "packed": {
+            "facts": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            },
+            "none": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            },
+            "procedure": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "expanded": {
+            "facts": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 3,
+              "failure_kinds": {},
+              "mean_regret_bytes": 834,
+              "optimal": 3
+            },
+            "none": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 3,
+              "failure_kinds": {},
+              "mean_regret_bytes": 842.25,
+              "optimal": 3
+            },
+            "procedure": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 4,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            }
+          },
+          "packed": {
+            "facts": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            },
+            "none": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            },
+            "procedure": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_full_compile": 0,
+              "failure_kinds": {},
+              "mean_regret_bytes": 0,
+              "optimal": 4
+            }
+          }
+        }
+      },
+      "counts": {
+        "exact_training": 4
+      },
+      "id": "build_cache_cost_reversal_authentic_open_history",
+      "paired_metrics": {},
+      "physical_model_requests": 53,
+      "plan_sha256": "b094248018f15f5dbccae490333cc12f47b599d9c5bc88d310397501b29fd5bb",
+      "report": {
+        "file": ".runs/build-cache-format-transfer-20261208/report.json",
+        "sha256": "2a9651e8ce820bafbdd6fdf07d3743572c28df3967281906c7a0910e19cf31a6"
+      },
+      "source_sha256": {
+        "qualify.py": "040eb05c9244e7c9f9ab46ff3e04da2aeaf22432e6bfb662912de311de08f66d",
+        "run-study.py": "902105b460d0bb04847c358123f22653fcd95cf5149ad1330dc74b28cc8302fa"
+      }
+    }
+  ],
+  "total_physical_model_requests": 449
+}
