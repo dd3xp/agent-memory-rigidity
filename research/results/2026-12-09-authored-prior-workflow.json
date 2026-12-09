@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "authored_prior_summary": {
+          "file": ".runs/dependency-bundle-authored-prior-workflow-20261209/authored-prior-summary.json",
+          "sha256": "5afeea948c3606165fc1dc37ebd1b1270049d03f52cb25226d50b76e132f7f47"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-authored-prior-workflow-20261209/execution-audit.json",
+          "sha256": "623198b797eea010acfdd4bd1dfcf12e2a2595c83bc3eb1b90ec75f3db5d9724"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "certificate_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            }
+          },
+          "encoding_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-encoding": 4
+              },
+              "first_optimal": 4
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-encoding": 4
+              },
+              "first_optimal": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "certificate_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            }
+          },
+          "encoding_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-encoding": 4
+              },
+              "first_optimal": 4
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-encoding": 4
+              },
+              "first_optimal": 4
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "authored_notes": 1,
+        "first_optimal": 32,
+        "historical_source_cases": 4,
+        "paired_cases": 16
+      },
+      "id": "build_authored_procedure_across_priors",
+      "paired_metrics": {
+        "authored_prior_totals": {
+          "certificate_rare_positive": {
+            "choice_changed": 0,
+            "facts_optimal": 8,
+            "paired_cases": 8,
+            "procedure_only_correct": 0,
+            "procedure_only_wrong": 0,
+            "procedure_optimal": 8
+          },
+          "encoding_rare_positive": {
+            "choice_changed": 0,
+            "facts_optimal": 8,
+            "paired_cases": 8,
+            "procedure_only_correct": 0,
+            "procedure_only_wrong": 0,
+            "procedure_optimal": 8
+          }
+        },
+        "paired_authored_prior_effect": {
+          "gpt-5.6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 33,
+      "plan_sha256": "ba4e7fc85c9a26c85483ba286608dd334a381ef121d838dfb11b50656b775758",
+      "report": {
+        "file": ".runs/dependency-bundle-authored-prior-workflow-20261209/report.json",
+        "sha256": "f2311eeb8f3605f68ca197c68a053d184505dbf12a8dba84e8991aa4cd8a6698"
+      },
+      "source_sha256": {
+        "analyze-authored.py": "9f62bbe66c176eed3dd4aeff3d51d12023732c653211dd6f2eadd5b9be5ef8b3",
+        "qualify.py": "e9925c804b68f4f4d26c96cda59495c4558b491a770fa0af7ca1a170311c47f2",
+        "run-study.py": "4810f7c5877ba5b6cba664c40cca72137dfc878e7f0e05c83d77bc0120e24733"
+      }
+    }
+  ],
+  "total_physical_model_requests": 33
+}

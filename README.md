@@ -80,4 +80,9 @@ The [first-choice cost table checkpoint](research/results/2026-12-09-first-cost-
     python -B research/first_cost_table.py --output .runs/first-cost-table-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-first-cost-table.json
 
+The [authored workflow transfer checkpoint](research/results/2026-12-09-authored-prior-workflow.json) uses four exact earlier builds from the original model to author one procedure. Four new builds share the same historical facts in both arms. The treatment adds the literal author response. Each arm receives the same computed current cost report under either the original or reversed prior. The evaluator executes and scores the first action against the current graph. Both arms chose the optimal first action in all 16 cases. All eight reversed-prior cases in each arm chose the higher-priced but more informative inspection.
+
+    python -B research/authored_prior_workflow.py --output .runs/authored-prior-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-authored-prior-workflow.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

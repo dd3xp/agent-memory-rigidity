@@ -10,7 +10,7 @@ PROJECT = Path(__file__).resolve().parent.parent
 ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
 SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
-                      "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary")
+                      "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary", "authored_prior_summary")
 PAIRED_METRICS = (
     "paired_on_jointly_exact_layouts",
     "paired_first",
@@ -31,12 +31,14 @@ PAIRED_METRICS = (
     "selectivity_totals",
     "paired_cost_table_effect",
     "cost_table_totals",
+    "paired_authored_prior_effect",
+    "authored_prior_totals",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
           "update_exact", "mixed_count", "mixed_exact", "legacy_count", "legacy_exact",
           "skipped_catalog_decisions", "blind_adoption_attempts_after_skip", "stale_rejections_after_skip", "paired_cases",
-          "reused_original_model_decisions", "normalized_original_replies", "new_continuation_decisions", "normalizations", "first_optimal")
+          "reused_original_model_decisions", "normalized_original_replies", "new_continuation_decisions", "normalizations", "first_optimal", "authored_notes", "historical_source_cases")
 
 
 def read(path):
