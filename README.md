@@ -112,4 +112,9 @@ The fee-contrast continuations reuse all 32 original first inspections and pass 
     python -B research/evidence_fee_followthrough.py --fixture .runs/fee-transfer-reproduction --output .runs/fee-followthrough-proof.json
     python -B research/checkpoint.py verify research/results/2026-12-09-fee-transfer-followthrough.json
 
+The equal-evidence release comparison supplies the same two physically read observations to both workflow versions in each pair. Across four new layouts, changing the byte size of the valid wide artifact switches the cheapest exact route by a 320-byte margin. The original workflow produced 12 exact releases out of 16 and the revision produced 16 of 16. The four incomplete original releases all used the wide artifact and attempted to publish after covering seven of eight components. Across both price schedules, minimum-byte releases increased from 11 to 14 of 16. When the wide route was more expensive, each version produced six minimum-byte releases out of eight. Among the seven matched exact releases in that schedule, the revision spent 267 more bytes in total. [Equal-evidence release routes](research/results/2026-12-09-equal-evidence-routes.json).
+
+    python -B research/equal_evidence_routes.py --output .runs/equal-evidence-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-equal-evidence-routes.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

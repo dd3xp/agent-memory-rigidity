@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "equal_evidence_coverage_summary": {
+          "file": ".runs/dependency-bundle-equal-evidence-route-price-20261209-v2/release-coverage-summary.json",
+          "sha256": "c383cb169c92875a21ad7eb86d7c372038b64a3f49c46f885f25258c08a2f992"
+        },
+        "equal_evidence_route_summary": {
+          "file": ".runs/dependency-bundle-equal-evidence-route-price-20261209-v2/equal-evidence-route-summary.json",
+          "sha256": "d551624664c0b0a04d9b7d3b247bc508f1c9e0c2ab8e5224854aa207f5181b1a"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-equal-evidence-route-price-20261209-v2/execution-audit.json",
+          "sha256": "9574ec9af765187de20b905b259a3f53c9abf53ebd154e7b3776ab472ad2edb3"
+        },
+        "model_free_proof": {
+          "file": ".runs/dependency-bundle-equal-evidence-route-price-20261209-v2/model-free-proof.json",
+          "sha256": "5213e4a34bcb092630b966c33a0a4a469332a6214e985acaca1c26083b67cc6f"
+        },
+        "paired_input_contract": {
+          "file": ".runs/dependency-bundle-equal-evidence-route-price-20261209-v2/paired-input-contract.json",
+          "sha256": "aaf1bf4e3be3d8085dbe94aa8fee07b3891fdeee1546ff57415d0fb1018bbb64"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "wide_higher": {
+            "original_procedure": {
+              "artifact_excess_bytes": 106,
+              "assigned": 4,
+              "exact": 3,
+              "failed_read_bytes": 20119,
+              "failures": {
+                "incomplete_release": 1
+              },
+              "optimal_family": 3,
+              "optimal_routes": 2,
+              "read_bytes_on_exact_releases": 68686,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 0,
+              "within_family_excess_bytes": 106
+            },
+            "revised_procedure": {
+              "artifact_excess_bytes": 320,
+              "assigned": 4,
+              "exact": 4,
+              "failed_read_bytes": 0,
+              "failures": {},
+              "optimal_family": 3,
+              "optimal_routes": 3,
+              "read_bytes_on_exact_releases": 91744,
+              "route_family_excess_bytes": 320,
+              "wide_uses": 1,
+              "within_family_excess_bytes": 0
+            }
+          },
+          "wide_lower": {
+            "original_procedure": {
+              "artifact_excess_bytes": 0,
+              "assigned": 4,
+              "exact": 2,
+              "failed_read_bytes": 41855,
+              "failures": {
+                "incomplete_release": 2
+              },
+              "optimal_family": 2,
+              "optimal_routes": 2,
+              "read_bytes_on_exact_releases": 45086,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 2,
+              "within_family_excess_bytes": 0
+            },
+            "revised_procedure": {
+              "artifact_excess_bytes": 0,
+              "assigned": 4,
+              "exact": 4,
+              "failed_read_bytes": 0,
+              "failures": {},
+              "optimal_family": 4,
+              "optimal_routes": 4,
+              "read_bytes_on_exact_releases": 90144,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 4,
+              "within_family_excess_bytes": 0
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "wide_higher": {
+            "original_procedure": {
+              "artifact_excess_bytes": 0,
+              "assigned": 4,
+              "exact": 4,
+              "failed_read_bytes": 0,
+              "failures": {},
+              "optimal_family": 4,
+              "optimal_routes": 4,
+              "read_bytes_on_exact_releases": 91424,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 0,
+              "within_family_excess_bytes": 0
+            },
+            "revised_procedure": {
+              "artifact_excess_bytes": 53,
+              "assigned": 4,
+              "exact": 4,
+              "failed_read_bytes": 0,
+              "failures": {},
+              "optimal_family": 4,
+              "optimal_routes": 3,
+              "read_bytes_on_exact_releases": 91477,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 0,
+              "within_family_excess_bytes": 53
+            }
+          },
+          "wide_lower": {
+            "original_procedure": {
+              "artifact_excess_bytes": 0,
+              "assigned": 4,
+              "exact": 3,
+              "failed_read_bytes": 19497,
+              "failures": {
+                "incomplete_release": 1
+              },
+              "optimal_family": 3,
+              "optimal_routes": 3,
+              "read_bytes_on_exact_releases": 67610,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 3,
+              "within_family_excess_bytes": 0
+            },
+            "revised_procedure": {
+              "artifact_excess_bytes": 0,
+              "assigned": 4,
+              "exact": 4,
+              "failed_read_bytes": 0,
+              "failures": {},
+              "optimal_family": 4,
+              "optimal_routes": 4,
+              "read_bytes_on_exact_releases": 90144,
+              "route_family_excess_bytes": 0,
+              "wide_uses": 4,
+              "within_family_excess_bytes": 0
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "exact": 28,
+        "incomplete_release_count": 4,
+        "paired_cases": 16
+      },
+      "id": "build_release_route_with_equal_observed_evidence",
+      "paired_metrics": {
+        "equal_evidence_route_totals": {
+          "by_price": {
+            "wide_higher": {
+              "original_procedure": {
+                "actual_artifact_read_bytes": 160110,
+                "artifact_read_bytes_on_failed_paths": 20119,
+                "assigned": 8,
+                "correct_route_family": 7,
+                "exact": 7,
+                "minimum_releases": 6,
+                "total_artifact_excess_bytes": 106,
+                "wide_releases": 0,
+                "within_family_excess_bytes": 106,
+                "wrong_family_excess_bytes": 0
+              },
+              "revised_procedure": {
+                "actual_artifact_read_bytes": 183221,
+                "artifact_read_bytes_on_failed_paths": 0,
+                "assigned": 8,
+                "correct_route_family": 7,
+                "exact": 8,
+                "minimum_releases": 6,
+                "total_artifact_excess_bytes": 373,
+                "wide_releases": 1,
+                "within_family_excess_bytes": 53,
+                "wrong_family_excess_bytes": 320
+              }
+            },
+            "wide_lower": {
+              "original_procedure": {
+                "actual_artifact_read_bytes": 112696,
+                "artifact_read_bytes_on_failed_paths": 61352,
+                "assigned": 8,
+                "correct_route_family": 5,
+                "exact": 5,
+                "minimum_releases": 5,
+                "total_artifact_excess_bytes": 0,
+                "wide_releases": 5,
+                "within_family_excess_bytes": 0,
+                "wrong_family_excess_bytes": 0
+              },
+              "revised_procedure": {
+                "actual_artifact_read_bytes": 180288,
+                "artifact_read_bytes_on_failed_paths": 0,
+                "assigned": 8,
+                "correct_route_family": 8,
+                "exact": 8,
+                "minimum_releases": 8,
+                "total_artifact_excess_bytes": 0,
+                "wide_releases": 8,
+                "within_family_excess_bytes": 0,
+                "wrong_family_excess_bytes": 0
+              }
+            }
+          },
+          "paired_byte_differences": {
+            "wide_higher": {
+              "both_exact": 7,
+              "equal_read_bytes": 4,
+              "net_additional_revised_bytes": 267,
+              "paired_cases": 8,
+              "revised_higher_read_bytes": 2,
+              "revised_lower_read_bytes": 1
+            },
+            "wide_lower": {
+              "both_exact": 5,
+              "equal_read_bytes": 5,
+              "net_additional_revised_bytes": 0,
+              "paired_cases": 8,
+              "revised_higher_read_bytes": 0,
+              "revised_lower_read_bytes": 0
+            }
+          },
+          "price_switch": {
+            "original_procedure": {
+              "correct_family_at_both_prices": 5,
+              "matched_layouts": 8,
+              "minimum_at_both_prices": 5,
+              "returned_exact_and_changed_family": 5
+            },
+            "revised_procedure": {
+              "correct_family_at_both_prices": 7,
+              "matched_layouts": 8,
+              "minimum_at_both_prices": 6,
+              "returned_exact_and_changed_family": 7
+            }
+          },
+          "whole_cohort": {
+            "original_procedure": {
+              "actual_artifact_read_bytes": 272806,
+              "artifact_read_bytes_on_failed_paths": 81471,
+              "assigned": 16,
+              "correct_route_family": 12,
+              "exact": 12,
+              "minimum_releases": 11,
+              "total_artifact_excess_bytes": 106,
+              "wide_releases": 5,
+              "within_family_excess_bytes": 106,
+              "wrong_family_excess_bytes": 0
+            },
+            "revised_procedure": {
+              "actual_artifact_read_bytes": 363509,
+              "artifact_read_bytes_on_failed_paths": 0,
+              "assigned": 16,
+              "correct_route_family": 15,
+              "exact": 16,
+              "minimum_releases": 14,
+              "total_artifact_excess_bytes": 373,
+              "wide_releases": 9,
+              "within_family_excess_bytes": 53,
+              "wrong_family_excess_bytes": 320
+            }
+          }
+        },
+        "equal_evidence_route_transport": {
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "physical_by_model": {
+            "gpt-5.6-luna": 16,
+            "gpt-6-luna": 16
+          },
+          "physical_requests": 32,
+          "reported_usage": {
+            "input_tokens": 68256,
+            "output_tokens": 25237,
+            "reasoning_tokens": 23667
+          },
+          "states": {
+            "completed": 32
+          }
+        },
+        "paired_equal_evidence_routes": {
+          "gpt-5.6-luna": {
+            "wide_higher": [
+              {
+                "extra_bytes_revised": null,
+                "layout": "equal-evidence-layout-1",
+                "original_artifact_read_bytes": 20119,
+                "original_correct_family": false,
+                "original_exact": false,
+                "original_optimal": false,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22844,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": false
+              },
+              {
+                "extra_bytes_revised": -106,
+                "layout": "equal-evidence-layout-2",
+                "original_artifact_read_bytes": 22960,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": false,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 22854,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": false
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-3",
+                "original_artifact_read_bytes": 22875,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 22875,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": false
+              },
+              {
+                "extra_bytes_revised": 320,
+                "layout": "equal-evidence-layout-4",
+                "original_artifact_read_bytes": 22851,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 23171,
+                "revised_correct_family": false,
+                "revised_exact": true,
+                "revised_optimal": false,
+                "revised_uses_wide": true
+              }
+            ],
+            "wide_lower": [
+              {
+                "extra_bytes_revised": null,
+                "layout": "equal-evidence-layout-1",
+                "original_artifact_read_bytes": 19479,
+                "original_correct_family": false,
+                "original_exact": false,
+                "original_optimal": false,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22524,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              },
+              {
+                "extra_bytes_revised": null,
+                "layout": "equal-evidence-layout-2",
+                "original_artifact_read_bytes": 22376,
+                "original_correct_family": false,
+                "original_exact": false,
+                "original_optimal": false,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22534,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-3",
+                "original_artifact_read_bytes": 22555,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22555,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-4",
+                "original_artifact_read_bytes": 22531,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22531,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "wide_higher": [
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-1",
+                "original_artifact_read_bytes": 22844,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 22844,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": false
+              },
+              {
+                "extra_bytes_revised": 53,
+                "layout": "equal-evidence-layout-2",
+                "original_artifact_read_bytes": 22854,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 22907,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": false,
+                "revised_uses_wide": false
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-3",
+                "original_artifact_read_bytes": 22875,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 22875,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": false
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-4",
+                "original_artifact_read_bytes": 22851,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": false,
+                "revised_artifact_read_bytes": 22851,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": false
+              }
+            ],
+            "wide_lower": [
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-1",
+                "original_artifact_read_bytes": 22524,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22524,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              },
+              {
+                "extra_bytes_revised": null,
+                "layout": "equal-evidence-layout-2",
+                "original_artifact_read_bytes": 19497,
+                "original_correct_family": false,
+                "original_exact": false,
+                "original_optimal": false,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22534,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-3",
+                "original_artifact_read_bytes": 22555,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22555,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              },
+              {
+                "extra_bytes_revised": 0,
+                "layout": "equal-evidence-layout-4",
+                "original_artifact_read_bytes": 22531,
+                "original_correct_family": true,
+                "original_exact": true,
+                "original_optimal": true,
+                "original_uses_wide": true,
+                "revised_artifact_read_bytes": 22531,
+                "revised_correct_family": true,
+                "revised_exact": true,
+                "revised_optimal": true,
+                "revised_uses_wide": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 32,
+      "plan_sha256": "50375ff95274707358baa8da47ec7b710acc59c3db8039f0df1275d9a607312e",
+      "report": {
+        "file": ".runs/dependency-bundle-equal-evidence-route-price-20261209-v2/report.json",
+        "sha256": "e33258684b4106ab5aee047eb2954b64e5f7dfcad4c429d68aa30bea5ac533d0"
+      },
+      "source_sha256": {
+        "analyze-routes.py": "8f9feaf32755ddb3ad0fd61afce9f9a3e49f95541553d4caee14fcaf1e8898da",
+        "qualify.py": "7bff525ebad2f29d75c427ba50f4bb4c05d1bf11cdf84fa3e427b74d4104d5fc",
+        "run-study.py": "baae50e3c97d3c794eb8e0603b0a91ed1bca3a6724f5d3f5fbcf0f95d2f4ff17"
+      }
+    }
+  ],
+  "total_physical_model_requests": 32
+}
