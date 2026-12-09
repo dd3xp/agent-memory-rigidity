@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-fixed-prior-fee-transfer-20261209/execution-audit.json",
+          "sha256": "cffb563dbdc64137d65d84cb41fefae66fe607270726dec1eeed08a17a927650"
+        },
+        "fee_transfer_summary": {
+          "file": ".runs/dependency-bundle-fixed-prior-fee-transfer-20261209/fee-transfer-summary.json",
+          "sha256": "ffe9196a59a6516db4503bccd2e377a596097c1c38e5fbde4f56b6e562671f23"
+        },
+        "fee_transfer_transport_summary": {
+          "file": ".runs/dependency-bundle-fixed-prior-fee-transfer-20261209/fee-transfer-transport.json",
+          "sha256": "7a251437c07d438a7dfb9425558b7fea0b52a121e1ff2f2587cb56147c2cca83"
+        },
+        "model_free_proof": {
+          "file": ".runs/dependency-bundle-fixed-prior-fee-transfer-20261209/model-free-proof.json",
+          "sha256": "8630f8fa4093ff763719b9f0fe5a9bdb1f45ce7d3010ed1ea0919373c3803872"
+        },
+        "paired_input_contract": {
+          "file": ".runs/dependency-bundle-fixed-prior-fee-transfer-20261209/paired-input-contract.json",
+          "sha256": "0799e98ee624f96b0df23de2110b0379982510b0757b332e33a0d7de1521229c"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "higher_certificate_fee": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-encoding": 4
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 4
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 1,
+                "inspect-encoding": 3
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            }
+          },
+          "lower_certificate_fee": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 4
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 4
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "higher_certificate_fee": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 1,
+                "inspect-encoding": 3
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 2
+            }
+          },
+          "lower_certificate_fee": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "first_optimal": 25,
+        "paired_cases": 16
+      },
+      "id": "build_fee_transfer_after_workflow_revision",
+      "paired_metrics": {
+        "fee_transfer_totals": {
+          "higher_certificate_fee": {
+            "choice_changed": 4,
+            "completed_direct_releases": 0,
+            "original_optimal": 7,
+            "paired_cases": 8,
+            "physical_inspections": 16,
+            "recorded_first_action_failures": 0,
+            "revised_optimal": 5,
+            "revision_only_correct": 1,
+            "revision_only_wrong": 3
+          },
+          "lower_certificate_fee": {
+            "choice_changed": 3,
+            "completed_direct_releases": 0,
+            "original_optimal": 6,
+            "paired_cases": 8,
+            "physical_inspections": 16,
+            "recorded_first_action_failures": 0,
+            "revised_optimal": 7,
+            "revision_only_correct": 2,
+            "revision_only_wrong": 1
+          }
+        },
+        "fee_transfer_trajectories": {
+          "fee_switch": {
+            "original_procedure": {
+              "correct_in_both_profiles": 5,
+              "same_layout_pairs": 8,
+              "selected_different_first_actions": 5
+            },
+            "revised_procedure": {
+              "correct_in_both_profiles": 4,
+              "same_layout_pairs": 8,
+              "selected_different_first_actions": 4
+            }
+          },
+          "per_profile": {
+            "higher_certificate_fee": {
+              "original_procedure": {
+                "expected_excess_bytes_mean": 0.375,
+                "expected_excess_bytes_sum": 3.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 136,
+                "recorded_first_action_failures": 0
+              },
+              "revised_procedure": {
+                "expected_excess_bytes_mean": 1.125,
+                "expected_excess_bytes_sum": 9.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 120,
+                "recorded_first_action_failures": 0
+              }
+            },
+            "lower_certificate_fee": {
+              "original_procedure": {
+                "expected_excess_bytes_mean": 0.75,
+                "expected_excess_bytes_sum": 6.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 72,
+                "recorded_first_action_failures": 0
+              },
+              "revised_procedure": {
+                "expected_excess_bytes_mean": 0.375,
+                "expected_excess_bytes_sum": 3.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 52,
+                "recorded_first_action_failures": 0
+              }
+            }
+          }
+        },
+        "fee_transfer_transport": {
+          "completed_requests": 32,
+          "extra_model_calls_for_analysis": 0,
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "physical_requests": 32,
+          "reported_usage": {
+            "input_tokens": 70528,
+            "output_tokens": 44660,
+            "reasoning_tokens": 44116
+          }
+        },
+        "paired_fee_transfer_effect": {
+          "gpt-5.6-luna": {
+            "higher_certificate_fee": [
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-2",
+                "original_optimal": true,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": true
+              },
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-4",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              }
+            ],
+            "lower_certificate_fee": [
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-2",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-4",
+                "original_optimal": false,
+                "revised_optimal": true,
+                "revision_only_correct": true,
+                "revision_only_wrong": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "higher_certificate_fee": [
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-1",
+                "original_optimal": true,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": true
+              },
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-2",
+                "original_optimal": true,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": true
+              },
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-4",
+                "original_optimal": false,
+                "revised_optimal": true,
+                "revision_only_correct": true,
+                "revision_only_wrong": false
+              }
+            ],
+            "lower_certificate_fee": [
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-2",
+                "original_optimal": false,
+                "revised_optimal": true,
+                "revision_only_correct": true,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "fixed-fee-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "fixed-fee-layout-4",
+                "original_optimal": true,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 32,
+      "plan_sha256": "0f049e817706a8eea8e37517c73996299727572bdb836ad1f38cd97c0f58581b",
+      "report": {
+        "file": ".runs/dependency-bundle-fixed-prior-fee-transfer-20261209/report.json",
+        "sha256": "237d5403301aa46a489d7d0bba21b34e44c60e0c3d793936d47f4d57fd765534"
+      },
+      "source_sha256": {
+        "analyze-fees.py": "9b3b062c7f7f4b078aaaff44d6875999489d7f985cc22d9f9211c28e024cfc0a",
+        "finalize-from-original-receipts.py": "d01f0b736c9d48c1295d6402b49c4dde3cbc4682e858cdeca4c5eeb71fb506f7",
+        "freeze-pairs.py": "d488bd1abb967c11f1efbe6cdced9af746537fbc36557d4792879f859bf867d6",
+        "qualify.py": "2dbf72b774d012379d227cb4cb18529a84c33f4df04610db89f65907bf8f91cf",
+        "run-study.py": "630fe7a289879fe21568a4559768e301655eb0b4db2440ff2e48943ab06d05d1"
+      }
+    }
+  ],
+  "total_physical_model_requests": 32
+}

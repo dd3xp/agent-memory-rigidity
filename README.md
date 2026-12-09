@@ -102,4 +102,9 @@ The original author shortened its draft to 121 words. The matched comparison use
 
     python -B research/checkpoint.py verify research/results/2026-12-09-feedback-workflow-compression.json
 
+The fixed-prior fee contrast holds the certificate and encoding probabilities at 75 and 25 percent. The two inspection fees total 28 bytes in both schedules. The 4- and 24-byte schedule favors reading the certificate first. The 10- and 18-byte schedule favors reading the encoding first. The optimal first inspection leads the other by three expected bytes in both schedules. Across the same four layouts and two models, optimal first choices changed from six to seven of eight in the certificate-first schedule and from seven to five of eight in the encoding-first schedule. The original and revised workflows chose optimally under both fees in five and four of eight paired layouts, respectively. Actual first reads totaled 208 and 172 bytes. The expected excess with a graph-optimal continuation totaled nine and twelve bytes. All 32 physical first inspections completed. [Fixed-prior fee checkpoint](research/results/2026-12-09-fixed-prior-fee-transfer.json).
+
+    python -B research/evidence_fee_transfer.py --output .runs/fee-transfer-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-fixed-prior-fee-transfer.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
