@@ -10,7 +10,7 @@ PROJECT = Path(__file__).resolve().parent.parent
 ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
 SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
-                      "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary", "authored_prior_summary", "cost_counterpart_summary")
+                      "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary", "authored_prior_summary", "cost_counterpart_summary", "scope_indicator_summary")
 PAIRED_METRICS = (
     "paired_on_jointly_exact_layouts",
     "paired_first",
@@ -35,6 +35,8 @@ PAIRED_METRICS = (
     "authored_prior_totals",
     "paired_authored_cost_interaction",
     "authored_cost_counterpart_totals",
+    "paired_scope_indicator_effect",
+    "scope_indicator_totals",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",

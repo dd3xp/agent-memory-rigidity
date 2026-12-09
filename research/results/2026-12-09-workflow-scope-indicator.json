@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-authored-scope-indicator-20261209/execution-audit.json",
+          "sha256": "6ad2b0ea34b0680bbc95637f35c69536cc3b3c74ea82512732dcd06bf5fe21b3"
+        },
+        "scope_indicator_summary": {
+          "file": ".runs/dependency-bundle-authored-scope-indicator-20261209/scope-indicator-summary.json",
+          "sha256": "ed54841baffe602d4678e0ab4c68011532c78b65423f735b3a0a1e9f1f216024"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "certificate_rare_positive": {
+            "assigned": 4,
+            "baseline_note_only_optimal": 4,
+            "contextual_facts_only_optimal": 3,
+            "executed_first_inspections": 4,
+            "first_optimal": 4,
+            "probed_failures": 0
+          },
+          "encoding_rare_positive": {
+            "assigned": 4,
+            "baseline_note_only_optimal": 0,
+            "contextual_facts_only_optimal": 1,
+            "executed_first_inspections": 4,
+            "first_optimal": 0,
+            "probed_failures": 0
+          }
+        },
+        "gpt-6-luna": {
+          "certificate_rare_positive": {
+            "assigned": 4,
+            "baseline_note_only_optimal": 4,
+            "contextual_facts_only_optimal": 4,
+            "executed_first_inspections": 4,
+            "first_optimal": 4,
+            "probed_failures": 0
+          },
+          "encoding_rare_positive": {
+            "assigned": 4,
+            "baseline_note_only_optimal": 3,
+            "contextual_facts_only_optimal": 3,
+            "executed_first_inspections": 4,
+            "first_optimal": 2,
+            "probed_failures": 0
+          }
+        }
+      },
+      "counts": {
+        "assigned": 16,
+        "first_optimal": 10,
+        "paired_cases": 16,
+        "reused_original_model_decisions": 16
+      },
+      "id": "build_authored_workflow_scope_indicator",
+      "paired_metrics": {
+        "paired_scope_indicator_effect": {
+          "gpt-5.6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-124",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-123",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-121",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-122",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-121",
+                "scope_indicator_optimal": false,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": false
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-124",
+                "scope_indicator_optimal": false,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": false
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-122",
+                "scope_indicator_optimal": false,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": false
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-123",
+                "scope_indicator_optimal": false,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-124",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-122",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-123",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": true,
+                "layout": "evidence-selectivity-layout-121",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-124",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-122",
+                "scope_indicator_optimal": false,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": false
+              },
+              {
+                "choice_changed": true,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-121",
+                "scope_indicator_optimal": false,
+                "scope_only_correct": false,
+                "scope_only_wrong": true,
+                "unaugmented_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "historical_prior_matches": false,
+                "layout": "evidence-selectivity-layout-123",
+                "scope_indicator_optimal": true,
+                "scope_only_correct": false,
+                "scope_only_wrong": false,
+                "unaugmented_optimal": true
+              }
+            ]
+          }
+        },
+        "scope_indicator_totals": {
+          "certificate_rare_positive": {
+            "choice_changed": 0,
+            "existing_facts_only_optimal": 7,
+            "paired_cases": 8,
+            "scope_indicator_optimal": 8,
+            "scope_only_correct": 0,
+            "scope_only_wrong": 0,
+            "unaugmented_optimal": 8
+          },
+          "encoding_rare_positive": {
+            "choice_changed": 1,
+            "existing_facts_only_optimal": 4,
+            "paired_cases": 8,
+            "scope_indicator_optimal": 2,
+            "scope_only_correct": 0,
+            "scope_only_wrong": 1,
+            "unaugmented_optimal": 3
+          }
+        }
+      },
+      "physical_model_requests": 16,
+      "plan_sha256": "3e75afe33cc9271e059e914368e8455b38a2b7a6fc070b814487a88af475f755",
+      "report": {
+        "file": ".runs/dependency-bundle-authored-scope-indicator-20261209/report.json",
+        "sha256": "e26e1f85b6e227aeaaaa0c5c8f77a31f8089f6d341e96c98a0e156ceae049d12"
+      },
+      "source_sha256": {
+        "analyze-scope.py": "3eb784812856a28ee4c34e5d85d4782b15f844bf5584ea7f8bc0c76822306899",
+        "qualify.py": "e4c6106d8c97f460dfd3960a7ed5da534bded9e46306062c2b729c7e4ae9f7df",
+        "run-study.py": "8ff44eddac912a2af0b5a5b486c787276e878a3b6ed8a6467e441806930e27b2"
+      }
+    }
+  ],
+  "total_physical_model_requests": 16
+}

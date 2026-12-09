@@ -89,4 +89,8 @@ The [direct-cost counterpart](research/results/2026-12-09-authored-prior-direct-
 
     python -B research/checkpoint.py verify research/results/2026-12-09-authored-prior-direct-costs.json
 
+The [workflow scope checkpoint](research/results/2026-12-09-workflow-scope-indicator.json) adds one Boolean to the 768-byte direct-cost report for all sixteen memory-bearing cases. The Boolean states whether the archived workflow came from the current probability profile. The workflow, observed source episodes, task files and stated priors stay fixed. The original memory-bearing actions provide the paired reference. The archived facts-only arm provides a contextual comparison. The original prior stayed at eight optimal first actions out of eight. The reversed prior moved from three to two of eight after the Boolean was shown. All sixteen chosen inspections physically executed.
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-workflow-scope-indicator.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
