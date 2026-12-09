@@ -6,9 +6,12 @@ from pathlib import Path
 import json
 import re
 
+from build_reuse import PARTS
+
 PROJECT = Path(__file__).resolve().parent.parent
 ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
+ARTIFACT_READS = {"bundle-left", "bundle-right", "bundle-wide", *(f"compile-{part}" for part in PARTS)}
 SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
                       "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary", "authored_prior_summary", "cost_counterpart_summary", "scope_indicator_summary", "feedback_revision_summary",
                       "fee_transfer_summary", "fee_transfer_transport_summary", "paired_input_contract", "model_free_proof",
@@ -75,6 +78,9 @@ PAIRED_METRICS = (
     "coverage_price_reversal_totals",
     "coverage_price_reversal_pairs",
     "coverage_price_reversal_transport",
+    "gpt6_open_route_totals",
+    "gpt6_open_route_pairs",
+    "gpt6_open_route_transport",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
@@ -106,6 +112,12 @@ def numbers(value):
         layout = value.get("layout")
         if isinstance(layout, str) and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", layout):
             result["layout"] = layout
+        if "artifact_read_path" in value:
+            path = value["artifact_read_path"]
+            if not isinstance(path, list) or any(not isinstance(alias, str) or alias not in ARTIFACT_READS
+                                                 for alias in path):
+                raise ValueError("The release path contains an unknown artifact action")
+            result["artifact_read_path"] = path
         return result
     if isinstance(value, list):
         return [numbers(item) for item in value
