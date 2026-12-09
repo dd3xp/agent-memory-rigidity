@@ -7,7 +7,7 @@ from statistics import mean
 from .environment import ARMS, COHORTS, LEGACY, OPENNESS, WORLD_STATES
 
 
-def summarize(rows):
+def summarize(rows, *, catalog_optional=False):
     matched = {}
     for row in rows:
         key = row["cohort"], row["openness"], row["world"]
@@ -26,9 +26,10 @@ def summarize(rows):
             if facts[key] != treatment[key]:
                 raise ValueError("A memory comparison changed the actual task, history or evidence")
         control, fixed = facts["result"], treatment["result"]
-        if (control["minimum_artifact_bytes"], control["catalog_bytes"]) != (
-                fixed["minimum_artifact_bytes"], fixed["catalog_bytes"]):
-            raise ValueError("The matched byte reference or delivered catalog charge differs")
+        catalog_reference = "catalog_fee_bytes" if catalog_optional else "catalog_bytes"
+        if (control["minimum_artifact_bytes"], control[catalog_reference]) != (
+                fixed["minimum_artifact_bytes"], fixed[catalog_reference]):
+            raise ValueError("The matched byte reference or offered catalog price differs")
         observed = all(not row["status"].startswith("provider_") for row in (control, fixed))
         joint = observed and control["exact"] and fixed["exact"]
         legacy_opportunity = world == "changed" and openness > 1

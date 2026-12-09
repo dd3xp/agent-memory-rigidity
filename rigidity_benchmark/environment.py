@@ -152,11 +152,14 @@ class Task:
     actions_used: int = 0
 
     def __post_init__(self):
-        self.catalog, self.catalog_bytes = build.read(self.case["catalog"])
+        self.catalog, self.catalog_bytes = self.starting_catalog()
         self.available = {
             alias: (family, row)
             for family in self.case["active"] for alias, row in self.layout["families"][family].items()
         }
+
+    def starting_catalog(self):
+        return build.read(self.case["catalog"])
 
     def observation(self):
         return {

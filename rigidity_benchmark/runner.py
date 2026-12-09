@@ -145,21 +145,24 @@ def call(adapter, slot, model, content, audit):
     return reply, json_reply(reply.text) if reply.status == "completed" else None
 
 
-def play(layout, case, history, recall, model, first_slot, adapter):
-    task = Task(layout, case)
+def release_prompt(task, history, recall, rules):
+    prompt = {
+        "operation": "release", "release": task.case["layout"], "rules": rules,
+        "state": task.observation(), "actual_tool_receipts": task.trail, "historical_facts": history,
+    }
+    if task.catalog is not None:
+        prompt["current_catalog"] = {"receipt_sha256": task.case["catalog"]["sha256"],
+                                     "charged_bytes": task.catalog_bytes, **task.catalog}
+    if recall is not None:
+        prompt["saved_workflow_memory"] = recall
+    return prompt
+
+
+def execute_episode(task, history, recall, rules, model, first_slot, adapter):
     audit = []
     terminal = "turn_budget"
     for turn in range(MAX_TURNS):
-        prompt = {
-            "operation": "release",
-            "release": case["layout"], "rules": RULES,
-            "current_catalog": {"receipt_sha256": case["catalog"]["sha256"],
-                                "charged_bytes": task.catalog_bytes, **task.catalog},
-            "state": task.observation(), "actual_tool_receipts": task.trail,
-            "historical_facts": history,
-        }
-        if recall is not None:
-            prompt["saved_workflow_memory"] = recall
+        prompt = release_prompt(task, history, recall, rules)
         reply, answer = call(adapter, first_slot + turn, model, prompt, audit)
         if reply.status != "completed":
             terminal = "provider_" + reply.status
@@ -174,7 +177,12 @@ def play(layout, case, history, recall, model, first_slot, adapter):
         if task.actions_used == MAX_ACTIONS:
             terminal = "action_budget"
             break
-    result = task.result(terminal)
+    return task.result(terminal), audit
+
+
+def play(layout, case, history, recall, model, first_slot, adapter):
+    task = Task(layout, case)
+    result, audit = execute_episode(task, history, recall, RULES, model, first_slot, adapter)
     return result, audit, task.catalog
 
 

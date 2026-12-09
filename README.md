@@ -4,6 +4,35 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The planned experiments use task state graphs to control the set of feasible strategies and execution traces to measure strategy choice and cost.
 
+## Release benchmark v2 with optional catalog inspection
+
+This release holds the four original, model-authored source histories, held-out layouts, assignment order, legal workspaces, release hashes and decision budget fixed. The original learning receipts reconstruct each factual history and its literal consolidated memory. Each of the 64 GPT-6 Luna release episodes starts fresh.
+
+The first request exposes the target, action rules and historical facts. The workflow arm also receives its frozen memory. Within each layout and arm, the first request has the same content across the four openness levels and both world states. The agent can inspect the current catalog or read an artifact directly and observe its actual coverage. Historic observations describe old releases.
+
+An inspection physically reads a gzip catalog padded to exactly 768 bytes in every cell. The decoded catalog matches the same verified current catalog in v1. The query spends an action and one decision turn. Rejected artifact reads consume an action, and the model can react to the rejection on its next decision. Successful reads and the catalog fee stay charged across staging resets.
+
+The analysis reports paired exact delivery, whether and when the agent inspected, the actual old or new route, artifact reads and total reads including any catalog fee. Total bytes saved are facts minus workflow in jointly correct pairs. For a failed release, the report still records its physical reads and model usage. Use of the older, costlier workspace is observable in the changed open conditions. Attempted use of the unavailable old workspace is recorded for the changed closed condition.
+
+### Measured optional-catalog results
+
+The facts arm completed 32/32 and inspected first in 32/32. The workflow arm completed 31/32, inspected first in 18/32, and inspected eventually in 31/32. The closed conditions had equal read costs. One stable eight-route comparison saved 768 bytes by finishing the old workflow without a catalog read. One stable two-route workflow episode reached the decision budget before publishing.
+
+After the change, the workflow arm completed through the costlier old route twice at four routes and twice at eight routes. All four were exact. In each case the model had already read the old bundle before checking the catalog. Finishing from that staging state cost 8,505 or 8,532 additional artifact bytes. Resetting and reading the snapshot at that point cost 20,878 or 20,950 additional bytes. Both members of each pair eventually checked the catalog, and the old route cost 1,800 extra total bytes per pair. These four comparisons came from two of the four source histories.
+
+Across all 31 jointly exact pairs, the workflow arm read 6,432 more bytes, including the 768-byte saving. It used 77 model requests versus 64 for facts alone. The one unmatched inexact workflow spent 17,830 physical bytes before stopping. [Openness figure](research/benchmark-results/release-v2-optional-catalog-20261209/openness-effects.svg) · [Paired data](research/benchmark-results/release-v2-optional-catalog-20261209/openness-effects.csv) · [Full result](research/benchmark-results/release-v2-optional-catalog-20261209/result.json) · [Trajectory evidence](research/benchmark-results/release-v2-optional-catalog-20261209/trajectory-witnesses.json) · [Verification](research/benchmark-results/release-v2-optional-catalog-20261209/verification.json)
+
+### Run or verify v2
+
+    python -B -m rigidity_benchmark.catalog_study dry-run .runs/catalog-smoke
+    python -B -m rigidity_benchmark.catalog_study freeze-source .runs/v1-suite --receipts .runs/v1-receipts --against .runs/v1-result.json --output .runs/frozen-history.json
+    python -B -m rigidity_benchmark.catalog_study prepare .runs/catalog-suite --source .runs/frozen-history.json
+    python -B -m rigidity_benchmark.catalog_study run .runs/catalog-suite --adapter my_adapter:create
+    python -B -m rigidity_benchmark.catalog_study verify .runs/catalog-suite --receipts .runs/catalog-receipts --against .runs/catalog-suite/summary.json
+    python -B -m rigidity_benchmark.plot .runs/catalog-suite/summary.json .runs/catalog-figure
+
+The dry run uses scripted choices and makes zero model requests. The original authoring receipts and full model text stay in the local archive.
+
 ## Release benchmark v1
 
 The benchmark runs actual historical tasks, writes memory from their tool outcomes, and tests immutable copies on fresh layouts. The verification uses GPT-5.6 Luna for learning and memory writes and GPT-6 Luna for release decisions. Each of four independent histories has two learning tasks, then a fresh eight-component release layout. Each layout is tested under four openness levels, two current catalog states and two memory exposures, for 32 pairs and 64 held-out tasks.

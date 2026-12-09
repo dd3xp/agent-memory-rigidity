@@ -15,6 +15,7 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import MultipleLocator, PercentFormatter
 
 from . import VERSION
+from .catalog_study import PROTOCOL as OPTIONAL_CATALOG
 from .environment import OPENNESS, WORLD_STATES
 
 STYLE = {
@@ -26,6 +27,15 @@ MEASURES = (
     ("artifact_bytes_saved", "Physical reads", "Bytes saved by workflow memory", False),
     ("legacy_publish_effect", "Legacy route after change", "Difference in legacy use", True),
 )
+OPTIONAL_MEASURES = (
+    ("early_inspection_effect", "Catalog inspected before the first read", "Workflow minus facts", True),
+    ("total_bytes_saved", "Total physical reads", "Bytes saved by workflow memory", False),
+    ("legacy_publish_effect", "Legacy route after change", "Workflow minus facts", True),
+    ("success_effect", "Correct delivery", "Workflow minus facts", True),
+)
+OPTIONAL_FIELDS = ("facts_inspected", "workflow_inspected", "facts_inspected_first", "workflow_inspected_first",
+                   "facts_route", "workflow_route", "inspection_effect", "early_inspection_effect",
+                   "catalog_bytes_saved", "total_bytes_saved", "decision_calls_saved", "outcome")
 FIELDS = ("cohort", "layout", "world", "openness", "observed_pair", "joint_exact", "workflow_exposed",
           "success_effect", "artifact_bytes_saved", "legacy_publish_effect", "closed_unavailable_legacy_effect")
 
@@ -63,38 +73,63 @@ def paired_points(ax, observations, metric, percent):
     ax.spines[["left", "bottom"]].set_color("#A2AAB4")
 
 
+def inspection_timing(dataset):
+    timing = {(row["cohort"], row["openness"], row["world"], row["arm"]):
+              row["result"]["inspection_before_artifact_attempt"] for row in dataset["episodes"]}
+    rows = []
+    for row in dataset["paired"]:
+        case = row["cohort"], row["openness"], row["world"]
+        facts, workflow = timing[case + ("facts",)], timing[case + ("solidified",)]
+        rows.append(row | {"facts_inspected_first": facts, "workflow_inspected_first": workflow,
+                           "early_inspection_effect": int(workflow) - int(facts) if row["observed_pair"] else None})
+    return rows
+
+
 def draw(result, destination):
     raw = result.read_bytes()
     dataset = json.loads(raw)
-    if dataset["protocol"] != VERSION or dataset["mode"] != "model":
-        raise ValueError("The scientific figure needs a verified real-model release result")
+    if dataset["protocol"] not in (VERSION, OPTIONAL_CATALOG) or dataset["mode"] != "model":
+        raise ValueError("The scientific figure needs a real-model release result")
+    optional = dataset["protocol"] == OPTIONAL_CATALOG
+    size = (12.8, 7.1) if optional else (12.8, 4.25)
+    measures = OPTIONAL_MEASURES if optional else MEASURES
+    fields = FIELDS + OPTIONAL_FIELDS if optional else FIELDS
     if len(dataset["paired"]) != dataset["cohorts"] * len(OPENNESS) * len(WORLD_STATES):
         raise ValueError("The result does not contain the original paired grid")
-    rows = dataset["paired"]
+    rows = inspection_timing(dataset) if optional else dataset["paired"]
     destination.mkdir(parents=True, exist_ok=False)
 
     result_sha256 = sha256(raw).hexdigest()
     with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 9, "svg.fonttype": "none",
                          "svg.hashsalt": result_sha256, "axes.labelcolor": "#263342",
                          "text.color": "#172333", "axes.titleweight": "medium"}):
-        figure, axes = plt.subplots(1, 3, figsize=(12.8, 4.25))
-        figure.subplots_adjust(left=0.076, right=0.985, top=0.735, bottom=0.23, wspace=0.39)
-        figure.text(0.074, 0.93, "Openness and the effect of workflow memory", fontsize=17, fontweight="semibold")
-        figure.text(0.074, 0.855,
+        figure, grid = plt.subplots(2, 2, figsize=size) if optional else plt.subplots(1, 3, figsize=size)
+        axes = grid.ravel()
+        if optional:
+            figure.subplots_adjust(left=0.076, right=0.98, top=0.80, bottom=0.18, wspace=0.27, hspace=0.65)
+            title = "Workflow memory when catalog inspection is optional"
+        else:
+            figure.subplots_adjust(left=0.076, right=0.985, top=0.735, bottom=0.23, wspace=0.39)
+            title = "Openness and the effect of workflow memory"
+        figure.text(0.074, 0.93, title, fontsize=17, fontweight="semibold")
+        figure.text(0.074, 0.87 if optional else 0.855,
                     f"{dataset['cohorts']} matched source histories per catalog and level · GPT-6 Luna · workflow versus shared facts",
                     fontsize=9.6, color="#3B4B5B")
-        for index, (ax, (metric, title, label, percent)) in enumerate(zip(axes, MEASURES, strict=True)):
+        for index, (ax, (metric, name, label, percent)) in enumerate(zip(axes, measures, strict=True)):
             paired_points(ax, rows, metric, percent)
-            ax.set_title(f"{'ABC'[index]}.  {title}", loc="left", pad=10)
+            ax.set_title(f"{'ABCD'[index]}.  {name}", loc="left", pad=10)
             ax.set_ylabel(label)
         axes[2].text(0.025, 0.085, "Unique route:\nlegacy unavailable", transform=axes[2].transAxes,
                      fontsize=8, color="#444F5D", va="bottom")
         legend = [Line2D([], [], color=color, marker=marker, linestyle="None", markersize=6, label=name)
                   for color, marker, name in STYLE.values()]
-        figure.legend(handles=legend, loc="lower center", bbox_to_anchor=(0.50, 0.062), ncol=2, frameon=False)
-        figure.text(0.074, 0.04,
+        figure.legend(handles=legend, loc="lower center", bbox_to_anchor=(0.50, 0.080 if optional else 0.062),
+                      ncol=2, frameon=False)
+        footnote = (f"Total reads include the {dataset['catalog_fee_bytes']}-byte catalog fee only when inspected."
+                    if optional else "Missing opportunities have no point.")
+        figure.text(0.074, 0.045 if optional else 0.04,
                     "Small points are individual pairs. Outlined points are means. "
-                    "Read costs compare jointly exact releases. Missing opportunities have no point.",
+                    "Read costs compare jointly exact releases. " + footnote,
                     fontsize=7.5, color="#3B4B5B")
         figure.savefig(destination / "openness-effects.png", dpi=320, facecolor="white")
         svg_path = destination / "openness-effects.svg"
@@ -109,18 +144,21 @@ def draw(result, destination):
                         encoding="utf-8", newline="\n")
 
     with (destination / "openness-effects.csv").open("x", encoding="utf-8", newline="") as output:
-        table = DictWriter(output, fieldnames=FIELDS)
+        table = DictWriter(output, fieldnames=fields)
         table.writeheader()
-        table.writerows({field: row.get(field) for field in FIELDS} for row in rows)
+        table.writerows({field: row.get(field) for field in fields} for row in rows)
     with (destination / "openness-effects.json").open("x", encoding="utf-8", newline="\n") as output:
         json.dump({"source_result_sha256": result_sha256, "source_result": result.name,
                    "matplotlib": matplotlib.__version__, "paired_source_histories": dataset["cohorts"],
                    "research_figure": "Individual paired effects and arithmetic means. No interpolation.",
-                   "cost_endpoint": "Facts minus workflow byte costs, restricted to jointly exact pairs.",
+                   "cost_endpoint": ("Facts minus workflow total reads including inspection, restricted to jointly exact pairs."
+                                     if optional else "Facts minus workflow byte costs, restricted to jointly exact pairs."),
                    "success_endpoint": "Workflow minus facts in provider-observed pairs.",
                    "legacy_endpoint": "Workflow minus facts for exact legacy-route use when an alternative is cheaper and both are legal.",
                    "formats": {"png": {"dpi": 320}, "svg": {"editable_text": True}},
-                   "size_inches": [12.8, 4.25]}, output, indent=2)
+                   "size_inches": list(size),
+                   **({"inspection_endpoint": "Workflow minus facts for inspecting before the first attempted artifact read."}
+                      if optional else {})}, output, indent=2)
         output.write("\n")
 
 
