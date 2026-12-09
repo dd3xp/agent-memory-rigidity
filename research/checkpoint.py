@@ -14,7 +14,8 @@ SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
                       "fee_transfer_summary", "fee_transfer_transport_summary", "paired_input_contract", "model_free_proof",
                       "fee_followthrough_summary", "fee_followthrough_conditional_proof",
                       "equal_evidence_route_summary", "equal_evidence_coverage_summary",
-                      "equal_evidence_facts_summary", "coverage_feedback_summary", "release_label_permutation_summary")
+                      "equal_evidence_facts_summary", "coverage_feedback_summary", "release_label_permutation_summary",
+                      "label_replication_summary")
 PAIRED_METRICS = (
     "paired_on_jointly_exact_layouts",
     "paired_first",
@@ -62,6 +63,9 @@ PAIRED_METRICS = (
     "coverage_feedback_transport",
     "release_label_permutation_totals",
     "release_label_permutation_transport",
+    "label_replication_totals",
+    "label_replication_transport",
+    "label_replication_pairs",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",

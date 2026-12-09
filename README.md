@@ -129,4 +129,8 @@ The label-permutation diagnostic uses the two layouts in which the original comp
 
     python -B research/checkpoint.py verify research/results/2026-12-09-release-label-permutation.json
 
+The fresh-layout replication pairs original and swapped display names on four previously unseen release graphs. Each of the two physical component roles occupies the left complement in two layouts. Identity names produced 15 exact releases out of 16, and swapped names produced 14 of 16. Facts alone produced all eight exact releases in each labeling. The original procedure produced seven of eight under identity names and six of eight after the swap. All three failures came from GPT-5.6 Luna with the original procedure and included the same physical symbols component. The one identity failure omitted visible symbols. Both swapped failures omitted visible checks, including one that also omitted resources. The failures occurred in three different matched pairs. All 29 exact releases used the graph minimum, and the thirteen jointly exact pairs had identical byte costs. [Fresh-layout replication](research/results/2026-12-09-fresh-label-replication.json).
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-fresh-label-replication.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

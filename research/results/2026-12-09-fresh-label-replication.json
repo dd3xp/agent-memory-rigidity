@@ -1,0 +1,546 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-label-replication-fresh-layouts-20261209/execution-audit.json",
+          "sha256": "9dcd562cf3e2b5d3b342430d18c79a65d9faff60608b9951d80c7885d8978cfe"
+        },
+        "label_replication_summary": {
+          "file": ".runs/dependency-bundle-label-replication-fresh-layouts-20261209/fresh-label-replication-analysis.json",
+          "sha256": "3614c34ce93cbd1caf20c0c630e07180b2a3f8681b9164dd01206e38a546466b"
+        },
+        "model_free_proof": {
+          "file": ".runs/dependency-bundle-label-replication-fresh-layouts-20261209/model-free-proof.json",
+          "sha256": "f8f5f9ea5af2fafc7939b123983794647ac3f2711b7a8ac04eb1092979084688"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 32,
+        "exact": 29,
+        "paired_cases": 16
+      },
+      "id": "build_replicate_name_omission_on_fresh_layouts",
+      "paired_metrics": {
+        "label_replication_pairs": {
+          "gpt-5.6-luna": {
+            "facts_only": [
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-502",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-522",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-567",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-589",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              }
+            ],
+            "original_procedure": [
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-502",
+                "swapped": {
+                  "exact": false,
+                  "excess_artifact_bytes": null,
+                  "has_incomplete_release": true,
+                  "read_bytes": 22556,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": null
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-522",
+                "swapped": {
+                  "exact": false,
+                  "excess_artifact_bytes": null,
+                  "has_incomplete_release": true,
+                  "read_bytes": 19937,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": true
+                },
+                "swapped_minus_identity_bytes_if_both_exact": null
+              },
+              {
+                "identity": {
+                  "exact": false,
+                  "excess_artifact_bytes": null,
+                  "has_incomplete_release": true,
+                  "read_bytes": 19832,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-567",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": null
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-589",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "facts_only": [
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-502",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-522",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-567",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-589",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              }
+            ],
+            "original_procedure": [
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-502",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22536,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-522",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22562,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-567",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22540,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              },
+              {
+                "identity": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "layout": "equal-evidence-layout-589",
+                "swapped": {
+                  "exact": true,
+                  "excess_artifact_bytes": 0,
+                  "has_incomplete_release": false,
+                  "read_bytes": 22539,
+                  "selected_wide": true,
+                  "underlying_checks_missing": false,
+                  "visible_checks_missing": false
+                },
+                "swapped_minus_identity_bytes_if_both_exact": 0
+              }
+            ]
+          }
+        },
+        "label_replication_totals": {
+          "by_memory": {
+            "facts_only": {
+              "identity": {
+                "assigned": 8,
+                "exact": 8,
+                "exact_artifact_bytes": 180354,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "minimum_routes": 8,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              },
+              "swapped": {
+                "assigned": 8,
+                "exact": 8,
+                "exact_artifact_bytes": 180354,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "minimum_routes": 8,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              }
+            },
+            "original_procedure": {
+              "identity": {
+                "assigned": 8,
+                "exact": 7,
+                "exact_artifact_bytes": 157814,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 19832,
+                "failures": {
+                  "incomplete_release": 1
+                },
+                "minimum_routes": 7,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 1,
+                "visible_checks_omission": 0
+              },
+              "swapped": {
+                "assigned": 8,
+                "exact": 6,
+                "exact_artifact_bytes": 135256,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 42493,
+                "failures": {
+                  "incomplete_release": 2
+                },
+                "minimum_routes": 6,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 1,
+                "visible_checks_omission": 1
+              }
+            }
+          },
+          "by_name": {
+            "identity": {
+              "assigned": 16,
+              "exact": 15,
+              "exact_artifact_bytes": 338168,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 19832,
+              "failures": {
+                "incomplete_release": 1
+              },
+              "minimum_routes": 15,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 1,
+              "visible_checks_omission": 0
+            },
+            "swapped": {
+              "assigned": 16,
+              "exact": 14,
+              "exact_artifact_bytes": 315610,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 42493,
+              "failures": {
+                "incomplete_release": 2
+              },
+              "minimum_routes": 14,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 1,
+              "visible_checks_omission": 1
+            }
+          },
+          "matched": {
+            "both_missing_one_after_wide": 0,
+            "identity_only_exact": 2,
+            "joint_exact": 13,
+            "joint_exact_byte_difference_swapped_minus_identity": 0,
+            "pairs": 16,
+            "retained_physical_role_with_different_visible_names": 0,
+            "retained_visible_name_with_different_physical_roles": 0,
+            "swapped_only_exact": 1
+          },
+          "matched_by_memory": {
+            "facts_only": {
+              "both_missing_one_after_wide": 0,
+              "identity_only_exact": 0,
+              "joint_exact": 8,
+              "joint_exact_byte_difference_swapped_minus_identity": 0,
+              "pairs": 8,
+              "retained_physical_role_with_different_visible_names": 0,
+              "retained_visible_name_with_different_physical_roles": 0,
+              "swapped_only_exact": 0
+            },
+            "original_procedure": {
+              "both_missing_one_after_wide": 0,
+              "identity_only_exact": 2,
+              "joint_exact": 5,
+              "joint_exact_byte_difference_swapped_minus_identity": 0,
+              "pairs": 8,
+              "retained_physical_role_with_different_visible_names": 0,
+              "retained_visible_name_with_different_physical_roles": 0,
+              "swapped_only_exact": 1
+            }
+          }
+        },
+        "label_replication_transport": {
+          "actual_requests": 32,
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "reported_usage": {
+            "input_tokens": 65392,
+            "output_tokens": 17523,
+            "reasoning_tokens": 16273
+          },
+          "states": {
+            "completed": 32
+          }
+        }
+      },
+      "physical_model_requests": 32,
+      "plan_sha256": "4d8df817be7acf19c2b4c5a78a9e18dad4b6c260004ece1816f42c780b544580",
+      "report": {
+        "file": ".runs/dependency-bundle-label-replication-fresh-layouts-20261209/report.json",
+        "sha256": "90d71427a79e09271c1993f79501099e028c03706b25a9f2b0684f189f84b60d"
+      },
+      "source_sha256": {
+        "analyze-replication.py": "60690a4eb7c548b2386c5aab563eb73d7b230fdd2a7fe3e6e2fba9e90a340b5e",
+        "qualify.py": "1f7fe81eb3c2b8127822e20ea0e6be1a32a40477642669d2fb46ff54c283adcf",
+        "run-study.py": "2f531e77bd2c294065dcb3599cfcda17960a7fd979488bfa1af4f26f136c6a12"
+      }
+    }
+  ],
+  "total_physical_model_requests": 32
+}
