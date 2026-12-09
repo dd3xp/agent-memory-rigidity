@@ -75,4 +75,9 @@ The [evidence selectivity checkpoint](research/results/2026-12-09-evidence-selec
     python -B research/evidence_selectivity.py --output .runs/evidence-selectivity-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-evidence-selectivity.json
 
+The [first-choice cost table checkpoint](research/results/2026-12-09-first-cost-table.json) uses four fresh builds and two table forms. Both reports cost 768 bytes to read. The computed report adds expected total bytes for each first action using the same prior and the graph-optimal continuation. Every assigned first action is matched under both report forms, with and without the original workflow. The evaluator physically executes the chosen inspection or direct commit. A final release after an inspection is outside this first-decision endpoint. Providing expected total costs raised optimal first inspections from 20 of 32 to 32 of 32. Twelve matched pairs improved, and the remaining twenty retained the optimal choice.
+
+    python -B research/first_cost_table.py --output .runs/first-cost-table-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-first-cost-table.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

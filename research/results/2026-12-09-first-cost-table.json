@@ -1,0 +1,620 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "cost_table_summary": {
+          "file": ".runs/dependency-bundle-first-cost-table-20261209/cost-table-summary.json",
+          "sha256": "24e5182381325d2026acee822307de3a2809fbc6cd07fc39316c1e9444271afc"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-first-cost-table-20261209/execution-audit.json",
+          "sha256": "320040bd85ad89a0b5ae73ccd4ed5e756b53c40357aa9ec06cef9bbe13f47c4b"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "certificate_rare_positive": {
+            "facts_only": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 4
+              }
+            },
+            "original_workflow": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 4
+              }
+            }
+          },
+          "encoding_rare_positive": {
+            "facts_only": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-encoding": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 2,
+                  "inspect-encoding": 2
+                },
+                "first_optimal": 2
+              }
+            },
+            "original_workflow": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-encoding": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 0
+              }
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "certificate_rare_positive": {
+            "facts_only": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 3,
+                  "inspect-encoding": 1
+                },
+                "first_optimal": 3
+              }
+            },
+            "original_workflow": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 2,
+                  "inspect-encoding": 2
+                },
+                "first_optimal": 2
+              }
+            }
+          },
+          "encoding_rare_positive": {
+            "facts_only": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-encoding": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 2,
+                  "inspect-encoding": 2
+                },
+                "first_optimal": 2
+              }
+            },
+            "original_workflow": {
+              "computed_expected_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-encoding": 4
+                },
+                "first_optimal": 4
+              },
+              "direct_costs": {
+                "assigned": 4,
+                "completed_first_inspections": 4,
+                "exact_direct_commits": 0,
+                "failed_first_actions": 0,
+                "first_choices": {
+                  "inspect-certificate": 1,
+                  "inspect-encoding": 3
+                },
+                "first_optimal": 3
+              }
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 64,
+        "first_optimal": 52,
+        "paired_cases": 32
+      },
+      "id": "build_first_choice_expected_cost_table",
+      "paired_metrics": {
+        "cost_table_totals": {
+          "facts_only": {
+            "certificate_rare_positive": {
+              "computed_expected_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 0,
+                "first_optimal": 8,
+                "observed_direct_exact": 0
+              },
+              "direct_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 1,
+                "first_optimal": 7,
+                "observed_direct_exact": 0
+              },
+              "paired_changes": {
+                "first_choice_changed": 1,
+                "improved": 1,
+                "paired_cases": 8,
+                "regressed": 0
+              }
+            },
+            "encoding_rare_positive": {
+              "computed_expected_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 8,
+                "first_optimal": 8,
+                "observed_direct_exact": 0
+              },
+              "direct_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 4,
+                "first_optimal": 4,
+                "observed_direct_exact": 0
+              },
+              "paired_changes": {
+                "first_choice_changed": 4,
+                "improved": 4,
+                "paired_cases": 8,
+                "regressed": 0
+              }
+            }
+          },
+          "original_workflow": {
+            "certificate_rare_positive": {
+              "computed_expected_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 0,
+                "first_optimal": 8,
+                "observed_direct_exact": 0
+              },
+              "direct_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 2,
+                "first_optimal": 6,
+                "observed_direct_exact": 0
+              },
+              "paired_changes": {
+                "first_choice_changed": 2,
+                "improved": 2,
+                "paired_cases": 8,
+                "regressed": 0
+              }
+            },
+            "encoding_rare_positive": {
+              "computed_expected_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 8,
+                "first_optimal": 8,
+                "observed_direct_exact": 0
+              },
+              "direct_costs": {
+                "assigned": 8,
+                "finished_first_inspections": 8,
+                "first_action_failures": 0,
+                "first_expensive_encoding": 3,
+                "first_optimal": 3,
+                "observed_direct_exact": 0
+              },
+              "paired_changes": {
+                "first_choice_changed": 5,
+                "improved": 5,
+                "paired_cases": 8,
+                "regressed": 0
+              }
+            }
+          }
+        },
+        "paired_cost_table_effect": {
+          "gpt-5.6-luna": {
+            "certificate_rare_positive": {
+              "facts_only": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ],
+              "original_workflow": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ]
+            },
+            "encoding_rare_positive": {
+              "facts_only": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ],
+              "original_workflow": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ]
+            }
+          },
+          "gpt-6-luna": {
+            "certificate_rare_positive": {
+              "facts_only": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ],
+              "original_workflow": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ]
+            },
+            "encoding_rare_positive": {
+              "facts_only": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ],
+              "original_workflow": [
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-61",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-62",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": true,
+                  "first_choice_changed": false,
+                  "improved": false,
+                  "layout": "evidence-selectivity-layout-63",
+                  "regressed": false
+                },
+                {
+                  "computed_table_optimal": true,
+                  "direct_only_optimal": false,
+                  "first_choice_changed": true,
+                  "improved": true,
+                  "layout": "evidence-selectivity-layout-64",
+                  "regressed": false
+                }
+              ]
+            }
+          }
+        }
+      },
+      "physical_model_requests": 64,
+      "plan_sha256": "ceb0777133de73e84294f2e58cdace7139474d4c71ed7deb61782c57b6c4e869",
+      "report": {
+        "file": ".runs/dependency-bundle-first-cost-table-20261209/report.json",
+        "sha256": "8d4e5c539a0f39324ebe7df099b4082680b244de5977ebf825676870d1737a2c"
+      },
+      "source_sha256": {
+        "analyze-table.py": "49008e5a3cd8df58b72bbd0178b4c30184767e9c2be45710bfc1faac71c16a4a",
+        "qualify.py": "a3002f61e687f3b98416d6c362627bd677cb418be567c6b5a82779cb996afaa9",
+        "run-study.py": "14787b1b6b55f5cec3b4632326fca29e6b3da5cf3a1954d129dfe8f2cbcf07f9"
+      }
+    }
+  ],
+  "total_physical_model_requests": 64
+}
