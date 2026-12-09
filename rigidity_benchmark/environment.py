@@ -272,10 +272,12 @@ def validate_case(layout, case):
         raise ValueError("The optimum must match the world across its openness variants")
 
 
-def create_design(root: Path, seed=SEED):
+def create_design(root: Path, seed=SEED, *, cohorts=COHORTS):
+    if type(cohorts) is not int or cohorts < 1:
+        raise ValueError("The design needs a positive number of source histories")
     build.ROOT = root.resolve()
     layouts, training, evaluation = {}, [], []
-    for cohort in range(1, COHORTS + 1):
+    for cohort in range(1, cohorts + 1):
         for episode in range(1, TRAINING_TASKS + 1):
             name = f"learn-{cohort}-{episode}"
             layout = make_layout(name, seed + 2000 * cohort + episode, cohort, "training")
@@ -295,7 +297,7 @@ def create_design(root: Path, seed=SEED):
         raise ValueError("Learning and evaluation must use distinct generated releases")
     return {
         "protocol": VERSION, "seed": seed, "open_route_counts": list(OPENNESS),
-        "worlds": list(WORLD_STATES), "arms": list(ARMS), "cohorts": COHORTS, "max_turns": MAX_TURNS,
+        "worlds": list(WORLD_STATES), "arms": list(ARMS), "cohorts": cohorts, "max_turns": MAX_TURNS,
         "max_actions": MAX_ACTIONS, "legal_route_definition": "Distinct complete workspaces; alias order is immaterial.",
         "cost_endpoint": "Artifact-byte difference inside jointly correct pairs; provider failures remain separate.",
         "legacy_endpoint": "Publishing through the still-valid legacy workspace when a cheaper alternative is known.",

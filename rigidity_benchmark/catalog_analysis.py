@@ -4,7 +4,7 @@ from collections import Counter
 from statistics import mean
 
 from .analysis import summarize, usage_summary
-from .environment import ARMS
+from .environment import ARMS, COHORTS
 
 PAIR_MEASURES = ("inspection_effect", "catalog_bytes_saved", "total_bytes_saved", "decision_calls_saved")
 OUTCOME_KEYS = ("cohort", "openness", "world", "arm")
@@ -28,8 +28,8 @@ def paired_outcome(pair):
     return "tied"
 
 
-def measures(rows, calls):
-    cells, pairs = summarize(rows, catalog_optional=True)
+def measures(rows, calls, *, cohorts=COHORTS):
+    cells, pairs = summarize(rows, catalog_optional=True, cohorts=cohorts)
     by_key = {tuple(row[key] for key in OUTCOME_KEYS): row for row in rows}
     for pair in pairs:
         key = tuple(pair[key] for key in OUTCOME_KEYS[:-1])
@@ -82,7 +82,7 @@ def measures(rows, calls):
 def public_report(report, audit):
     return {key: value for key, value in report.items() if key != "rows"} | {
         "usage": usage_summary(audit),
-        "usage_by_arm": {arm: usage_summary([call for call in audit if call["arm"] == arm]) for arm in ARMS},
+        "usage_by_arm": {arm: usage_summary([call for call in audit if call.get("arm") == arm]) for arm in ARMS},
         "episodes": [{
             key: row[key] for key in (*OUTCOME_KEYS, "layout", "memory_exposed", "historical_facts_sha256",
                                      "catalog_sha256", "catalog_packet_sha256")

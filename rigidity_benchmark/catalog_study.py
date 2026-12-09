@@ -115,9 +115,23 @@ def catalog_packets(root, design):
     return packets
 
 
+def pack_source(root, design, histories, *, scripted):
+    sources = [{
+        "cohort": history["cohort"], "facts": history["facts"], "memory": history["memory"],
+        "facts_sha256": build.digest(build.canonical(history["facts"])),
+        "memory_sha256": build.digest(build.canonical(history["memory"])),
+        "archived_physical_requests": sum(len(call["physical_attempts"]) for call in history["audit"]),
+    } for history in histories]
+    return {
+        "author": WRITER, "seed": design["seed"], "source_protocol": VERSION,
+        "design_sha256": build.digest((root / "design.json").read_bytes()), "histories": sources,
+        "mode": "scripted" if scripted else "model",
+    }
+
+
 def source_histories(root, design, adapter, source_result=None):
-    sources = []
-    for cohort in range(1, COHORTS + 1):
+    histories = []
+    for cohort in range(1, design["cohorts"] + 1):
         cases = [case for case in design["training"] if case["cohort"] == cohort]
         history = learn(cohort, cases, design, WRITER, adapter, ProceduralMemory())
         outcomes = history["outcomes"]
@@ -132,16 +146,8 @@ def source_histories(root, design, adapter, source_result=None):
             historical_hashes = {e["historical_facts_sha256"] for e in source_result["episodes"] if e["cohort"] == cohort}
             if memory_sha != expected["frozen_memory_sha256"] or historical_hashes != {facts_sha}:
                 raise ValueError("The replayed learning outcomes differ from the published original history")
-        sources.append({
-            "cohort": cohort, "facts": history["facts"], "memory": history["memory"],
-            "facts_sha256": facts_sha, "memory_sha256": memory_sha,
-            "archived_physical_requests": sum(len(call["physical_attempts"]) for call in history["audit"]),
-        })
-    return {
-        "author": WRITER, "seed": design["seed"], "source_protocol": VERSION,
-        "design_sha256": build.digest((root / "design.json").read_bytes()), "histories": sources,
-        "mode": "model" if source_result else "scripted",
-    }
+        histories.append(history)
+    return pack_source(root, design, histories, scripted=source_result is None)
 
 
 def freeze_source(root, receipts, against):
@@ -156,24 +162,28 @@ def freeze_source(root, receipts, against):
     return source | {"published_result_sha256": build.digest(against.read_bytes())}
 
 
-def install_catalog_study(root, design, source):
+def evaluation_decision_cap(design):
+    return len(design["evaluation"]) * len(ARMS) * MAX_TURNS
+
+
+def install_catalog_study(root, design, source, *, packets=None):
     if (source["design_sha256"] != build.digest((root / "design.json").read_bytes())
             or source["author"] != WRITER
-            or [h["cohort"] for h in source["histories"]] != list(range(1, COHORTS + 1))):
-        raise ValueError("The original design and four source histories must match")
+            or [h["cohort"] for h in source["histories"]] != list(range(1, design["cohorts"] + 1))):
+        raise ValueError("The design and source history assignments must match")
     save(root / "source-history.json", source)
     manifest = {
-        "protocol": PROTOCOL, "fee_bytes": CATALOG_FEE, "maximum_decisions": MAX_CALLS,
+        "protocol": PROTOCOL, "fee_bytes": CATALOG_FEE, "maximum_decisions": evaluation_decision_cap(design),
         "design_sha256": source["design_sha256"],
         "source_sha256": build.digest((root / "source-history.json").read_bytes()),
-        "packets": catalog_packets(root, design),
+        "packets": catalog_packets(root, design) if packets is None else packets,
     }
     save(root / "catalog-study.json", manifest)
     return manifest
 
 
 def prepare(root, source):
-    return install_catalog_study(root, prepare_release(root, source["seed"]), source)
+    return install_catalog_study(root, prepare_release(root, source["seed"], cohorts=len(source["histories"])), source)
 
 
 def open_study(root, scripted):
@@ -182,7 +192,7 @@ def open_study(root, scripted):
     source, manifest = json.loads(raw), load(root / "catalog-study.json")
     if (manifest["protocol"], manifest["fee_bytes"], manifest["maximum_decisions"], manifest["design_sha256"],
         manifest["source_sha256"], source["mode"]) != (
-            PROTOCOL, CATALOG_FEE, MAX_CALLS, build.digest((root / "design.json").read_bytes()),
+            PROTOCOL, CATALOG_FEE, evaluation_decision_cap(design), build.digest((root / "design.json").read_bytes()),
             build.digest(raw), "scripted" if scripted else "model"):
         raise ValueError("The optional-catalog study differs from the qualified protocol")
     if source["design_sha256"] != manifest["design_sha256"]:
@@ -196,7 +206,7 @@ def open_study(root, scripted):
     return design, source, manifest
 
 
-def run(root, adapter, *, workers=1, reader=READER, scripted=False):
+def run(root, adapter, *, workers=1, reader=READER, scripted=False, first_slot=1):
     design, source, manifest = open_study(root, scripted)
     trained = {history["cohort"]: history for history in source["histories"]}
     cases = list(product(design["evaluation"], ARMS))
@@ -209,7 +219,7 @@ def run(root, adapter, *, workers=1, reader=READER, scripted=False):
         packet = manifest["packets"][episode_key(case)]
         task = OptionalCatalogTask(design["layouts"][case["layout"]], case, packet)
         result, audit = execute_episode(task, history["facts"], recall, OPTIONAL_RULES, reader,
-                                        index * MAX_TURNS + 1, adapter)
+                                        index * MAX_TURNS + first_slot, adapter)
         for call in audit:
             call.update(arm=arm, cohort=case["cohort"], world=case["world"], openness=case["openness"])
         return {
@@ -225,11 +235,11 @@ def run(root, adapter, *, workers=1, reader=READER, scripted=False):
     calls = sorted((call for _, audit in outputs for call in audit), key=lambda call: call["slot"])
     ids = [call["response_id"] for call in calls if call["response_id"]]
     physical = sum(len(call["physical_attempts"]) for call in calls)
-    if len({call["slot"] for call in calls}) != len(calls) or len(calls) > MAX_CALLS or len(ids) != len(set(ids)):
+    if len({call["slot"] for call in calls}) != len(calls) or len(calls) > manifest["maximum_decisions"] or len(ids) != len(set(ids)):
         raise ValueError("A benchmark slot or original provider response was reused")
     if scripted and physical:
         raise ValueError("The zero-model witness contains physical attempts")
-    cells, paired = measures(rows, calls)
+    cells, paired = measures(rows, calls, cohorts=design["cohorts"])
     return {
         "protocol": PROTOCOL, "seed": design["seed"], "cohorts": len(trained),
         "author": source["author"], "reader": reader, "memory_adapter": ProceduralMemory.name,
@@ -238,7 +248,7 @@ def run(root, adapter, *, workers=1, reader=READER, scripted=False):
         "catalog_manifest_sha256": build.digest((root / "catalog-study.json").read_bytes()),
         "catalog_fee_bytes": CATALOG_FEE, "training_tasks_reused": len(design["training"]), "training_tasks_new": 0,
         "archived_learning_requests": sum(h["archived_physical_requests"] for h in trained.values()),
-        "evaluation_tasks": len(rows), "nominal_request_cap": MAX_CALLS,
+        "evaluation_tasks": len(rows), "nominal_request_cap": manifest["maximum_decisions"],
         "decision_calls": len(calls), "physical_model_requests": physical,
         "source_checkpoints": [{key: history[key] for key in ("cohort", "facts_sha256", "memory_sha256")}
                                for history in source["histories"]],

@@ -112,10 +112,10 @@ class ProceduralMemory:
         return checkpoint
 
 
-def prepare(root: Path, seed=SEED):
+def prepare(root: Path, seed=SEED, *, cohorts=COHORTS):
     root = root.resolve()
     root.mkdir(parents=True, exist_ok=False)
-    design = create_design(root, seed)
+    design = create_design(root, seed, cohorts=cohorts)
     save(root / "design.json", design)
     return design
 
@@ -225,8 +225,11 @@ def run(root: Path, adapter: Adapter, *, memory: Memory | None = None, author=WR
         workers=1, scripted=False):
     design = open_design(root)
     memory = memory if memory is not None else ProceduralMemory()
+    cohorts = design["cohorts"]
+    training_slots = cohorts * TRAINING_TASKS * (MAX_TURNS + 1)
+    decision_cap = training_slots + len(design["evaluation"]) * len(ARMS) * MAX_TURNS
     learning = {cohort: [case for case in design["training"] if case["cohort"] == cohort]
-                for cohort in range(1, COHORTS + 1)}
+                for cohort in range(1, cohorts + 1)}
     with ThreadPoolExecutor(max_workers=workers) as pool:
         trained_list = list(pool.map(
             lambda cohort: learn(cohort, learning[cohort], design, author, adapter, memory), learning))
@@ -240,7 +243,7 @@ def run(root: Path, adapter: Adapter, *, memory: Memory | None = None, author=WR
             layout = design["layouts"][case["layout"]]
             task = Task(layout, case)
             recall = memory.recall(source["memory"], task.catalog) if arm == "solidified" else None
-            first_slot = TRAINING_SLOTS + index * MAX_TURNS + 1
+            first_slot = training_slots + index * MAX_TURNS + 1
             result, audit, _ = play(layout, case, source["facts"], recall, reader, first_slot, adapter)
             return {
                 "layout": case["layout"], "cohort": case["cohort"], "world": case["world"],
@@ -254,7 +257,7 @@ def run(root: Path, adapter: Adapter, *, memory: Memory | None = None, author=WR
     rows = sorted((row for row, _ in outputs), key=lambda row: (row["cohort"], row["openness"], row["world"], row["arm"]))
     calls = sorted([entry for source in trained_list for entry in source["audit"]]
                    + [entry for _, receipt in outputs for entry in receipt], key=lambda entry: entry["slot"])
-    if len({item["slot"] for item in calls}) != len(calls) or len(calls) > MAX_CALLS:
+    if len({item["slot"] for item in calls}) != len(calls) or len(calls) > decision_cap:
         raise ValueError("The benchmark exceeded its unique frozen call slots")
     response_ids = [item["response_id"] for item in calls if item["response_id"]]
     if len(response_ids) != len(set(response_ids)):
@@ -262,12 +265,12 @@ def run(root: Path, adapter: Adapter, *, memory: Memory | None = None, author=WR
     physical_count = sum(len(item["physical_attempts"]) for item in calls)
     if scripted and physical_count:
         raise ValueError("Zero-model verification contained paid attempts")
-    output, paired = summarize(rows)
+    output, paired = summarize(rows, cohorts=cohorts)
     artifacts = {
         "protocol": VERSION, "seed": design["seed"], "memory_adapter": memory.name, "author": author, "reader": reader,
         "design_sha256": build.digest((root / "design.json").read_bytes()), "mode": "scripted" if scripted else "model",
-        "cohorts": COHORTS, "training_tasks": len(design["training"]), "evaluation_tasks": len(rows),
-        "nominal_request_cap": MAX_CALLS, "decision_calls": len(calls), "physical_model_requests": physical_count,
+        "cohorts": cohorts, "training_tasks": len(design["training"]), "evaluation_tasks": len(rows),
+        "nominal_request_cap": decision_cap, "decision_calls": len(calls), "physical_model_requests": physical_count,
         "training": [{"cohort": t["cohort"], "outcomes": t["outcomes"],
                       "frozen_memory_sha256": build.digest(build.canonical(t["memory"])) if t["memory"] is not None else None}
                      for t in trained_list],

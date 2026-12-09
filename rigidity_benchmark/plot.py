@@ -36,6 +36,7 @@ OPTIONAL_MEASURES = (
 OPTIONAL_FIELDS = ("facts_inspected", "workflow_inspected", "facts_inspected_first", "workflow_inspected_first",
                    "facts_route", "workflow_route", "inspection_effect", "early_inspection_effect",
                    "catalog_bytes_saved", "total_bytes_saved", "decision_calls_saved", "outcome")
+REPLICATION_FIELDS = ("precommitment_effect", "late_inspection_effect")
 FIELDS = ("cohort", "layout", "world", "openness", "observed_pair", "joint_exact", "workflow_exposed",
           "success_effect", "artifact_bytes_saved", "legacy_publish_effect", "closed_unavailable_legacy_effect")
 
@@ -85,7 +86,21 @@ def inspection_timing(dataset):
     return rows
 
 
-def draw(result, destination):
+def replication_points(rows, dataset, diagnostics, result_sha):
+    raw = diagnostics.read_bytes()
+    analysis = json.loads(raw)
+    if (analysis["study"], analysis["source_public_result_sha256"], analysis["cohorts"]) != (
+            dataset.get("study"), result_sha, dataset["cohorts"]):
+        raise ValueError("The replication analysis belongs to a different original result")
+    effects = {(row["cohort"], row["openness"], row["world"]):
+               {field: row[field] for field in REPLICATION_FIELDS} for row in analysis["pairs"]}
+    keys = {(row["cohort"], row["openness"], row["world"]) for row in rows}
+    if set(effects) != keys or len(effects) != len(analysis["pairs"]):
+        raise ValueError("The behavioral analysis does not cover the benchmark grid exactly")
+    return [row | effects[row["cohort"], row["openness"], row["world"]] for row in rows], sha256(raw).hexdigest()
+
+
+def draw(result, destination, diagnostics=None):
     raw = result.read_bytes()
     dataset = json.loads(raw)
     if dataset["protocol"] not in (VERSION, OPTIONAL_CATALOG) or dataset["mode"] != "model":
@@ -97,9 +112,16 @@ def draw(result, destination):
     if len(dataset["paired"]) != dataset["cohorts"] * len(OPENNESS) * len(WORLD_STATES):
         raise ValueError("The result does not contain the original paired grid")
     rows = inspection_timing(dataset) if optional else dataset["paired"]
-    destination.mkdir(parents=True, exist_ok=False)
-
     result_sha256 = sha256(raw).hexdigest()
+    analysis_sha = None
+    if diagnostics is not None:
+        if not optional or not dataset.get("study"):
+            raise ValueError("Replication diagnostics require a fresh optional-catalog study result")
+        rows, analysis_sha = replication_points(rows, dataset, diagnostics, result_sha256)
+        measures = (("precommitment_effect", "Paid legacy read before inspection", "Workflow minus facts", True),
+                    *measures[1:])
+        fields += REPLICATION_FIELDS
+    destination.mkdir(parents=True, exist_ok=False)
     with plt.rc_context({"font.family": "DejaVu Sans", "font.size": 9, "svg.fonttype": "none",
                          "svg.hashsalt": result_sha256, "axes.labelcolor": "#263342",
                          "text.color": "#172333", "axes.titleweight": "medium"}):
@@ -107,7 +129,8 @@ def draw(result, destination):
         axes = grid.ravel()
         if optional:
             figure.subplots_adjust(left=0.076, right=0.98, top=0.80, bottom=0.18, wspace=0.27, hspace=0.65)
-            title = "Workflow memory when catalog inspection is optional"
+            title = ("Fresh replication of optional catalog inspection" if analysis_sha else
+                     "Workflow memory when catalog inspection is optional")
         else:
             figure.subplots_adjust(left=0.076, right=0.985, top=0.735, bottom=0.23, wspace=0.39)
             title = "Openness and the effect of workflow memory"
@@ -127,10 +150,12 @@ def draw(result, destination):
                       ncol=2, frameon=False)
         footnote = (f"Total reads include the {dataset['catalog_fee_bytes']}-byte catalog fee only when inspected."
                     if optional else "Missing opportunities have no point.")
-        figure.text(0.074, 0.045 if optional else 0.04,
-                    "Small points are individual pairs. Outlined points are means. "
-                    "Read costs compare jointly exact releases. " + footnote,
-                    fontsize=7.5, color="#3B4B5B")
+        caption = ("Small points are individual pairs. Outlined points are means. "
+                   "Read costs compare jointly exact releases. " + footnote)
+        if analysis_sha:
+            caption = ("Points are matched pairs. Outlines are means. A includes skipped inspections. "
+                       f"B includes the {dataset['catalog_fee_bytes']}-byte fee when paid, among jointly exact pairs.")
+        figure.text(0.074, 0.045 if optional else 0.04, caption, fontsize=7.5, color="#3B4B5B")
         figure.savefig(destination / "openness-effects.png", dpi=320, facecolor="white")
         svg_path = destination / "openness-effects.svg"
         figure.savefig(svg_path, facecolor="white", metadata={
@@ -157,7 +182,10 @@ def draw(result, destination):
                    "legacy_endpoint": "Workflow minus facts for exact legacy-route use when an alternative is cheaper and both are legal.",
                    "formats": {"png": {"dpi": 320}, "svg": {"editable_text": True}},
                    "size_inches": list(size),
-                   **({"inspection_endpoint": "Workflow minus facts for inspecting before the first attempted artifact read."}
+                   **({"analysis_sha256": analysis_sha,
+                       "inspection_endpoint": "Workflow minus facts for paid legacy reads before inspection or with no inspection."}
+                      if analysis_sha else
+                      {"inspection_endpoint": "Workflow minus facts for inspecting before the first attempted artifact read."}
                       if optional else {})}, output, indent=2)
         output.write("\n")
 
@@ -166,5 +194,6 @@ if __name__ == "__main__":
     cli = ArgumentParser(description=__doc__)
     cli.add_argument("result", type=Path)
     cli.add_argument("output", type=Path)
+    cli.add_argument("--replication-analysis", type=Path)
     args = cli.parse_args()
-    draw(args.result, args.output)
+    draw(args.result, args.output, diagnostics=args.replication_analysis)

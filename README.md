@@ -4,6 +4,35 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The planned experiments use task state graphs to control the set of feasible strategies and execution traces to measure strategy choice and cost.
 
+## Fresh replication of release benchmark v2
+
+The replication qualifies eight independent histories and eight fresh held-out layouts. GPT-5.6 Luna completes two different old tasks per history and consolidates a note after each. The second task can use the note from the first. GPT-6 Luna then runs 64 matched comparisons on 128 fresh evaluation tasks. Every history and layout goes through the same 1, 2, 4 and 8 legal routes, both stable and changed catalogs, and either facts alone or those facts with the fresh frozen note.
+
+The initial request within each layout and arm is identical across catalog states and openness levels. The physical catalog price stays at 768 bytes in every cell. Each episode still has three decisions and 20 actions. The plan hashes all new expected releases before dispatch and the research run verifies that they are disjoint from the earlier study. Learning results and any missed memory writes stay in their assigned histories.
+
+Replication uses a paid old-workspace read before seeing the catalog as its main behavioral endpoint. An actual late catalog inspection is counted separately. The changed-world openness analysis compares 2, 4 and 8 legal routes, where the old and new route are both legal. It computes adjacent differences and the 2-to-8 contrast on the same source histories, requiring both releases to be exact at every included level for the cost trend. Descriptive intervals resample entire histories.
+
+### Measured fresh replication
+
+All 16 new learning releases succeeded and produced 16 accepted memory writes. Each of the eight second tasks read the preceding checkpoint. Both evaluation arms completed 64/64, with 32 actual learning requests and 268 evaluation requests. Replay reconstructed all 300 original physical requests with zero new model calls.
+
+Facts alone inspected before a first artifact attempt in 64/64 episodes, and the workflow arm did so in 51/64. A paid legacy read preceded inspection or occurred without inspection in 9/64 workflow episodes and 0/64 facts episodes, across six of eight independent histories. Seven of those workflow episodes later inspected, across four histories. The two remaining episodes saved the 768-byte catalog fee in the stable one-route and four-route settings.
+
+The changed two-, four- and eight-route settings added 0, 0 and 225 mean bytes per pair respectively. All eight histories contributed at every level. The 2-to-8 difference came from one eight-route episode, which completed through the old route for 1,800 extra bytes. The 95 percent history-bootstrap interval for the 2-to-8 mean cost change was 0 to 675 bytes. At catalog return, that episode had already read 14,211 legacy bytes. Finishing cost 8,528 more artifact bytes, while resetting for the snapshot cost 20,939 more. This is another instance of paying for the old route before discovering a cheaper option.
+
+Across the 64 jointly exact pairs, workflow memory incurred 264 extra physical bytes after the two savings. The behavior replicated across histories. The fresh comparison supplies limited evidence for an increasing openness cost because seven histories had a zero change across the eligible levels. [Relation figure](research/benchmark-results/release-v2-replication-20261209/openness-effects.svg) · [Fresh paired data](research/benchmark-results/release-v2-replication-20261209/openness-effects.csv) · [Cluster analysis](research/benchmark-results/release-v2-replication-20261209/replication-analysis.json) · [Ordered trajectory evidence](research/benchmark-results/release-v2-replication-20261209/trajectory-witnesses.json) · [Verification](research/benchmark-results/release-v2-replication-20261209/verification.json)
+
+### Run or verify the replication
+
+    python -B -m rigidity_benchmark.replication dry-run .runs/fresh-smoke
+    python -B -m rigidity_benchmark.replication prepare .runs/fresh-suite
+    python -B -m rigidity_benchmark.replication run .runs/fresh-suite --adapter my_adapter:create
+    python -B -m rigidity_benchmark.replication verify .runs/fresh-replay --receipts .runs/fresh-receipts --against .runs/fresh-suite/summary.json
+    python -B -m rigidity_benchmark.replication_analysis .runs/verified-original .runs/fresh-analysis
+    python -B -m rigidity_benchmark.plot .runs/fresh-suite/summary.json .runs/fresh-figure --replication-analysis .runs/fresh-analysis/replication-analysis.json
+
+Verification uses a new local fixture directory and the original physical receipts. The benchmark, the replay and the analysis all keep learning and evaluation request identities separate.
+
 ## Release benchmark v2 with optional catalog inspection
 
 This release holds the four original, model-authored source histories, held-out layouts, assignment order, legal workspaces, release hashes and decision budget fixed. The original learning receipts reconstruct each factual history and its literal consolidated memory. Each of the 64 GPT-6 Luna release episodes starts fresh.

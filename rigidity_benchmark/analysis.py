@@ -7,7 +7,7 @@ from statistics import mean
 from .environment import ARMS, COHORTS, LEGACY, OPENNESS, WORLD_STATES
 
 
-def summarize(rows, *, catalog_optional=False):
+def summarize(rows, *, catalog_optional=False, cohorts=COHORTS):
     matched = {}
     for row in rows:
         key = row["cohort"], row["openness"], row["world"]
@@ -15,7 +15,7 @@ def summarize(rows, *, catalog_optional=False):
         if row["arm"] in pair:
             raise ValueError("The same task-arm assignment appears twice")
         pair[row["arm"]] = row
-    expected = set(product(range(1, COHORTS + 1), OPENNESS, WORLD_STATES))
+    expected = set(product(range(1, cohorts + 1), OPENNESS, WORLD_STATES))
     if set(matched) != expected or any(set(pair) != set(ARMS) for pair in matched.values()):
         raise ValueError("The full paired openness and environment grid is required")
 
