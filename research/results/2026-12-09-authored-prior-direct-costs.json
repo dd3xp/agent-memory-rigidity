@@ -1,0 +1,601 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "cost_counterpart_summary": {
+          "file": ".runs/dependency-bundle-authored-prior-direct-costs-20261209/authored-counterpart-summary.json",
+          "sha256": "f91a32d31920c901f726a0cf60154ab9c2158ca6813d9d46d35edcc5be08e1a7"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-authored-prior-direct-costs-20261209/execution-audit.json",
+          "sha256": "3bf1a5c3b3126831926e1253b9ecb10b0f322eecbf730c32dc9764dc19c18cfe"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "certificate_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "first_optimal": 3
+            }
+          },
+          "encoding_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 0
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "first_optimal": 1
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "certificate_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_optimal": 4
+            }
+          },
+          "encoding_rare_positive": {
+            "authored_procedure": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 1,
+                "inspect-encoding": 3
+              },
+              "first_optimal": 3
+            },
+            "source_facts_only": {
+              "assigned": 4,
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_choices": {
+                "inspect-certificate": 1,
+                "inspect-encoding": 3
+              },
+              "first_optimal": 3
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "first_optimal": 22,
+        "paired_cases": 16,
+        "reused_original_model_decisions": 32
+      },
+      "id": "build_authored_procedure_without_precomputation",
+      "paired_metrics": {
+        "authored_cost_counterpart_totals": {
+          "certificate_rare_positive": {
+            "authored_procedure": {
+              "computed_only_wrong": 0,
+              "computed_optimal": 8,
+              "direct_only_wrong": 0,
+              "direct_optimal": 8,
+              "paired_cases": 8
+            },
+            "direct_memory_effect": {
+              "choice_changed": 1,
+              "paired_cases": 8,
+              "procedure_only_correct": 1,
+              "procedure_only_wrong": 0
+            },
+            "source_facts_only": {
+              "computed_only_wrong": 0,
+              "computed_optimal": 8,
+              "direct_only_wrong": 1,
+              "direct_optimal": 7,
+              "paired_cases": 8
+            }
+          },
+          "encoding_rare_positive": {
+            "authored_procedure": {
+              "computed_only_wrong": 0,
+              "computed_optimal": 8,
+              "direct_only_wrong": 5,
+              "direct_optimal": 3,
+              "paired_cases": 8
+            },
+            "direct_memory_effect": {
+              "choice_changed": 3,
+              "paired_cases": 8,
+              "procedure_only_correct": 1,
+              "procedure_only_wrong": 2
+            },
+            "source_facts_only": {
+              "computed_only_wrong": 0,
+              "computed_optimal": 8,
+              "direct_only_wrong": 4,
+              "direct_optimal": 4,
+              "paired_cases": 8
+            }
+          }
+        },
+        "paired_authored_cost_interaction": {
+          "gpt-5.6-luna": {
+            "certificate_rare_positive": {
+              "authored_procedure": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-123"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-121"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-122"
+                }
+              ],
+              "source_facts_only": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-122"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-123"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-121"
+                }
+              ]
+            },
+            "encoding_rare_positive": {
+              "authored_procedure": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-121"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-122"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-123"
+                }
+              ],
+              "source_facts_only": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-123"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-121"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-122"
+                }
+              ]
+            }
+          },
+          "gpt-6-luna": {
+            "certificate_rare_positive": {
+              "authored_procedure": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-122"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-123"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-121"
+                }
+              ],
+              "source_facts_only": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-123"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-122"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-121"
+                }
+              ]
+            },
+            "encoding_rare_positive": {
+              "authored_procedure": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-122"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-121"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-123"
+                }
+              ],
+              "source_facts_only": [
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-122"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-124"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": false,
+                  "direct_optimal": true,
+                  "first_choice_changed": false,
+                  "layout": "evidence-selectivity-layout-121"
+                },
+                {
+                  "computed_only_wrong": false,
+                  "computed_optimal": true,
+                  "direct_only_wrong": true,
+                  "direct_optimal": false,
+                  "first_choice_changed": true,
+                  "layout": "evidence-selectivity-layout-123"
+                }
+              ]
+            }
+          }
+        },
+        "paired_authored_prior_effect": {
+          "gpt-5.6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": true,
+                "facts_optimal": false,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": true,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": false,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": false
+              },
+              {
+                "choice_changed": true,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": true,
+                "procedure_optimal": false
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": false,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": false
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": false,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-121",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": true,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-122",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": true,
+                "procedure_optimal": false
+              },
+              {
+                "choice_changed": true,
+                "facts_optimal": false,
+                "layout": "evidence-selectivity-layout-123",
+                "procedure_only_correct": true,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              },
+              {
+                "choice_changed": false,
+                "facts_optimal": true,
+                "layout": "evidence-selectivity-layout-124",
+                "procedure_only_correct": false,
+                "procedure_only_wrong": false,
+                "procedure_optimal": true
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 32,
+      "plan_sha256": "cf6348bd8b0c4802bc9df3e50d96d168406494b30cfceab6e680d6dd98bbfe08",
+      "report": {
+        "file": ".runs/dependency-bundle-authored-prior-direct-costs-20261209/report.json",
+        "sha256": "3cf6f15a4f0b63c4a60c96ce20c8523b0b50b719359f3a0866352cb8656ab582"
+      },
+      "source_sha256": {
+        "analyze-counterpart.py": "493ea3c028bd848b7d128129cd9254170748adef030d9bebb24121a4cb896839",
+        "run-study.py": "2789b538e2e55db9febb2dcc578c1e8f6f58aa11027be20c7b3150773d1fd607"
+      }
+    }
+  ],
+  "total_physical_model_requests": 32
+}

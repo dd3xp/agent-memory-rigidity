@@ -85,4 +85,8 @@ The [authored workflow transfer checkpoint](research/results/2026-12-09-authored
     python -B research/authored_prior_workflow.py --output .runs/authored-prior-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-authored-prior-workflow.json
 
+The [direct-cost counterpart](research/results/2026-12-09-authored-prior-direct-costs.json) executes the other report form for the same 32 assignments. The comparison uses the same literal model-authored procedure and the same 768-byte charge. The previously published computed-report decisions are reused as measured outcomes. Only the newly executed direct-report decisions contribute physical calls to this checkpoint. The direct reports yielded 22 optimal first inspections out of 32. In the original prior, the old procedure moved the count from seven to eight of eight. In the reversed prior, it moved the count from four to three of eight.
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-authored-prior-direct-costs.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
