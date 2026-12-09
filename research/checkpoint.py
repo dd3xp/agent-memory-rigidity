@@ -10,7 +10,7 @@ PROJECT = Path(__file__).resolve().parent.parent
 ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
 SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
-                      "guarantee_handoff_diagnostic")
+                      "guarantee_handoff_diagnostic", "acquisition_order_analysis")
 PAIRED_METRICS = (
     "paired_on_jointly_exact_layouts",
     "paired_first",
@@ -20,11 +20,15 @@ PAIRED_METRICS = (
     "paired_handoff_effect",
     "paired_bundle_effect",
     "paired_overhead_switches",
+    "paired_evidence_order_effect",
+    "paired_price_order",
+    "conditional_second_decisions",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
           "update_exact", "mixed_count", "mixed_exact", "legacy_count", "legacy_exact",
-          "skipped_catalog_decisions", "blind_adoption_attempts_after_skip", "stale_rejections_after_skip", "paired_cases")
+          "skipped_catalog_decisions", "blind_adoption_attempts_after_skip", "stale_rejections_after_skip", "paired_cases",
+          "reused_original_model_decisions", "normalized_original_replies", "new_continuation_decisions")
 
 
 def read(path):

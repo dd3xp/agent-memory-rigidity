@@ -60,4 +60,9 @@ The [per-read cost checkpoint](research/results/2026-12-08-bundle-read-overhead.
     python -B research/bundle_overhead.py --output .runs/bundle-overhead-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-08-bundle-read-overhead.json
 
+The [evidence order checkpoint](research/results/2026-12-09-evidence-order.json) balances four hidden validity and encoding combinations across four builds. Each model makes a matched pair of decisions with the same facts, with or without the original model-written workflow. Swapping the 4- and 16-byte prices changes which inspection the graph favors first. A continuation receives the result of the file the agent actually chose to read, and can inspect the other file or commit a release route. The offline qualifier also covers an 18-byte price for both inspections. The snapshot preserves the strict tool contract and a separate format-normalized replay. The latter recognizes a single exact inspection stored directly in the plan and counts only its new continuation calls. The strict replay produced 23 exact releases from 32 cases. The normalized replay reused all 57 original calls, added 12 continuations, and produced 31 exact releases. It found optimal first inspections in 9 of 16 facts-only cases and 12 of 16 cases supplied with the old workflow.
+
+    python -B research/evidence_order.py --output .runs/evidence-order-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-evidence-order.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
