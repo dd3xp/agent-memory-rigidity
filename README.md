@@ -141,4 +141,8 @@ The [coverage memory transfer checkpoint](research/results/2026-12-09-coverage-m
 
     python -B research/checkpoint.py verify research/results/2026-12-09-coverage-memory-transfer.json
 
+The [coverage memory price reversal](research/results/2026-12-09-coverage-memory-price-reversal.json) reuses all 24 matched tasks from the coverage transfer. For each request, raising the wide bundle price by 640 bytes at the observed encoding makes the cheapest narrow route 320 bytes cheaper than the wide route. The artifact contents, task, memory and delivered observations are identical across price settings. All 24 repriced releases were exact. The original procedure, facts alone and revised procedure took the minimum-cost route in six, six and four of eight repriced releases, respectively. Their total excess artifact reads above the graph minimum were 373, 159 and 746 bytes. GPT-5.6 Luna retained the now higher-cost wide route in one original and two revised procedure cases. Each of those three paths spent 320 extra bytes. All eight facts-only responses moved to narrow routes, including two that used more bytes than the narrow minimum. The two-price minimum-route counts were five, six and four of eight. The 24 new requests and the original reference requests have separate receipt counts.
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-coverage-memory-price-reversal.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

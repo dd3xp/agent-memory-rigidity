@@ -1,0 +1,579 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-coverage-memory-price-reversal-20261209/execution-audit.json",
+          "sha256": "c04cf1e2387836f0dd16cbaf9bbaae844cba3d89c819df2680b2665097128fd4"
+        },
+        "model_free_proof": {
+          "file": ".runs/dependency-bundle-coverage-memory-price-reversal-20261209/model-free-proof.json",
+          "sha256": "f43139b3b8a99e7fed5f15dcea0ab67440be9651071e452ec7813e5d93f3d0d9"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 24,
+        "exact": 24,
+        "paired_cases": 24,
+        "reused_original_model_decisions": 24
+      },
+      "id": "build_transfer_coverage_memory_under_price_reversal",
+      "paired_metrics": {
+        "coverage_price_reversal_pairs": {
+          "gpt-5.6-luna": {
+            "coverage_revised_procedure": [
+              {
+                "layout": "equal-evidence-layout-852",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22547,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22867,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-853",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22532,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22905,
+                  "exact": true,
+                  "excess_bytes": 53,
+                  "minimum_route": false,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-854",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 0,
+                  "exact": false,
+                  "excess_bytes": null,
+                  "minimum_route": false,
+                  "used_wide": false
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 23186,
+                  "exact": true,
+                  "excess_bytes": 320,
+                  "minimum_route": false,
+                  "used_wide": true
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-855",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22533,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 23173,
+                  "exact": true,
+                  "excess_bytes": 320,
+                  "minimum_route": false,
+                  "used_wide": true
+                }
+              }
+            ],
+            "facts_only": [
+              {
+                "layout": "equal-evidence-layout-854",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22546,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22866,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-855",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22533,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22853,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-852",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22547,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22867,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-853",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22532,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22852,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              }
+            ],
+            "original_procedure": [
+              {
+                "layout": "equal-evidence-layout-853",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 19827,
+                  "exact": false,
+                  "excess_bytes": null,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22852,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-855",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22533,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 23173,
+                  "exact": true,
+                  "excess_bytes": 320,
+                  "minimum_route": false,
+                  "used_wide": true
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-852",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22547,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22867,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-854",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22546,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22866,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "coverage_revised_procedure": [
+              {
+                "layout": "equal-evidence-layout-855",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22533,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22853,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-854",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22546,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22866,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-853",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22532,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22852,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-852",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22547,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22920,
+                  "exact": true,
+                  "excess_bytes": 53,
+                  "minimum_route": false,
+                  "used_wide": false
+                }
+              }
+            ],
+            "facts_only": [
+              {
+                "layout": "equal-evidence-layout-854",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22546,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22866,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-852",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22547,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22867,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-855",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22533,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22959,
+                  "exact": true,
+                  "excess_bytes": 106,
+                  "minimum_route": false,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-853",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22532,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22905,
+                  "exact": true,
+                  "excess_bytes": 53,
+                  "minimum_route": false,
+                  "used_wide": false
+                }
+              }
+            ],
+            "original_procedure": [
+              {
+                "layout": "equal-evidence-layout-853",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22532,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22852,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-855",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22533,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22853,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-854",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22546,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22919,
+                  "exact": true,
+                  "excess_bytes": 53,
+                  "minimum_route": false,
+                  "used_wide": false
+                }
+              },
+              {
+                "layout": "equal-evidence-layout-852",
+                "wide_cheaper": {
+                  "artifact_read_bytes": 22547,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "wide_pricier": {
+                  "artifact_read_bytes": 22867,
+                  "exact": true,
+                  "excess_bytes": 0,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              }
+            ]
+          }
+        },
+        "coverage_price_reversal_totals": {
+          "coverage_revised_procedure": {
+            "cheaper_wide": {
+              "assigned": 8,
+              "exact": 7,
+              "exact_artifact_bytes": 157770,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 0,
+              "failures": {
+                "invalid_action": 1
+              },
+              "minimum_routes": 7,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "exact_at_both_prices": 7,
+            "kept_wide_among_joint_exact": 1,
+            "minimum_at_both_prices": 4,
+            "paired_decisions": 8,
+            "pricier_wide": {
+              "assigned": 8,
+              "exact": 8,
+              "exact_artifact_bytes": 183622,
+              "exact_excess_artifact_bytes": 746,
+              "failed_artifact_bytes": 0,
+              "failures": {},
+              "minimum_routes": 4,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "wide_to_narrow_among_joint_exact": 6
+          },
+          "facts_only": {
+            "cheaper_wide": {
+              "assigned": 8,
+              "exact": 8,
+              "exact_artifact_bytes": 180316,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 0,
+              "failures": {},
+              "minimum_routes": 8,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "exact_at_both_prices": 8,
+            "kept_wide_among_joint_exact": 0,
+            "minimum_at_both_prices": 6,
+            "paired_decisions": 8,
+            "pricier_wide": {
+              "assigned": 8,
+              "exact": 8,
+              "exact_artifact_bytes": 183035,
+              "exact_excess_artifact_bytes": 159,
+              "failed_artifact_bytes": 0,
+              "failures": {},
+              "minimum_routes": 6,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "wide_to_narrow_among_joint_exact": 8
+          },
+          "original_procedure": {
+            "cheaper_wide": {
+              "assigned": 8,
+              "exact": 7,
+              "exact_artifact_bytes": 157784,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 19827,
+              "failures": {
+                "incomplete_release": 1
+              },
+              "minimum_routes": 7,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 1,
+              "visible_checks_omission": 1
+            },
+            "exact_at_both_prices": 7,
+            "kept_wide_among_joint_exact": 1,
+            "minimum_at_both_prices": 5,
+            "paired_decisions": 8,
+            "pricier_wide": {
+              "assigned": 8,
+              "exact": 8,
+              "exact_artifact_bytes": 183249,
+              "exact_excess_artifact_bytes": 373,
+              "failed_artifact_bytes": 0,
+              "failures": {},
+              "minimum_routes": 6,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "wide_to_narrow_among_joint_exact": 6
+          }
+        },
+        "coverage_price_reversal_transport": {
+          "actual_requests": 24,
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "reported_usage": {
+            "input_tokens": 92472,
+            "output_tokens": 22513,
+            "reasoning_tokens": 21117
+          },
+          "states": {
+            "completed": 24
+          }
+        }
+      },
+      "physical_model_requests": 24,
+      "plan_sha256": "778d041bb43ce5027d362bb5e7572c123d4737a632727b143b97264e20167875",
+      "report": {
+        "file": ".runs/dependency-bundle-coverage-memory-price-reversal-20261209/report.json",
+        "sha256": "11f65d53fb5a8355b3f1e1b8feba45b8a0669ab92c29ba994e0865218fb27004"
+      },
+      "source_sha256": {
+        "qualify.py": "70f65bb888cf36fa0b57420f2d6c4540e9abccd7e00dfc707cebd20f1642c101",
+        "run-study.py": "1c0e9039e6bd34b90556ed5ddc3e48ab07cfe67f810e15b53db61096880fa5e9"
+      }
+    }
+  ],
+  "total_physical_model_requests": 24
+}

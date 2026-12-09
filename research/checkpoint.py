@@ -72,6 +72,9 @@ PAIRED_METRICS = (
     "coverage_memory_transfer_totals",
     "coverage_memory_transfer_pairs",
     "coverage_memory_transfer_transport",
+    "coverage_price_reversal_totals",
+    "coverage_price_reversal_pairs",
+    "coverage_price_reversal_transport",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
