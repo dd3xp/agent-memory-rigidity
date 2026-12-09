@@ -102,7 +102,7 @@ def active_families(world, openness):
     return ranked[:openness]
 
 
-def make_case(layout, world, openness):
+def make_case(layout, world, openness, *, catalog_directory="catalogs"):
     active = set(active_families(world, openness))
     catalog = []
     for method in layout["catalog_order"]:
@@ -112,7 +112,7 @@ def make_case(layout, world, openness):
             catalog.append({"workspace": method, "artifacts": files})
     document = {"required_components": list(build.PARTS), "verified_workspaces": catalog}
     file = build.create(
-        build.ROOT / "catalogs" / layout["layout"] / f"{world}-{openness}.json", document)
+        build.ROOT / catalog_directory / layout["layout"] / f"{world}-{openness}.json", document)
     return {"layout": layout["layout"], "cohort": layout["cohort"], "world": world,
             "openness": openness, "catalog": file, "active": sorted(active)}
 

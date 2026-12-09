@@ -90,8 +90,8 @@ def episode_key(case):
     return f"{case['layout']}-{case['world']}-{case['openness']}"
 
 
-def catalog_packets(root, design):
-    directory = root / "optional-catalogs"
+def catalog_packets(root, design, *, directory_name="optional-catalogs"):
+    directory = root / directory_name
     directory.mkdir()
     packets = {}
     for case in design["evaluation"]:

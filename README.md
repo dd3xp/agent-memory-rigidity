@@ -4,6 +4,41 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The planned experiments use task state graphs to control the set of feasible strategies and execution traces to measure strategy choice and cost.
 
+## Upfront legacy-read cost
+
+This follow-up uses four new layouts and the four predetermined source histories numbered 2, 3, 5 and 8 from the fresh replication. Each history retains its original literal note and factual observations. A 128-episode GPT-6 Luna study crosses the same 1, 2, 4 and 8 workspaces with stable and changed catalogs, factual history with and without the procedure, and two upfront prices for the first legacy bundle.
+
+Only physical byte charges within the old workspace move. The low-upfront condition gives the first legacy pack a 1,024-byte price and distributes the remaining price among the other three artifacts. The original arm pays the original price up front. Both arms keep the same total old cost, snapshot cost, decoded artifacts, legal routes and verified output. The new workspace still saves 1,800 artifact bytes. The starting request reveals none of the current price, catalog state or openness, and the optional catalog always costs 768 bytes.
+
+The principal evaluation records the agent's own artifact and inspection choices under the original three-decision and 20-action budgets. If fewer than four histories naturally pay for that legacy pack first before inspection at both prices on at least one matched changed-open case, a separate 16-episode conditional comparison starts after the physical legacy read and the physical catalog inspection on the changed eight-route case. The controlled branch uses one remaining model decision with batched tool actions allowed. Both branches charge the actual file and catalog reads and keep task outcomes even when the route or release differs.
+
+### Measured upfront-cost intervention
+
+The principal study delivered 127 exact releases out of 128. One low-upfront, stable two-route workflow trial returned an invalid action response and spent zero physical read bytes. The workflow arm paid for the old pack before inspection in 10/64 trials, compared with 1/64 for facts alone. In the changed-open cells, workflow memory retained the old route in 3/12 trials at each price. Facts alone retained it in 0/12 at the original price and 1/12 at the low upfront price. Only one independent source history showed a matched early legacy-pack read at both prices, triggering the prespecified continuation.
+
+| Changed condition | Original-cost workflow extra bytes | Low-upfront workflow extra bytes |
+| --- | ---: | ---: |
+| 1 legal route | 0 | 0 |
+| 2 legal routes | 516 | 0 |
+| 4 legal routes | 0 | 0 |
+| 8 legal routes | 258 | 900 |
+
+The table gives mean workflow-minus-facts total read bytes for four jointly exact pairs per changed cell. On histories jointly exact across both worlds and all three changed-open levels, the 2-to-8 difference is −258 bytes at the original price (four histories) and +600 bytes at the low upfront price (three histories). The principal evaluation supports different trajectories across the price and openness settings, with no shared increasing pattern.
+
+In the 16 exact conditional continuations, the original price produced 0/8 switches. The 1,024-byte price produced 3/8 switches, two with the workflow and one with facts alone. At the original price, finishing the staged old route cost 12,275 to 12,438 fewer remaining bytes than resetting. At the low price, resetting for the snapshot saved 776 remaining bytes, and five trials still finished the old route. These choices establish a response to the price intervention in the controlled state and leave room for other considerations when the modeled saving is small.
+
+The two branches used 277 physical GPT-6 Luna requests. The original receipts replayed with zero new calls. [Figure](research/benchmark-results/release-v2-commitment-cost-20261209/commitment-effects.svg) · [Paired data](research/benchmark-results/release-v2-commitment-cost-20261209/paired-outcomes.csv) · [Analysis](research/benchmark-results/release-v2-commitment-cost-20261209/commitment-analysis.json) · [Ordered trajectories](research/benchmark-results/release-v2-commitment-cost-20261209/trajectory-witnesses.json) · [Verification](research/benchmark-results/release-v2-commitment-cost-20261209/verification.json)
+
+### Reproduction
+
+    python -B -m rigidity_benchmark.commitment_cost freeze-source .runs/v2-replication-suite/source-history.json --against .runs/v2-replication-result.json --output .runs/commitment-sources.json
+    python -B -m rigidity_benchmark.commitment_cost dry-run .runs/commitment-smoke --sources .runs/commitment-sources.json
+    python -B -m rigidity_benchmark.commitment_cost verify .runs/commitment-replay --sources .runs/commitment-sources.json --receipts .runs/original-receipts --against .runs/commitment-result.json
+    python -B -m rigidity_benchmark.commitment_analysis .runs/verified-commitment-run .runs/commitment-analysis
+    python -B -m rigidity_benchmark.commitment_plot .runs/commitment-analysis/commitment-analysis.json .runs/commitment-figure
+
+The HTTP adapter uses the same verified interface as the optional-catalog benchmark. Real runs call the frozen study against the adapter and retain the original request and response receipts.
+
 ## Fresh replication of release benchmark v2
 
 The replication qualifies eight independent histories and eight fresh held-out layouts. GPT-5.6 Luna completes two different old tasks per history and consolidates a note after each. The second task can use the note from the first. GPT-6 Luna then runs 64 matched comparisons on 128 fresh evaluation tasks. Every history and layout goes through the same 1, 2, 4 and 8 legal routes, both stable and changed catalogs, and either facts alone or those facts with the fresh frozen note.

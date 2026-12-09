@@ -158,10 +158,10 @@ def release_prompt(task, history, recall, rules):
     return prompt
 
 
-def execute_episode(task, history, recall, rules, model, first_slot, adapter):
+def execute_episode(task, history, recall, rules, model, first_slot, adapter, *, turns=MAX_TURNS):
     audit = []
     terminal = "turn_budget"
-    for turn in range(MAX_TURNS):
+    for turn in range(turns):
         prompt = release_prompt(task, history, recall, rules)
         reply, answer = call(adapter, first_slot + turn, model, prompt, audit)
         if reply.status != "completed":
