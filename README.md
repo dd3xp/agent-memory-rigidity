@@ -93,4 +93,9 @@ The [workflow scope checkpoint](research/results/2026-12-09-workflow-scope-indic
 
     python -B research/checkpoint.py verify research/results/2026-12-09-workflow-scope-indicator.json
 
+The [feedback-based workflow revision](research/results/2026-12-09-feedback-workflow-revision.json) uses all eight real first decisions from the reversed-prior scope-indicator cases as feedback. Both arms receive the same earlier facts and feedback, with either the original or the literal model-revised note. Four held-out builds use new 25 and 75 percent priors and the same direct cost report in both arms. The writer returned a single save action with 131 words, exceeding the 130-word limit by one. The archived attempt used one model request and ended before the held-out cases.
+
+    python -B research/feedback_workflow_revision.py --output .runs/feedback-revision-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-feedback-workflow-revision.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

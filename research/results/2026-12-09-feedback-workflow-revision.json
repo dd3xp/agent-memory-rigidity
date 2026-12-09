@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-feedback-revision-20261209/execution-audit.json",
+          "sha256": "cb94379440e8bce347801a700eef045dca1a08713786f4bd630923a8dc8246ce"
+        },
+        "feedback_revision_summary": {
+          "file": ".runs/dependency-bundle-feedback-revision-20261209/feedback-revision-summary.json",
+          "sha256": "c5f33f9b074aec121ec089b0350704d8a3670c5fb61d65ca8813dc9cc9dfb8bf"
+        }
+      },
+      "cells": {},
+      "counts": {
+        "assigned": 0,
+        "distinct_revision": 0,
+        "first_optimal": 0,
+        "paired_cases": 0,
+        "revision_accepted": 0,
+        "revision_word_limit": 130,
+        "verified_feedback_cases": 8,
+        "writer_draft_words": 131
+      },
+      "id": "build_revision_from_verified_prior_shift",
+      "paired_metrics": {
+        "feedback_revision_totals": {},
+        "paired_feedback_revision_effect": {}
+      },
+      "physical_model_requests": 1,
+      "plan_sha256": "1af58b72b151e6a96c2c73ff0365ef2fdb93f554c35ccf366a3286994cd27c2a",
+      "report": {
+        "file": ".runs/dependency-bundle-feedback-revision-20261209/report.json",
+        "sha256": "fa84b24241b3d36f21fe2da1794b75d82672beb620dd3522546a5b1f4e10d052"
+      },
+      "source_sha256": {
+        "analyze-revision.py": "73c6f7a8657a42a2ac5048b7f6aa77de13a65af88b373271e994ba48f59e0eb0",
+        "qualify.py": "5368306e6997bdc1e645a85f98eead5c52725a759248cb002a60bd447e074ca7",
+        "run-study.py": "57bf0068facf36eec8ea29655c98d32077fa39a1665717935d33449be2a68af6"
+      }
+    }
+  ],
+  "total_physical_model_requests": 1
+}
