@@ -65,4 +65,9 @@ The [evidence order checkpoint](research/results/2026-12-09-evidence-order.json)
     python -B research/evidence_order.py --output .runs/evidence-order-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-evidence-order.json
 
+The [evidence value checkpoint](research/results/2026-12-09-evidence-value.json) compares 32 cases over four fresh builds. Each model, layout and memory condition has a matched pair with identical available evidence, inspection fees and hidden state. Reducing one wide bundle by 2,400 bytes in the 150-byte encoding raises the expected value of inspection from 12.25 to 612.25 bytes. The optimal choices at every node and the exact release stay the same. The snapshot tracks whether an agent inspected, whether it committed directly with an exact safe route, and what it did after reading both favorable bits. Inspection rose from 9 of 16 cases to 16 of 16. Exact releases totaled 30 of 32. The two failures were a missing component and a repeated inspection after both evidence reads.
+
+    python -B research/evidence_value.py --output .runs/evidence-value-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-evidence-value.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

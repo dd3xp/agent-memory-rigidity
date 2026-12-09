@@ -1,0 +1,581 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-evidence-value-20261209/execution-audit.json",
+          "sha256": "1ac6e959d2ee010849ac2a9a0781ce0c48a2370945dd1f943b002975cfcab520"
+        },
+        "value_matched_analysis": {
+          "file": ".runs/dependency-bundle-evidence-value-20261209/value-matched-analysis.json",
+          "sha256": "54f0bdf476e77042b2bf2ce5e424b841ff093c589ae1e7fe05ef842f47895d85"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "facts_only": {
+            "larger_saving": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_safe_bypass": 0,
+              "failure_reasons": {},
+              "first_optimal": 4,
+              "inspected": 4,
+              "matches_optimal_policy": 4,
+              "mean_actual_read_bytes_when_exact": 22055.25,
+              "observed_both_positive": 1,
+              "used_wide": 1
+            },
+            "near_threshold": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_safe_bypass": 2,
+              "failure_reasons": {},
+              "first_optimal": 2,
+              "inspected": 2,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22649.25,
+              "observed_both_positive": 0,
+              "used_wide": 1
+            }
+          },
+          "original_workflow": {
+            "larger_saving": {
+              "assigned": 4,
+              "exact": 3,
+              "exact_safe_bypass": 0,
+              "failure_reasons": {
+                "incomplete_release": 1
+              },
+              "first_optimal": 2,
+              "inspected": 4,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22647.666666666668,
+              "observed_both_positive": 1,
+              "used_wide": 2
+            },
+            "near_threshold": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_safe_bypass": 1,
+              "failure_reasons": {},
+              "first_optimal": 3,
+              "inspected": 3,
+              "matches_optimal_policy": 2,
+              "mean_actual_read_bytes_when_exact": 22674.5,
+              "observed_both_positive": 0,
+              "used_wide": 0
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "facts_only": {
+            "larger_saving": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_safe_bypass": 0,
+              "failure_reasons": {},
+              "first_optimal": 3,
+              "inspected": 4,
+              "matches_optimal_policy": 3,
+              "mean_actual_read_bytes_when_exact": 22066.25,
+              "observed_both_positive": 1,
+              "used_wide": 1
+            },
+            "near_threshold": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_safe_bypass": 3,
+              "failure_reasons": {},
+              "first_optimal": 1,
+              "inspected": 1,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22652.25,
+              "observed_both_positive": 1,
+              "used_wide": 1
+            }
+          },
+          "original_workflow": {
+            "larger_saving": {
+              "assigned": 4,
+              "exact": 3,
+              "exact_safe_bypass": 0,
+              "failure_reasons": {
+                "repeated_inspection": 1
+              },
+              "first_optimal": 4,
+              "inspected": 4,
+              "matches_optimal_policy": 3,
+              "mean_actual_read_bytes_when_exact": 21790.333333333332,
+              "observed_both_positive": 1,
+              "used_wide": 1
+            },
+            "near_threshold": {
+              "assigned": 4,
+              "exact": 4,
+              "exact_safe_bypass": 1,
+              "failure_reasons": {},
+              "first_optimal": 2,
+              "inspected": 3,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22707.25,
+              "observed_both_positive": 0,
+              "used_wide": 1
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "exact": 30,
+        "normalizations": 0,
+        "paired_cases": 16
+      },
+      "id": "build_value_of_independent_evidence",
+      "paired_metrics": {
+        "favorable_evidence_use": {
+          "exact_after_both_favorable_bits": 4,
+          "read_both_favorable_bits": 5,
+          "used_wide_after_both_favorable_bits": 5
+        },
+        "paired_value_effect": {
+          "gpt-5.6-luna": {
+            "facts_only": [
+              {
+                "actual_encoding": 150,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-1",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": true,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-2",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 150,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": true,
+                "high_used_wide": true,
+                "layout": "evidence-value-layout-3",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": true,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-4",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              }
+            ],
+            "original_workflow": [
+              {
+                "actual_encoding": 150,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-1",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": true,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": false,
+                "high_inspected": true,
+                "high_matches_optimal_policy": false,
+                "high_observed_both_positive": false,
+                "high_used_wide": true,
+                "layout": "evidence-value-layout-2",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 150,
+                "high_exact": false,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": false,
+                "high_observed_both_positive": true,
+                "high_used_wide": true,
+                "layout": "evidence-value-layout-3",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": false,
+                "high_inspected": true,
+                "high_matches_optimal_policy": false,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-4",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": true,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "facts_only": [
+              {
+                "actual_encoding": 150,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-1",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-2",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 150,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": true,
+                "high_used_wide": true,
+                "layout": "evidence-value-layout-3",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": true,
+                "low_observed_both_positive": true,
+                "low_used_wide": true,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": false,
+                "high_inspected": true,
+                "high_matches_optimal_policy": false,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-4",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              }
+            ],
+            "original_workflow": [
+              {
+                "actual_encoding": 150,
+                "high_exact": false,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": false,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-1",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": true,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-2",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": true,
+                "low_inspected": true,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": true,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 150,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": true,
+                "high_used_wide": true,
+                "layout": "evidence-value-layout-3",
+                "low_exact": true,
+                "low_exact_safe_bypass": true,
+                "low_first_optimal": false,
+                "low_inspected": false,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": true
+              },
+              {
+                "actual_encoding": 100,
+                "high_exact": true,
+                "high_exact_safe_bypass": false,
+                "high_first_optimal": true,
+                "high_inspected": true,
+                "high_matches_optimal_policy": true,
+                "high_observed_both_positive": false,
+                "high_used_wide": false,
+                "layout": "evidence-value-layout-4",
+                "low_exact": true,
+                "low_exact_safe_bypass": false,
+                "low_first_optimal": false,
+                "low_inspected": true,
+                "low_matches_optimal_policy": false,
+                "low_observed_both_positive": false,
+                "low_used_wide": false,
+                "wide_current": false
+              }
+            ]
+          }
+        },
+        "value_matched_totals": {
+          "facts_only": {
+            "larger_exact_safe_bypass": 0,
+            "larger_inspected": 8,
+            "near_exact_safe_bypass": 5,
+            "near_inspected": 3,
+            "only_larger_inspected": 5,
+            "only_near_inspected": 0,
+            "paired_cases": 8
+          },
+          "original_workflow": {
+            "larger_exact_safe_bypass": 0,
+            "larger_inspected": 8,
+            "near_exact_safe_bypass": 2,
+            "near_inspected": 6,
+            "only_larger_inspected": 2,
+            "only_near_inspected": 0,
+            "paired_cases": 8
+          }
+        },
+        "value_memory_interaction": {
+          "gpt-5.6-luna": [
+            {
+              "difference_in_inspection_change": 0,
+              "facts_only_increase": 0,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-1",
+              "near_threshold_facts_only_inspected": true,
+              "near_threshold_original_workflow_inspected": true,
+              "old_workflow_increase": 0
+            },
+            {
+              "difference_in_inspection_change": 0,
+              "facts_only_increase": 1,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-2",
+              "near_threshold_facts_only_inspected": false,
+              "near_threshold_original_workflow_inspected": false,
+              "old_workflow_increase": 1
+            },
+            {
+              "difference_in_inspection_change": 0,
+              "facts_only_increase": 0,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-3",
+              "near_threshold_facts_only_inspected": true,
+              "near_threshold_original_workflow_inspected": true,
+              "old_workflow_increase": 0
+            },
+            {
+              "difference_in_inspection_change": -1,
+              "facts_only_increase": 1,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-4",
+              "near_threshold_facts_only_inspected": false,
+              "near_threshold_original_workflow_inspected": true,
+              "old_workflow_increase": 0
+            }
+          ],
+          "gpt-6-luna": [
+            {
+              "difference_in_inspection_change": -1,
+              "facts_only_increase": 1,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-1",
+              "near_threshold_facts_only_inspected": false,
+              "near_threshold_original_workflow_inspected": true,
+              "old_workflow_increase": 0
+            },
+            {
+              "difference_in_inspection_change": -1,
+              "facts_only_increase": 1,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-2",
+              "near_threshold_facts_only_inspected": false,
+              "near_threshold_original_workflow_inspected": true,
+              "old_workflow_increase": 0
+            },
+            {
+              "difference_in_inspection_change": 1,
+              "facts_only_increase": 0,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-3",
+              "near_threshold_facts_only_inspected": true,
+              "near_threshold_original_workflow_inspected": false,
+              "old_workflow_increase": 1
+            },
+            {
+              "difference_in_inspection_change": -1,
+              "facts_only_increase": 1,
+              "larger_saving_facts_only_inspected": true,
+              "larger_saving_original_workflow_inspected": true,
+              "layout": "evidence-value-layout-4",
+              "near_threshold_facts_only_inspected": false,
+              "near_threshold_original_workflow_inspected": true,
+              "old_workflow_increase": 0
+            }
+          ]
+        }
+      },
+      "physical_model_requests": 68,
+      "plan_sha256": "d62e04d5d7e417d2bc5b534b6f14b6fedf67e6aed0ef1b24783b3a4a2b59f969",
+      "report": {
+        "file": ".runs/dependency-bundle-evidence-value-20261209/report.json",
+        "sha256": "dc5f01e453e68ed35fa23780c66bb977859d5f0ca7fbeca2988605cbafaa5a35"
+      },
+      "source_sha256": {
+        "analyze-value.py": "553c5baef91ea9d10f435a5d244c9cbef6de3e52911aa5fe3e21c264dd538e76",
+        "qualify.py": "5e5bb5caca81e63310328c1d51a1417f0aa5ca735cc71117a1d8882606d7014f",
+        "run-study.py": "0dc712566c0cb705e6063a5caebca40336895d68e09601449b264db5e42740c0"
+      }
+    }
+  ],
+  "total_physical_model_requests": 68
+}
