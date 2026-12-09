@@ -98,4 +98,8 @@ The [feedback-based workflow revision](research/results/2026-12-09-feedback-work
     python -B research/feedback_workflow_revision.py --output .runs/feedback-revision-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-feedback-workflow-revision.json
 
+The original author shortened its draft to 121 words. The matched comparison used the original and shortened notes, the same archived feedback, and identical task inputs within each pair. Across both models, optimal first choices were 11 of 16 for each note. In the certificate-first profile, choices changed from eight of eight to six of eight. In the encoding-first profile they changed from three of eight to five of eight. Choosing the optimal inspection under both profiles rose from three of eight same-layout pairs to five of eight. With graph-optimal continuation, total expected extra reads across the 16 decisions rose from 25 to 33 bytes. All 32 first inspections physically executed. The length correction and first inspections used 33 requests. [Length-corrected workflow checkpoint](research/results/2026-12-09-feedback-workflow-compression.json).
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-feedback-workflow-compression.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

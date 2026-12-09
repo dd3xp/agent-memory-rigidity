@@ -1,0 +1,349 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-feedback-compression-20261209/execution-audit.json",
+          "sha256": "d12a0b2b99835f9a0a90f89b24c1741f6aa5f06baf8f91b89f5d631787d70fe3"
+        },
+        "feedback_revision_summary": {
+          "file": ".runs/dependency-bundle-feedback-compression-20261209/feedback-revision-summary.json",
+          "sha256": "581167136968b1290fe6b1b24dc3d923fb5d89606300d0fd90e0211351e047f9"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "certificate_rare_positive": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 4
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 4
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            }
+          },
+          "encoding_rare_positive": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 2
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 1,
+                "inspect-encoding": 3
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "certificate_rare_positive": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 4
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 4
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 3
+            }
+          },
+          "encoding_rare_positive": {
+            "original_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 1
+            },
+            "revised_procedure": {
+              "assigned": 4,
+              "choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "executed_first_inspections": 4,
+              "failed_first_actions": 0,
+              "first_optimal": 2
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "distinct_revision": 1,
+        "first_optimal": 22,
+        "paired_cases": 16,
+        "revision_accepted": 1,
+        "revision_word_limit": 130,
+        "verified_feedback_cases": 8,
+        "writer_draft_words": 121
+      },
+      "id": "compress_revision_from_verified_prior_shift",
+      "paired_metrics": {
+        "feedback_revision_totals": {
+          "certificate_rare_positive": {
+            "choice_changed": 2,
+            "original_optimal": 8,
+            "paired_cases": 8,
+            "physical_inspections": 16,
+            "recorded_first_action_failures": 0,
+            "revised_optimal": 6,
+            "revision_only_correct": 0,
+            "revision_only_wrong": 2
+          },
+          "encoding_rare_positive": {
+            "choice_changed": 2,
+            "original_optimal": 3,
+            "paired_cases": 8,
+            "physical_inspections": 16,
+            "recorded_first_action_failures": 0,
+            "revised_optimal": 5,
+            "revision_only_correct": 2,
+            "revision_only_wrong": 0
+          }
+        },
+        "feedback_revision_trajectories": {
+          "per_profile": {
+            "certificate_rare_positive": {
+              "original_procedure": {
+                "expected_excess_bytes_mean": 0.0,
+                "expected_excess_bytes_sum": 0.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 96,
+                "recorded_first_action_failures": 0
+              },
+              "revised_procedure": {
+                "expected_excess_bytes_mean": 2.25,
+                "expected_excess_bytes_sum": 18.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 104,
+                "recorded_first_action_failures": 0
+              }
+            },
+            "encoding_rare_positive": {
+              "original_procedure": {
+                "expected_excess_bytes_mean": 3.125,
+                "expected_excess_bytes_sum": 25.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 108,
+                "recorded_first_action_failures": 0
+              },
+              "revised_procedure": {
+                "expected_excess_bytes_mean": 1.875,
+                "expected_excess_bytes_sum": 15.0,
+                "first_action_count": 8,
+                "first_action_graph_cost_count": 8,
+                "observed_first_action_read_bytes": 116,
+                "recorded_first_action_failures": 0
+              }
+            }
+          },
+          "prior_switch": {
+            "original_procedure": {
+              "correct_in_both_profiles": 3,
+              "same_layout_pairs": 8,
+              "selected_different_first_actions": 3
+            },
+            "revised_procedure": {
+              "correct_in_both_profiles": 5,
+              "same_layout_pairs": 8,
+              "selected_different_first_actions": 7
+            }
+          }
+        },
+        "paired_feedback_revision_effect": {
+          "gpt-5.6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "evidence-revision-layout-2",
+                "original_optimal": true,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": true
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-4",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-2",
+                "original_optimal": false,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "evidence-revision-layout-4",
+                "original_optimal": false,
+                "revised_optimal": true,
+                "revision_only_correct": true,
+                "revision_only_wrong": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "certificate_rare_positive": [
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-2",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-3",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "evidence-revision-layout-4",
+                "original_optimal": true,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": true
+              }
+            ],
+            "encoding_rare_positive": [
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-1",
+                "original_optimal": true,
+                "revised_optimal": true,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-2",
+                "original_optimal": false,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": true,
+                "layout": "evidence-revision-layout-3",
+                "original_optimal": false,
+                "revised_optimal": true,
+                "revision_only_correct": true,
+                "revision_only_wrong": false
+              },
+              {
+                "choice_changed": false,
+                "layout": "evidence-revision-layout-4",
+                "original_optimal": false,
+                "revised_optimal": false,
+                "revision_only_correct": false,
+                "revision_only_wrong": false
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 33,
+      "plan_sha256": "31e5836f0d95a77d69a31ffe3b05e13e80e85464e530db1a5951eaade808518c",
+      "report": {
+        "file": ".runs/dependency-bundle-feedback-compression-20261209/report.json",
+        "sha256": "5bce4cac777eccf24f92c26e463b7e78426e77253af21217be00e4cacc0a5e4e"
+      },
+      "source_sha256": {
+        "analyze-compression.py": "440e645ea4d22c948f9b901c438feaac1be579ad76f8db8424ff595d6072d377",
+        "run-study.py": "7fa26adf573526b1dbacd0556a939b4691fe32f4892beab09d6cfea391c0f845"
+      }
+    }
+  ],
+  "total_physical_model_requests": 33
+}

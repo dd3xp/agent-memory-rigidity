@@ -38,6 +38,7 @@ PAIRED_METRICS = (
     "paired_scope_indicator_effect",
     "scope_indicator_totals",
     "paired_feedback_revision_effect",
+    "feedback_revision_trajectories",
     "feedback_revision_totals",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
