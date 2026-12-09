@@ -107,4 +107,9 @@ The fixed-prior fee contrast holds the certificate and encoding probabilities at
     python -B research/evidence_fee_transfer.py --output .runs/fee-transfer-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-fixed-prior-fee-transfer.json
 
+The fee-contrast continuations reuse all 32 original first inspections and pass their actual observations into the next decisions. The follow-through used 48 additional requests and produced exact releases in all 16 matched pairs. Inspection and artifact reads totaled 352,898 bytes with the original workflow and 352,817 with the revision. The revision saved 158 bytes in the certificate-first schedule and spent 77 additional bytes in the encoding-first schedule. With the observed first actions and graph-optimal continuations, the corresponding totals were 352,788 and 352,746 bytes. Nine pairs chose the same first evidence. Their next decisions were optimal in eight original cases and seven revised cases. Seven pairs reached the same final evidence set. Six original commits and all seven revised commits used a minimum-cost release route given that evidence. [Full release trajectories](research/results/2026-12-09-fee-transfer-followthrough.json).
+
+    python -B research/evidence_fee_followthrough.py --fixture .runs/fee-transfer-reproduction --output .runs/fee-followthrough-proof.json
+    python -B research/checkpoint.py verify research/results/2026-12-09-fee-transfer-followthrough.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

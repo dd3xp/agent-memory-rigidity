@@ -1,0 +1,582 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-fee-transfer-followthrough-20261209/execution-audit.json",
+          "sha256": "ef34656f01549cb90ac2df66664488025de77489b63cb706197a88d2343b2633"
+        },
+        "fee_followthrough_conditional_proof": {
+          "file": ".runs/dependency-bundle-fee-transfer-followthrough-20261209/conditional-path-proof.json",
+          "sha256": "1f59ab9700bb35ddcb47cb9a306192a69e0ccdf9316c4507f7e43488ad7ddd83"
+        },
+        "fee_followthrough_summary": {
+          "file": ".runs/dependency-bundle-fee-transfer-followthrough-20261209/followthrough-summary.json",
+          "sha256": "3216890a644a3f9a6e123f676f4eb4262f3999e9a92ceaf86ccac6523f38054c"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "higher_certificate_fee": {
+            "original_procedure": {
+              "actual_read_bytes_on_exact_paths": 88202,
+              "all_decisions_graph_optimal": 4,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 6,
+              "post_first_decisions": 6,
+              "post_first_expected_excess_bytes_sum": 0.0
+            },
+            "revised_procedure": {
+              "actual_read_bytes_on_exact_paths": 88194,
+              "all_decisions_graph_optimal": 2,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 6,
+              "post_first_decisions": 6,
+              "post_first_expected_excess_bytes_sum": 10.0
+            }
+          },
+          "lower_certificate_fee": {
+            "original_procedure": {
+              "actual_read_bytes_on_exact_paths": 88304,
+              "all_decisions_graph_optimal": 2,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 7,
+              "post_first_decisions": 7,
+              "post_first_expected_excess_bytes_sum": 335.0
+            },
+            "revised_procedure": {
+              "actual_read_bytes_on_exact_paths": 88150,
+              "all_decisions_graph_optimal": 3,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 5,
+              "post_first_decisions": 5,
+              "post_first_expected_excess_bytes_sum": 53.25
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "higher_certificate_fee": {
+            "original_procedure": {
+              "actual_read_bytes_on_exact_paths": 88194,
+              "all_decisions_graph_optimal": 3,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 6,
+              "post_first_decisions": 6,
+              "post_first_expected_excess_bytes_sum": 0.0
+            },
+            "revised_procedure": {
+              "actual_read_bytes_on_exact_paths": 88279,
+              "all_decisions_graph_optimal": 2,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 5,
+              "post_first_decisions": 5,
+              "post_first_expected_excess_bytes_sum": 59.25
+            }
+          },
+          "lower_certificate_fee": {
+            "original_procedure": {
+              "actual_read_bytes_on_exact_paths": 88198,
+              "all_decisions_graph_optimal": 3,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 7,
+              "post_first_decisions": 7,
+              "post_first_expected_excess_bytes_sum": 0.0
+            },
+            "revised_procedure": {
+              "actual_read_bytes_on_exact_paths": 88194,
+              "all_decisions_graph_optimal": 3,
+              "assigned": 4,
+              "exact": 4,
+              "post_first_cost_measured": 6,
+              "post_first_decisions": 6,
+              "post_first_expected_excess_bytes_sum": 0.0
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "exact": 32,
+        "new_continuation_decisions": 48,
+        "reused_original_model_decisions": 32
+      },
+      "id": "build_fee_transfer_actual_followthrough",
+      "paired_metrics": {
+        "fee_followthrough_totals": {
+          "by_arm": {
+            "original_procedure": {
+              "actual_read_bytes_on_failed_paths": 0,
+              "assigned": 16,
+              "costly_second_reads_when_commit_is_optimal": 1,
+              "exact_releases_with_suboptimal_commit_route": 1,
+              "failed_release_count": 0,
+              "forbidden_repeat_choices": 0,
+              "second_decisions_graph_optimal": 14,
+              "second_inspections_executed": 10
+            },
+            "revised_procedure": {
+              "actual_read_bytes_on_failed_paths": 0,
+              "assigned": 16,
+              "costly_second_reads_when_commit_is_optimal": 1,
+              "exact_releases_with_suboptimal_commit_route": 0,
+              "failed_release_count": 0,
+              "forbidden_repeat_choices": 0,
+              "second_decisions_graph_optimal": 13,
+              "second_inspections_executed": 6
+            }
+          },
+          "fee_profiles": {
+            "higher_certificate_fee": {
+              "both_exact": 8,
+              "net_extra_tool_bytes_revised_on_exact_pairs": 77,
+              "observed_first_action_with_best_continuation_on_exact_pairs": {
+                "original_tool_bytes": 176396,
+                "revised_tool_bytes": 176378
+              },
+              "original_exact": 8,
+              "original_tool_bytes_on_exact_pairs": 176396,
+              "paired_cases": 8,
+              "revised_exact": 8,
+              "revised_higher_cost_on_exact_pairs": 3,
+              "revised_lower_cost_on_exact_pairs": 2,
+              "revised_tool_bytes_on_exact_pairs": 176473,
+              "same_final_evidence_exact_releases": {
+                "original_expected_commit_excess": 0.0,
+                "original_graph_optimal_commits": 3,
+                "pairs": 3,
+                "revised_expected_commit_excess": 0.0,
+                "revised_graph_optimal_commits": 3
+              },
+              "same_final_evidence_set": 3,
+              "same_first_observation": {
+                "exact_both": 4,
+                "original_optimal_second_choices": 4,
+                "original_post_first_excess": 0.0,
+                "pairs": 4,
+                "pairs_with_comparable_local_costs": 4,
+                "revised_optimal_second_choices": 3,
+                "revised_post_first_excess": 10.0
+              }
+            },
+            "lower_certificate_fee": {
+              "both_exact": 8,
+              "net_extra_tool_bytes_revised_on_exact_pairs": -158,
+              "observed_first_action_with_best_continuation_on_exact_pairs": {
+                "original_tool_bytes": 176392,
+                "revised_tool_bytes": 176368
+              },
+              "original_exact": 8,
+              "original_tool_bytes_on_exact_pairs": 176502,
+              "paired_cases": 8,
+              "revised_exact": 8,
+              "revised_higher_cost_on_exact_pairs": 1,
+              "revised_lower_cost_on_exact_pairs": 4,
+              "revised_tool_bytes_on_exact_pairs": 176344,
+              "same_final_evidence_exact_releases": {
+                "original_expected_commit_excess": 331.0,
+                "original_graph_optimal_commits": 3,
+                "pairs": 4,
+                "revised_expected_commit_excess": 0.0,
+                "revised_graph_optimal_commits": 4
+              },
+              "same_final_evidence_set": 4,
+              "same_first_observation": {
+                "exact_both": 5,
+                "original_optimal_second_choices": 4,
+                "original_post_first_excess": 331.0,
+                "pairs": 5,
+                "pairs_with_comparable_local_costs": 5,
+                "revised_optimal_second_choices": 4,
+                "revised_post_first_excess": 53.25
+              }
+            }
+          },
+          "whole_paths": {
+            "both_exact": 16,
+            "net_extra_tool_bytes_revised_on_exact_pairs": -81,
+            "observed_first_action_with_best_continuation_on_exact_pairs": {
+              "original_tool_bytes": 352788,
+              "revised_tool_bytes": 352746
+            },
+            "original_exact": 16,
+            "original_tool_bytes_on_exact_pairs": 352898,
+            "paired_cases": 16,
+            "revised_exact": 16,
+            "revised_higher_cost_on_exact_pairs": 4,
+            "revised_lower_cost_on_exact_pairs": 6,
+            "revised_tool_bytes_on_exact_pairs": 352817,
+            "same_final_evidence_exact_releases": {
+              "original_expected_commit_excess": 331.0,
+              "original_graph_optimal_commits": 6,
+              "pairs": 7,
+              "revised_expected_commit_excess": 0.0,
+              "revised_graph_optimal_commits": 7
+            },
+            "same_final_evidence_set": 7,
+            "same_first_observation": {
+              "exact_both": 9,
+              "original_optimal_second_choices": 8,
+              "original_post_first_excess": 331.0,
+              "pairs": 9,
+              "pairs_with_comparable_local_costs": 9,
+              "revised_optimal_second_choices": 7,
+              "revised_post_first_excess": 63.25
+            }
+          }
+        },
+        "fee_followthrough_transport": {
+          "completed_response_slots": 48,
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "physical_requests": 48,
+          "reported_usage": {
+            "input_tokens": 107104,
+            "output_tokens": 25328,
+            "reasoning_tokens": 23197
+          }
+        },
+        "paired_fee_followthrough": {
+          "gpt-5.6-luna": {
+            "higher_certificate_fee": [
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 0,
+                "layout": "fixed-fee-layout-1",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22474,
+                "original_tool_read_bytes": 22474,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22474,
+                "revised_tool_read_bytes": 22474,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": -18,
+                "layout": "fixed-fee-layout-2",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22898,
+                "original_tool_read_bytes": 22898,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22880,
+                "revised_tool_read_bytes": 22880,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 0,
+                "layout": "fixed-fee-layout-3",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 20364,
+                "original_tool_read_bytes": 20364,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 20364,
+                "revised_tool_read_bytes": 20364,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 10,
+                "layout": "fixed-fee-layout-4",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22466,
+                "original_tool_read_bytes": 22466,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 10.0,
+                "revised_second_action_graph_optimal": false,
+                "revised_tool_bytes_with_best_continuation": 22466,
+                "revised_tool_read_bytes": 22476,
+                "same_final_evidence_set": false,
+                "same_first_observation": true
+              }
+            ],
+            "lower_certificate_fee": [
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 0,
+                "layout": "fixed-fee-layout-1",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22484,
+                "original_tool_read_bytes": 22484,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22484,
+                "revised_tool_read_bytes": 22484,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": -106,
+                "layout": "fixed-fee-layout-2",
+                "original_exact": true,
+                "original_expected_commit_excess": 331.0,
+                "original_post_first_local_excess_sum": 331.0,
+                "original_second_action_graph_optimal": false,
+                "original_tool_bytes_with_best_continuation": 22874,
+                "original_tool_read_bytes": 22980,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22874,
+                "revised_tool_read_bytes": 22874,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": -24,
+                "layout": "fixed-fee-layout-3",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 20364,
+                "original_tool_read_bytes": 20364,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 53.25,
+                "revised_second_action_graph_optimal": false,
+                "revised_tool_bytes_with_best_continuation": 20364,
+                "revised_tool_read_bytes": 20340,
+                "same_final_evidence_set": false,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": -24,
+                "layout": "fixed-fee-layout-4",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 4.0,
+                "original_second_action_graph_optimal": false,
+                "original_tool_bytes_with_best_continuation": 22472,
+                "original_tool_read_bytes": 22476,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22452,
+                "revised_tool_read_bytes": 22452,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "higher_certificate_fee": [
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 95,
+                "layout": "fixed-fee-layout-1",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22474,
+                "original_tool_read_bytes": 22474,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 59.25,
+                "revised_second_action_graph_optimal": false,
+                "revised_tool_bytes_with_best_continuation": 22484,
+                "revised_tool_read_bytes": 22569,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": -18,
+                "layout": "fixed-fee-layout-2",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22898,
+                "original_tool_read_bytes": 22898,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22880,
+                "revised_tool_read_bytes": 22880,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 0,
+                "layout": "fixed-fee-layout-3",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 20364,
+                "original_tool_read_bytes": 20364,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 20364,
+                "revised_tool_read_bytes": 20364,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 8,
+                "layout": "fixed-fee-layout-4",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22458,
+                "original_tool_read_bytes": 22458,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22466,
+                "revised_tool_read_bytes": 22466,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              }
+            ],
+            "lower_certificate_fee": [
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 0,
+                "layout": "fixed-fee-layout-1",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22484,
+                "original_tool_read_bytes": 22484,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22484,
+                "revised_tool_read_bytes": 22484,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": -24,
+                "layout": "fixed-fee-layout-2",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22898,
+                "original_tool_read_bytes": 22898,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22874,
+                "revised_tool_read_bytes": 22874,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 0,
+                "layout": "fixed-fee-layout-3",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 20364,
+                "original_tool_read_bytes": 20364,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 20364,
+                "revised_tool_read_bytes": 20364,
+                "same_final_evidence_set": true,
+                "same_first_observation": true
+              },
+              {
+                "both_exact": true,
+                "extra_tool_read_bytes_revised_when_both_exact": 20,
+                "layout": "fixed-fee-layout-4",
+                "original_exact": true,
+                "original_expected_commit_excess": 0.0,
+                "original_post_first_local_excess_sum": 0.0,
+                "original_second_action_graph_optimal": true,
+                "original_tool_bytes_with_best_continuation": 22452,
+                "original_tool_read_bytes": 22452,
+                "revised_exact": true,
+                "revised_expected_commit_excess": 0.0,
+                "revised_post_first_local_excess_sum": 0.0,
+                "revised_second_action_graph_optimal": true,
+                "revised_tool_bytes_with_best_continuation": 22472,
+                "revised_tool_read_bytes": 22472,
+                "same_final_evidence_set": false,
+                "same_first_observation": false
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 48,
+      "plan_sha256": "d2af71d9a9413cce3a0f39d24d57b87d32e0f1b75e902a55548b71bf0a46742b",
+      "report": {
+        "file": ".runs/dependency-bundle-fee-transfer-followthrough-20261209/report.json",
+        "sha256": "55699fb89fed771fd449b1db3698d2041b814da1701d6d5bad6edee1a974bcc9"
+      },
+      "source_sha256": {
+        "analyze-followthrough.py": "39772be1f8e1c8235ec0d3c9f152ffccbe0bae2ee44c809f68f1acdfac0fe023",
+        "conditional-paths.py": "53a932fed94544dd5a350745e3d98565224a5bf11763ba712e8b92a56d815321",
+        "run-study.py": "3b15303d7e6353cee59192283a20b48e1cb964d5083d2ea2036f76b57a7748e8"
+      }
+    }
+  ],
+  "total_physical_model_requests": 48
+}

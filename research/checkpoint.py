@@ -11,7 +11,8 @@ ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
 SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
                       "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary", "authored_prior_summary", "cost_counterpart_summary", "scope_indicator_summary", "feedback_revision_summary",
-                      "fee_transfer_summary", "fee_transfer_transport_summary", "paired_input_contract", "model_free_proof")
+                      "fee_transfer_summary", "fee_transfer_transport_summary", "paired_input_contract", "model_free_proof",
+                      "fee_followthrough_summary", "fee_followthrough_conditional_proof")
 PAIRED_METRICS = (
     "paired_on_jointly_exact_layouts",
     "paired_first",
@@ -45,6 +46,9 @@ PAIRED_METRICS = (
     "fee_transfer_totals",
     "fee_transfer_trajectories",
     "fee_transfer_transport",
+    "fee_followthrough_totals",
+    "paired_fee_followthrough",
+    "fee_followthrough_transport",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
