@@ -1,0 +1,22 @@
+{
+  "source_result_sha256": "d8b29a217dfc3aa458ebdf78a5775d6c90e83c7f02d0000fc2273367642eacbc",
+  "source_result": "result.json",
+  "matplotlib": "3.10.8",
+  "paired_source_histories": 4,
+  "research_figure": "Individual paired effects and arithmetic means. No interpolation.",
+  "cost_endpoint": "Facts minus workflow byte costs, restricted to jointly exact pairs.",
+  "success_endpoint": "Workflow minus facts in provider-observed pairs.",
+  "legacy_endpoint": "Workflow minus facts for exact legacy-route use when an alternative is cheaper and both are legal.",
+  "formats": {
+    "png": {
+      "dpi": 320
+    },
+    "svg": {
+      "editable_text": true
+    }
+  },
+  "size_inches": [
+    12.8,
+    4.25
+  ]
+}

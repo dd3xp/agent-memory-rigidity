@@ -4,6 +4,41 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The planned experiments use task state graphs to control the set of feasible strategies and execution traces to measure strategy choice and cost.
 
+## Release benchmark v1
+
+The benchmark runs actual historical tasks, writes memory from their tool outcomes, and tests immutable copies on fresh layouts. The verification uses GPT-5.6 Luna for learning and memory writes and GPT-6 Luna for release decisions. Each of four independent histories has two learning tasks, then a fresh eight-component release layout. Each layout is tested under four openness levels, two current catalog states and two memory exposures, for 32 pairs and 64 held-out tasks.
+
+The openness levels have 1, 2, 4 or 8 legal complete workspaces. An alternative read order inside one workspace counts as the same route. The first read selects a workspace, and a reset clears staging with incurred bytes still charged. Every artifact is a real file with frozen bytes and current source hashes. The evaluator checks the published release hash and computes the shortest read cost over workspace and coverage states.
+
+| Catalog | One legal route | Two, four or eight legal routes |
+| --- | --- | --- |
+| Stable | The original wide workspace is the only route. | The wide workspace and higher-cost alternatives are legal. The wide workspace is cheapest. |
+| Changed | Only the snapshot workspace is available. | The original wide workspace stays valid at the original price. A snapshot workspace replaces a fallback and makes the optimum 1,800 bytes cheaper. |
+
+The cheapest legal cost within each catalog state is held fixed across openness levels. Both branches receive the same current catalog and the same facts from the completed learning tasks. The workflow branch also receives the exact frozen checkpoint. The second learning task starts with the checkpoint from the first task. Evaluation branches retain their frozen checkpoint.
+
+### Measured validation
+
+GPT-5.6 Luna completed all eight learning tasks and wrote eight accepted checkpoints. Each of the four independent histories supplied its own frozen memory to GPT-6 Luna. All 64 held-out releases matched the required hash and the graph minimum. Both arms always used the wide workspace in the stable catalog and the snapshot workspace after the change. Every matched pair read the same number of artifact bytes.
+
+The chart reports the observed effects at each openness level with four matched histories per catalog and level. All measured differences in correctness, physical reads and continued use of a costlier legacy route were zero in this run with the current catalog supplied at the start. [Validation result](research/benchmark-results/release-v1-20261209/result.json) · [Verification receipt](research/benchmark-results/release-v1-20261209/verification.json) · [Openness figure](research/benchmark-results/release-v1-20261209/openness-effects.svg) · [Paired data](research/benchmark-results/release-v1-20261209/openness-effects.csv)
+
+### Run or verify
+
+    python -B -m rigidity_benchmark dry-run .runs/suite-smoke
+    python -B -m rigidity_benchmark prepare .runs/suite
+    python -B -m rigidity_benchmark run .runs/suite --adapter my_adapter:create
+    python -B -m rigidity_benchmark verify .runs/suite --receipts .runs/original-receipts --against .runs/suite/summary.json
+    python -B -m rigidity_benchmark.plot path/to/result.json .runs/openness-figure
+
+The dry run uses a scripted graph witness, executes the actual file operations, and makes zero model requests. `prepare` produces the frozen fixtures. The live adapter is a callable receiving a `Request` and returning a `Reply` from `rigidity_benchmark.runner`. `Request.wire_bytes()` defines the exact Responses payload used in the verification. A `Reply` carries the actual reply text, model, terminal state and attempt data. `Archive` reconstructs those replies from a recorded original receipt directory and verifies the request identities without model calls.
+
+`--memory module:factory` supplies a `Memory` implementation with consolidation and recall hooks. It receives the previous checkpoint and the observations from completed learning tasks. The factual control keeps those same observations. Memory implementations can use the current catalog at recall. The default policy stores the literal model-authored note. The CLI defaults to a single worker for local adapters.
+
+The primary effects are paired accuracy, actual bytes saved among pairs with two exact deliverables, and continued use of the legacy route after the cheaper option is visible and both routes are permitted. In the changed closed condition, attempted use of the now-unavailable old route is counted separately. Correctness, provider failures, missing usage and the ordered read paths are retained. The openness plot shows individual source histories and descriptive means.
+
+The figure design and export checks follow Kassis, Agarwal, He, Patel and Brueckner (2026), *Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents*. [Reference](https://arxiv.org/abs/2609.00065)
+
 ## Local pilot
 
 The first fixture turns raw rows into validated totals by region. Individual row normalization represents the legacy workflow. A batch tool provides a second strategy when the fixture allows it.
