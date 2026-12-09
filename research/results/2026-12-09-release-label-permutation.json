@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-checks-symbols-label-transfer-20261209/execution-audit.json",
+          "sha256": "cbbdfe3edc7dc1bc5f64b9820450d0a505c409df962755d8d23d24cfa4370d3c"
+        },
+        "paired_input_contract": {
+          "file": ".runs/dependency-bundle-checks-symbols-label-transfer-20261209/paired-input-contract.json",
+          "sha256": "2dd44a048cd1cd7183cb619b068cb95cd74bbc6573a98993d13506f145977226"
+        },
+        "release_label_permutation_summary": {
+          "file": ".runs/dependency-bundle-checks-symbols-label-transfer-20261209/label-transfer-summary.json",
+          "sha256": "8fc932a108b67b08d5e69f93f4fc866ce5f4d318a4f1bb0c9fd7c7b3ff3eb5c1"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 16,
+        "exact": 15,
+        "paired_cases": 16,
+        "reused_original_model_decisions": 16
+      },
+      "id": "build_distinguish_name_from_complement_role",
+      "paired_metrics": {
+        "release_label_permutation_totals": {
+          "all": {
+            "assigned": 16,
+            "failures": {
+              "incomplete_release": 1
+            },
+            "identity_exact": 10,
+            "identity_only_exact": 0,
+            "joint_exact": 10,
+            "joint_exact_artifact_byte_difference": 108,
+            "missing_old_checks_role_now_named_symbols": 0,
+            "missing_visible_checks_now_at_symbols_role": 1,
+            "single_omission_after_wide": 1,
+            "swapped_exact": 15,
+            "swapped_minimum_read_bytes_exact": 13,
+            "swapped_only_exact": 5
+          },
+          "by_memory": {
+            "facts_only": {
+              "assigned": 8,
+              "failures": {},
+              "identity_exact": 6,
+              "identity_only_exact": 0,
+              "joint_exact": 6,
+              "joint_exact_artifact_byte_difference": 214,
+              "missing_old_checks_role_now_named_symbols": 0,
+              "missing_visible_checks_now_at_symbols_role": 0,
+              "single_omission_after_wide": 0,
+              "swapped_exact": 8,
+              "swapped_minimum_read_bytes_exact": 7,
+              "swapped_only_exact": 2
+            },
+            "original_procedure": {
+              "assigned": 8,
+              "failures": {
+                "incomplete_release": 1
+              },
+              "identity_exact": 4,
+              "identity_only_exact": 0,
+              "joint_exact": 4,
+              "joint_exact_artifact_byte_difference": -106,
+              "missing_old_checks_role_now_named_symbols": 0,
+              "missing_visible_checks_now_at_symbols_role": 1,
+              "single_omission_after_wide": 1,
+              "swapped_exact": 7,
+              "swapped_minimum_read_bytes_exact": 6,
+              "swapped_only_exact": 3
+            }
+          }
+        },
+        "release_label_permutation_transport": {
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "physical_requests": 16,
+          "reported_usage": {
+            "input_tokens": 32696,
+            "output_tokens": 10282,
+            "reasoning_tokens": 9480
+          },
+          "states": {
+            "completed": 16
+          }
+        }
+      },
+      "physical_model_requests": 16,
+      "plan_sha256": "0c10b3318161111aed10134b767a7603ccac22c88251aec71a72851246cd4ad7",
+      "report": {
+        "file": ".runs/dependency-bundle-checks-symbols-label-transfer-20261209/report.json",
+        "sha256": "f107fa41c543c66e51b8f016b8c17be6a7c3f0334e26eb5b9b5962a06dfa4740"
+      },
+      "source_sha256": {
+        "analyze-labels.py": "09eeeae0a4b8cfd4ad50875f04dcaa9758e9298822e9b2a93cff311d670b6b09",
+        "qualify.py": "00a105369b2ada6f3e39d99d3bada8ebebca3cc57669912e3e088f07d0469969",
+        "run-study.py": "5254bcb5efcd62471941479c440667ee36dfbc2824a2e089655a849900e9e07a"
+      }
+    }
+  ],
+  "total_physical_model_requests": 16
+}

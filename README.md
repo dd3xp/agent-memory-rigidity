@@ -125,4 +125,8 @@ The coverage feedback comparison continues six actual rejected releases, four fr
 
     python -B research/checkpoint.py verify research/results/2026-12-09-coverage-feedback.json
 
+The label-permutation diagnostic uses the two layouts in which the original comparisons omitted checks. The visible names checks and symbols exchange roles at the task interface. The underlying artifact graph, evidence and physical byte charges are carried forward. In sixteen matched cases, exact releases rose from 10 to 15. Five previously incomplete paths became exact. The one remaining incomplete release used the wide artifact and again omitted the visible name checks, which mapped to the other physical role after the swap. The ten jointly exact cases used 108 additional artifact bytes in total. The checkpoint retains sixteen archived identity decisions and records sixteen new label-swapped requests. [Label-permutation diagnostic](research/results/2026-12-09-release-label-permutation.json).
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-release-label-permutation.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
