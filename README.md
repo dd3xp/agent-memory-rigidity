@@ -117,4 +117,8 @@ The equal-evidence release comparison supplies the same two physically read obse
     python -B research/equal_evidence_routes.py --output .runs/equal-evidence-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-equal-evidence-routes.json
 
+The facts-only counterpart removes just the model-authored procedure from the same archived requests. It retains the task, physical evidence and historical observations. The sixteen new requests are matched with all 32 previously run procedure requests. Exact releases totaled 12 with the original workflow, 14 with facts alone, and 16 with the revision. The factual arm completed all four cases missed by the original workflow and missed two different cases. All six incomplete releases used the wide artifact and omitted the same component, checks. Across the ten cases completed by all three arms, artifact read totals were 226,992 bytes for the original, 227,418 for facts alone, and 227,312 for the revision. [Facts-only comparison](research/results/2026-12-09-equal-evidence-facts.json).
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-equal-evidence-facts.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

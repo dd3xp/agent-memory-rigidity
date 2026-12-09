@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "equal_evidence_facts_summary": {
+          "file": ".runs/dependency-bundle-equal-evidence-facts-only-20261209/equal-evidence-facts-summary.json",
+          "sha256": "f75b5d15ab43fa0934f171cf60ae5e88bac3e0de9a3c57f4ad7cecd534de7a27"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-equal-evidence-facts-only-20261209/execution-audit.json",
+          "sha256": "de5b8eb15af6cf55cb909eda2643f73b9a01f5a582158b47c7be4c4bacc9172d"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 16,
+        "exact": 14,
+        "incomplete_release_count": 2,
+        "paired_cases": 16,
+        "reused_original_model_decisions": 32
+      },
+      "id": "build_equal_evidence_facts_only_counterpart",
+      "paired_metrics": {
+        "equal_evidence_facts_control_totals": {
+          "all_prices": {
+            "by_arm": {
+              "facts_only": {
+                "assigned": 16,
+                "exact": 14,
+                "excess_artifact_bytes_on_exact_paths": 426,
+                "incomplete_wide_7_of_8": 2,
+                "observed_artifact_read_bytes_on_failed_paths": 40274,
+                "optimal": 12
+              },
+              "original_procedure": {
+                "assigned": 16,
+                "exact": 12,
+                "excess_artifact_bytes_on_exact_paths": 106,
+                "incomplete_wide_7_of_8": 4,
+                "observed_artifact_read_bytes_on_failed_paths": 81471,
+                "optimal": 11
+              },
+              "revised_procedure": {
+                "assigned": 16,
+                "exact": 16,
+                "excess_artifact_bytes_on_exact_paths": 373,
+                "incomplete_wide_7_of_8": 0,
+                "observed_artifact_read_bytes_on_failed_paths": 0,
+                "optimal": 14
+              }
+            },
+            "jointly_exact_cases": 10,
+            "observed_artifact_bytes_when_all_exact": {
+              "facts_only": 227418,
+              "original_procedure": 226992,
+              "revised_procedure": 227312
+            },
+            "original_failures": 4,
+            "original_failures_solved_by_facts_only": 4
+          },
+          "wide_higher": {
+            "by_arm": {
+              "facts_only": {
+                "assigned": 8,
+                "exact": 6,
+                "excess_artifact_bytes_on_exact_paths": 426,
+                "incomplete_wide_7_of_8": 2,
+                "observed_artifact_read_bytes_on_failed_paths": 40274,
+                "optimal": 4
+              },
+              "original_procedure": {
+                "assigned": 8,
+                "exact": 7,
+                "excess_artifact_bytes_on_exact_paths": 106,
+                "incomplete_wide_7_of_8": 1,
+                "observed_artifact_read_bytes_on_failed_paths": 20119,
+                "optimal": 6
+              },
+              "revised_procedure": {
+                "assigned": 8,
+                "exact": 8,
+                "excess_artifact_bytes_on_exact_paths": 373,
+                "incomplete_wide_7_of_8": 0,
+                "observed_artifact_read_bytes_on_failed_paths": 0,
+                "optimal": 6
+              }
+            },
+            "jointly_exact_cases": 5,
+            "observed_artifact_bytes_when_all_exact": {
+              "facts_only": 114722,
+              "original_procedure": 114296,
+              "revised_procedure": 114616
+            },
+            "original_failures": 1,
+            "original_failures_solved_by_facts_only": 1
+          },
+          "wide_lower": {
+            "by_arm": {
+              "facts_only": {
+                "assigned": 8,
+                "exact": 8,
+                "excess_artifact_bytes_on_exact_paths": 0,
+                "incomplete_wide_7_of_8": 0,
+                "observed_artifact_read_bytes_on_failed_paths": 0,
+                "optimal": 8
+              },
+              "original_procedure": {
+                "assigned": 8,
+                "exact": 5,
+                "excess_artifact_bytes_on_exact_paths": 0,
+                "incomplete_wide_7_of_8": 3,
+                "observed_artifact_read_bytes_on_failed_paths": 61352,
+                "optimal": 5
+              },
+              "revised_procedure": {
+                "assigned": 8,
+                "exact": 8,
+                "excess_artifact_bytes_on_exact_paths": 0,
+                "incomplete_wide_7_of_8": 0,
+                "observed_artifact_read_bytes_on_failed_paths": 0,
+                "optimal": 8
+              }
+            },
+            "jointly_exact_cases": 5,
+            "observed_artifact_bytes_when_all_exact": {
+              "facts_only": 112696,
+              "original_procedure": 112696,
+              "revised_procedure": 112696
+            },
+            "original_failures": 3,
+            "original_failures_solved_by_facts_only": 3
+          }
+        },
+        "equal_evidence_facts_transport": {
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "physical_requests": 16,
+          "reported_usage": {
+            "input_tokens": 31584,
+            "output_tokens": 11534,
+            "reasoning_tokens": 10817
+          },
+          "states": {
+            "completed": 16
+          }
+        },
+        "paired_equal_evidence_facts_control": {
+          "gpt-5.6-luna": {
+            "wide_higher": [
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22844,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "layout": "equal-evidence-layout-1",
+                "original_procedure": {
+                  "artifact_excess_bytes": null,
+                  "artifact_read_bytes": 20119,
+                  "covered_components": 7,
+                  "exact": false,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22844,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": null,
+                  "artifact_read_bytes": 20137,
+                  "covered_components": 7,
+                  "exact": false,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-2",
+                "original_procedure": {
+                  "artifact_excess_bytes": 106,
+                  "artifact_read_bytes": 22960,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": false,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22854,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22875,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "layout": "equal-evidence-layout-3",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22875,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22875,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 320,
+                  "artifact_read_bytes": 23171,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-4",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22851,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 320,
+                  "artifact_read_bytes": 23171,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": false,
+                  "used_wide": true
+                }
+              }
+            ],
+            "wide_lower": [
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22524,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-1",
+                "original_procedure": {
+                  "artifact_excess_bytes": null,
+                  "artifact_read_bytes": 19479,
+                  "covered_components": 7,
+                  "exact": false,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22524,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22534,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-2",
+                "original_procedure": {
+                  "artifact_excess_bytes": null,
+                  "artifact_read_bytes": 22376,
+                  "covered_components": 7,
+                  "exact": false,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22534,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22555,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-3",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22555,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22555,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22531,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-4",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22531,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22531,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "wide_higher": [
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 106,
+                  "artifact_read_bytes": 22950,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": false,
+                  "used_wide": false
+                },
+                "layout": "equal-evidence-layout-1",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22844,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22844,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": null,
+                  "artifact_read_bytes": 20137,
+                  "covered_components": 7,
+                  "exact": false,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-2",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22854,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 53,
+                  "artifact_read_bytes": 22907,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": false,
+                  "used_wide": false
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22875,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "layout": "equal-evidence-layout-3",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22875,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22875,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22851,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "layout": "equal-evidence-layout-4",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22851,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22851,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": false
+                }
+              }
+            ],
+            "wide_lower": [
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22524,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-1",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22524,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22524,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22534,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-2",
+                "original_procedure": {
+                  "artifact_excess_bytes": null,
+                  "artifact_read_bytes": 19497,
+                  "covered_components": 7,
+                  "exact": false,
+                  "minimum_route": false,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22534,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22555,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-3",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22555,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22555,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              },
+              {
+                "facts_only": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22531,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "layout": "equal-evidence-layout-4",
+                "original_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22531,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                },
+                "revised_procedure": {
+                  "artifact_excess_bytes": 0,
+                  "artifact_read_bytes": 22531,
+                  "covered_components": 8,
+                  "exact": true,
+                  "minimum_route": true,
+                  "used_wide": true
+                }
+              }
+            ]
+          }
+        }
+      },
+      "physical_model_requests": 16,
+      "plan_sha256": "0e1cafe28b75828ce1f9f4c8c4982bf01e2b820c57984f0eb5f6fcbd9021336c",
+      "report": {
+        "file": ".runs/dependency-bundle-equal-evidence-facts-only-20261209/report.json",
+        "sha256": "8c1dd50a49d082766aefb679920a99b48cb7c109290b2fe0e368ef8c019fcf84"
+      },
+      "source_sha256": {
+        "run-study.py": "d2448713aa28cfd8ef5f519e04782a5d69f776dba4ce7d789a1e51a5316baa2f"
+      }
+    }
+  ],
+  "total_physical_model_requests": 16
+}
