@@ -121,4 +121,8 @@ The facts-only counterpart removes just the model-authored procedure from the sa
 
     python -B research/checkpoint.py verify research/results/2026-12-09-equal-evidence-facts.json
 
+The coverage feedback comparison continues six actual rejected releases, four from the original workflow and two from the factual control. Each version receives a 768-byte tool receipt listing the retained reads and confirming rejection. One receipt also names the missing component. Status and retained reads alone recovered five of six releases. Naming the missing component recovered all six. On the five matched recoveries completed under both receipts, each arm read 15,201 additional artifact bytes. The remaining recovery required the minimum 3,037-byte read. The status-only response in that case attempted to publish again empty-handed. All eleven successful continuations used their graph-minimal additional reads. The twelve new model requests and the original failure costs are retained as separate measurements. [Coverage feedback checkpoint](research/results/2026-12-09-coverage-feedback.json).
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-coverage-feedback.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.
