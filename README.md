@@ -70,4 +70,9 @@ The [evidence value checkpoint](research/results/2026-12-09-evidence-value.json)
     python -B research/evidence_value.py --output .runs/evidence-value-reproduction
     python -B research/checkpoint.py verify research/results/2026-12-09-evidence-value.json
 
+The [evidence selectivity checkpoint](research/results/2026-12-09-evidence-selectivity.json) fixes inspection prices at 12 bytes for the certificate and 16 bytes for the encoding. Swapping their positive-result probabilities keeps the joint opportunity at 16 percent and changes the optimal first inspection. Each model and memory arm faces the same set of concealed test worlds in both profiles. The evaluator scores the first choice under the disclosed prior and checks the final release and byte cost in the actual test world. All 32 releases were exact and 20 first choices were optimal. Both memory arms switched to the correct first read across both profiles in 3 of 8 matched pairs.
+
+    python -B research/evidence_selectivity.py --output .runs/evidence-selectivity-reproduction
+    python -B research/checkpoint.py verify research/results/2026-12-09-evidence-selectivity.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

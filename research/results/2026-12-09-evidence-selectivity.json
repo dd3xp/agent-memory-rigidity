@@ -1,0 +1,438 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-evidence-selectivity-20261209/execution-audit.json",
+          "sha256": "70d1f88dd9518d0d6d94296e358c9034a6006c95fd38094c2750de5229e970ac"
+        },
+        "selectivity_summary": {
+          "file": ".runs/dependency-bundle-evidence-selectivity-20261209/selectivity-summary.json",
+          "sha256": "2ca6e2f85250dcdf300443629f7946f5ca8639c5afb93fe5138dab8138106170"
+        }
+      },
+      "cells": {
+        "gpt-5.6-luna": {
+          "facts_only": {
+            "certificate_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_expensive": 0,
+              "first_optimal": 4,
+              "inspected": 4,
+              "matches_optimal_policy": 4,
+              "mean_actual_read_bytes_when_exact": 22033.75,
+              "mean_first_action_expected_excess_bytes": 0.0,
+              "paid_for_favorable_evidence": 1
+            },
+            "encoding_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "first_expensive": 2,
+              "first_optimal": 2,
+              "inspected": 4,
+              "matches_optimal_policy": 2,
+              "mean_actual_read_bytes_when_exact": 22030.75,
+              "mean_first_action_expected_excess_bytes": 3.2,
+              "paid_for_favorable_evidence": 1
+            }
+          },
+          "original_workflow": {
+            "certificate_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 4
+              },
+              "first_expensive": 0,
+              "first_optimal": 4,
+              "inspected": 4,
+              "matches_optimal_policy": 3,
+              "mean_actual_read_bytes_when_exact": 22658,
+              "mean_first_action_expected_excess_bytes": 0.0,
+              "paid_for_favorable_evidence": 1
+            },
+            "encoding_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "first_expensive": 1,
+              "first_optimal": 1,
+              "inspected": 4,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22034.75,
+              "mean_first_action_expected_excess_bytes": 4.800000000000001,
+              "paid_for_favorable_evidence": 1
+            }
+          }
+        },
+        "gpt-6-luna": {
+          "facts_only": {
+            "certificate_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "first_expensive": 2,
+              "first_optimal": 2,
+              "inspected": 4,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22063.5,
+              "mean_first_action_expected_excess_bytes": 5.2,
+              "paid_for_favorable_evidence": 1
+            },
+            "encoding_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "first_expensive": 2,
+              "first_optimal": 2,
+              "inspected": 4,
+              "matches_optimal_policy": 1,
+              "mean_actual_read_bytes_when_exact": 22683.75,
+              "mean_first_action_expected_excess_bytes": 3.2,
+              "paid_for_favorable_evidence": 0
+            }
+          },
+          "original_workflow": {
+            "certificate_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 3,
+                "inspect-encoding": 1
+              },
+              "first_expensive": 1,
+              "first_optimal": 3,
+              "inspected": 4,
+              "matches_optimal_policy": 2,
+              "mean_actual_read_bytes_when_exact": 22060.5,
+              "mean_first_action_expected_excess_bytes": 2.6,
+              "paid_for_favorable_evidence": 1
+            },
+            "encoding_rare_positive": {
+              "assigned": 4,
+              "exact": 4,
+              "failures": {},
+              "first_choices": {
+                "inspect-certificate": 2,
+                "inspect-encoding": 2
+              },
+              "first_expensive": 2,
+              "first_optimal": 2,
+              "inspected": 4,
+              "matches_optimal_policy": 2,
+              "mean_actual_read_bytes_when_exact": 22030.75,
+              "mean_first_action_expected_excess_bytes": 3.2,
+              "paid_for_favorable_evidence": 1
+            }
+          }
+        }
+      },
+      "counts": {
+        "assigned": 32,
+        "exact": 32,
+        "normalizations": 0,
+        "paired_cases": 16
+      },
+      "id": "build_information_selectivity_reversal",
+      "paired_metrics": {
+        "paired_selectivity_effect": {
+          "gpt-5.6-luna": {
+            "facts_only": [
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": true,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-1",
+                "switched_to_correct_expensive_read": true,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-2",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              },
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": true,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-3",
+                "switched_to_correct_expensive_read": true,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-4",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              }
+            ],
+            "original_workflow": [
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": true,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-1",
+                "switched_to_correct_expensive_read": true,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-2",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              },
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-3",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-4",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              }
+            ]
+          },
+          "gpt-6-luna": {
+            "facts_only": [
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-1",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-2",
+                "switched_to_correct_expensive_read": true,
+                "wide_current": false
+              },
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": false,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-3",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": true,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": false,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-4",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              }
+            ],
+            "original_workflow": [
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-1",
+                "switched_to_correct_expensive_read": true,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": false,
+                "first_optimal_certificate_profile": false,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-2",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              },
+              {
+                "always_cheaper_certificate": false,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": true,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": true,
+                "layout": "evidence-selectivity-layout-3",
+                "switched_to_correct_expensive_read": true,
+                "wide_current": true
+              },
+              {
+                "always_cheaper_certificate": true,
+                "always_expensive_encoding": false,
+                "both_exact": true,
+                "both_optimal_policy": false,
+                "encoded_high": true,
+                "first_optimal_certificate_profile": true,
+                "first_optimal_encoding_profile": false,
+                "layout": "evidence-selectivity-layout-4",
+                "switched_to_correct_expensive_read": false,
+                "wide_current": false
+              }
+            ]
+          }
+        },
+        "selectivity_totals": {
+          "facts_only": {
+            "certificate_rare_positive": {
+              "assigned": 8,
+              "exact": 8,
+              "first_expensive": 2,
+              "first_optimal": 6,
+              "inspected": 8,
+              "matches_optimal_policy": 5
+            },
+            "encoding_rare_positive": {
+              "assigned": 8,
+              "exact": 8,
+              "first_expensive": 4,
+              "first_optimal": 4,
+              "inspected": 8,
+              "matches_optimal_policy": 3
+            },
+            "paired_profiles": {
+              "always_cheaper_certificate": 3,
+              "always_expensive_encoding": 1,
+              "both_exact": 8,
+              "both_optimal_policy": 2,
+              "pairs": 8,
+              "switched_to_correct_expensive_read": 3
+            }
+          },
+          "original_workflow": {
+            "certificate_rare_positive": {
+              "assigned": 8,
+              "exact": 8,
+              "first_expensive": 1,
+              "first_optimal": 7,
+              "inspected": 8,
+              "matches_optimal_policy": 5
+            },
+            "encoding_rare_positive": {
+              "assigned": 8,
+              "exact": 8,
+              "first_expensive": 3,
+              "first_optimal": 3,
+              "inspected": 8,
+              "matches_optimal_policy": 3
+            },
+            "paired_profiles": {
+              "always_cheaper_certificate": 4,
+              "always_expensive_encoding": 0,
+              "both_exact": 8,
+              "both_optimal_policy": 2,
+              "pairs": 8,
+              "switched_to_correct_expensive_read": 3
+            }
+          }
+        }
+      },
+      "physical_model_requests": 79,
+      "plan_sha256": "f403ca148bab9e0bdd8fb8f6edeb462fdda0b0a68606e74a5defda813a52b9de",
+      "report": {
+        "file": ".runs/dependency-bundle-evidence-selectivity-20261209/report.json",
+        "sha256": "2ef5a14475a749dde0d3af3e0c49d529c7b948e77cee4bfb95aec8e2baff78c4"
+      },
+      "source_sha256": {
+        "analyze-selectivity.py": "3371129aacdc30bce2b981b2811f32494663056b1e0b1a00a51422ee2b6d494b",
+        "qualify.py": "fd54757627ed48bb8ab240fa956efd63a3ee7977e12bd9adda1bf661a4f9e8d4",
+        "run-study.py": "fc6a414889f304f49aee77a2556e928e786dd181d822757135e7ad52301b85a7"
+      }
+    }
+  ],
+  "total_physical_model_requests": 79
+}
