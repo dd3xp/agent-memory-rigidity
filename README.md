@@ -133,4 +133,8 @@ The fresh-layout replication pairs original and swapped display names on four pr
 
     python -B research/checkpoint.py verify research/results/2026-12-09-fresh-label-replication.json
 
+The precommit preview comparison pairs both catalog views for all eight GPT-5.6 Luna tasks with the original procedure from the fresh-label replication. Each view costs 768 bytes. Both read the same physical wide artifact's coverage metadata, and one also lists the components outside that coverage. The covered-components view completed seven releases. The additional complement list completed all eight. The sole failure attempted to inspect the already observed encoding before any artifact read. Every plan that proceeded to artifact reads produced an exact release. All fifteen exact routes used their graph minimum and the seven jointly exact pairs had equal artifact read costs. The archived no-preview experiment completed five of these eight tasks. [Precommit coverage preview](research/results/2026-12-09-coverage-preview.json).
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-coverage-preview.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

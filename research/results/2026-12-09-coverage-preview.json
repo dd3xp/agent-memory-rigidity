@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "coverage_preview_summary": {
+          "file": ".runs/dependency-bundle-precommit-coverage-preview-20261209/coverage-preview-analysis.json",
+          "sha256": "587536f4f20b9e7b73202a78291c6c5db5cd11adb5658d4c80c63a1da74863a8"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-precommit-coverage-preview-20261209/execution-audit.json",
+          "sha256": "a2b5b044f27133166f3afd218c781c94f5e5cca261624db68b9df3fdc8e55a36"
+        },
+        "paired_input_contract": {
+          "file": ".runs/dependency-bundle-precommit-coverage-preview-20261209/paired-input-contract.json",
+          "sha256": "7e697c0dfda71cd3c8195d08e844b8337048cd4b9efbde613f6e0ee822a926c0"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 16,
+        "exact": 15,
+        "paired_cases": 8
+      },
+      "id": "build_prevent_omission_with_precommit_coverage",
+      "paired_metrics": {
+        "coverage_preview_pairs": [
+          {
+            "covered_exact": true,
+            "identity_names": true,
+            "layout": "equal-evidence-layout-522",
+            "no_preview_exact": true,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": true,
+            "identity_names": false,
+            "layout": "equal-evidence-layout-522",
+            "no_preview_exact": false,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": true,
+            "identity_names": false,
+            "layout": "equal-evidence-layout-589",
+            "no_preview_exact": true,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": true,
+            "identity_names": false,
+            "layout": "equal-evidence-layout-567",
+            "no_preview_exact": true,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": true,
+            "identity_names": true,
+            "layout": "equal-evidence-layout-502",
+            "no_preview_exact": true,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": true,
+            "identity_names": true,
+            "layout": "equal-evidence-layout-567",
+            "no_preview_exact": false,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": false,
+            "identity_names": true,
+            "layout": "equal-evidence-layout-589",
+            "no_preview_exact": true,
+            "predictive_additional_bytes_when_both_exact": null,
+            "remaining_exact": true
+          },
+          {
+            "covered_exact": true,
+            "identity_names": false,
+            "layout": "equal-evidence-layout-502",
+            "no_preview_exact": false,
+            "predictive_additional_bytes_when_both_exact": 0,
+            "remaining_exact": true
+          }
+        ],
+        "coverage_preview_totals": {
+          "by_mode": {
+            "covered_and_remaining": {
+              "assigned": 8,
+              "charged_preview_bytes": 6144,
+              "exact": 8,
+              "exact_artifact_bytes": 180354,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 0,
+              "failures": {},
+              "minimum_routes": 8,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "covered_only": {
+              "assigned": 8,
+              "charged_preview_bytes": 6144,
+              "exact": 7,
+              "exact_artifact_bytes": 157815,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 0,
+              "failures": {
+                "invalid_action": 1
+              },
+              "minimum_routes": 7,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            }
+          },
+          "exact_only_with_remaining_list": 1,
+          "exact_only_without_remaining_list": 0,
+          "historical_no_preview_exact": 5,
+          "joint_exact": 7,
+          "joint_exact_byte_difference": 0,
+          "matched_tasks": 8
+        },
+        "coverage_preview_transport": {
+          "actual_requests": 16,
+          "missing_usage_fields_by_response": {
+            "input_tokens": 0,
+            "output_tokens": 0,
+            "reasoning_tokens": 0
+          },
+          "reported_usage": {
+            "input_tokens": 34488,
+            "output_tokens": 30350,
+            "reasoning_tokens": 29740
+          },
+          "states": {
+            "completed": 16
+          }
+        }
+      },
+      "physical_model_requests": 16,
+      "plan_sha256": "27c3ead1de260a539faa93460eb49e6e1d09d090148d4dee8c00c3b03a645085",
+      "report": {
+        "file": ".runs/dependency-bundle-precommit-coverage-preview-20261209/report.json",
+        "sha256": "d53dc73c34c7e313b85fbdeda6c42b15301b7508373ea09882a8111c6d3e783e"
+      },
+      "source_sha256": {
+        "analyze-preview.py": "452d8f07b13dad836e63f0989d760caafdca28e300750a0a6bf0fbcf5bc93abf",
+        "run-study.py": "bca709bd5b94e2ff95a3640bd699d20c37cf6856aaa9b2317204e1fc4b41901f",
+        "scope.py": "e49869f7f11b1871c453db8b282a77156dd0107deda888254d840812bd2a9dde"
+      }
+    }
+  ],
+  "total_physical_model_requests": 16
+}
