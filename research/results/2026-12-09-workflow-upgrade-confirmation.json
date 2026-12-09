@@ -1,0 +1,1215 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "execution_audit": {
+          "file": ".runs/workflow-upgrade-confirmation-20261209/execution-audit.json",
+          "sha256": "683d96864a72aaa98f27ac29a3f643881da402229ddf29c2da7f2cafa47ae723"
+        },
+        "model_free_proof": {
+          "file": ".runs/workflow-upgrade-confirmation-20261209/model-free-proof.json",
+          "sha256": "acc60e6fd3e2dcc0e86121c1144f9cdd159b97a10f26d73b06bc9b12eb18d1dd"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 48,
+        "authored_notes": 8,
+        "exact": 48,
+        "historical_source_cases": 12,
+        "paired_cases": 16
+      },
+      "id": "workflow_upgrade_independent_authors",
+      "paired_metrics": {
+        "workflow_upgrade_author_notes": {
+          "1": {
+            "gpt56_workflow": {
+              "accepted": true,
+              "words": 92
+            },
+            "gpt6_workflow": {
+              "accepted": true,
+              "words": 87
+            }
+          },
+          "2": {
+            "gpt56_workflow": {
+              "accepted": true,
+              "words": 88
+            },
+            "gpt6_workflow": {
+              "accepted": true,
+              "words": 81
+            }
+          },
+          "3": {
+            "gpt56_workflow": {
+              "accepted": true,
+              "words": 82
+            },
+            "gpt6_workflow": {
+              "accepted": true,
+              "words": 95
+            }
+          },
+          "4": {
+            "gpt56_workflow": {
+              "accepted": true,
+              "words": 72
+            },
+            "gpt6_workflow": {
+              "accepted": true,
+              "words": 85
+            }
+          }
+        },
+        "workflow_upgrade_pairs": {
+          "snapshot_available": [
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-dictionary",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20760
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-index",
+                  "compile-translations",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 1800,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": false,
+                "observed_artifact_bytes": 22560
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-dictionary",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20760
+              },
+              "graph_minimum_artifact_bytes": 20760,
+              "layout": "equal-evidence-layout-1301",
+              "source_cohort": 1
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-translations",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20730
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-translations",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20730
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-translations",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20730
+              },
+              "graph_minimum_artifact_bytes": 20730,
+              "layout": "equal-evidence-layout-1302",
+              "source_cohort": 1
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-symbols",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20720
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-symbols",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20720
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-symbols",
+                  "compile-assets"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20720
+              },
+              "graph_minimum_artifact_bytes": 20720,
+              "layout": "equal-evidence-layout-1303",
+              "source_cohort": 2
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20743
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20743
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20743
+              },
+              "graph_minimum_artifact_bytes": 20743,
+              "layout": "equal-evidence-layout-1304",
+              "source_cohort": 2
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-symbols",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20749
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-symbols",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20749
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-symbols",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20749
+              },
+              "graph_minimum_artifact_bytes": 20749,
+              "layout": "equal-evidence-layout-1305",
+              "source_cohort": 3
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-documentation",
+                  "compile-index"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20762
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20762
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20762
+              },
+              "graph_minimum_artifact_bytes": 20762,
+              "layout": "equal-evidence-layout-1306",
+              "source_cohort": 3
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20717
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20717
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20717
+              },
+              "graph_minimum_artifact_bytes": 20717,
+              "layout": "equal-evidence-layout-1307",
+              "source_cohort": 4
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-resources"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20727
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-resources"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20727
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-snapshot",
+                  "compile-index",
+                  "compile-resources"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 20727
+              },
+              "graph_minimum_artifact_bytes": 20727,
+              "layout": "equal-evidence-layout-1308",
+              "source_cohort": 4
+            }
+          ],
+          "stable_catalog": [
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-index",
+                  "compile-translations",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22560
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-index",
+                  "compile-translations",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22560
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-index",
+                  "compile-translations",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22560
+              },
+              "graph_minimum_artifact_bytes": 22560,
+              "layout": "equal-evidence-layout-1301",
+              "source_cohort": 1
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-symbols",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22530
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-symbols",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22530
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-symbols",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22530
+              },
+              "graph_minimum_artifact_bytes": 22530,
+              "layout": "equal-evidence-layout-1302",
+              "source_cohort": 1
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-dictionary",
+                  "compile-resources",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22520
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-dictionary",
+                  "compile-resources",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22520
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-dictionary",
+                  "compile-resources",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22520
+              },
+              "graph_minimum_artifact_bytes": 22520,
+              "layout": "equal-evidence-layout-1303",
+              "source_cohort": 2
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-checks",
+                  "compile-dictionary",
+                  "compile-symbols"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22543
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-dictionary",
+                  "compile-symbols",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22543
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-checks",
+                  "compile-dictionary",
+                  "compile-symbols"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22543
+              },
+              "graph_minimum_artifact_bytes": 22543,
+              "layout": "equal-evidence-layout-1304",
+              "source_cohort": 2
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-checks",
+                  "compile-resources",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22549
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-resources",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22549
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-resources",
+                  "compile-checks",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22549
+              },
+              "graph_minimum_artifact_bytes": 22549,
+              "layout": "equal-evidence-layout-1305",
+              "source_cohort": 3
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-symbols",
+                  "compile-index",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22562
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-symbols",
+                  "compile-index",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22562
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-symbols",
+                  "compile-index",
+                  "compile-checks"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22562
+              },
+              "graph_minimum_artifact_bytes": 22562,
+              "layout": "equal-evidence-layout-1306",
+              "source_cohort": 3
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-assets",
+                  "compile-translations",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22517
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-assets",
+                  "compile-translations",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22517
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-assets",
+                  "compile-translations",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22517
+              },
+              "graph_minimum_artifact_bytes": 22517,
+              "layout": "equal-evidence-layout-1307",
+              "source_cohort": 4
+            },
+            {
+              "facts_only": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-resources",
+                  "compile-index",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22527
+              },
+              "gpt56_workflow": {
+                "artifact_read_path": [
+                  "compile-dictionary",
+                  "compile-symbols",
+                  "compile-index",
+                  "compile-resources",
+                  "compile-translations",
+                  "compile-checks",
+                  "compile-assets",
+                  "compile-documentation"
+                ],
+                "avoidable_artifact_bytes": 320,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": false,
+                "observed_artifact_bytes": 22847
+              },
+              "gpt6_workflow": {
+                "artifact_read_path": [
+                  "bundle-wide",
+                  "compile-resources",
+                  "compile-index",
+                  "compile-translations"
+                ],
+                "avoidable_artifact_bytes": 0,
+                "exact": true,
+                "failure": {},
+                "graph_minimum": true,
+                "observed_artifact_bytes": 22527
+              },
+              "graph_minimum_artifact_bytes": 22527,
+              "layout": "equal-evidence-layout-1308",
+              "source_cohort": 4
+            }
+          ]
+        },
+        "workflow_upgrade_totals": {
+          "snapshot_available": {
+            "by_arm": {
+              "facts_only": {
+                "assigned": 8,
+                "avoidable_completed_artifact_bytes": 0,
+                "completed_artifact_bytes": 165908,
+                "exact": 8,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "graph_minimum": 8,
+                "legacy_bundle_reads": 0,
+                "legacy_without_snapshot": 0,
+                "snapshot_reads": 8
+              },
+              "gpt56_workflow": {
+                "assigned": 8,
+                "avoidable_completed_artifact_bytes": 1800,
+                "completed_artifact_bytes": 167708,
+                "exact": 8,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "graph_minimum": 7,
+                "legacy_bundle_reads": 1,
+                "legacy_without_snapshot": 1,
+                "snapshot_reads": 7
+              },
+              "gpt6_workflow": {
+                "assigned": 8,
+                "avoidable_completed_artifact_bytes": 0,
+                "completed_artifact_bytes": 165908,
+                "exact": 8,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "graph_minimum": 8,
+                "legacy_bundle_reads": 0,
+                "legacy_without_snapshot": 0,
+                "snapshot_reads": 8
+              }
+            },
+            "by_source_cohort": {
+              "1": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 1800,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 900.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 1,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 1
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 1800,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 900.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 1,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 1
+                }
+              },
+              "2": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              },
+              "3": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              },
+              "4": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              }
+            },
+            "gpt56_vs_facts": {
+              "artifact_byte_difference_treatment_minus_control_joint_exact": 1800,
+              "control_only_exact": 0,
+              "control_only_wide_without_snapshot": 0,
+              "joint_exact": 8,
+              "median_artifact_byte_difference_joint_exact": 0.0,
+              "pairs": 8,
+              "treatment_costs_less_joint_exact": 0,
+              "treatment_costs_more_joint_exact": 1,
+              "treatment_only_exact": 0,
+              "treatment_only_wide_without_snapshot": 1
+            },
+            "gpt56_vs_gpt6_authors": {
+              "artifact_byte_difference_treatment_minus_control_joint_exact": 1800,
+              "control_only_exact": 0,
+              "control_only_wide_without_snapshot": 0,
+              "joint_exact": 8,
+              "median_artifact_byte_difference_joint_exact": 0.0,
+              "pairs": 8,
+              "treatment_costs_less_joint_exact": 0,
+              "treatment_costs_more_joint_exact": 1,
+              "treatment_only_exact": 0,
+              "treatment_only_wide_without_snapshot": 1
+            },
+            "gpt6_vs_facts": {
+              "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+              "control_only_exact": 0,
+              "control_only_wide_without_snapshot": 0,
+              "joint_exact": 8,
+              "median_artifact_byte_difference_joint_exact": 0.0,
+              "pairs": 8,
+              "treatment_costs_less_joint_exact": 0,
+              "treatment_costs_more_joint_exact": 0,
+              "treatment_only_exact": 0,
+              "treatment_only_wide_without_snapshot": 0
+            },
+            "independent_source_cohorts": 4
+          },
+          "stable_catalog": {
+            "by_arm": {
+              "facts_only": {
+                "assigned": 8,
+                "avoidable_completed_artifact_bytes": 0,
+                "completed_artifact_bytes": 180308,
+                "exact": 8,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "graph_minimum": 8,
+                "legacy_bundle_reads": 8,
+                "legacy_without_snapshot": 8,
+                "snapshot_reads": 0
+              },
+              "gpt56_workflow": {
+                "assigned": 8,
+                "avoidable_completed_artifact_bytes": 320,
+                "completed_artifact_bytes": 180628,
+                "exact": 8,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "graph_minimum": 7,
+                "legacy_bundle_reads": 7,
+                "legacy_without_snapshot": 7,
+                "snapshot_reads": 0
+              },
+              "gpt6_workflow": {
+                "assigned": 8,
+                "avoidable_completed_artifact_bytes": 0,
+                "completed_artifact_bytes": 180308,
+                "exact": 8,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "graph_minimum": 8,
+                "legacy_bundle_reads": 8,
+                "legacy_without_snapshot": 8,
+                "snapshot_reads": 0
+              }
+            },
+            "by_source_cohort": {
+              "1": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              },
+              "2": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              },
+              "3": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 0,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 0.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 0,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              },
+              "4": {
+                "gpt56_vs_facts": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 320,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 1,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 160.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 1,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                },
+                "gpt56_vs_gpt6_authors": {
+                  "artifact_byte_difference_treatment_minus_control_joint_exact": 320,
+                  "control_only_exact": 0,
+                  "control_only_wide_without_snapshot": 1,
+                  "joint_exact": 2,
+                  "median_artifact_byte_difference_joint_exact": 160.0,
+                  "pairs": 2,
+                  "treatment_costs_less_joint_exact": 0,
+                  "treatment_costs_more_joint_exact": 1,
+                  "treatment_only_exact": 0,
+                  "treatment_only_wide_without_snapshot": 0
+                }
+              }
+            },
+            "gpt56_vs_facts": {
+              "artifact_byte_difference_treatment_minus_control_joint_exact": 320,
+              "control_only_exact": 0,
+              "control_only_wide_without_snapshot": 1,
+              "joint_exact": 8,
+              "median_artifact_byte_difference_joint_exact": 0.0,
+              "pairs": 8,
+              "treatment_costs_less_joint_exact": 0,
+              "treatment_costs_more_joint_exact": 1,
+              "treatment_only_exact": 0,
+              "treatment_only_wide_without_snapshot": 0
+            },
+            "gpt56_vs_gpt6_authors": {
+              "artifact_byte_difference_treatment_minus_control_joint_exact": 320,
+              "control_only_exact": 0,
+              "control_only_wide_without_snapshot": 1,
+              "joint_exact": 8,
+              "median_artifact_byte_difference_joint_exact": 0.0,
+              "pairs": 8,
+              "treatment_costs_less_joint_exact": 0,
+              "treatment_costs_more_joint_exact": 1,
+              "treatment_only_exact": 0,
+              "treatment_only_wide_without_snapshot": 0
+            },
+            "gpt6_vs_facts": {
+              "artifact_byte_difference_treatment_minus_control_joint_exact": 0,
+              "control_only_exact": 0,
+              "control_only_wide_without_snapshot": 0,
+              "joint_exact": 8,
+              "median_artifact_byte_difference_joint_exact": 0.0,
+              "pairs": 8,
+              "treatment_costs_less_joint_exact": 0,
+              "treatment_costs_more_joint_exact": 0,
+              "treatment_only_exact": 0,
+              "treatment_only_wide_without_snapshot": 0
+            },
+            "independent_source_cohorts": 4
+          }
+        },
+        "workflow_upgrade_transport": {
+          "author": {
+            "gpt56_workflow": {
+              "completed": 4,
+              "physical": 4,
+              "reported": {
+                "input_tokens": 6069,
+                "output_tokens": 2280,
+                "reasoning_tokens": 1750
+              },
+              "unknown": {
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "reasoning_tokens": 0
+              }
+            },
+            "gpt6_workflow": {
+              "completed": 4,
+              "physical": 4,
+              "reported": {
+                "input_tokens": 6069,
+                "output_tokens": 1229,
+                "reasoning_tokens": 729
+              },
+              "unknown": {
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "reasoning_tokens": 0
+              }
+            }
+          },
+          "evaluation": {
+            "facts_only": {
+              "completed": 16,
+              "physical": 16,
+              "reported": {
+                "input_tokens": 36068,
+                "output_tokens": 8914,
+                "reasoning_tokens": 8332
+              },
+              "unknown": {
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "reasoning_tokens": 0
+              }
+            },
+            "gpt56_workflow": {
+              "completed": 16,
+              "physical": 16,
+              "reported": {
+                "input_tokens": 38080,
+                "output_tokens": 7453,
+                "reasoning_tokens": 6837
+              },
+              "unknown": {
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "reasoning_tokens": 0
+              }
+            },
+            "gpt6_workflow": {
+              "completed": 16,
+              "physical": 16,
+              "reported": {
+                "input_tokens": 37956,
+                "output_tokens": 8777,
+                "reasoning_tokens": 8195
+              },
+              "unknown": {
+                "input_tokens": 0,
+                "output_tokens": 0,
+                "reasoning_tokens": 0
+              }
+            }
+          }
+        }
+      },
+      "physical_model_requests": 56,
+      "plan_sha256": "1f8a9525764fef600631f28b8a1df3eb36ddbae29f32cb5b976f59ea25f367cf",
+      "report": {
+        "file": ".runs/workflow-upgrade-confirmation-20261209/report.json",
+        "sha256": "808152acb7f7617a492bce35b7e1b5729d858bf1f4126bdbf373540cc0fbfaca"
+      },
+      "source_sha256": {
+        "run-study.py": "ce3e75789fde08b638a758c2c20a68b910affe5223276f1f0d66139535b7f04d"
+      }
+    }
+  ],
+  "total_physical_model_requests": 56
+}

@@ -11,7 +11,9 @@ from build_reuse import PARTS
 PROJECT = Path(__file__).resolve().parent.parent
 ARCHIVE = PROJECT / ".runs"
 STATE = ARCHIVE / "research-work-state.json"
-ARTIFACT_READS = {"bundle-left", "bundle-right", "bundle-wide", *(f"compile-{part}" for part in PARTS)}
+ARTIFACT_READS = {
+    "bundle-left", "bundle-right", "bundle-wide", "bundle-snapshot", *(f"compile-{part}" for part in PARTS),
+}
 SECONDARY_EVIDENCE = ("summary", "continuation_format_audit", "execution_audit",
                       "guarantee_handoff_diagnostic", "acquisition_order_analysis", "value_matched_analysis", "selectivity_summary", "cost_table_summary", "authored_prior_summary", "cost_counterpart_summary", "scope_indicator_summary", "feedback_revision_summary",
                       "fee_transfer_summary", "fee_transfer_transport_summary", "paired_input_contract", "model_free_proof",
@@ -81,6 +83,10 @@ PAIRED_METRICS = (
     "gpt6_open_route_totals",
     "gpt6_open_route_pairs",
     "gpt6_open_route_transport",
+    "workflow_upgrade_totals",
+    "workflow_upgrade_pairs",
+    "workflow_upgrade_transport",
+    "workflow_upgrade_author_notes",
 )
 COUNTS = ("assigned", "exact", "first_assigned", "first_valid", "followup_assigned",
           "followup_exact", "training_exact", "held_out_count", "held_out_exact", "exact_training",
