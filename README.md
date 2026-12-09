@@ -137,4 +137,8 @@ The precommit preview comparison pairs both catalog views for all eight GPT-5.6 
 
     python -B research/checkpoint.py verify research/results/2026-12-09-coverage-preview.json
 
+The [coverage memory transfer checkpoint](research/results/2026-12-09-coverage-memory-transfer.json) tests one 118-word procedure authored from eight earlier release tasks with actual coverage feedback. Four fresh layouts and two models yield eight matched cases per condition. Every condition receives the same historical facts and live observations. The original procedure completed seven releases, facts alone completed eight, and the revised procedure completed seven. The original miss omitted one component after reading the wide bundle. The revised procedure completed that release and separately requested the already observed encoding before reading any artifacts. GPT-5.6 Luna produced both misses. GPT-6 Luna completed all four layouts in every condition. All 22 exact releases used their graph-minimal route. The six cases exact in every condition charged 135,238 artifact bytes per condition. The ledger records one authoring request and 24 separate evaluation requests.
+
+    python -B research/checkpoint.py verify research/results/2026-12-09-coverage-memory-transfer.json
+
 Each completed and checked milestone should get a focused Git commit with the relevant reproducible code, result denominators, and archive fingerprints. Keep the raw requests, responses, machine-specific runtime files, and large evidence in the local archive. Credentials remain in the existing gateway configuration.

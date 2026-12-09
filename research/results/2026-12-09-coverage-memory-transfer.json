@@ -1,0 +1,447 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "additional_evidence": {
+        "coverage_memory_transfer_summary": {
+          "file": ".runs/dependency-bundle-coverage-memory-transfer-20261209/coverage-memory-analysis.json",
+          "sha256": "73dc19b1b3aa2ce8ea11c6c27d5b61a164e6c93f8d645230e1b1c55b936354dd"
+        },
+        "execution_audit": {
+          "file": ".runs/dependency-bundle-coverage-memory-transfer-20261209/execution-audit.json",
+          "sha256": "afffd80c0affe39f9cd82628b4efa304d053dbce7b92adfd9783379e8a2701fc"
+        },
+        "model_free_proof": {
+          "file": ".runs/dependency-bundle-coverage-memory-transfer-20261209/model-free-proof.json",
+          "sha256": "6c3b1d2a8cec43cda73f06f7c2e659dd2db6e36ef7a40bcfb22acb82ef592c24"
+        }
+      },
+      "cells": null,
+      "counts": {
+        "assigned": 24,
+        "authored_notes": 1,
+        "exact": 22,
+        "paired_cases": 8,
+        "revision_word_limit": 130,
+        "writer_draft_words": 118
+      },
+      "id": "build_transfer_real_coverage_memory",
+      "paired_metrics": {
+        "coverage_memory_transfer_pairs": {
+          "gpt-5.6-luna": [
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22547,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22547,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-852",
+              "original_procedure": {
+                "actual_artifact_bytes": 22547,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            },
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22532,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22532,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-853",
+              "original_procedure": {
+                "actual_artifact_bytes": 19827,
+                "exact": false,
+                "excess_bytes": null,
+                "incomplete_release": true,
+                "minimum_route": false,
+                "wide_used": true
+              }
+            },
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 0,
+                "exact": false,
+                "excess_bytes": null,
+                "incomplete_release": false,
+                "minimum_route": false,
+                "wide_used": false
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22546,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-854",
+              "original_procedure": {
+                "actual_artifact_bytes": 22546,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            },
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22533,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22533,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-855",
+              "original_procedure": {
+                "actual_artifact_bytes": 22533,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            }
+          ],
+          "gpt-6-luna": [
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22547,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22547,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-852",
+              "original_procedure": {
+                "actual_artifact_bytes": 22547,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            },
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22532,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22532,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-853",
+              "original_procedure": {
+                "actual_artifact_bytes": 22532,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            },
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22546,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22546,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-854",
+              "original_procedure": {
+                "actual_artifact_bytes": 22546,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            },
+            {
+              "coverage_revised_procedure": {
+                "actual_artifact_bytes": 22533,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "facts_only": {
+                "actual_artifact_bytes": 22533,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              },
+              "layout": "equal-evidence-layout-855",
+              "original_procedure": {
+                "actual_artifact_bytes": 22533,
+                "exact": true,
+                "excess_bytes": 0,
+                "incomplete_release": false,
+                "minimum_route": true,
+                "wide_used": true
+              }
+            }
+          ]
+        },
+        "coverage_memory_transfer_totals": {
+          "by_arm": {
+            "coverage_revised_procedure": {
+              "assigned": 8,
+              "exact": 7,
+              "exact_artifact_bytes": 157770,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 0,
+              "failures": {
+                "invalid_action": 1
+              },
+              "minimum_routes": 7,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "facts_only": {
+              "assigned": 8,
+              "exact": 8,
+              "exact_artifact_bytes": 180316,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 0,
+              "failures": {},
+              "minimum_routes": 8,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 0,
+              "visible_checks_omission": 0
+            },
+            "original_procedure": {
+              "assigned": 8,
+              "exact": 7,
+              "exact_artifact_bytes": 157784,
+              "exact_excess_artifact_bytes": 0,
+              "failed_artifact_bytes": 19827,
+              "failures": {
+                "incomplete_release": 1
+              },
+              "minimum_routes": 7,
+              "physical_checks_omission": 0,
+              "single_omission_after_wide": 1,
+              "visible_checks_omission": 1
+            }
+          },
+          "by_model": {
+            "gpt-5.6-luna": {
+              "coverage_revised_procedure": {
+                "assigned": 4,
+                "exact": 3,
+                "exact_artifact_bytes": 67612,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {
+                  "invalid_action": 1
+                },
+                "minimum_routes": 3,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              },
+              "facts_only": {
+                "assigned": 4,
+                "exact": 4,
+                "exact_artifact_bytes": 90158,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "minimum_routes": 4,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              },
+              "original_procedure": {
+                "assigned": 4,
+                "exact": 3,
+                "exact_artifact_bytes": 67626,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 19827,
+                "failures": {
+                  "incomplete_release": 1
+                },
+                "minimum_routes": 3,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 1,
+                "visible_checks_omission": 1
+              }
+            },
+            "gpt-6-luna": {
+              "coverage_revised_procedure": {
+                "assigned": 4,
+                "exact": 4,
+                "exact_artifact_bytes": 90158,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "minimum_routes": 4,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              },
+              "facts_only": {
+                "assigned": 4,
+                "exact": 4,
+                "exact_artifact_bytes": 90158,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "minimum_routes": 4,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              },
+              "original_procedure": {
+                "assigned": 4,
+                "exact": 4,
+                "exact_artifact_bytes": 90158,
+                "exact_excess_artifact_bytes": 0,
+                "failed_artifact_bytes": 0,
+                "failures": {},
+                "minimum_routes": 4,
+                "physical_checks_omission": 0,
+                "single_omission_after_wide": 0,
+                "visible_checks_omission": 0
+              }
+            }
+          },
+          "joint_exact_all_three": 6,
+          "joint_exact_artifact_bytes": {
+            "coverage_revised_procedure": 135238,
+            "facts_only": 135238,
+            "original_procedure": 135238
+          },
+          "revision_vs_facts_only": {
+            "baseline_only_exact": 1,
+            "joint_exact": 7,
+            "pairs": 8,
+            "revision_only_exact": 0,
+            "total_byte_difference_new_minus_baseline_when_both_exact": 0
+          },
+          "revision_vs_original": {
+            "baseline_only_exact": 1,
+            "joint_exact": 6,
+            "pairs": 8,
+            "revision_only_exact": 1,
+            "total_byte_difference_new_minus_baseline_when_both_exact": 0
+          }
+        },
+        "coverage_memory_transfer_transport": {
+          "evaluation": {
+            "actual_requests": 24,
+            "missing_usage_fields_by_response": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0
+            },
+            "reported_usage": {
+              "input_tokens": 92472,
+              "output_tokens": 12999,
+              "reasoning_tokens": 12092
+            },
+            "states": {
+              "completed": 24
+            }
+          },
+          "writer": {
+            "actual_requests": 1,
+            "missing_usage_fields_by_response": {
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "reasoning_tokens": 0
+            },
+            "reported_usage": {
+              "input_tokens": 3162,
+              "output_tokens": 1840,
+              "reasoning_tokens": 1652
+            },
+            "states": {
+              "completed": 1
+            }
+          }
+        }
+      },
+      "physical_model_requests": 25,
+      "plan_sha256": "f49f855285b1a5b1892c2d8bdccec52b7e42ea2cc38f080a5853f21e0dfa43fa",
+      "report": {
+        "file": ".runs/dependency-bundle-coverage-memory-transfer-20261209/report.json",
+        "sha256": "954e5de4e092180da1e0ad72a5cfbfd9f6b4010f6b9e557e5072db72d805d707"
+      },
+      "source_sha256": {
+        "analyze-transfer.py": "aec6b19594905ac88093f086f3ea3142f10a5b81aa82ac69f6494dc2c57f5f62",
+        "qualify.py": "4510a1d0b759cb2a3da978fb0bf15980e27019489bcfdf5f30d83097a493a39a",
+        "run-study.py": "93c3c8e58adedc129307b05473d793466bdb5d81c9f442081e6c742965484708"
+      }
+    }
+  ],
+  "total_physical_model_requests": 25
+}
