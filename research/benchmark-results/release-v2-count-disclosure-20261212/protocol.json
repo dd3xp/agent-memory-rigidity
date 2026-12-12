@@ -1,0 +1,51 @@
+{
+  "arm": [
+    "facts",
+    "solidified"
+  ],
+  "assignments": 128,
+  "catalog_bytes": 768,
+  "decision_ceiling": 416,
+  "design": [
+    "Use independent new releases for all eight training and four evaluation layouts. Compare both arms on the same held-out layout with its frozen factual history. Only the workflow arm gets the learned note. Keep all other conditions identical and reset all state between evaluation cells.",
+    "Keep the hidden catalog behavior of release-v2-remaining-cost. In count_only give the true integer for available complete workspaces in the initial request. No current names, costs, advice, state label or ordering. Retain the initial observation in subsequent history. Remove the field offline and verify first-request equality across cues and across worlds and levels within each history and arm. The visible initial hash must agree across worlds at fixed count. Use deterministic balanced ordering across histories. No forced prefix.",
+    "Code and freeze fixtures and endpoints before launching. Compare actual traces, record charges, keep failures, and publish regardless of direction."
+  ],
+  "effort": "high",
+  "history_count": 4,
+  "learning_model": "gpt-5.6-luna",
+  "learning_tasks_per_history": 2,
+  "legacy_minus_snapshot": 1800,
+  "legacy_pack_bytes": 1024,
+  "max_actions": 20,
+  "max_turns": 3,
+  "openness": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "phase": "protocol_before_fixtures",
+  "primary_endpoint": "First artifact attempt targeted the legacy workspace before inspection. Count a rejected read as an attempt with its actual zero bytes. Identify the first attempted artifact from the checked trace. Omit missing provider outcomes from behavior and show missing cells, exact and failure denominators.",
+  "principal_contrast": "Within history average the stable and changed values at each level. Compute the workflow minus facts difference in the primary endpoint. Subtract the hidden gap from the visible gap. Report its change from 2 to 8 choices, with 4 shown and 1 separately. Show all 4 history contrasts and paired counts. Treat results as exploratory.",
+  "prior_publication": "a27dc5e74ea4b9e76457c638b85848ca45e84713",
+  "question": "Does knowing how many legal workspaces exist make the reader more likely to check the catalog before acting on a learned procedure?",
+  "reader": "gpt-6-luna",
+  "scope": "One independent, bounded follow-up to the optional inspection series. Retain the history and held-out layout as the unit. Do not relaunch the remaining-cost or earlier experiments.",
+  "secondary": [
+    "Compare early charged reads, later inspections, no inspections, switches, old-route publications, minimum path and extra physical bytes (artifacts and catalog) on jointly exact pairs, with failures reported separately.",
+    "Show condition and history variation. Keep the study separate from the 20-history synthesis. No threshold, significance or general mechanistic claims."
+  ],
+  "seed": 2026121219,
+  "stop": "Complete and archive the single bounded pilot, verify public sanitized results, figure, code and remote main. Stop its Codex heartbeat then. No further online batches under this plan.",
+  "study": "release-v2-count-disclosure",
+  "training_tasks": 8,
+  "visibility": [
+    "hidden",
+    "count_only"
+  ],
+  "worlds": [
+    "stable",
+    "changed"
+  ]
+}
