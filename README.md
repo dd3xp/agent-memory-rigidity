@@ -2,7 +2,17 @@
 
 A research project on how optional procedural memory affects an agent's choice among valid workflows in open-ended tasks.
 
-The planned experiments use task state graphs to control the set of feasible strategies and execution traces to measure strategy choice and cost.
+The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
+
+## When does a saved workflow change the route?
+
+GPT-6 Luna saw the same past observations in each pair. In one arm it also received the workflow that GPT-5.6 Luna had written after doing the old tasks. Across 20 distinct learning histories, the reader paid for old artifacts before checking the current catalog in **38/160** episodes with the workflow and **1/160** with facts alone. In 31 of those 38 episodes it checked later.
+
+The eight new histories show why timing matters. In one matched release, both arms delivered through the cheapest new route. The workflow arm had already spent 1,024 bytes reading the old pack before it switched. **The cost gap did not grow steadily with the number of legal routes.**
+
+[Read the matched results, example trace and limitations](research/benchmark-results/release-v2-remaining-cost-20261212/README.md) · [Frozen design](research/benchmark-results/release-v2-remaining-cost-20261212/remaining-plan.json) · [Public data](research/benchmark-results/release-v2-remaining-cost-20261212/result.json)
+
+![Inspection timing across three cohorts, paired read costs by route count, and switches when remaining totals were visible](research/benchmark-results/release-v2-remaining-cost-20261212/inspection-effects.svg)
 
 ## Upfront legacy-read cost
 

@@ -1,0 +1,9 @@
+cohort,facts_switch_effect,facts_bytes_effect,solidified_switch_effect,solidified_bytes_effect,catalog_memory_switch_effect,catalog_with_totals_memory_switch_effect,interaction
+1,0,0,1,-776,-1,0,1
+2,0,0,0,0,-1,-1,0
+3,-1,776,1,-776,-1,1,2
+4,0,0,-1,776,0,-1,-1
+5,1,-776,0,0,1,0,-1
+6,1,-776,1,-776,0,0,0
+7,0,0,0,0,-1,-1,0
+8,0,0,1,-776,-1,0,1
