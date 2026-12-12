@@ -1,7 +1,6 @@
 """Reproduce the new replication and an explicitly exploratory twelve-history series."""
 
 from argparse import ArgumentParser
-from collections import Counter
 from itertools import product
 from pathlib import Path
 from random import Random
@@ -62,9 +61,10 @@ def read_source(folder, spec, batch):
     if report["mode"] != "model" or report["count_plan_sha256"] != base.digest(folder / "count-plan.json"):
         raise ValueError("Use the original model result and matching published plan")
     data = base.records(report, plan, spec=spec)
+    source_sha = base.digest(folder / "result.json")
     for item, source in zip(data, report["episodes"], strict=True):
         trail = source["result"]["trace"]
-        item.update(batch=batch, source_cohort=item["cohort"], source_result_sha256=base.digest(folder / "result.json"),
+        item.update(batch=batch, source_cohort=item["cohort"], source_result_sha256=source_sha,
                     actions=len(trail), queries=sum(s["status"] == "catalog_inspected" for s in trail),
                     invalid_actions=sum(s["status"] == "rejected" for s in trail))
     return report, data
@@ -72,6 +72,21 @@ def read_source(folder, spec, batch):
 
 def derive(data, spec):
     summary, memory, disclosure = base.derive(data, spec=spec, estimate=uncertainty)
+    episodes = {(r["cohort"], r["first_slot"]): r for r in data}
+    for pair in memory + disclosure:
+        left = episodes[pair["cohort"], pair["from_slot"]]
+        right = episodes[pair["cohort"], pair["to_slot"]]
+        for field in ("actions", "queries", "invalid_actions"):
+            pair[field] = right[field] - left[field] if pair["observed_pair"] else None
+    def effort(pairs):
+        good = [p for p in pairs if p["joint_exact"]]
+        return {"jointly_exact": len(good), **{field: base.average([p[field] for p in good])
+                for field in ("actions", "queries", "invalid_actions")}}
+    summary["paired_actions"] = {
+        "workflow_minus_facts": {cue: effort([p for p in memory if p["visibility"] == cue])
+                                 for cue in base.VISIBILITY},
+        "count_minus_hidden": {arm: effort([p for p in disclosure if p["arm"] == arm]) for arm in ARMS},
+    }
     summary["primary"] = history_endpoints(summary["primary"])
     summary["interval"] = "10000 pre-seeded resamples of whole paired histories. Descriptive only."
     summary["analysis_seed"] = ANALYSIS_SEED

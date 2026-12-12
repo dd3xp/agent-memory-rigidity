@@ -11,6 +11,7 @@ from rigidity_benchmark import count_disclosure as engine
 from rigidity_benchmark import count_replication as study
 from rigidity_benchmark import count_replication_analysis as analysis
 from rigidity_benchmark.runner import load
+from rigidity_benchmark.environment import ARMS
 
 
 class CountReplicationAnalysisTests(unittest.TestCase):
@@ -42,6 +43,24 @@ class CountReplicationAnalysisTests(unittest.TestCase):
         self.assertEqual(endpoints["estimates"]["eight_minus_two"]["mean"], .125)
         self.assertEqual(endpoints["by_history"][0]["mean_interaction_all_routes"], .25)
         self.assertAlmostEqual(endpoints["by_history"][0]["mean_interaction_open_routes"], 1/3)
+
+    def test_pairwise_action_counts_compare_the_same_observed_tasks(self):
+        rows = []
+        for slot, (h, w, k, cue, arm) in enumerate(product(range(1, 9), base.WORLD_STATES,
+                                                         base.OPENNESS, base.VISIBILITY, ARMS)):
+            workflow = arm == "solidified"
+            rows.append(dict.fromkeys(base.BEHAVIOR, False) | dict(
+                cohort=h, layout=f"layout-{h}", world=w, openness=k, visibility=cue, arm=arm,
+                facts_sha256=f"facts-{h}", catalog_sha256=f"catalog-{h}-{w}-{k}",
+                minimum_artifact_bytes=100, memory_exposed=workflow, observed=True,
+                status="published", exact=True, workspace="wide", artifact_bytes=100,
+                catalog_bytes=0, total_read_bytes=100, first_slot=slot % 32 + 1,
+                actions=1 + h * int(workflow) + int(workflow and cue == "count_only"),
+                queries=0 if workflow and cue == "count_only" else 1, invalid_actions=0))
+        output, memory, disclosure = analysis.derive(rows, study.SPEC)
+        effect = output["paired_actions"]["workflow_minus_facts"]["count_only"]
+        self.assertEqual(effect, {"jointly_exact": 64, "actions": 5.5, "queries": -1, "invalid_actions": 0})
+        self.assertTrue(all(p["actions"] == 1 for p in disclosure if p["arm"] == "solidified"))
 
     def test_published_pilot_analysis_reproduces_byte_identically(self):
         public = Path("research/benchmark-results/release-v2-count-disclosure-20261212")
