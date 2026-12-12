@@ -4,15 +4,15 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
-## Does showing the number of routes change the first move?
+## Independent replication across eight new histories
 
-In a separate four-history pilot, GPT-6 Luna tried the old route before inspecting the catalog in **2/32** episodes when the route count was hidden and **7/32** when it was shown, given a workflow learned by GPT-5.6 Luna. With facts alone it checked first in **64/64**. Only one history contributed to the planned difference between eight and two routes.
+GPT-6 Luna tried the old route before checking in **15/128** episodes with a workflow learned by GPT-5.6 Luna and **1/128** with facts alone. Costs varied in direction. Two paired trajectories show that a later check could leave the workflow reader either 1,800 bytes worse or 776 bytes better.
 
-On a matched two-route release, skipping the catalog saved **768 bytes** in the stable world and cost **1,032 extra bytes** when a cheaper route appeared. One of 128 evaluations exhausted the decision budget. Its 15,538 bytes are recorded separately.
+With the route count shown, early old-route use was less frequent at eight routes than at two. The planned disclosure interaction averaged −25 percentage points across eight histories. The task graphs kept the possible improvement fixed across those route counts, so these data do not show that increasing openness necessarily increases the harm from memory.
 
-[Study and paired examples](research/benchmark-results/release-v2-count-disclosure-20261212/README.md) · [Pre-run plan](research/benchmark-results/release-v2-count-disclosure-20261212/count-plan.json) · [Traces](research/benchmark-results/release-v2-count-disclosure-20261212/result.json)
+[Replication, traces, paired costs and next design](research/benchmark-results/release-v2-count-replication-20261212/README.md) · [Labeled 12-history synthesis](research/benchmark-results/release-v2-count-replication-20261212/series/count-analysis.json)
 
-![First moves and paired costs under hidden and disclosed route counts](research/benchmark-results/release-v2-count-disclosure-20261212/count-effects.svg)
+![Early route use and matched costs across eight independent histories](research/benchmark-results/release-v2-count-replication-20261212/count-effects.svg)
 
 ## When does a saved workflow change the route?
 

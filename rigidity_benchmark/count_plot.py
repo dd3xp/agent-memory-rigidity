@@ -143,6 +143,8 @@ def draw(source, output, *, study=STUDY, histories=HISTORIES, caption=None):
         data = list(DictReader(f))
     with (source / "memory-pairs.csv").open(encoding="utf-8", newline="") as f:
         pairs = list(DictReader(f))
+    if {int(row["cohort"]) for row in data} != set(histories):
+        raise ValueError("The figure history set differs from the source")
     raw_costs = [float(p["total_read_bytes"]) for p in pairs if p["joint_exact"] == "True"]
     low, high = min(raw_costs + [0]), max(raw_costs + [0])
     span = max(high - low, 300)
@@ -180,5 +182,9 @@ if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--study", default=STUDY)
+    parser.add_argument("--histories", type=int, default=len(HISTORIES))
     args = parser.parse_args()
-    draw(args.source, args.output)
+    if args.histories < 1:
+        parser.error("Supply a positive number of histories")
+    draw(args.source, args.output, study=args.study, histories=tuple(range(1, args.histories + 1)))
