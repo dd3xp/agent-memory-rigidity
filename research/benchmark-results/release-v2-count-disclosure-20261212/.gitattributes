@@ -1,0 +1,5 @@
+# Keep the published evidence byte-identical on Windows checkouts.
+*.json text eol=lf
+*.csv text eol=lf
+*.svg text eol=lf
+*.png binary

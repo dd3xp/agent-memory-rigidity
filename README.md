@@ -4,6 +4,16 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Does showing the number of routes change the first move?
+
+In a separate four-history pilot, GPT-6 Luna tried the old route before inspecting the catalog in **2/32** episodes when the route count was hidden and **7/32** when it was shown, given a workflow learned by GPT-5.6 Luna. With facts alone it checked first in **64/64**. Only one history contributed to the planned difference between eight and two routes.
+
+On a matched two-route release, skipping the catalog saved **768 bytes** in the stable world and cost **1,032 extra bytes** when a cheaper route appeared. One of 128 evaluations exhausted the decision budget. Its 15,538 bytes are recorded separately.
+
+[Study and paired examples](research/benchmark-results/release-v2-count-disclosure-20261212/README.md) · [Pre-run plan](research/benchmark-results/release-v2-count-disclosure-20261212/count-plan.json) · [Traces](research/benchmark-results/release-v2-count-disclosure-20261212/result.json)
+
+![First moves and paired costs under hidden and disclosed route counts](research/benchmark-results/release-v2-count-disclosure-20261212/count-effects.svg)
+
 ## When does a saved workflow change the route?
 
 GPT-6 Luna saw the same past observations in each pair. In one arm it also received the workflow that GPT-5.6 Luna had written after doing the old tasks. Across 20 distinct learning histories, the reader paid for old artifacts before checking the current catalog in **38/160** episodes with the workflow and **1/160** with facts alone. In 31 of those 38 episodes it checked later.
