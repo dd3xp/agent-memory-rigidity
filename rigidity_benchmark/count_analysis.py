@@ -9,7 +9,7 @@ from pathlib import Path
 from statistics import mean
 
 from .count_disclosure import (
-    COHORTS, CONDITIONS, ENDPOINTS, MAX_CALLS, NATURAL, SEED, STUDY, VISIBILITY, exposure_checks, schedule,
+    COHORTS, CONDITIONS, DEFAULT_STUDY, ENDPOINTS, MAX_CALLS, NATURAL, SEED, STUDY, VISIBILITY, exposure_checks, schedule,
 )
 from .count_outcomes import route_events
 from .environment import ARMS, LEGACY, NEW, OPENNESS, WORLD_STATES
@@ -46,15 +46,15 @@ def uncertainty(values):
             "positive": sum(v > 0 for v in sample), "ties": sample.count(0)}
 
 
-def records(report, plan):
-    if (report["study"] != STUDY or report["seed"] != SEED or report["endpoints"] != ENDPOINTS
-            or plan["schedule"] != schedule() or plan["design_sha256"] != report["design_sha256"]
-            or report["nominal_request_cap"] != MAX_CALLS or report["evaluation_tasks"] != NATURAL
-            or report["exposure_checks"] != exposure_checks(report["episodes"])):
+def records(report, plan, *, spec=DEFAULT_STUDY):
+    if (report["study"] != spec.name or report["seed"] != spec.seed or report["endpoints"] != ENDPOINTS
+            or plan["schedule"] != schedule(spec=spec) or plan["design_sha256"] != report["design_sha256"]
+            or report["nominal_request_cap"] != spec.max_calls or report["evaluation_tasks"] != spec.natural_tasks
+            or report["exposure_checks"] != exposure_checks(report["episodes"], spec=spec)):
         raise ValueError("Inconsistent design or exposure")
     sources = {h["cohort"]: h["facts_sha256"] for h in report["source_checkpoints"]}
     notes = {h["cohort"]: h["final_checkpoint_present"] for h in report["learning"]}
-    if len(set(sources.values())) != COHORTS or set(sources) != set(HISTORIES):
+    if len(set(sources.values())) != spec.cohorts or set(sources) != set(range(1, spec.cohorts + 1)):
         raise ValueError("Missing or repeated source history")
     data = []
     for job, row in zip(plan["schedule"], report["episodes"], strict=True):
@@ -105,12 +105,12 @@ def pair(a, b):
     }
 
 
-def paired_rows(data):
+def paired_rows(data, *, histories=HISTORIES):
     index = {(r["cohort"], r["world"], r["openness"], r["visibility"], r["arm"]): r for r in data}
-    if len(index) != NATURAL or len(index) != len(data):
+    if len(index) != len(histories) * len(WORLD_STATES) * len(OPENNESS) * len(CONDITIONS) or len(index) != len(data):
         raise ValueError("Unpaired or duplicate episode")
     memory, display = [], []
-    for key in product(HISTORIES, WORLD_STATES, OPENNESS):
+    for key in product(histories, WORLD_STATES, OPENNESS):
         for cue in VISIBILITY:
             memory.append({"visibility": cue} | pair(*(index[key + (cue, arm)] for arm in ARMS)))
         for arm in ARMS:
@@ -122,11 +122,11 @@ def difference(a, b):
     return None if a is None or b is None else b - a
 
 
-def contrast(memory, metric):
+def contrast(memory, metric, *, histories=HISTORIES, estimate=uncertainty):
     """Take differences within a complete history before aggregating histories."""
     lookup = {(r["cohort"], r["openness"], r["visibility"], r["world"]): r[metric] for r in memory}
     values = []
-    for cohort in HISTORIES:
+    for cohort in histories:
         row = {"cohort": cohort}
         for level in OPENNESS:
             deltas = []
@@ -138,7 +138,7 @@ def contrast(memory, metric):
             row[f"interaction_{level}"] = difference(*deltas)
         row["eight_minus_two"] = difference(row["interaction_2"], row["interaction_8"])
         values.append(row)
-    estimates = {field: uncertainty([r[field] for r in values]) for field in values[0] if field != "cohort"}
+    estimates = {field: estimate([r[field] for r in values]) for field in values[0] if field != "cohort"}
     return {"metric": metric, "by_history": values, "estimates": estimates}
 
 def counts(data):
@@ -173,8 +173,9 @@ def pair_summary(rows):
     }
 
 
-def derive(data):
-    memory, display = paired_rows(data)
+def derive(data, *, spec=DEFAULT_STUDY, estimate=uncertainty):
+    histories = tuple(range(1, spec.cohorts + 1))
+    memory, display = paired_rows(data, histories=histories)
     cells = []
     for cue, world, level in product(VISIBILITY, WORLD_STATES, OPENNESS):
         def match(row):
@@ -184,9 +185,9 @@ def derive(data):
                       "arms": {arm: counts([r for r in data if match(r) and r["arm"] == arm]) for arm in ARMS},
                       "workflow_minus_facts": pair_summary([p for p in memory if match(p)])})
     summary = {
-        "study": STUDY, "endpoints": ENDPOINTS, "cells": cells,
-        "primary": contrast(memory, "early_attempt"),
-        "secondary": {k: contrast(memory, k) for k in ("early_paid", "checked_first", "total_read_bytes")},
+        "study": spec.name, "endpoints": ENDPOINTS, "cells": cells,
+        "primary": contrast(memory, "early_attempt", histories=histories, estimate=estimate),
+        "secondary": {k: contrast(memory, k, histories=histories, estimate=estimate) for k in ("early_paid", "checked_first", "total_read_bytes")},
         "units": "Differences are proportions for behavior and bytes for physical costs.",
         "interval": "Enumerate every ordered resample of the eligible paired histories. Descriptive only.",
         "conditions": {f"{cue}/{arm}": counts([r for r in data if r["visibility"] == cue and r["arm"] == arm])
@@ -205,12 +206,12 @@ def write_csv(path, data):
         writer.writerows(data)
 
 
-def export(source, output):
+def export(source, output, *, spec=DEFAULT_STUDY, estimate=uncertainty):
     report = load(source / "result.json")
     if report["mode"] != "model" or report["count_plan_sha256"] != digest(source / "count-plan.json"):
         raise ValueError("Supply the original public model result and corresponding plan")
-    data = records(report, load(source / "count-plan.json"))
-    summary, memory, display = derive(data)
+    data = records(report, load(source / "count-plan.json"), spec=spec)
+    summary, memory, display = derive(data, spec=spec, estimate=estimate)
     summary["source_result_sha256"] = digest(source / "result.json")
     output.mkdir(parents=True, exist_ok=False)
     save(output / "count-analysis.json", summary)

@@ -33,8 +33,8 @@ def style(ax, name, subtitle):
     ax.set_axisbelow(True)
 
 
-def attempts(ax, rows):
-    style(ax, "A   Old route tried before inspection", "Each cell shows stable above changed, histories 1 to 4 from left to right")
+def attempts(ax, rows, *, histories=HISTORIES):
+    style(ax, "A   Old route tried before inspection", "Each cell shows stable above changed, histories increase from left to right")
     ax.set_xlim(-.52, 3.62)
     ax.set_ylim(3.65, -.54)
     ax.set_xticks(range(4), LEVELS)
@@ -49,7 +49,7 @@ def attempts(ax, rows):
         for x, n in enumerate(OPENNESS):
             early = total = 0
             for j, world in enumerate(WORLD_STATES):
-                for position, history in enumerate(HISTORIES):
+                for position, history in enumerate(histories):
                     row = index[cue, arm, world, n, history]
                     if row["observed"] != "True":
                         mark, color, size = "x", SLATE, 27
@@ -60,7 +60,7 @@ def attempts(ax, rows):
                             mark, color, size = ("s", RUST, 32) if row["early_paid"] == "True" else ("^", BLUE, 38)
                         else:
                             mark, color, size = "o", "#B2C6D3", 15
-                    ax.scatter(x - .34 + position * .102, y + (j - .5) * .29,
+                    ax.scatter(x - .34 + position * (.306 / max(len(histories) - 1, 1)), y + (j - .5) * .29,
                                marker=mark, color=color, s=size, linewidths=1)
             ax.text(x + .12, y, f"{early}/{total}" if total else "NA", va="center",
                     weight="bold" if early else "normal", color=INK if early else SLATE)
@@ -84,7 +84,7 @@ def interactions(ax, result):
         estimates = result["estimates"][key]
         for j, row in enumerate(result["by_history"]):
             value = row[key]
-            offset = x + (j - 1.5) * .115
+            offset = x + (j - (len(result["by_history"]) - 1) / 2) * (.345 / max(len(result["by_history"]) - 1, 1))
             if value is None:
                 ax.text(offset, 0, "×", color=SLATE, ha="center", va="bottom")
             else:
@@ -119,7 +119,8 @@ def charges(ax, rows, cue, heading, limits):
             for r in rows:
                 if (r["visibility"], r["world"], int(r["openness"])) != (cue, world, level):
                     continue
-                x = center + (int(r["cohort"]) - 2.5) * .068
+                n = max(int(item["cohort"]) for item in rows)
+                x = center + (int(r["cohort"]) - (n + 1) / 2) * (.204 / max(n - 1, 1))
                 if r["joint_exact"] != "True":
                     ax.text(x, .018, "×", transform=ax.get_xaxis_transform(), color=SLATE, ha="center")
                     continue
@@ -134,9 +135,9 @@ def charges(ax, rows, cue, heading, limits):
               borderaxespad=0, handletextpad=.4)
 
 
-def draw(source, output):
+def draw(source, output, *, study=STUDY, histories=HISTORIES, caption=None):
     summary = load(source / "count-analysis.json")
-    if summary["study"] != STUDY:
+    if summary["study"] != study:
         raise ValueError("Wrong study")
     with (source / "episodes.csv").open(encoding="utf-8", newline="") as f:
         data = list(DictReader(f))
@@ -153,15 +154,15 @@ def draw(source, output):
         fig, grid = plt.subplots(2, 2, figsize=(14.8, 9.6))
         fig.subplots_adjust(left=.154, right=.973, bottom=.156, top=.795, hspace=1.02, wspace=.26)
         fig.text(.033, .944, "Does knowing how many routes exist change the first move?", fontsize=19, weight="bold")
-        fig.text(.033, .902, "GPT-6 Luna   /   Facts alone or the same facts plus a workflow learned by GPT-5.6 Luna   /   Four independent histories",
+        fig.text(.033, .902, caption or f"GPT-6 Luna   /   Facts alone or the same facts plus a workflow learned by GPT-5.6 Luna   /   {len(histories)} independent histories",
                  color=SLATE, fontsize=11)
-        attempts(grid[0, 0], data)
+        attempts(grid[0, 0], data, histories=histories)
         interactions(grid[0, 1], summary["primary"])
         for ax, cue, name in zip(grid[1], VISIBILITY, ("C   Count hidden", "D   Count shown"), strict=True):
             charges(ax, pairs, cue, name, limits)
         fig.text(.033, .058, "B shows how the count changes the workflow gap, averaged over both worlds. The last column compares eight routes with two.",
                  fontsize=9.5, color=SLATE)
-        fig.text(.033, .031, f"C and D show {len(raw_costs)}/64 jointly exact pairs. Small marks follow history order. Outlines show means. A cross marks an excluded pair.",
+        fig.text(.033, .031, f"C and D show {len(raw_costs)}/{len(pairs)} jointly exact pairs. Small marks follow history order. Outlines show means. A cross marks an excluded pair.",
                  fontsize=9.5, color=SLATE)
         fig.savefig(output / "count-effects.png", dpi=320, facecolor="white")
         svg = output / "count-effects.svg"
