@@ -4,6 +4,16 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## State-based opportunity diagnostic
+
+The new 304-task evaluation delivered 303 exact releases. GPT-6 Luna tried the old workflow before inspection in **16/152** tasks with a GPT-5.6 Luna procedural note and **0/152** with facts alone. After inspection, costly old-route-directed continuations occurred twice in each arm. The planned high-versus-low opportunity contrast averaged **+5.17 bytes**, with a descriptive 95% history-bootstrap interval from **−450 to +465.5**.
+
+This separates a change in checking order from evidence of informed rigidity. From an actual staged state, keeping old progress can be cheaper than switching. The graph measurement passed controls for rational reuse, costly persistence and wasteful switching. Across eight reused histories and eight fresh layouts, this batch supplies no consistent increasing harm with more workflows or larger potential savings.
+
+[Full results and actual routes](research/benchmark-results/release-v3-opportunity-factorial-20261212/README.md) · [Graph measurement contract](research/GRAPH_BASED_MEMORY_RIGIDITY.md) · [Next research decision](research/benchmark-results/release-v3-opportunity-factorial-20261212/next-decision.json)
+
+![Paired opportunity diagnostic and whole-history sensitivity](research/benchmark-results/release-v3-opportunity-factorial-20261212/charts/opportunity-effects.svg)
+
 ## Independent replication across eight new histories
 
 GPT-6 Luna tried the old route before checking in **15/128** episodes with a workflow learned by GPT-5.6 Luna and **1/128** with facts alone. Costs varied in direction. Two paired trajectories show that a later check could leave the workflow reader either 1,800 bytes worse or 776 bytes better.

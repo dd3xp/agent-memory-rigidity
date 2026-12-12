@@ -1,0 +1,210 @@
+{
+  "analysis_commit_before_result_analysis": "aaec02e485fa6a1341933f7cc296294bd26d6d48",
+  "assigned_evaluations": 304,
+  "automatic_task_retries": 0,
+  "catalog_graphs_bound_to_prelaunch_packets": 152,
+  "decision_ceiling": 912,
+  "decisions_bound_to_actual_states": 622,
+  "effort": "high",
+  "exact_deliveries": 303,
+  "files": {
+    ".gitattributes": {
+      "bytes": 68,
+      "sha256": "c711ed220c753423e4da5cad3e7a4ff228dac96703510a3f320617810035c696"
+    },
+    "README.md": {
+      "bytes": 11597,
+      "sha256": "63be72cb06d68a39c50caab6442dc066f0bcfba1e581b380b76bff3631fc5af0"
+    },
+    "analysis/episodes.csv": {
+      "bytes": 105404,
+      "sha256": "ca50471e4548443bd987c5eedd933100c484475b94218082da27aaa286a81b68"
+    },
+    "analysis/history-contrasts.csv": {
+      "bytes": 334,
+      "sha256": "5f7c009077c3a496355a0bc39b0af2021d3706937c3eb854ad0010f3cdd6f4e7"
+    },
+    "analysis/memory-pairs.csv": {
+      "bytes": 12861,
+      "sha256": "284c830a103dfea856fe2695210b0a024756f58dba55af94baaa6a147ca1064e"
+    },
+    "analysis/opportunity-analysis.json": {
+      "bytes": 34193,
+      "sha256": "e5c24605a6507bef745256a1cdf1a57def5cf0585db9f46d27fdb119ba747ce1"
+    },
+    "charts/figure-provenance.json": {
+      "bytes": 430,
+      "sha256": "f07ffb61a0863dfd1f0fbb4341b7c55e7de08ac89e9ee7ee05db45ab68fa3f1d"
+    },
+    "charts/opportunity-effects.png": {
+      "bytes": 530617,
+      "sha256": "fa826b7fcd694da15055f88b2e2c9a835b1875f6b67754757a559bcfd23ae578"
+    },
+    "charts/opportunity-effects.svg": {
+      "bytes": 76053,
+      "sha256": "85a303b7b09426a63c4dedb5820153761a75215e32d819a5fd59858c012a7856"
+    },
+    "cost-graphs.json": {
+      "bytes": 434977,
+      "sha256": "56bea05555e21328bbcea147fc49ce4442f764082252ea319a909525a732cb77"
+    },
+    "measurement-checks.json": {
+      "bytes": 60662,
+      "sha256": "5c2cad1d4d47485e10bac7bd609dc43f60237d8b6a4ace931ab8605623895c47"
+    },
+    "next-decision.json": {
+      "bytes": 2346,
+      "sha256": "bcfe071e10e29cbeb9e64cb73c28790463802ae4971af92325b7ee7017926c52"
+    },
+    "opportunity-plan.json": {
+      "bytes": 117542,
+      "sha256": "9fbd03ae0b6cefd87157e265c61274c6e77a77409b786271970fd59b3d21a660"
+    },
+    "result.json": {
+      "bytes": 1009471,
+      "sha256": "9dd55c971cd711d926d93d7e5a569ad841e076b93465f4ea6babff608be1a8b9"
+    }
+  },
+  "implementation_and_method_sha256": {
+    "research/GRAPH_BASED_MEMORY_RIGIDITY.md": "13ca074c72b308ff43f3960e857366a84d77a8d356cd22c1636562280715852d",
+    "rigidity_benchmark/opportunity_analysis.py": "b9937db89b3748295bb65748d48a2fc3ec95e45b1c5095ad9723297672aa686b",
+    "rigidity_benchmark/opportunity_controls.py": "ef3cdbd302fb1174185e7881d06338a4e1406f028ae4e9a87eb9198887bb4e77",
+    "rigidity_benchmark/opportunity_design.py": "60cf69684a5039cdedaff0331a06cc698e8abd8848bc222996bba7f4ea9469a1",
+    "rigidity_benchmark/opportunity_evidence.py": "6e80566dc76daecfc74ba50ed40cddbf31bdef73ec96422b5ca415af4b32d6da",
+    "rigidity_benchmark/opportunity_factorial.py": "b195f292aee32764854b14c35a6d2d15df45ac80f39b257119d53c5b5b2556be",
+    "rigidity_benchmark/opportunity_plot.py": "531142cb5f9d582dfeea1b21f8a5c6ff034f96c684efac15ebe58c0a2999a8b4",
+    "rigidity_benchmark/ready_graph.py": "3e48272bfac985f5d1c033146c392f5cc3768f4787e334b1a6cbd744ecf33a00",
+    "tests/test_opportunity_analysis.py": "f8e39c0426e104e50b60cf4764abb3a4a301a9a0bfd3466a2306e5fe1f51a797",
+    "tests/test_opportunity_controls.py": "51502eee45ed31696decf1ae23d7a07e4936eda0c5df769b1d7d513609d27435",
+    "tests/test_opportunity_factorial.py": "266b4e5c540cb0fb03a9ae4a059e7daa5c5fb3accc965ed7ddacc2cf73570184"
+  },
+  "implementation_commit_before_dispatch": "07a2f41300646d1a9ba9be86f27254c5d6960256",
+  "independent_primary_arithmetic": {
+    "early_by_history": [
+      0,
+      3,
+      5,
+      1,
+      3,
+      1,
+      3,
+      0
+    ],
+    "history_values": [
+      0,
+      0,
+      1241.3333333333333,
+      0,
+      0,
+      0,
+      -1200,
+      0
+    ],
+    "mean": 5.166666666666657
+  },
+  "informed_scored_denominators": {
+    "facts": 152,
+    "workflow": 150
+  },
+  "measurement_controls": {
+    "natural_evaluations_added": 0,
+    "positive_regret": {
+      "adapt_to_feasible_minimum": 0,
+      "keep_old": 48,
+      "switch_if_available": 96
+    },
+    "zero_model_policy_paths": 456
+  },
+  "model_calls_for_reconstruction": 0,
+  "new_learning_tasks": 0,
+  "new_physical_model_requests": 622,
+  "next_study_dispatched": false,
+  "original_boundary_verified": true,
+  "original_driver_exit_code": 0,
+  "original_exit_utc": "2026-12-12T18:01:09+00:00",
+  "original_launch_utc": "2026-12-12T17:42:01.1696557Z",
+  "original_receipt_replays": 2,
+  "original_receipt_verification": {
+    "audit_sha256": "dca8145ce668672e4a7c5960f8ec1ad047313ce9a7f9e88669fdb13620c5dfe4",
+    "batch_sha256": "ee93f46b385ae8e137b4dc2426a587d6e473de75d370154d8003cff172754e18",
+    "new_model_calls_for_replay": 0,
+    "physical_model_requests": 622,
+    "public_result_sha256": "9dd55c971cd711d926d93d7e5a569ad841e076b93465f4ea6babff608be1a8b9",
+    "report_sha256": "ec3df8760a52830df4660f014193b7a724fe1fcb8bf94c0163dc0d3009a180cf",
+    "status": "verified"
+  },
+  "post_hoc_old_direction_events": {
+    "facts": 2,
+    "workflow": 2
+  },
+  "privacy": {
+    "credentials_public": false,
+    "local_markdown_links_verified": true,
+    "notes_public": false,
+    "raw_model_text_public": false
+  },
+  "protocol_sha256": "318bc57745059618592857116c1bbdb34b1de828d7336f961015c6a6cb492c2c",
+  "provider_usage": {
+    "gpt-6-luna": {
+      "attempt_status": {
+        "completed": 622
+      },
+      "decisions": 622,
+      "physical_requests": 622,
+      "reported": {
+        "input_tokens": 1017172,
+        "output_tokens": 93379,
+        "reasoning_tokens": 76321
+      },
+      "unknown": {
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "reasoning_tokens": 0
+      }
+    }
+  },
+  "public_reconstruction": {
+    "byte_identical_files": [
+      "analysis/episodes.csv",
+      "analysis/history-contrasts.csv",
+      "analysis/memory-pairs.csv",
+      "analysis/opportunity-analysis.json",
+      "charts/figure-provenance.json",
+      "charts/opportunity-effects.png",
+      "charts/opportunity-effects.svg",
+      "measurement-checks.json"
+    ],
+    "new_model_calls": 0
+  },
+  "qualification": {
+    "controls": {
+      "history_memory_count_groups": 64,
+      "initial_requests": 304,
+      "world_magnitude_groups": 48
+    },
+    "new_learning_tasks": 0,
+    "new_releases": 8,
+    "offline_calls": 0,
+    "offline_exact": 304,
+    "overlap": 0,
+    "reader_only": true,
+    "source_learning_requests": 33,
+    "source_sha256": "c4b6e91ec6a63adcc87c6f1130e0c799eb7029f734bac39cb2c3f5bf071c17e6",
+    "tests_passed": 56,
+    "unique_earlier_releases": 100
+  },
+  "raw_model_requests_responses_and_notes": "Private. Public result contains hashes, safe trajectories and graph costs.",
+  "reader": "gpt-6-luna",
+  "retained_scientific_failures": 1,
+  "source_history_sha256": "c4b6e91ec6a63adcc87c6f1130e0c799eb7029f734bac39cb2c3f5bf071c17e6",
+  "source_learning_requests_previously_billed": 33,
+  "source_result_sha256": "a87e3c65cdf45230f32c783c0dc8ff3e34b62ecb77763f78a3748a448cede66e",
+  "status": "passed",
+  "study": "release-v3-opportunity-factorial",
+  "tests": {
+    "log_sha256": "292fb05c281f47178664ff9612043eb86486f355994b554047b193d7cbe78953",
+    "passed": 63
+  },
+  "transport_retries": 0,
+  "utc": "2026-12-12T18:18:51.845114+00:00"
+}

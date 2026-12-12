@@ -1,0 +1,44 @@
+{
+  "status": "bounded_diagnostic_complete",
+  "basis": "release-v3-opportunity-factorial",
+  "decision": "Keep the graph-based distinction between early reuse and informed old-route-directed regret. Do not claim that more routes or larger available savings systematically make the current workflow memory harmful.",
+  "evidence": {
+    "natural_evaluations": 304,
+    "exact": 303,
+    "new_reader_requests": 622,
+    "new_learning_requests": 0,
+    "early_attempts": {
+      "facts": 0,
+      "workflow": 16
+    },
+    "positive_future_regret": {
+      "facts": "3/152",
+      "workflow": "4/150"
+    },
+    "old_route_direction": {
+      "facts": 2,
+      "workflow": 2
+    },
+    "primary_mean_bytes": 5.166666666666657,
+    "primary_history_percentile_95": [
+      -450,
+      465.5
+    ],
+    "histories": 8
+  },
+  "completed_measurement_work": [
+    "Independent reconstruction of every decision state from original receipts and precommitted catalog graphs.",
+    "Budget-feasible continuation minima, actual future excess bytes and matched natural episode costs.",
+    "Post hoc error-direction annotation and zero-model control policies with no added scientific trials."
+  ],
+  "next_research_question": "Does information about the applicability of a learned procedure improve adaptation under semantic workflow changes compared with the same factual history and the original procedural note?",
+  "recommended_design": [
+    "Keep current state-graph controls as calibration rather than expanding route aliases to seek a preferred result.",
+    "Use fresh held-out workflow changes with old and alternative procedures both valid whenever feasible, and keep cost and route-count factors controlled.",
+    "Compare factual recall, the model-authored workflow and agent-authored applicability records learned from the same actual old tasks. Do not supply future labels, forced catalog queries or forced prefixes.",
+    "Record memory-writing and maintenance costs. Report uncertainty across independent source histories and task layouts."
+  ],
+  "new_online_batch_dispatched": false,
+  "current_protocol_allows_additional_online_batches": false,
+  "operational_action": "Archive the complete analysis and verify the remote publication. Stop the completed Codex heartbeat. Preserve all raw evidence and the reusable measurement contract."
+}
