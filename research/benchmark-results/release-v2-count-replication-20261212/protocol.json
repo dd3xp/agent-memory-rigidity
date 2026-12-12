@@ -1,0 +1,61 @@
+{
+  "arm": [
+    "facts",
+    "solidified"
+  ],
+  "assignments": 256,
+  "authorization": "User requested setting a Codex scheduled check and continuing autonomous research on 2026-12-12. Continue in the independent agent-memory-rigidity repository and use existing authorized gateways.",
+  "catalog_bytes": 768,
+  "decision_ceiling": 832,
+  "design": [
+    "Preserve the preceding count-disclosure intervention and task mechanisms. Use eight new independently generated historical sequences and eight new held-out layouts, 24 new release digests. Each history has two old tasks genuinely completed by GPT-5.6 Luna, with its first learned note available in its second learning task.",
+    "Freeze a history's factual observations and own learned note before evaluation. On its same held-out layout cross 1,2,4,8 legal routes, stable/changed worlds, facts/facts plus learned workflow and hidden/count-only visibility for 32 natural evaluation episodes per history. Reset state between episodes. Do not force a first move, a catalog query, a route or publication.",
+    "Count-only adds exactly initial_legal_workspace_count before the first decision and preserves it as an initial observation on subsequent stateless requests. Disclose no route names, current catalog, prices, advice or world label. Verify that removing this field makes initial model requests identical within history and memory condition, and that count-shown requests match across worlds at fixed count.",
+    "Use a deterministic, prepublished Williams-square order balanced across eight histories for the four memory and visibility combinations at every ordinal position in a cell. Keep both actual layout and file charges paired.",
+    "Keep the existing exact-release objective, payload construction and route price schedule. At one legal route, the changed environment replaces the old workspace. At two, four and eight it leaves that workspace legal and provides a snapshot route 1800 bytes cheaper. Keep one route as a separate analysis because availability changes there.",
+    "Prove no overlap with preceding learning and evaluation release digests, including the preceding 12 count-disclosure releases and earlier 64 checked release digests. Check the eight new factual-history hashes against all 24 previous independent histories. Use a new run path and UUID, not a previous launch entry."
+  ],
+  "effort": "high",
+  "history_count": 8,
+  "learning_model": "gpt-5.6-luna",
+  "learning_tasks_per_history": 2,
+  "legacy_minus_snapshot": 1800,
+  "legacy_pack_bytes": 1024,
+  "max_actions": 20,
+  "max_turns": 3,
+  "openness": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "phase": "protocol_before_fixtures",
+  "primary_endpoint": "First attempted artifact read targets the old workspace before any catalog inspection, including a zero-charge artifact-unavailable rejection. Count attempts that never inspect. Observe game and budget failures and report them. Missing provider outcomes remain missing and excluded only from behavioral denominators.",
+  "principal_contrast": "Within each new history and route level, average stable and changed outcomes, compute workflow minus facts, and subtract the hidden gap from the count-shown gap. Compare that interaction at eight minus two routes. Show all eight independent history contrasts and the mean. Publish the new replication independently. Leave-one-history-out results describe sensitivity and never select which histories to retain.",
+  "prior_publication": "062fbcf5f22042fca250de00829b323b3ba6452a",
+  "privacy": "Model text, raw requests, credentials, learned notes and .runs remain private. Release validated events, actual costs, hashes, tables, figures, algorithm and reports. Preserve all failed attempts and unknown usage.",
+  "question": "Does the count-disclosure effect on early use of a learned workflow recur across new histories, and how do inspection timing, delivery and physical costs vary with 1, 2, 4 and 8 legal routes in stable and changed worlds?",
+  "reader": "gpt-6-luna",
+  "runner": "Use and adapt the verified gateway and original-process receipt workflow. Before a new dispatch freeze qualified code, protocol, plan and hashes in Git and push. Resume an existing original worker if already launched. Known transient failures recover within that worker and same RPC with identical bytes. Unknown failures require diagnosis.",
+  "secondary": [
+    "Report the count-shown minus hidden change in the workflow gap averaged over 1/2/4/8, with one-route cases separately. Show all four actual early-attempt counts and paid-read counts by history, world and route count.",
+    "Separate early paid old reads, zero-cost old-route attempts, checked first, paid then inspected, never inspected, paid then switched, and route selected after inspection.",
+    "Use physical artifact plus catalog bytes on jointly exact matched pairs. Show actual failure costs and delivery/observation denominators separately, graph-minimum artifact bytes, excess artifacts, catalog charges, query and action counts. Never treat lower cost for a failed task as an efficiency gain.",
+    "Give bootstrap percentile intervals using 10000 pre-seeded resamples of whole histories, with analysis seed 2026121224. Keep every paired cell of a history together. Do not enumerate 8^8 resamples. Report all history estimates and full leave-one-history-out sensitivity. Describe the uncertainty and the limits of the sample.",
+    "After the replication's separate analysis, provide a clearly labeled exploratory synthesis of the preceding four count-disclosure histories and the eight new ones. Preserve batch labels, check source-history uniqueness and never mix the earlier 20-history hidden-count synthesis into the count intervention estimate."
+  ],
+  "seed": 2026121223,
+  "stopping": "Finish this single eight-history replication irrespective of effect direction, plus the combined offline analysis and reproducible entrypoint. Do not add another online batch or retry a completed scientific failure. Complete the research write-up and state the next substantive open question. Stop the scheduler at this milestone or a genuinely user-dependent blocker.",
+  "study": "release-v2-count-replication",
+  "success": "All 16 learning assignments and 256 evaluation assignments have terminal outcomes, original receipts and all attempts are accounted for, independent offline reconstruction agrees, exposure and disjointness checks pass, paired charts and public sanitized report are committed and pushed and remote main is verified. Scientific success includes a null or opposite result.",
+  "training_tasks": 16,
+  "version": 1,
+  "visibility": [
+    "hidden",
+    "count_only"
+  ],
+  "worlds": [
+    "stable",
+    "changed"
+  ]
+}
