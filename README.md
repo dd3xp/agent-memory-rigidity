@@ -8,9 +8,9 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 A new prospective study changes the release contract that determines the correct order of replaying updates and selecting visible observations. The same records can require either reconstructing the latest state before filtering, or replaying only the visible observations. Closed and open conditions retain the same task flow.
 
-The pure transformation kernel has passed six behavioral tests. Physical fixtures, the observed-action environment, a semantic-state continuation graph and the complete zero-model qualification are still in development. **No new model calls have started.** The bounded plan specifies eight fresh learning histories, 16 actual old tasks and 192 matched evaluations comparing facts, an authored procedure and an authored applicability record. Its full manifest and executor must be tested and committed before dispatch.
+The physical task environment, source-history executor and semantic-state continuation graph are implemented. All 83 tests pass, and the complete 192-task scripted grid passes with zero model calls. **The natural model run has not started at this publication point.** The bounded plan specifies eight fresh learning histories, 16 actual old tasks and 192 matched evaluations comparing facts, an authored procedure and an authored applicability record. Its full manifest and executor must be tested and committed before dispatch.
 
-[Prospective protocol](research/protocols/semantic-applicability-20261213.json) · [Semantic kernel](rigidity_benchmark/record_semantics.py)
+[Prospective protocol](research/protocols/semantic-applicability-20261213.json) · [Frozen study and qualification](research/benchmark-results/release-v4-semantic-applicability-20261213/README.md)
 
 ## State-based opportunity diagnostic
 
