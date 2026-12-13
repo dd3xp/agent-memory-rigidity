@@ -21,8 +21,8 @@ LABELS = ("Facts", "+ Procedure", "+ Applicability")
 
 
 def style(ax, title, subtitle):
-    ax.text(0, 1.19, title, transform=ax.transAxes, fontsize=13, weight="bold", color=INK)
-    ax.text(0, 1.07, subtitle, transform=ax.transAxes, fontsize=9, color=SLATE)
+    ax.text(0, 1.26, title, transform=ax.transAxes, fontsize=13, weight="bold", color=INK)
+    ax.text(0, 1.14, subtitle, transform=ax.transAxes, fontsize=9, color=SLATE)
     ax.spines[:].set_visible(False)
     ax.tick_params(length=0, pad=6, colors=SLATE)
     ax.set_axisbelow(True)
@@ -45,7 +45,7 @@ def accuracy(ax, summary, world, title):
     ax.set_yticks([0, 25, 50, 75, 100])
     ax.set_ylabel("Exact delivery (%)", color=SLATE)
     ax.set_xlabel("Available workspaces", color=SLATE)
-    ax.legend(frameon=False, ncol=3, loc="upper left", bbox_to_anchor=(-.02, 1.02),
+    ax.legend(frameon=False, ncol=3, loc="lower left", bbox_to_anchor=(-.02, 1.01),
               fontsize=9, columnspacing=1)
 
 
@@ -70,8 +70,8 @@ def contrasts(ax, summary):
     ax.set_xticks(range(1, 9))
     ax.yaxis.set_major_locator(MaxNLocator(5))
     ax.set_xlabel("Independent source history", color=SLATE)
-    ax.legend(frameon=False, fontsize=8.5, ncol=1, loc="upper left",
-              bbox_to_anchor=(-.02, 1.04), handletextpad=.4)
+    ax.legend(frameon=False, fontsize=8.0, ncol=3, loc="lower left",
+              bbox_to_anchor=(-.02, 1.01), handletextpad=.4)
 
 
 def informed(ax, rows):
@@ -96,7 +96,7 @@ def informed(ax, rows):
     ax.legend(handles=[
         Patch(facecolor=SLATE, label="Future regret"),
         Patch(facecolor="white", edgecolor=SLATE, label="Old-order episode"),
-    ], frameon=False, ncol=2, fontsize=9, loc="upper left", bbox_to_anchor=(-.02, 1.02))
+    ], frameon=False, ncol=2, fontsize=9, loc="lower left", bbox_to_anchor=(-.02, 1.01))
     ax.set_xticks(range(3), LABELS)
     ax.set_ylim(0, 110)
     ax.set_yticks([0, 25, 50, 75, 100])
