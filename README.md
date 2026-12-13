@@ -4,6 +4,14 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Semantic applicability study in development
+
+A new prospective study changes the release contract that determines the correct order of replaying updates and selecting visible observations. The same records can require either reconstructing the latest state before filtering, or replaying only the visible observations. Closed and open conditions retain the same task flow.
+
+The pure transformation kernel has passed six behavioral tests. Physical fixtures, the observed-action environment, a semantic-state continuation graph and the complete zero-model qualification are still in development. **No new model calls have started.** The bounded plan specifies eight fresh learning histories, 16 actual old tasks and 192 matched evaluations comparing facts, an authored procedure and an authored applicability record. Its full manifest and executor must be tested and committed before dispatch.
+
+[Prospective protocol](research/protocols/semantic-applicability-20261213.json) · [Semantic kernel](rigidity_benchmark/record_semantics.py)
+
 ## State-based opportunity diagnostic
 
 The new 304-task evaluation delivered 303 exact releases. GPT-6 Luna tried the old workflow before inspection in **16/152** tasks with a GPT-5.6 Luna procedural note and **0/152** with facts alone. After inspection, costly old-route-directed continuations occurred twice in each arm. The planned high-versus-low opportunity contrast averaged **+5.17 bytes**, with a descriptive 95% history-bootstrap interval from **−450 to +465.5**.

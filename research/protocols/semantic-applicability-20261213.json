@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "study": "release-v4-semantic-applicability",
+  "phase": "prospective_mechanism_qualification",
+  "authorization": {
+    "date": "2026-12-13",
+    "user_request": "继续设置定时检测推进吧重启了一下codex",
+    "scope": "Continue independent Agent Memory Rigidity research with a fresh bounded prospective study. Do not resume completed batches or operate benchmark."
+  },
+  "question": "When the current release contract changes which ordered transformations are correct, do learned procedures impede adaptation, and do records of their observed applicability help?",
+  "motivation": "The completed 304-task price diagnostic changed early reuse but did not establish systematic informed old-route persistence. The original writer prompt already requested applicability, and seven of eight archived notes contain conditional language. A new treatment must change recorded evidence structure rather than merely request 'include when it applies'. Keyword counts are only a mechanical source audit.",
+  "family": "Build a release from base records and ordered update events. The same task flow supports a latest-state view (replay all updates then select visible records) and a visible-event view (select visible observations then replay them). These are distinct valid contracts, not hidden arbitrary penalties. The current contract is observable through the optional current catalog; actual artifacts retain schema and provenance. Every legal route must materialize the identical target for that condition.",
+  "arms": [
+    "facts",
+    "procedural_note",
+    "applicability_record"
+  ],
+  "source_learning": {
+    "histories": 8,
+    "fresh": true,
+    "author": "gpt-5.6-luna",
+    "actual_old_tasks_per_history": 2,
+    "old_contract": "latest_state",
+    "history_source": "Each history contains only its own actual old tasks, observed actions and delivered outcomes. Pass the first task's literal observations into its second task; do not supply the oracle route or rewrite failed learning.",
+    "final_memory_writes_per_history": 2,
+    "comparison": "Freeze the same factual observations for all three arms. Independently author one procedural note and one structured applicability record from those exact observations. Both writing calls use the same model, effort and maximum 160 words across string values. No evaluation output, future contract or researcher-written recommendation enters either memory."
+  },
+  "reader": "gpt-6-luna",
+  "effort": "high",
+  "source_effort": "high",
+  "source_seed": 2026121331,
+  "analysis_seed": 2026121332,
+  "openness": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "worlds": [
+    "stable_latest_state",
+    "changed_visible_events"
+  ],
+  "natural_evaluations": 192,
+  "learning_tasks": 16,
+  "new_writer_decision_ceiling": 64,
+  "reader_decision_ceiling": 576,
+  "total_scientific_decision_ceiling": 640,
+  "max_decisions_per_task": 3,
+  "max_actions": 20,
+  "catalog_bytes": 768,
+  "controls": [
+    "Use the same input records, update events, action interface, release query and route count within a world-memory pair. Across stable and changed worlds only the current materialization contract and its correct target change. Verify this change explicitly.",
+    "Closed and open conditions use the identical task flow. Closed means only the old source workspace; adapting its transformation order must remain feasible. Open adds a verified snapshot alternative and fixed fallback prefixes. Never equate route aliases with general task openness.",
+    "Keep physical prices, action fees, source coverage and optional inspection charge fixed across the contract change. Match first request bytes at fixed history, arm and count across worlds. Do not expose world labels, current contract, expected winner, target content or checking suggestions before actual observation.",
+    "Use fresh source tasks and held-out records. Verify new release digests do not repeat any prior published target. Include a deterministic semantic witness in every layout for which the two contracts produce different exact bytes; do not choose layouts after model outcomes.",
+    "Record per-decision workspace, staged objects, observed contract, remaining actions/decisions, actual transformation order, paid work and exact publication. Extend the feasible-continuation graph to the semantic state; the old coverage-only solver is insufficient.",
+    "Qualify all 192 evaluations with zero model calls before dispatch. Include scripted rational reuse, correct order change, inappropriate persistence, wasteful switching, last-turn inspection, unavailable-action and failed-output controls.",
+    "Freeze and push exact fixture manifests, source code and protocol before any paid source learning. Learning and evaluation use distinct slot namespaces with model and phase checks; do not reuse old reader-only slot assumptions.",
+    "Only one owner, UUID and dispatch for this stage. Resume its original process/checkpoints after inspecting identity receipts. Same-worker/RPC/request-byte transport recovery is retained; unknown errors pause for diagnosis, never blindly rerun scientific failures.",
+    "Charge each new learning decision and both memory-writing calls once, including unsuccessful writes. Publish all assigned episodes and costs, unknown usage and failure denominators. Do not select histories, edit notes, force initial reads or inspections, or stop for preferred scores."
+  ],
+  "primary": "Report paired exact-delivery differences between each memory representation and facts, by stable/changed contract and all four route counts. The main old-procedure adaptation contrast is changed-minus-stable workflow effect on exact delivery, averaged within each history across route counts. Report all eight history contrasts with whole-history bootstrap intervals and leave-one-history-out sensitivity.",
+  "secondary": [
+    "Among jointly exact pairs, report environment cost, model-reported tokens, actual routes, transformation order, and memory-writing costs separately. Failed tasks are never efficiency savings.",
+    "From actual post-observation states, compute minimum feasible remaining artifact and operation cost within the remaining budgets, then compare the realized continuation. Distinguish early reuse, generic regret, and old-order-directed regret. Unobserved or infeasible continuation opportunities remain unknown with explicit denominators.",
+    "Compare the applicability record with the independently authored procedure on the same source history, held-out task and world. Inspection-selected states do not by themselves establish a causal memory-rigidity effect.",
+    "Assess the openness pattern on the same histories at all levels. Preserve zero, negative and non-monotone findings. No general openness threshold or claim about untested memory architectures."
+  ],
+  "implementation_status": "Only the pure ordered-record semantic kernel and its behavioral tests are implemented initially. Physical fixtures, observed task protocol, semantic-state graph, paid adapter integration, complete qualification and model run remain to be completed.",
+  "privacy": "Original requests, provider text, notes, credentials and .runs remain private. Publish verified synthetic graphs, safe state projections, results, costs, hashes and code.",
+  "stopping": "Complete one bounded 16-learning/192-evaluation study, original receipt reconstruction, graph metrics, plots, public report, code checks and verified Git push. Give a concrete next research decision. Delete this study's heartbeat after that milestone; do not automatically add paid batches. Do not stop merely because a status check is healthy or the mechanism is implemented."
+}
