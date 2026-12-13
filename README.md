@@ -4,13 +4,17 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
-## Semantic applicability study in development
+## Semantic applicability: the old procedure did not impede adaptation
 
-A new prospective study changes the release contract that determines the correct order of replaying updates and selecting visible observations. The same records can require either reconstructing the latest state before filtering, or replaying only the visible observations. Closed and open conditions retain the same task flow.
+The new semantic-contract study is complete: **188/192 exact releases** across eight fresh GPT-5.6 Luna learning histories and three GPT-6 Luna memory conditions. Facts alone delivered 62/64, facts plus the learned procedure 64/64, and facts plus a structured applicability record 62/64. All stable-contract tasks succeeded.
 
-The physical task environment, source-history executor and semantic-state continuation graph are implemented. All 83 tests pass, and the complete 192-task scripted grid passes with zero model calls. **The natural model run has not started at this publication point.** The bounded plan specifies eight fresh learning histories, 16 actual old tasks and 192 matched evaluations comparing facts, an authored procedure and an authored applicability record. Its full manifest and executor must be tested and committed before dispatch.
+The current contract changes the correct order of replaying updates and selecting visible observations. The first request does not reveal which contract applies, and catalog inspection remains optional. The planned procedure-minus-facts change effect was +6.25 percentage points, with a descriptive whole-history interval from 0 to +12.5. These data do not support harmful ordinary procedures or increasing harm with more available workspaces.
 
-[Prospective protocol](research/protocols/semantic-applicability-20261213.json) · [Frozen study and qualification](research/benchmark-results/release-v4-semantic-applicability-20261213/README.md)
+All four failed releases first violated the inspection-batch rule. The sole wrong old-order attempt after learning the changed contract recovered on the final decision. The next design decision is to isolate that interface contribution before another semantic comparison.
+
+[Full report and costs](research/benchmark-results/release-v4-semantic-applicability-20261213/README.md) | [Chinese explanation](research/benchmark-results/release-v4-semantic-applicability-20261213/REPORT.zh-CN.md) | [Next decision](research/benchmark-results/release-v4-semantic-applicability-20261213/next-decision.json)
+
+![Semantic delivery, history contrasts and informed continuation errors](research/benchmark-results/release-v4-semantic-applicability-20261213/charts/semantic-effects.svg)
 
 ## State-based opportunity diagnostic
 
