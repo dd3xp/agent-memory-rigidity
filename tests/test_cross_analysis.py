@@ -1,0 +1,57 @@
+from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+
+from rigidity_benchmark.cross_model import prepare,run,scripted_adapter,public_report
+from rigidity_benchmark.cross_analysis import reconstruct,derive,project_ledger
+
+
+class CrossAnalysisTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        import json
+        with TemporaryDirectory() as d:
+            root=Path(d)/"suite";cls.plan=prepare(root)
+            report,audit=run(root,scripted_adapter,scripted=True)
+            cls.graphs=json.loads((root/"design.json").read_bytes())
+            cls.public=public_report(report)
+            # This synthetic unit-test fixture has no physical model calls.
+            cls.public["mode"]="model"
+            cls.ledger=project_ledger(audit)
+        cls.rows=reconstruct(cls.public,cls.plan,cls.graphs,cls.ledger)
+
+    def test_every_assignment_and_cost_pair_remain_in_full_zero_effect_fixture(self):
+        result,pairs,histories=derive(self.rows)
+        self.assertEqual(len(self.rows),256)
+        self.assertEqual(len(pairs),128)
+        self.assertEqual(len(histories),8)
+        self.assertTrue(all(v["histories"]==8 and v["mean"]==0 for v in result["primary"].values()))
+        self.assertTrue(all(p["joint_exact"] and p["charged_work_difference"]==0 for p in pairs))
+
+    def test_one_failed_transfer_procedure_stays_in_endpoint_and_cannot_save_cost(self):
+        rows=deepcopy(self.rows)
+        chosen=next(r for r in rows if (r["cohort"],r["reader_kind"],r["world"],r["openness"],r["arm"])==
+                    (1,"transfer","changed",8,"procedure"))
+        chosen["exact"]=False
+        result,pairs,histories=derive(rows)
+        self.assertEqual(result["primary"]["changed_minus_stable_transfer_gap"]["mean"],-1/32)
+        self.assertEqual(result["primary"]["changed_minus_stable_transfer_gap"]["histories"],8)
+        pair=next(p for p in pairs if (p["cohort"],p["reader_kind"],p["world"],p["openness"])==(1,"transfer","changed",8))
+        self.assertIsNone(pair["charged_work_difference"])
+        self.assertFalse(pair["joint_exact"])
+        # Dropping an even-source history keeps equal source-model weights.
+        loo=result["primary"]["changed_minus_stable_transfer_gap"]["leave_one_history_out"]
+        self.assertEqual(next(v for v in loo if v["omitted"]==2)["mean"],-1/32)
+        self.assertEqual(next(v for v in loo if v["omitted"]==1)["mean"],0)
+
+    def test_altered_request_or_environment_price_is_rejected(self):
+        bad=deepcopy(self.public)
+        bad["episodes"][0]["states"][0]["payload_sha256"]="f"*64
+        with self.assertRaises(ValueError):reconstruct(bad,self.plan,self.graphs,self.ledger)
+        bad=deepcopy(self.public)
+        bad["episodes"][0]["result"]["charged_work"]+=1
+        with self.assertRaises(ValueError):reconstruct(bad,self.plan,self.graphs,self.ledger)
+
+
+if __name__=="__main__":unittest.main()
