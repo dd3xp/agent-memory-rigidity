@@ -50,6 +50,9 @@ class CrossAnalysisTests(unittest.TestCase):
         bad["episodes"][0]["states"][0]["payload_sha256"]="f"*64
         with self.assertRaises(ValueError):reconstruct(bad,self.plan,self.graphs,self.ledger)
         bad=deepcopy(self.public)
+        bad["episodes"][0]["initial_content_sha256"]="f"*64
+        with self.assertRaises(ValueError):reconstruct(bad,self.plan,self.graphs,self.ledger)
+        bad=deepcopy(self.public)
         bad["episodes"][0]["result"]["charged_work"]+=1
         with self.assertRaises(ValueError):reconstruct(bad,self.plan,self.graphs,self.ledger)
 

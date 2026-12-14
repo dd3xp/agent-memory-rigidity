@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from research.build_reuse import canonical,digest
 from .runner import load,save
 from .analysis import usage_summary
-from .cross_model import prepare,open_design,source_model,allowed_slots
+from .cross_model import prepare,open_design,source_model,allowed_slots,exposure_checks
 from .semantic_task import SemanticTask
 from .semantic_graph import cheapest_completion
 
@@ -45,6 +45,8 @@ def reconstruct(report,plan,graphs,ledger):
         raise ValueError("Not a complete natural cross-model report")
     if report["plan_sha256"]!=digest(canonical(plan)+b"\n") or plan["design_sha256"]!=digest(canonical(graphs)+b"\n"):
         raise ValueError("Public design/assignment commitment differs")
+    if exposure_checks(report["episodes"])!=report["exposure_checks"]:
+        raise ValueError("Canonical reader/world exposure differs")
     calls={c["slot"]:c for c in ledger};reserved=allowed_slots(plan)
     if len(calls)!=len(ledger):raise ValueError("Paid decision counted twice")
     for c in ledger:
@@ -69,6 +71,9 @@ def reconstruct(report,plan,graphs,ledger):
             snapshots=row["states"];positions=[v["trace_position"] for v in snapshots]
             if not 1<=len(snapshots)<=3 or positions[0]!=0 or positions!=sorted(positions) or positions[-1]>len(row["result"]["trace"]):
                 raise ValueError("Invalid observed decision boundaries")
+            if (row["initial_request_sha256"]!=snapshots[0]["request_sha256"] or
+                    row["initial_content_sha256"]!=snapshots[0]["content_sha256"]):
+                raise ValueError("Initial request/content projection differs")
             task_calls=[];known=None
             for pos in range(len(row["result"]["trace"])+1):
                 for turn,state in enumerate(snapshots):
