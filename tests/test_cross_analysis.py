@@ -5,6 +5,7 @@ import unittest
 
 from rigidity_benchmark.cross_model import prepare,run,scripted_adapter,public_report
 from rigidity_benchmark.cross_analysis import reconstruct,derive,project_ledger
+from rigidity_benchmark.cross_diagnostics import describe
 
 
 class CrossAnalysisTests(unittest.TestCase):
@@ -44,6 +45,25 @@ class CrossAnalysisTests(unittest.TestCase):
         loo=result["primary"]["changed_minus_stable_transfer_gap"]["leave_one_history_out"]
         self.assertEqual(next(v for v in loo if v["omitted"]==2)["mean"],-1/32)
         self.assertEqual(next(v for v in loo if v["omitted"]==1)["mean"],0)
+
+    def test_rejected_source_memory_stays_assigned_and_has_labeled_secondary_subset(self):
+        report=deepcopy(self.public);rows=deepcopy(self.rows)
+        report["histories"][0]["write"]["accepted"]=False
+        for row in rows:
+            if row["cohort"]==1:row["memory_exposed"]=False
+        _,pairs,_=derive(rows)
+        outputs=describe(report,self.ledger,rows,pairs)
+        strata=outputs["source-strata.json"]
+        self.assertEqual(len(strata["groups"]),16)
+        self.assertTrue(all(g["assigned"]==16 and g["independent_histories"]==4 for g in strata["groups"]))
+        self.assertEqual(sum(g["assigned"] for g in strata["groups"]),256)
+        secondary=strata["accepted_memory_only_secondary"]
+        self.assertEqual(secondary["accepted_histories"],list(range(2,9)))
+        self.assertTrue(all(v["histories"]==7 and v["pairs"]==28 for v in secondary["effects"]))
+        self.assertEqual(outputs["trajectory-diagnostics.json"]["failed_deliveries"],0)
+        self.assertEqual(len(outputs["openness-details.json"]["all_assigned"]),16)
+        rows[0]["memory_exposed"]=not rows[0]["memory_exposed"]
+        with self.assertRaises(ValueError):describe(report,self.ledger,rows,pairs)
 
     def test_altered_request_or_environment_price_is_rejected(self):
         bad=deepcopy(self.public)
