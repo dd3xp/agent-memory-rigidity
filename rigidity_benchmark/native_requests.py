@@ -36,7 +36,7 @@ class NativeRequest:
         else:
             body = {"model":self.model,"input":[{"role":"user","content":[{"type":"input_text","text":text}]}],
                     "instructions":INSTRUCTION,"reasoning":{"effort":"high"},"stream":True,"store":False,
-                    "max_output_tokens":OUTPUT_CAP}
+                    }
         return canonical(body)
 
     @property

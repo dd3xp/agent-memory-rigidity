@@ -6,6 +6,16 @@ def blank_usage():
     return {"input_tokens":None,"output_tokens":None,"output_tokens_details":{"reasoning_tokens":None}}
 
 
+def enforce_output_budget(provider):
+    # Subscription Responses does not accept a provider-side token cap.
+    # Reject an over-budget answer before the task can consume its actions.
+    tokens=(provider.get("usage") or {}).get("output_tokens")
+    if provider.get("status")=="completed" and type(tokens) is int and tokens>8192:
+        provider["status"]="output_limit"
+        provider["output_budget_rejection"]={"reported_output_tokens":tokens,"cap":8192}
+    return provider
+
+
 def decode_google(raw):
     try:
         value=json.loads(raw)
@@ -24,8 +34,8 @@ def decode_google(raw):
     if finish not in statuses:
         return {"error":"unknown_native_finish","usage":normalized,"finish_reason":finish}
     text="".join(p.get("text","") for p in candidate.get("content",{}).get("parts",[]) if not p.get("thought",False))
-    return {"id":value.get("responseId"),"model":value.get("modelVersion"),"status":statuses[finish],
-            "response":text,"reported_effort":None,"usage":normalized,"native_usage":usage,"finish_reason":finish}
+    return enforce_output_budget({"id":value.get("responseId"),"model":value.get("modelVersion"),"status":statuses[finish],
+            "response":text,"reported_effort":None,"usage":normalized,"native_usage":usage,"finish_reason":finish})
 
 
 def decode_responses(raw):
@@ -44,10 +54,10 @@ def decode_responses(raw):
         if kind=="response.completed" or output_limit:
             text="".join(p.get("text","") for item in response.get("output",[]) if item.get("type")=="message"
                          for p in item.get("content",[]) if p.get("type")=="output_text")
-            return {"id":response.get("id"),"model":response.get("model"),
+            return enforce_output_budget({"id":response.get("id"),"model":response.get("model"),
                     "status":"output_limit" if output_limit else response.get("status"),
                     "response":text,"reported_effort":(response.get("reasoning") or {}).get("effort"),
-                    "usage":response.get("usage") or blank_usage()}
+                    "usage":response.get("usage") or blank_usage()})
         if kind in ("response.failed","error"):
             return {"error":kind,"usage":latest_usage}
     return {"error":"incomplete_responses_stream","usage":latest_usage}

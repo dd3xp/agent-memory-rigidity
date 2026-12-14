@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "study": "release-v5-cross-model-memory",
+  "date": "2026-12-14",
+  "kind": "operator_transport_compatibility_repair",
+  "original_executor_commit": "2b2dcbec13a66ebd724f26f2ef1b7462a84b5696",
+  "diagnosis": "The subscription Responses route returned HTTP400: max_output_tokens is unsupported by this subscription route.",
+  "rejected_uncompleted_slots": [
+    66,
+    78,
+    90,
+    96,
+    99
+  ],
+  "accepted_transfer_reader_responses_before_repair": 0,
+  "change": "Omit only the unsupported provider-side max_output_tokens field for GPT-6 Luna. Preserve the 8192-output-token evaluator admission ceiling: an answer reporting more output tokens is an output-budget failure before any task actions are consumed. Gemini keeps its already-used native provider cap. Missing usage stays unknown.",
+  "unchanged": [
+    "All 8 original histories, including the failed memory write.",
+    "All completed source learning and model calls, with their literal responses.",
+    "Exact task content, maps, targets, prices, budgets of 3 decisions and 20 actions, high effort, model identities and assignments.",
+    "No completed scientific failure is retried; no additional batch or task is created."
+  ],
+  "recovery": "Keep each original rejected request/body and HTTP400 raw response. Register the five exact operator request revisions. Same-byte transient recovery remains the default within each request revision; these five changed-byte repairs are reported separately with unknown original failure usage.",
+  "qualification": "New native behavior tests, full zero-model evaluation grid and frozen source package published before continuation. Only the confirmed exited original driver may be continued. Cached completed RPCs reconstruct locally without new charges.",
+  "exposure": "Canonical corrected native requests and model-facing task content remain matched between worlds/readers. The five earlier rejected physical format variants are separately disclosed rather than asserted byte-identical to the corrected request.",
+  "limitation": "The subscription route cannot enforce a provider-side cap. Over-budget outputs are rejected by the evaluator and their full actual token cost remains charged. Equal admitted output budgets do not imply equal provider compute."
+}

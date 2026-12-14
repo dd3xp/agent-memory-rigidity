@@ -84,6 +84,35 @@ def normalize(kind,status,headers,raw,failure):
     return decode(kind,raw)
 
 
+def attempt_binding(root,req,meta):
+    if (meta["request_sha256"],meta["payload_sha256"])==(req.sha256,req.payload_sha256):
+        return "current"
+    proof=root/"operator-request-repair-v1.json"
+    if not proof.exists():
+        raise ValueError("Attempt has different native request bytes")
+    repairs=load(proof)["repairs"]
+    if req.slot not in repairs or req.model!="gpt-6-luna" or req.kind!="responses" or meta["ordinal"]!=1:
+        raise ValueError("No approved exact operator format repair")
+    repair=repairs[req.slot]
+    old_body=(root/repair["old_body"]).read_bytes()
+    old_meta=load(root/repair["old_metadata"])
+    if (digest(old_body)!=repair["old_payload_sha256"] or
+            digest((root/repair["old_metadata"]).read_bytes())!=repair["old_metadata_sha256"] or
+            meta["request_sha256"]!=old_meta["request_sha256"] or
+            meta["payload_sha256"]!=old_meta["payload_sha256"] or
+            old_meta["content_sha256"]!=req.content_sha256):
+        raise ValueError("Operator repair does not preserve original evidence or prompt")
+    value=json.loads(old_body)
+    if value.pop("max_output_tokens",None)!=8192 or canonical(value)!=req.wire_bytes():
+        raise ValueError("Operator repair changed more than the unsupported transport field")
+    rejected=(root/"attempts"/meta["raw_response"]).read_bytes()
+    error_body=json.loads(rejected).get("error") or {}
+    if (meta["http_status"]!=400 or error_body.get("message")!=
+            "max_output_tokens is unsupported by this subscription route"):
+        raise ValueError("Unknown 400 is not an authorized format repair")
+    return "operator_format_v1"
+
+
 class NativeArchive:
     def __init__(self,root):
         self.root=Path(root);self.slots=set();self.attempts=set()
@@ -101,8 +130,9 @@ class NativeArchive:
             if name!=f"{req.slot}.attempt-{ordinal}.json" or name in self.attempts:
                 raise ValueError("Physical attempt order or ownership differs")
             path=self.root/"attempts"/name;meta=load(path)
-            if (meta["slot"],meta["ordinal"],meta["request_sha256"],meta["payload_sha256"],meta["model"])!=(req.slot,ordinal,req.sha256,req.payload_sha256,req.model):
-                raise ValueError("Attempt is not the same model/RPC/bytes")
+            if (meta["slot"],meta["ordinal"],meta["model"])!=(req.slot,ordinal,req.model):
+                raise ValueError("Attempt is not the same model/RPC")
+            binding=attempt_binding(self.root,req,meta)
             raw=(self.root/"attempts"/meta["raw_response"]).read_bytes()
             if digest(raw)!=meta["raw_sha256"]:raise ValueError("Original native raw bytes changed")
             provider=normalize(req.kind,meta["http_status"],meta["headers"],raw,meta["network_error"])
@@ -110,13 +140,20 @@ class NativeArchive:
             if final is not None:
                 if "error" not in final:
                     raise ValueError("A completed call was charged again")
-                previous_delay=retry_delay(final,previous_meta["headers"],previous_meta["completed_unix"],ordinal-1)
-                not_before=previous_meta.get("retry_at_unix")
-                if previous_delay is None or not_before is None or meta["started_unix"] < not_before:
-                    raise ValueError("Retry does not honor the original known-error/backoff boundary")
+                if not (previous_binding=="operator_format_v1" and binding=="current"):
+                    previous_delay=retry_delay(final,previous_meta["headers"],previous_meta["completed_unix"],ordinal-1)
+                    not_before=previous_meta.get("retry_at_unix")
+                    if previous_delay is None or not_before is None or meta["started_unix"] < not_before:
+                        raise ValueError("Retry does not honor the original known-error/backoff boundary")
             final=provider
             previous_meta=meta
-            attempts.append(attempt_projection(provider,digest(path.read_bytes())))
+            previous_binding=binding
+            projected=attempt_projection(provider,digest(path.read_bytes()))
+            if binding=="operator_format_v1":
+                projected["operator_transport_format_repair"]=True
+                projected["original_payload_sha256"]=meta["payload_sha256"]
+                projected["canonical_payload_sha256"]=req.payload_sha256
+            attempts.append(projected)
             self.attempts.add(name)
         if final is None or final.get("error") or final.get("model")!=req.model or not final.get("id"):
             raise ValueError("Terminal native provider identity is not verified")
@@ -167,11 +204,12 @@ class DurableNative:
             intent=self.root/"attempts"/f"{req.slot}.attempt-{ordinal}.started"
             if target.exists():
                 previous=load(target)
-                if previous["request_sha256"]!=req.sha256:raise ValueError("Existing attempt has different bytes")
+                binding=attempt_binding(self.root,req,previous)
                 names.append(name);first=min(first,previous["started_unix"])
                 if not previous["provider"].get("error"):
                     provider=previous["provider"];break
                 earliest=previous.get("retry_at_unix") or 0
+                if binding=="operator_format_v1":earliest=self.clock()
                 if not earliest:raise InfrastructurePause("Historical unknown transport error requires diagnosis")
                 ordinal+=1;continue
             if intent.exists():raise InfrastructurePause("Unresolved send intent: usage and delivery are unknown")

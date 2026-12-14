@@ -89,7 +89,7 @@ class CrossModelTests(unittest.TestCase):
             if req.kind=="google":
                 self.assertEqual(body["generationConfig"]["thinkingConfig"]["thinkingLevel"],"HIGH")
                 self.assertEqual(body["generationConfig"]["maxOutputTokens"],8192)
-            else:self.assertEqual(body["max_output_tokens"],8192)
+            else:self.assertNotIn("max_output_tokens",body)
         with self.assertRaises(ValueError):
             NativeRequest("formal-001","unknown-model",{}).wire_bytes()
 

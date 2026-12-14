@@ -6,6 +6,7 @@ from rigidity_benchmark.native_codec import decode_google,decode_responses
 from rigidity_benchmark.native_requests import NativeRequest
 from rigidity_benchmark.durable_native import DurableNative,NativeArchive,InfrastructurePause
 from rigidity_benchmark.runner import save
+from research.build_reuse import canonical,digest
 
 
 def google(model="gemini-3.1-flash-lite",finish="STOP",thoughts=3):
@@ -77,6 +78,48 @@ class NativeTransportTests(unittest.TestCase):
                             sender=lambda *args:self.fail("Unresolved intent must not be resent"))
             save(Path(d)/"attempts/formal-001.attempt-1.started",{"unknown":True})
             with self.assertRaises(InfrastructurePause):a(req)
+
+    def test_exact_operator_repair_preserves_rejected_request_and_blocks_other_changes(self):
+        with TemporaryDirectory() as d:
+            root=Path(d);req=NativeRequest("formal-066","gpt-6-luna",{"task":"fixed"})
+            revision=root/"request-revisions";revision.mkdir()
+            old=canonical(json.loads(req.wire_bytes())|{"max_output_tokens":8192})
+            old_payload=digest(old)
+            old_sha=digest(canonical({"model":req.model,"method":"POST","path":req.path,"payload_sha256":old_payload}))
+            old_meta={"request_sha256":old_sha,"payload_sha256":old_payload,"content_sha256":req.content_sha256}
+            (revision/"old.body").write_bytes(old);save(revision/"old.json",old_meta)
+            repair={"repairs":{req.slot:{"old_body":"request-revisions/old.body","old_metadata":"request-revisions/old.json",
+                    "old_payload_sha256":old_payload,"old_metadata_sha256":digest((revision/"old.json").read_bytes())}}}
+            save(root/"operator-request-repair-v1.json",repair)
+            (root/"attempts").mkdir()
+            raw=b'{"error":{"message":"max_output_tokens is unsupported by this subscription route","type":"api_error"}}'
+            (root/"attempts/formal-066.attempt-1.response").write_bytes(raw)
+            from rigidity_benchmark.durable_native import normalize
+            save(root/"attempts/formal-066.attempt-1.json",{
+                "slot":req.slot,"ordinal":1,"model":req.model,"kind":"responses","request_sha256":old_sha,
+                "payload_sha256":old_payload,"started_unix":100,"completed_unix":101,"http_status":400,
+                "headers":{},"network_error":None,"raw_response":"formal-066.attempt-1.response",
+                "raw_sha256":digest(raw),"provider":normalize("responses",400,{},raw,None),"retry_at_unix":None})
+            event={"type":"response.completed","response":{"id":"new-response","model":req.model,"status":"completed",
+                   "reasoning":{"effort":"high"},"output":[],"usage":{"input_tokens":10,"output_tokens":7,"output_tokens_details":{"reasoning_tokens":3}}}}
+            sent=[]
+            def sender(url,body,key,kind):
+                sent.append(body)
+                return 200,{},b"data: "+json.dumps(event).encode()+b"\n",None
+            adapter=DurableNative(root,{req.slot:{"model":req.model}},{"responses":"https://example.invalid"},
+                                  {"responses":"private"},sender=sender,clock=lambda:200.0)
+            reply=adapter(req)
+            self.assertEqual(sent,[req.wire_bytes()])
+            self.assertEqual(len(reply.attempts),2)
+            self.assertTrue(reply.attempts[0]["operator_transport_format_repair"])
+            self.assertIsNone(reply.attempts[0]["usage"]["input_tokens"])
+            archive=NativeArchive(root);archive(req);archive.complete()
+            (revision/"old.body").write_bytes(b"changed")
+            with self.assertRaises(ValueError):NativeArchive(root)(req)
+        event["response"]["usage"]["output_tokens"]=8193
+        parsed=decode_responses(b"data: "+json.dumps(event).encode()+b"\n")
+        self.assertEqual(parsed["status"],"output_limit")
+        self.assertEqual(parsed["output_budget_rejection"]["cap"],8192)
 
     def test_actual_model_identity_mismatch_is_not_accepted(self):
         with TemporaryDirectory() as d:
