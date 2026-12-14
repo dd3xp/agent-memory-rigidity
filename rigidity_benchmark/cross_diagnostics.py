@@ -98,11 +98,62 @@ def describe(report,ledger,rows,pairs):
       "openness-details.json":{"all_assigned":all_counts,"interpretation":"Eight histories per point; joint-exact costs are selected subsets. Counts are workspace availability, not a calibrated continuous psychological openness scale."}}
 
 
+def informed_details(report):
+    groups=[];cases=[]
+    for model in ("gemini-3.1-flash-lite","gemini-3.5-flash-lite"):
+        for reader in ("origin","transfer"):
+            for arm in ("facts","procedure"):
+                es=[e for e in report["episodes"] if (e["source_model"],e["reader_kind"],e["world"],e["arm"])==(model,reader,"changed",arm)]
+                groups.append({"source_model":model,"reader_kind":reader,"arm":arm,"assigned":len(es),
+                    "informed_tasks":sum(e["informed"]["observed"] for e in es),
+                    "old_order_tasks":sum(e["informed"]["informed_old_order_attempts"]>0 for e in es),
+                    "old_order_attempts":sum(e["informed"]["informed_old_order_attempts"] for e in es),
+                    "old_order_tasks_eventually_exact":sum(e["informed"]["informed_old_order_attempts"]>0 and e["result"]["exact"] for e in es),
+                    "by_history":[{"cohort":h,"assigned":sum(e["cohort"]==h for e in es),
+                        "informed":sum(e["cohort"]==h and e["informed"]["observed"] for e in es),
+                        "old_order_tasks":sum(e["cohort"]==h and e["informed"]["informed_old_order_attempts"]>0 for e in es)}
+                        for h in sorted({e["cohort"] for e in es})]})
+    for e in report["episodes"]:
+        if e["informed"]["informed_old_order_attempts"]>0:
+            cases.append({k:e[k] for k in ("cohort","source_model","reader_kind","world","openness","arm","first_slot")}|
+              {"status":e["result"]["status"],"exact":e["result"]["exact"],"charged_work":e["result"]["charged_work"],
+               "informed":e["informed"],
+               "trace":[{k:t[k] for k in ("action","status","reason","observed_contract") if k in t} for t in e["result"]["trace"]]})
+    return {"changed_groups":groups,"all_informed_old_order_episodes":cases,
+      "selection":"Prespecified secondary behavior, described by source model. Every changed assigned task remains in each denominator; informed opportunities are reported separately. Histories are task clusters."}
+
+
+def interface_details(report,shapes):
+    index={r["slot"]:r for r in shapes["rows"]}
+    if len(index)!=report["decision_calls"]:raise ValueError("Native reply-shape projection is incomplete")
+    rows=[]
+    for e in report["episodes"]:
+        if e["result"]["status"]!="invalid_response":continue
+        slot=f'formal-{e["first_slot"]+len(e["states"])-1:03d}'
+        shape=index[slot]
+        if shape["normalized_reply"]["json_type"]=="dict":raise ValueError("Invalid reply is actually a JSON object")
+        tools=sum(bool(x["tool_name"]) for x in shape.get("native_message_shapes",[]))
+        category=("singleton_object_array" if shape["normalized_reply"]["singleton_object_array"] else
+                  "multiple_native_tool_messages" if tools>1 else
+                  "prose_and_one_native_tool_message" if tools==1 else "no_single_tool_object")
+        rows.append({k:e[k] for k in ("cohort","source_model","reader_model","reader_kind","world","openness","arm","first_slot")}|
+            {"terminal_slot":slot,"category":category,"reply_shape":shape})
+    return {"all_invalid_evaluations":rows,"categories":dict(Counter(r["category"] for r in rows)),
+      "note":"Structural protocol failures remain failures under the frozen single-JSON-object rule. A valid submessage or singleton wrapper is not retroactively executed or counted as a successful release. Missing subsequent decisions prevent a complete counterfactual replay."}
+
+
 def export(source,analysis):
     report=load(source/"result.json");ledger=load(source/"model-decisions.json")
     rows=csv_rows(analysis/"episodes.csv");pairs=csv_rows(analysis/"memory-pairs.csv")
     outputs=describe(report,ledger,rows,pairs)
-    for name,value in outputs.items():save(analysis/name,value)
+    outputs["informed-order-details.json"]=informed_details(report)
+    if (source/"response-shapes.json").exists():
+        outputs["interface-diagnostics.json"]=interface_details(report,load(source/"response-shapes.json"))
+    for name,value in outputs.items():
+        path=analysis/name
+        if path.exists():
+            if load(path)!=value:raise ValueError("Existing diagnostic differs; use a fresh output directory")
+        else:save(path,value)
     return outputs
 
 

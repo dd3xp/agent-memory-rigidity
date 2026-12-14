@@ -5,7 +5,7 @@ import unittest
 
 from rigidity_benchmark.cross_model import prepare,run,scripted_adapter,public_report
 from rigidity_benchmark.cross_analysis import reconstruct,derive,project_ledger
-from rigidity_benchmark.cross_diagnostics import describe
+from rigidity_benchmark.cross_diagnostics import describe,informed_details,interface_details
 
 
 class CrossAnalysisTests(unittest.TestCase):
@@ -62,8 +62,28 @@ class CrossAnalysisTests(unittest.TestCase):
         self.assertTrue(all(v["histories"]==7 and v["pairs"]==28 for v in secondary["effects"]))
         self.assertEqual(outputs["trajectory-diagnostics.json"]["failed_deliveries"],0)
         self.assertEqual(len(outputs["openness-details.json"]["all_assigned"]),16)
+        informed=informed_details(report)
+        self.assertEqual(len(informed["changed_groups"]),8)
+        self.assertTrue(all(g["assigned"]==16 and g["old_order_tasks"]==0 for g in informed["changed_groups"]))
         rows[0]["memory_exposed"]=not rows[0]["memory_exposed"]
         with self.assertRaises(ValueError):describe(report,self.ledger,rows,pairs)
+
+    def test_structural_reply_violations_are_diagnosed_without_rescoring(self):
+        report=deepcopy(self.public)
+        episode=report["episodes"][0];episode["result"].update(exact=False,status="invalid_response")
+        slot=f'formal-{episode["first_slot"]+len(episode["states"])-1:03d}'
+        shapes={"rows":[{"slot":c["slot"],"normalized_reply":{"json_type":"dict","singleton_object_array":False}}
+                        for c in self.ledger]}
+        chosen=next(r for r in shapes["rows"] if r["slot"]==slot)
+        chosen["normalized_reply"]={"json_type":"list","singleton_object_array":True}
+        result=interface_details(report,shapes)
+        self.assertEqual(result["categories"],{"singleton_object_array":1})
+        self.assertFalse(episode["result"]["exact"])
+        chosen["normalized_reply"]={"json_type":"not_json","singleton_object_array":False}
+        chosen["native_message_shapes"]=[{"tool_name":"inspect_catalog"},{"tool_name":"execute"}]
+        self.assertEqual(interface_details(report,shapes)["categories"],{"multiple_native_tool_messages":1})
+        shapes["rows"].pop()
+        with self.assertRaises(ValueError):interface_details(report,shapes)
 
     def test_altered_request_or_environment_price_is_rejected(self):
         bad=deepcopy(self.public)
