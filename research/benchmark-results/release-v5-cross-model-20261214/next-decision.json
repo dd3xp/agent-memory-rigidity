@@ -1,0 +1,74 @@
+{
+  "study": "release-v5-cross-model-memory",
+  "status": "bounded_batch_complete",
+  "date": "2026-12-14",
+  "observations": {
+    "evaluations": 256,
+    "exact": 227,
+    "learning_exact": "16/16",
+    "accepted_memory_writes": "7/8",
+    "gemini35_own_changed_informed_old_order": {
+      "procedure": "12/16",
+      "facts": "1/16",
+      "independent_histories": 4,
+      "informed_both_arms": "16/16",
+      "procedure_by_history": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "facts_by_history": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "eventual_corrections_of_procedure_errors": "11/12"
+    },
+    "transfer_interaction_mean": 0.03125,
+    "source_stratified_history_interval": [
+      -0.1875,
+      0.21875
+    ],
+    "interface_failure_categories": {
+      "singleton_object_array": 15,
+      "prose_and_one_native_tool_message": 8,
+      "multiple_native_tool_messages": 4,
+      "no_single_tool_object": 1
+    },
+    "monotonic_openness_harm_supported": false,
+    "source_benefit_and_transfer_harm_supported": false
+  },
+  "next_priority": "Qualify provider-native single-tool serialization at zero model cost before another semantic batch. Preserve exact task geometry and learning provenance.",
+  "prospective_followup": {
+    "source": "Fresh independent Gemini 3.5 histories, not selected successful histories from this batch",
+    "readers": [
+      "Original Gemini 3.5",
+      "GPT-6 Luna"
+    ],
+    "comparison": "Identical observed old facts, with and without the model's own unedited procedure",
+    "tasks": "Same stable/changed semantic task family and 1/2/4/8-workspace grid; new held-out records",
+    "primary_candidate": "History-level difference in old-order attempts at genuinely informed feasible states; retain observed and assigned denominators. Freeze exact estimator before any new model call.",
+    "secondary": [
+      "Exact delivery with all assigned failures",
+      "Graph-minimal future work at real decision states",
+      "Actual routes and recoveries",
+      "All learning/writing/model/failed-attempt costs"
+    ],
+    "interface_gate": "Behavioral tests must preserve one tool decision per call and prevent executing both inspect and action tails. Native schema support must be verified on each route; unknown transport errors pause.",
+    "no_retrospective_rescoring": true
+  },
+  "this_turn": {
+    "new_paid_batches_after_this_batch": 0,
+    "new_automations": 0,
+    "reconstruction_model_calls": 0
+  },
+  "not_claimed": [
+    "A universal openness threshold",
+    "General stronger-model vulnerability",
+    "Direct observation of internal memory use",
+    "That format failures are semantic rigidity",
+    "Improvement over the prior interface from an uncontrolled cross-study comparison"
+  ]
+}

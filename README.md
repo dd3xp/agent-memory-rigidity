@@ -4,11 +4,17 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
-## Cross-model transfer study: frozen before dispatch
+## Cross-model transfer: a localized trajectory signal
 
-The next bounded study uses Gemini 3.1 and 3.5 Flash Lite as source learners. Eight fresh histories will each be tested by the original model and GPT-6 Luna with the same facts, with or without the source model's own procedure, under stable and changed contracts and all four workspace counts. The full 256-task zero-model grid and 101 code tests pass; no scientific model request has been made at this publication point.
+The completed 256-task study found that Gemini 3.5 tried its old processing order after observing the changed contract in **12/16 tasks with its own procedure, versus 1/16 with facts alone**. Each of four independent source histories showed this pattern. Eleven of the twelve procedure errors later corrected, so eventual success hid most of the detour.
 
-[Prospective protocol](research/protocols/cross-model-memory-20261214.json) | [Frozen source and qualification](research/benchmark-results/release-v5-cross-model-20261214/README.md)
+The broader transfer hypothesis did not hold: original readers delivered 56/64 in each memory arm, while GPT-6 Luna delivered 56/64 with facts and 59/64 with procedures. The prespecified transfer interaction was +3.125 percentage points, with a descriptive source-stratified history interval of -18.750 to +21.875. There was no monotonic increase in harm with workspace count. Output-format failures remain in all assigned denominators.
+
+Both Gemini source models completed their 16 old tasks in total; seven of eight memory writes were accepted. All 545 physical requests and 256 evaluations were independently reconstructed with zero new calls. The next design priority is native tool-interface qualification and fresh-history replication of the Gemini 3.5 informed-order effect.
+
+[Full report, actual routes and costs](research/benchmark-results/release-v5-cross-model-20261214/README.md) | [Chinese explanation](research/benchmark-results/release-v5-cross-model-20261214/REPORT.zh-CN.md) | [Verified evidence](research/benchmark-results/release-v5-cross-model-20261214/verification.json) | [Next decision](research/benchmark-results/release-v5-cross-model-20261214/next-decision.json)
+
+![Eight source histories, stable and changed tasks, individual contrasts and paired costs](research/benchmark-results/release-v5-cross-model-20261214/charts/transfer-effects.svg)
 
 ## Semantic applicability: the old procedure did not impede adaptation
 
