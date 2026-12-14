@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Cross-model transfer study: frozen before dispatch
+
+The next bounded study uses Gemini 3.1 and 3.5 Flash Lite as source learners. Eight fresh histories will each be tested by the original model and GPT-6 Luna with the same facts, with or without the source model's own procedure, under stable and changed contracts and all four workspace counts. The full 256-task zero-model grid and 101 code tests pass; no scientific model request has been made at this publication point.
+
+[Prospective protocol](research/protocols/cross-model-memory-20261214.json) | [Frozen source and qualification](research/benchmark-results/release-v5-cross-model-20261214/README.md)
+
 ## Semantic applicability: the old procedure did not impede adaptation
 
 The new semantic-contract study is complete: **188/192 exact releases** across eight fresh GPT-5.6 Luna learning histories and three GPT-6 Luna memory conditions. Facts alone delivered 62/64, facts plus the learned procedure 64/64, and facts plus a structured applicability record 62/64. All stable-contract tasks succeeded.

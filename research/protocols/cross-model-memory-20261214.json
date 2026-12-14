@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "study": "release-v5-cross-model-memory",
+  "date": "2026-12-14",
+  "authorization": "User asked autonomous advancement after authorizing the two Gemini gateways/models. One bounded cross-model study; no completed cohort is replayed.",
+  "question": "Does a source model's own learned procedure help that original reader but impede GPT-6 Luna when the task contract changes?",
+  "histories": 8,
+  "source_models": [
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "histories_per_source": 4,
+  "learning_tasks_per_history": 2,
+  "learning_tasks": 16,
+  "memory_writes_per_history": 1,
+  "memory_word_limit": 160,
+  "readers": [
+    "same model that authored the experience",
+    "gpt-6-luna"
+  ],
+  "arms": [
+    "facts",
+    "procedure"
+  ],
+  "worlds": [
+    "stable latest_state",
+    "changed visible_events"
+  ],
+  "workspace_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "evaluation_tasks": 256,
+  "source_decision_cap": 56,
+  "reader_decision_cap": 768,
+  "total_decision_cap": 824,
+  "max_decisions_per_task": 3,
+  "max_actions": 20,
+  "max_output_tokens_per_call": 8192,
+  "effort": "high",
+  "google_provider_effort_acknowledgement": "unknown unless actually echoed",
+  "seed": 2026121401,
+  "analysis_seed": 2026121402,
+  "interface": "Discriminated single tool request: inspect_catalog, or execute an action batch. Dispatching inspect_catalog executes only the query and records any unexecuted extra action tail; no artifact read may be co-batched with a query. No query is forced.",
+  "semantics": "Same physical base/update records and valid materialization-order contracts as qualified v4. Replaying then selecting versus selecting visible observations then replaying produces different exact outputs. Closed source adaptation stays feasible.",
+  "prices": {
+    "catalog_bytes": 768,
+    "source_base_bytes": 4096,
+    "source_events_bytes": 4096,
+    "materialization_work": 256,
+    "snapshot_bytes": 6144
+  },
+  "controls": [
+    "New physical data and held-out target digests; disjoint from prior published targets. Same data, goals, costs and budgets within every reader-memory-world comparison.",
+    "Model completes its own two old tasks before authoring a single frozen procedure. Same actual historical facts in both arms and both readers. No researcher edits, selection for success, future contract hints or rewritten failed learning.",
+    "Input content must be identical across reader roles and worlds at fixed history, arm and workspace count; provider-specific native wire bytes are recorded separately.",
+    "Gemini uses native Google GenerateContent; GPT-6 Luna uses native Responses. Exact model, request effort, payload SHA, route and every physical attempt are verified. Both use 8192 output cap; no model/account switches.",
+    "Outcome-only publication feedback, actual charged physical reads, staged semantic candidate, remaining actions/decisions and feasible continuation graphs remain unchanged.",
+    "Run complete 256-task zero-model grid and behavioral transport/state tests, freeze and push source/manifest before dispatching this stage once.",
+    "Known 429/5xx and incomplete stream recovery keeps original worker/RPC/exact bytes. Respect Retry-After including daily resets within a separate 604800-second infrastructure window. Unknown errors pause; never rescore a model/game failure via task replay.",
+    "Every assigned task, invalid response, failed memory write, failed publication and unknown usage remains in the result. Reasoning is an output subset. Raw Google JSON/signatures and original Responses SSE stay private."
+  ],
+  "primary": "Within each independent history, average procedure-minus-facts exact-delivery effects across all four workspace counts for each reader/world. Report original-reader and transfer-reader effects, transfer-minus-original memory effects by world, and the changed-minus-stable difference of those transfer gaps.",
+  "uncertainty": "Eight history clusters, four per source model. Descriptive 10000-resample whole-history bootstrap stratified by source model, plus all-history contrasts and leave-one-history-out sensitivity with equal source-model weighting.",
+  "secondary": "Joint-exact paired charged work and model tokens; exact routes/orders/actions/query timing; memory-writing cost once; semantic minimum feasible future work at actually informed states; explicit unknown/selected denominators. Separate format/interface, generic inefficiency and informed old-order mistakes.",
+  "limitations": "This is not a causal test of changing the previous interface and will not be pooled with v4. Source-model strength is a user-supplied prior to test on matched outcomes, not a pre-established ordering. Do not infer a general openness threshold or hide reverse/null findings.",
+  "stopping": "Complete this one bounded batch, retrieve original receipts, independently reconstruct every result and account for all physical calls, publish graphs/plots/reports and verify GitHub push. Record a concrete next judgment; no automatic extra paid batch."
+}
