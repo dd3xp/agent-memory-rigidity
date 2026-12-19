@@ -1,0 +1,1 @@
+{"exposure":{"five_way_comparisons":64,"identical_blind_blocks":8,"non_history_differences":0,"old_sources":16},"memory_writes":0,"new_model_calls":0,"new_targets":16,"previous_target_count":510,"scripted_evaluations":64,"scripted_exact":64,"source_tasks":0,"status":"passed","target_overlap":0,"tests":251}

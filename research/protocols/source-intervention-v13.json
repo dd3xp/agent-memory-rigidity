@@ -1,0 +1,39 @@
+{
+  "study": "release-v13-source",
+  "version": 1,
+  "parent": "release-v12-mirror",
+  "seed": 1397813,
+  "parent_commit": "c3899bab0c0722e58f856a7fb3b42e49a69a0307",
+  "parent_report_sha256": "3fab50cddc9dfbe9586e7b015f9d2ddaa2fa59e98eaf08ad920f4d74f38e449c",
+  "parent_links_sha256": "1d58182520d2e62a60d21d04fb18ae260063fcb2d5afdf0f3c15af54283f36df",
+  "question": "Does a self-written workflow alone change the first processing order after voluntary inspection, relative to a reader with no old information? Does replaying actual prior episodes produce the same pattern?",
+  "rationale": "The v12 reference arm already contained complete episodes. Current B showed many obsolete orders even without a note. Avoid attributing the full result to an incremental note. Separate the two carriers. There is no joint arm in v13 and no factorial interaction estimate between carriers.",
+  "inputs": "Reuse every one of 16 unedited histories from the verified v12 cohort. Each of eight blocks has two paired A/B histories (two old tasks per history). Keep the original anchor menus and physical renderers. Use new file seeds 1397813 + 4000000 + 10*b + 4, one new held-out input per block. Cross current A and B on each file at 1,2,3,4 equally cheap methods. A is replay_then_select and B is select_then_replay. Match data, fees, tools and budget across the two current rules except the rule and correct output. No new training, dropped histories, added instructions or new model choice. This is conditional on known histories, not independent acquisition replication.",
+  "allocation": "64 blind first decisions on Gemini 3.5 Flash-Lite, each with no old information. Only isolated voluntary inspection unlocks a state. Without that gate use the ordinary bare continuation or preserve terminal status. Freeze every gate before the first intervention. For each qualified state make five fresh second decisions in independently shuffled order from identical state: bare, old A trace only, old B trace only, self-written A note only, self-written B note only. No arm sees another attempt or its text. The bare arm is shared once. Restore no old information at the third decision, retain current feedback and the actual current trajectory. Complete all second decisions first. Use Random(seed+19) for job order and Random(seed+31) for sequential uniform per-job permutations of five arms. Save the schedule before any calls.",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "reasoning_requested": "high",
+    "max_output": 8192,
+    "training_calls": 0,
+    "initial": 64,
+    "comparison_max": 320,
+    "final_max": 320,
+    "decision_cap": 704,
+    "max_actions_per_path": 20,
+    "decisions_per_path": 3,
+    "extra_probes": 0,
+    "automatic_task_retries": 0,
+    "transport": "Existing immutable native adapter. Record all attempts and unreported usage. Only known transient failures retry same request bytes. Stop for unknowns. No score-dependent replacement."
+  },
+  "primary": {
+    "unit": "Require voluntary inspections for both current rules in a block and level. Average within each represented block over matched levels and the two current rules equally, then across represented blocks equally. Undefined without any such block. Record all other gates and all 64 bare outcomes.",
+    "endpoint": "At the first materialization of the second decision, score a wrong order against the current physical rule. Count one for wrong and zero otherwise. Separately show correct or absent, including invalid decisions. Preserve the first operation even if repaired in the same turn. Delta = wrong with a standalone note from the opposite rule minus wrong with no history. A positive value is more wrong-first events.",
+    "test": "One two-sided exact randomization reference for the sharp null that swapping the bare and mismatched-note assignments never changes wrong-first outcomes in either slot, conditional on their unordered positions and the three other arms. Assume no interference. Hold inspection gates fixed. Flip each nonzero difference independently, weight by 12/n for n matched levels in the block, divide by 24 times represented blocks, include ties in the tail. No other significance tests.",
+    "safeguards": "Report each current rule separately. Call it a descriptive bidirectional order shift only if in BOTH directions mismatched note raises wrong-first above both bare and aligned note, with more correct-to-wrong than wrong-to-correct substitutions against bare. Report same first workspace and same operation among these switches. A deficit from delay alone does not qualify. No claim of mental state."
+  },
+  "secondary": [
+    "Show raw counts, per-block effects, leave-one-block-out range, alternative weighting by pair and one-sided gate coverage. Repeat contrasts descriptively for episode traces and aligned information. Show immediate delivery, no operation, terminal delivery, rejection and actual recovery, same-method remedies, charged work, costs on joint deliveries, plus unequal outcomes. Count the shared prefix only once for spend. No inference from joint-success subsets.",
+    "On blocks with all eight physical inspections show final delivery effect versus bare by all four levels for aligned and mismatched note and trace, separately by current rule. Compare high (3,4) minus low (1,2) averages. Negative alone is not a crossover. Require low positive and high negative in each claimed direction for crossover. No imputation, no dose threshold. Also report raw level counts with incomplete support.",
+    "Recheck no memory on the initial and last requests and exact sole-carrier inclusion on the second from original request bytes. Do not publish raw replies or old content. Qualification uses scripted controls for history following, fixed order and incomplete inspections. A carried source varies in both content and length. This test measures total display effects, not pure compression, memory retrieval or cross-model transfer."
+  ]
+}
