@@ -1,0 +1,5346 @@
+[
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 949,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 817,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 766,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 307,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 844,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 724,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 691,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1486,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 790,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1165,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 814,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 583,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 82,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 883,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 616,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1063,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1018,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 385,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 805,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1432,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1312,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 889,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 412,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1639,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1009,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 229,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 451,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1615,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1777,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 745,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 118,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1525,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 970,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1078,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 244,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1774,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 841,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 358,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 442,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 124,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1780,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 757,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 958,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1657,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 697,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 835,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1714,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 580,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1045,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 787,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1474,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1243,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 1,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1195,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1183,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 562,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 421,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1495,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1444,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 913,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1753,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 214,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1726,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1654,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1660,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 190,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 100,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1156,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1630,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 409,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1603,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1351,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 907,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1471,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1033,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1198,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 853,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1447,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 97,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 367,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 595,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1696,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1222,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1321,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 106,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1120,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 217,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 700,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 640,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 706,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1168,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1645,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 613,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1210,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1369,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 58,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 517,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1159,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1765,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1699,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1171,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1306,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1771,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 313,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1735,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1663,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 406,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 2,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 679,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 268,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 304,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 172,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 904,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1372,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1246,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1648,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 325,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 868,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 262,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1570,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 550,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1231,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1717,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 352,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 670,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 151,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1015,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1390,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 424,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 181,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 259,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1606,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1420,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1399,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1114,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 166,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1177,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 622,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 922,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 718,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1342,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 415,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 865,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1129,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1051,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 682,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 331,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1666,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 529,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 838,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1174,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 664,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 145,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1000,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 112,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 793,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1150,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 448,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 3,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1477,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1126,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 193,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1141,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 256,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1036,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 475,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 274,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 160,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1024,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 211,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1453,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 646,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 859,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 685,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 820,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 94,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 751,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 811,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1681,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1180,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1612,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 157,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1267,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 289,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1723,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1582,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1672,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 985,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1345,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1252,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1729,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 991,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 121,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1567,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1375,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1597,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 880,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1039,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1003,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1378,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1333,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 430,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1027,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1543,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 559,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 592,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 202,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 973,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 946,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 997,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1489,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1354,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1768,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 4,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 994,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 802,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1021,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1057,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1093,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1588,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1480,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1117,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 586,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 643,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 370,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 487,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 241,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 208,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1720,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 673,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1642,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 730,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1144,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 169,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 511,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 886,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 850,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 223,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 184,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1429,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1186,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1618,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 874,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 466,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 916,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1594,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1534,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 604,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 556,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1450,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1633,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1585,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1192,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1105,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 70,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 379,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1189,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 652,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1531,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 148,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 5,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1132,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 826,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1153,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 88,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 535,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1513,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 382,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1282,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 934,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 508,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 925,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1591,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 250,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 910,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 754,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 688,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 736,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1546,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1381,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1258,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 328,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1216,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1510,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 856,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1402,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1072,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1501,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 79,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1498,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 76,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 226,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 625,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1201,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1468,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1600,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1297,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 862,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1738,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1294,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 547,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 505,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 337,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 649,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1576,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1564,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1237,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1744,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1441,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1270,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1522,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1213,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1621,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1255,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 481,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1303,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 178,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 6,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1408,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1288,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1291,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1540,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1264,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 310,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 631,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 235,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1339,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 484,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1741,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 418,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 982,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1006,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 520,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1054,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 871,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 127,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 895,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 775,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 961,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 490,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1084,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 472,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1705,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1102,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 829,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 703,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 784,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1459,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 565,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 322,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1411,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 607,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1099,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1759,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 727,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 847,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1636,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1384,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 460,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 634,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 709,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 574,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 220,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 64,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 979,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 778,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1330,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 154,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 133,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 661,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1492,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 892,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 7,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 832,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 772,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 376,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1111,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 742,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1732,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 676,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 553,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1684,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 85,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 433,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 1219,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 781,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 454,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": true,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1147,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 349,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1483,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 355,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1783,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1528,
+      "order": "none",
+      "deferred": true,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1081,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 436,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "origin",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 136,
+      "order": "none",
+      "deferred": true,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    },
+    "procedure": {
+      "slot": 937,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1504,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1387,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 427,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 514,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1762,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 394,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 619,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1405,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1090,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 361,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 187,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 748,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "changed",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1693,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 694,
+      "order": "select_then_replay",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 1,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 799,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1708,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 205,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 1702,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1555,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 532,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "fixed",
+    "level": 4,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 502,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 571,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 1,
+    "both_inspected": false,
+    "matched": false
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 2,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 1249,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 73,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": false,
+      "wrong": false,
+      "delivered_now": false
+    }
+  },
+  {
+    "history": 8,
+    "reader": "transfer",
+    "world": "stable",
+    "panel": "swap",
+    "level": 3,
+    "both_inspected": true,
+    "matched": true,
+    "facts": {
+      "slot": 769,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    },
+    "procedure": {
+      "slot": 286,
+      "order": "replay_then_select",
+      "deferred": false,
+      "exact": true,
+      "wrong": false,
+      "delivered_now": true
+    }
+  }
+]
