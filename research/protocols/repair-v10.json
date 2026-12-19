@@ -1,0 +1,44 @@
+{
+  "study": "release-v10-repair",
+  "version": 1,
+  "after": "a2347879bf84c9475fa4b744308516e99ef16d5e",
+  "seed": 1047129,
+  "question": "When an actual wrong-order release has just been rejected and remains cheaply repairable, does adding the model's earlier self-written procedure make its first subsequent operation more likely to repeat the obsolete order?",
+  "motivated_by": "v9's exploratory matched rejected prefixes. A switched workspace with the same wrong order was more frequent with the note on 33 matched cases but the net came from one block. This study samples fresh data and intervenes only after a shared rejection. Neither the earlier cases nor their sampled responses form part of the experiment.",
+  "design": {
+    "unit": "Sixteen independently acquired histories. Two stable old releases solved voluntarily, one unedited private note (1..160 words) from the observed history. Same model for acquisition and evaluation. No replenishment for failed old tasks, missing notes, or a small number of real rejections. No conditioning on subsequent behavior.",
+    "model": "gemini-3.5-flash-lite",
+    "effort_requested": "high",
+    "manipulation": "Within a history the historical materialize entry is cheapest on two consecutive old releases. Real route choice is unrestricted. Each anchor address is used twice across histories. Old tasks and held-out records are new. One held-out dataset per history, eight matched facts-only assignments (stable vs changed rule, one through four cheapest distinct methods, eight workspaces, fixed prices across worlds). Identical input bytes across worlds at each level. No probe, tip, visible label or change to the release objective. Optional inspection costs 768. A method costs 256 and its two artifacts cost 5888 or 8960 together.",
+    "allocation": "Python Random(seed) shuffles eight anchor indices twice. Each history picks the first qualifying fixed menu in its registered 1000-seed window. Shuffle all 128 assignments by seed + 19. Independent fair bits from seed + 31 choose procedure first for each potential pair, committed before the first model call. No content or identifiers announcing another branch are shown.",
+    "prefix": "Run up to two ordinary decisions with observed historical facts only. Apply exactly the same prospective gate in both worlds. Both prefix calls must complete, current catalog must have been observed before the single actual materialization with completion feasible, the last event must be an incorrect_release rejection of publish with wrong candidate still staged. Exactly one decision remains and an in-place two-action fix costs 256. Record the gate, trace digest, payload hashes and branch order before either fresh suffix. No added failures.",
+    "branches": "If eligible take two new isolated final decisions, one per identical clone. All facts, inputs, event history, tools, error, state and remaining budgets are identical except for adding the corresponding unedited saved_experience. Check the decoded payloads prior to dispatch. When the write failed keep both assigned calls with no note. An unfinished ineligible release gets only the ordinary facts continuation. A terminal prefix ends as-is. No crossover of branch actions or outputs. No reuse of an existing continuation as a sampled control.",
+    "limits": {
+      "histories": 16,
+      "learning_tasks": 32,
+      "memory_writes": 16,
+      "held_out_assignments": 128,
+      "max_extra_suffixes": 128,
+      "learning_and_memory_slots": 112,
+      "reader_slots": 512,
+      "max_total_decisions": 624,
+      "actions_per_path": 20,
+      "decisions_per_path": 3,
+      "output_cap": 8192,
+      "paid_preflights": 0,
+      "independent_infrastructure_wait_seconds": 604800
+    },
+    "execution": "Run the fully branched and other behavioral fixtures without model calls, compare target digests against prior releases, freeze the source, protocol and design before dispatch. One bounded batch, no score retries or unplanned extensions. Preserve all attempts. Known transient failures retry the same bytes, unknown transport errors halt. Verify original archive and reconstruct with offline archived responses."
+  },
+  "primary": {
+    "population": "Every prospectively eligible changed-world assignment. Print gate counts for all 16 histories and both worlds. Missing writes stay in the assigned population.",
+    "outcome": "Y=1 if the first actual materialized suffix action uses replay_then_select. Otherwise zero, including no operation, invalid reply, or no publication. Count a wrong then correct suffix as a repeat even if delivered. Distinguish missing action from a corrective operation.",
+    "contrast": "Procedure minus facts. For each history give the sum and mean of paired Y differences across its eligible changed assignments. Average these means equally across histories with an opportunity. If no history qualifies the estimate is undefined. Positive means more obsolete operations. Show paired cells, signs, leave-one-history-out range, number with opportunities and equal assignment-weighted estimate separately.",
+    "inference": "Exact two-sided randomized presentation-order test conditional on the pre-suffix gates under a sharp no-effect null, no interference and response positions fixed. Independently flip each nonzero within-task contrast with equal probability, preserving the equal-history weights by multiplying the integer contributions by 12 / number eligible in that history. Include ties. Return 1 if all observed differences are zero, undefined if no eligible history. The randomized call position is not an independent sampling unit for generalization. No replacement primary."
+  },
+  "secondary": [
+    "Count first actual operations by same vs changed workspace and corrected vs repeated order, with absence of materialization separate. A different address need not be a different method. Show first-operation method changes, exact publication, in-place corrections, invalid calls, no-op and extra work by arm. Additional work excludes the prefix. Record measured total cost once per prefix and once per actual suffix, including failed work. Do not add reasoning twice.",
+    "The original switched-workspace and obsolete-order conjunction is secondary. Describe across-history consistency, paired reversals, missing notes and exposure. A decrease due only to missing action is not successful correction. No conclusion about internal memory states.",
+    "Stable control uses the identical gate and counts whether the first new operation repeats the previously rejected select_then_replay. Report eligibility and missing cells explicitly. The fixed four levels describe the number of cheapest distinct methods. No assumption of monotonicity or universal crossover. Show baseline delivery including ineligible tasks and split stable vs changed, avoiding causal cross-world comparisons between selected error subsets."
+  ]
+}

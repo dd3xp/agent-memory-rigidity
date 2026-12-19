@@ -1,0 +1,8 @@
+{
+  "workspaces_checked": 1280,
+  "workspace_orders_checked": 2560,
+  "wrong_order_rejections_repairable_in_place": 1280,
+  "additional_work": 256,
+  "model_calls": 0,
+  "graphs_sha256": "3092c7ea0f8b024364f95a6c89c19e965d55262feac10742270637b6e90a9ae8"
+}
