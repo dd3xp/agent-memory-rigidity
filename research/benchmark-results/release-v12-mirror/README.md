@@ -33,3 +33,19 @@ python -m rigidity_benchmark.mirror_qualification research/benchmark-results/rel
 ```
 
 脚本检验了所有 160 个环境各 8 个入口的两种加工顺序。2,560 条路径中的 1,280 次错序均可额外花费 256 在原地纠正。固定使用 A 的脚本和随经历走的脚本在单向训练下无法区分，双向安排能把它们分开。这些数字只描述实验设计。
+
+## 本轮结果与公开复算
+
+[中文报告](REPORT.zh-CN.md) · [主图](figures/mirror.pdf) · [逐项记录](analysis/assignments.csv) · [统计](analysis/summary.json) · [分时交付与加工切换](margins.json) · [完整分配下的策略](inspection-policy.json) · [环境轨迹](result.json) · [决策账本](model-decisions.json) · [核验](verification.json)
+
+以下命令从仓库根目录执行。请给输出指定新路径。复算只用公开动作、环境和决策摘要。绘图需要 Matplotlib。复核原始请求间的字节差异、时间与笔记归属还需要未公开的私有归档。
+
+```sh
+python -m unittest tests.test_mirror tests.test_mirror_replay tests.test_mirror_margins tests.test_inspection_policy
+python -m rigidity_benchmark.mirror_analysis research/benchmark-results/release-v12-mirror mirror-replay
+python -m rigidity_benchmark.mirror_margins mirror-replay mirror-margins.json
+python -m rigidity_benchmark.inspection_policy mirror-replay mirror-policy.json
+python -m rigidity_benchmark.mirror_figure mirror-replay mirror-figures
+```
+
+旧引擎里的 `world` 字段只标识当前物理合同。用 `learned` 和 `current` 两个字段判断规则是否发生变化。稳定格为 AA 和 BB。按需展示策略与分时交付的描述性拆分为补充分析，不改变预注册主指标或四档共同样本。
