@@ -30,3 +30,20 @@
 保留全部 8 个区组的 16 份第 12 轮学习经历。每个区组使用一份全新文件、两种现行规则和四档菜单，合计 64 个初始任务。沿用 Gemini 3.5 Flash-Lite。最多 704 次决策。这里检验的是同一批经验能否迁移到新文件，无法替代重新获得一批独立经验的验证。笔记与记录在内容和篇幅上同时不同。
 
 [预注册](../../protocols/source-intervention-v13.json) · [冻结设计](graphs.json) · [分配表](cross-plan.json) · [路径检查](qualification.json) · [实现清单](source-manifest.json) · [计分](../../../rigidity_benchmark/source_score.py)
+
+## 离线复算
+
+在仓库根目录用 Python 3.11 或更新版本执行以下命令。只需公开数据，无需账号和网关。
+
+```sh
+python -m rigidity_benchmark.source_verify research/benchmark-results/release-v13-source
+```
+
+程序重新生成文件和任务状态，核对每次决策的工作区、加工顺序、反馈、费用和终点，重新计算主指标、历史分层与单动作替换结果。它会在临时目录生成五份输出，与公开文件逐字节核对。要同时复算两种格式的图和清单，可在相同的 Matplotlib、字体及渲染环境下追加 `--figures`。
+
+- [中文报告](REPORT.zh-CN.md) · [图表](figures/sources.pdf) · [指标和局限](METHOD.zh-CN.md)
+- [分配与轨迹](result.json) · [决策成本](model-decisions.json) · [工具状态](tool-shapes.json)
+- [统计汇总](analysis/summary.json) · [逐任务表](analysis/assignments.csv) · [加工纠错](remedies.json) · [学习经历分组](history.json)
+- [原始回执核验摘要](verification.json) · [公开复算结果](reproduction.json) · [图表版本](figures/manifest.json)
+
+公开材料包括全部可观察动作和来源指纹。检查原始请求体中是否只加入指定材料、以及笔记是否出现某个命令名，需要私有证据。公开复算不需要也不会重建笔记原文。

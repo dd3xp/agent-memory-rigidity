@@ -12,7 +12,11 @@ In [v11](research/benchmark-results/release-v11-catalog/REPORT.zh-CN.md), Gemini
 
 [Protocol and reproduction](research/benchmark-results/release-v11-catalog/README.md) · [Decision paths](research/benchmark-results/release-v11-catalog/figures/catalog.pdf) · [Exploratory openness comparison](research/benchmark-results/release-v11-catalog/openness/openness.pdf) · [Why reverse the learned rule?](research/benchmark-results/identification-controls/catalog-mirror.zh-CN.md)
 
-The [v12 preregistration](research/benchmark-results/release-v12-mirror/README.md) reverses the learned rule in eight new paired blocks. Both histories then face the same held-out inputs and current rules. The comparison separates an error that follows previous experience from a preference for one fixed order. It also fixes the lower versus upper menu comparison before collecting new outcomes.
+The [v12 mirror replication](research/benchmark-results/release-v12-mirror/REPORT.zh-CN.md) reversed the learned rule in eight paired blocks. The large v11 loss in immediate delivery did not replicate. With A learned and B required, both arms delivered immediately in 5 of 28 matched states. With B learned and A required, adding the note changed that count from 16 to 11. The reference arm already included the old actions and feedback.
+
+In [v13](research/benchmark-results/release-v13-source/REPORT.zh-CN.md) the same 16 histories faced new data. After inspecting the current rule, the model used the wrong first processing order in 16/64 states without history, 0/64 with a still valid note and 63/64 with an outdated note. Immediate delivery fell from 43/64 to 1/64 with the outdated note. After one more decision without the note, final delivery reached 63/64 versus 60/64 without history. In 46 of the 48 correct-to-wrong pairs, changing just the operation order would have prevented a real rejection at the same cost. No registered crossover in delivery appeared as more methods tied for the lowest price.
+
+[Reproduce v13](research/benchmark-results/release-v13-source/README.md) · [Figure](research/benchmark-results/release-v13-source/figures/sources.pdf) · [Feasible methods versus duplicated entrances](research/benchmark-results/identification-controls/method-width-v1.zh-CN.md)
 
 ## Repeated success opportunities
 
