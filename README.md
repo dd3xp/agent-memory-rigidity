@@ -4,6 +4,10 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## When does an old workflow affect a decision?
+
+In [v10](research/benchmark-results/release-v10-repair/REPORT.zh-CN.md), a model reached 28 genuine rejections it could still fix. From each state it made two fresh decisions, with and without its own earlier note. It repeated the rejected order once with the note and never without it. Both arms delivered 26 times. The [next design](research/benchmark-results/identification-controls/catalog-intervention-next.zh-CN.md) moves the comparison to the first decision after a voluntary catalog lookup.
+
 ## Repeated success opportunities
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.
