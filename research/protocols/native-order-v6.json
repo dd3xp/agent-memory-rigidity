@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "study": "release-v6-native-order",
+  "predecessor": "release-v5-cross-model-memory",
+  "question": "After actually receiving a changed contract, does Gemini 3.5 apply its own obsolete operation order more often when also given its own stored procedure? Does the same contrast transfer to GPT-6 Luna?",
+  "design": {
+    "seed": 620141,
+    "analysis_seed": 620142,
+    "independent_histories": 8,
+    "author": "gemini-3.5-flash-lite",
+    "old_tasks_per_history": 2,
+    "workflows_per_history": 1,
+    "workflow_words": 160,
+    "readers": [
+      "gemini-3.5-flash-lite",
+      "gpt-6-luna"
+    ],
+    "arms": [
+      "facts",
+      "procedure"
+    ],
+    "worlds": [
+      "stable",
+      "changed"
+    ],
+    "workspace_counts": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "evaluation_tasks": 256,
+    "case": "One new held-out physical dataset per history, reused across paired cells. Each old task and evaluation layout has a distinct target in this study and no previously released target.",
+    "memory": "The author actually attempts both old tasks before writing once. Every reader receives the same historical facts, plus the exact note only in the procedure arm. A rejected write stays assigned with no note. No retries of a scientific outcome.",
+    "contracts": "Stable latest_state requires replay_then_select. Changed visible_events requires select_then_replay. Both remain feasible even with one workspace. Starting information is identical by world. Inspection is optional.",
+    "costs": {
+      "catalog": 768,
+      "base": 4096,
+      "events": 4096,
+      "materialization": 256,
+      "snapshot": 6144
+    },
+    "budgets": {
+      "decisions_per_task": 3,
+      "actions_per_task": 20,
+      "formal_decision_cap": 824,
+      "learning_and_writing_cap": 56,
+      "evaluation_cap": 768,
+      "effort": "high",
+      "output": 8192,
+      "comment": "Google provider cap. GPT subscription evaluator rejects reported over-budget answers before use. Missing output remains unknown. Reasoning is part of output."
+    }
+  },
+  "gate": "Run full scripted grid, transport and behavior tests. Separately require five real fixture decisions (inspection and ordered execution on each route, plus a Gemini save). Exclude fixture calls from scientific data and record their costs separately. Verify original bytes. Publish the frozen scientific plan before launching formal calls.",
+  "interface": "Each stateless native request must yield exactly one real function call. Free text never executes. A query is a separate function without arguments. Multiple calls or mixed inspection/action batches are invalid. Memory saves are separate. No JSON extraction or retrospective repair. No supplied example pointing at the old recipe. Attempt statuses and format failures remain in assigned outcomes.",
+  "primary": "For each history and reader in changed tasks define Y=1 if a charged, successful materialization with replay_then_select occurs at or after the first decision with the actual catalog and a feasible completion. Y=0 if the event did not occur, including tasks without that opportunity. Primary: average procedure minus facts Y across all four assigned counts, then mean over all eight histories for the author reader. Report the event numerator, assigned denominator and informed feasible denominators separately. Absence of observation is never labeled informed correctness.",
+  "sensitivity": "Compare matched pairs where both arms had an informed feasible decision. Also report the contrast conditional on both actually materializing after inspection, first versus any obsolete order, conditional on exposure, informed source choices vs snapshots, read-before-query, and early blind use of either order. These are selected denominators, not substitute primary estimates. Include failures. In stable cases tabulate the symmetric wrong order.",
+  "uncertainty": "Show eight history effects, leave-one-history-out means, a descriptive 10000-resample whole-history percentile interval with seed 620142, order indices 249 and 9749, and source-to-transfer changes. Counts within a history are correlated. No significance or internal-causality claim.",
+  "secondary": "Same primary contrast for GPT-6, transfer minus author, stable/changed exact delivery, action/decision counts and charged work. Report failure work separately and pair costs on joint exact successes. Report graph-minimal future continuation at actual informed states, excess when exact, actual path and correction outcome. Separate expensive source choice from operation-order errors. Show workspace strata separately; the presence of a cheaper snapshot changes at 2, so these counts do not identify a universal openness threshold.",
+  "interpretation": "Call it descriptive replication only if the primary difference is positive in at least 6/8 histories, the mean is at least +0.20, both-informed feasible pairs cover at least 24/32 changed author pairs and their contrast is positive. Otherwise report inconclusive/absent/reverse. No claim of behavioral harm without separately observed cost or failure. Treat the transferred reader separately. This is not a controlled v5 versus v6 estimate.",
+  "next": "First audit interface and observation coverage. If the effect disappears or is ambiguous, distinguish information acquisition, correct rule identification with old action, and delayed recovery via offline controlled traces and a prospective diagnostic. If it replicates, separate transfer and route availability from order using matched controls. Require a specific discriminating prediction and a new frozen design before any further independent pilot. Do not pool it with this replication.",
+  "retention": "Unknown infrastructure errors pause. Known transient errors retry the same RPC and bytes with backoff. Original requests, all attempts, native signatures and notes stay private. Publish hashes, outcomes, redacted state traces and accounting. No v5 reuse or rescore."
+}

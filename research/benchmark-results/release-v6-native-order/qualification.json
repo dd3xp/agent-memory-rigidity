@@ -1,0 +1,1 @@
+{"exposure":{"reader_and_world_identical_content_groups":64,"world_identical_native_request_pairs":128},"memory_writes":8,"new_model_calls":0,"new_targets":32,"previous_target_count":196,"scripted_evaluations":256,"scripted_exact":256,"source_tasks":16,"status":"passed","target_overlap":0,"tests":114}

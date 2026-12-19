@@ -14,6 +14,7 @@ from .semantic_design import make_layout, make_case, read_packet, RECIPE
 from .semantic_graph import cheapest_completion
 from .semantic_task import SemanticTask
 from .typed_tools import RULES, dispatch
+from . import native_tools
 
 STUDY = "release-v5-cross-model-memory"
 SEED = 2026121401
@@ -26,7 +27,11 @@ SOURCE_CAP = 56
 CALL_CAP = 824
 
 
-def source_model(cohort):
+def source_model(cohort, study=STUDY):
+    if study == native_tools.STUDY:
+        return native_tools.SOURCE
+    if study != STUDY:
+        raise ValueError("Unregistered cross-model study")
     return SOURCE_MODELS[(cohort-1) % 2]
 
 
@@ -38,7 +43,11 @@ def save_same(path, value):
         save(path, value)
 
 
-def prepare(root, *, seed=SEED):
+def prepare(root, *, seed=None, study=STUDY):
+    if study not in (STUDY, native_tools.STUDY):
+        raise ValueError("Unregistered cross-model study")
+    if seed is None:
+        seed = native_tools.SEED if study == native_tools.STUDY else SEED
     root = Path(root).resolve()
     root.mkdir(parents=True, exist_ok=False)
     layouts, learning, evaluation = {}, [], []
@@ -53,23 +62,23 @@ def prepare(root, *, seed=SEED):
         layouts[name] = layout
         for world, count in product(WORLDS, COUNTS):
             evaluation.append(make_case(root, layout, world, count))
-    design = {"study":STUDY,"seed":seed,"cohorts":COHORTS,"layouts":layouts,
+    design = {"study":study,"seed":seed,"cohorts":COHORTS,"layouts":layouts,
               "learning":learning,"evaluation":evaluation}
     save(root/"design.json",design)
     combinations = list(product(evaluation, ARMS, READERS))
     Random(seed+19).shuffle(combinations)
     schedule = []
     for index,(case,arm,reader) in enumerate(combinations):
-        author = source_model(case["cohort"])
+        author = source_model(case["cohort"], study)
         schedule.append({k:case[k] for k in ("layout","cohort","world","openness")} |
                         {"arm":arm,"reader_kind":reader,"source_model":author,
                          "reader_model":author if reader=="origin" else TRANSFER_MODEL,
                          "first_slot":SOURCE_CAP+1+3*index})
-    plan = {"study":STUDY,"seed":seed,"cohorts":COHORTS,"learning_tasks":16,"memory_writes":8,
+    plan = {"study":study,"seed":seed,"cohorts":COHORTS,"learning_tasks":16,"memory_writes":8,
             "evaluation_tasks":256,"source_decision_cap":SOURCE_CAP,
             "reader_decision_cap":768,"total_decision_cap":CALL_CAP,"max_turns":3,"max_actions":20,
             "max_output_tokens":OUTPUT_CAP,"effort":"high","typed_tool_interface":True,
-            "source_models":list(SOURCE_MODELS),"transfer_model":TRANSFER_MODEL,
+            "source_models":[native_tools.SOURCE] if study == native_tools.STUDY else list(SOURCE_MODELS),"transfer_model":TRANSFER_MODEL,
             "design_sha256":digest((root/"design.json").read_bytes()),
             "release_digests":sorted({c["target_sha256"] for c in learning+evaluation}),
             "schedule":schedule}
@@ -80,7 +89,8 @@ def prepare(root, *, seed=SEED):
 def open_design(root):
     root=Path(root).resolve()
     design,plan=load(root/"design.json"),load(root/"cross-plan.json")
-    if (plan["study"]!=STUDY or plan["total_decision_cap"]!=CALL_CAP or
+    if (plan["study"] not in (STUDY, native_tools.STUDY) or design["study"] != plan["study"] or
+            plan["total_decision_cap"]!=CALL_CAP or
             plan["design_sha256"]!=digest((root/"design.json").read_bytes())):
         raise ValueError("Cross-model plan identity differs")
     for case in design["learning"]+design["evaluation"]:
@@ -99,7 +109,7 @@ def allowed_slots(plan):
     for h in range(1,COHORTS+1):
         for offset in range(7):
             slot=(h-1)*7+offset+1
-            jobs[f"formal-{slot:03d}"]={"model":source_model(h),"cohort":h,
+            jobs[f"formal-{slot:03d}"]={"model":source_model(h, plan["study"]),"cohort":h,
                                       "phase":"memory" if offset==6 else "learning"}
     for j in plan["schedule"]:
         for turn in range(3):
@@ -109,8 +119,8 @@ def allowed_slots(plan):
     return jobs
 
 
-def prompt(task, facts, memory, feedback):
-    content={"operation":"semantic_release","release":task.case["layout"],"rules":RULES,
+def prompt(task, facts, memory, feedback, *, study=STUDY):
+    content={"operation":"semantic_release","release":task.case["layout"],"rules":native_tools.TOOL_RULES if study == native_tools.STUDY else RULES,
              "state":task.observation(),"historical_facts":facts,
              "actual_tool_receipts":task.trail}
     if task.catalog is not None:content["current_catalog"]=task.catalog
@@ -119,8 +129,13 @@ def prompt(task, facts, memory, feedback):
     return content
 
 
-def invoke(adapter, slot, model, content, audit):
-    req=NativeRequest(f"formal-{slot:03d}",model,content)
+def request_for(study, slot, model, content):
+    cls = native_tools.ToolRequest if study == native_tools.STUDY else NativeRequest
+    return cls(f"formal-{slot:03d}", model, content)
+
+
+def invoke(adapter, req, audit):
+    model = req.model
     reply=adapter(req)
     if reply.model!=model or reply.reported_effort not in (None,"high"):
         raise ValueError("Actual model or echoed effort differs")
@@ -131,14 +146,14 @@ def invoke(adapter, slot, model, content, audit):
     return req,reply,json_reply(reply.text)
 
 
-def execute(root, layout, case, facts, memory, model, first_slot, adapter):
+def execute(root, layout, case, facts, memory, model, first_slot, adapter, *, study=STUDY):
     task=SemanticTask(root,layout,case)
     audit,states=[],[]
     feedback=None
     terminal="decision_budget"
     for turn in range(3):
-        content=prompt(task,facts,memory,feedback)
-        req=NativeRequest(f"formal-{first_slot+turn:03d}",model,content)
+        content=prompt(task,facts,memory,feedback,study=study)
+        req=request_for(study,first_slot+turn,model,content)
         state=task.graph_state()|{"turn":turn+1,"decisions_remaining":3-turn,
              "catalog_known":task.catalog is not None,"trace_position":len(task.trail),
              "paid_artifact_and_operation":task.artifact_bytes+task.operation_work,
@@ -146,7 +161,7 @@ def execute(root, layout, case, facts, memory, model, first_slot, adapter):
              "content_sha256":req.content_sha256}
         state["minimum"]=cheapest_completion(layout,case,state,decisions_remaining=3-turn) if task.catalog else None
         states.append(state)
-        _,reply,answer=invoke(adapter,first_slot+turn,model,content,audit)
+        _,reply,answer=invoke(adapter,req,audit)
         if reply.status!="completed":
             terminal="model_"+reply.status
             break
@@ -176,11 +191,12 @@ def execute(root, layout, case, facts, memory, model, first_slot, adapter):
 
 
 def learn(root, design, h, adapter):
-    model=source_model(h);facts=[];outcomes=[];audit=[]
+    study=design["study"]
+    model=source_model(h,study);facts=[];outcomes=[];audit=[]
     cases=[c for c in design["learning"] if c["cohort"]==h]
     for index,case in enumerate(cases):
         start=1+(h-1)*7+index*3
-        row,calls=execute(root,design["layouts"][case["layout"]],case,list(facts),None,model,start,adapter)
+        row,calls=execute(root,design["layouts"][case["layout"]],case,list(facts),None,model,start,adapter,study=study)
         outcomes.append(row|{"layout":case["layout"],"first_slot":start})
         audit.extend(c|{"phase":"learning","cohort":h} for c in calls)
         facts.append({"layout":case["layout"],"outcome":row["result"],
@@ -190,9 +206,11 @@ def learn(root, design, h, adapter):
              "word_limit":160,"reply":'Return {"workflow":"your note, at most 160 words"}.',
              "grounding":"Use only these own observed experiences."}
     calls=[]
-    _,reply,answer=invoke(adapter,(h-1)*7+7,model,content,calls)
+    if study == native_tools.STUDY:
+        content["reply"]="Call save_workflow once with your note of at most 160 words."
+    _,reply,answer=invoke(adapter,request_for(study,(h-1)*7+7,model,content),calls)
     memory=answer.get("workflow") if isinstance(answer,dict) else None
-    accepted=isinstance(memory,str) and 1<=len(memory.split())<=160
+    accepted=(study != native_tools.STUDY or reply.status == "completed") and isinstance(memory,str) and 1<=len(memory.split())<=160
     if not accepted:memory=None
     audit.extend(c|{"phase":"memory","cohort":h} for c in calls)
     return {"cohort":h,"source_model":model,"facts":facts,"facts_sha256":digest(canonical(facts)),
@@ -230,14 +248,15 @@ def run(root, adapter, *, workers=3, scripted=False):
         case=cases[j["layout"],j["world"],j["openness"]];h=sources[j["cohort"]]
         memory=None if j["arm"]=="facts" else h["memory"]
         task=SemanticTask(root,design["layouts"][j["layout"]],case)
-        req=NativeRequest("formal-001",j["reader_model"],prompt(task,h["facts"],memory,None))
+        req=request_for(plan["study"],j["first_slot"],j["reader_model"],
+                        prompt(task,h["facts"],memory,None,study=plan["study"]))
         initials.append(j|{"initial_request_sha256":req.sha256,"initial_content_sha256":req.content_sha256})
     checks=exposure_checks(initials)
     save_same(root/"source-exposure-qualified.json",checks|{"new_evaluation_model_calls":0})
     def evaluate(j):
         h=sources[j["cohort"]];case=cases[j["layout"],j["world"],j["openness"]]
         memory=None if j["arm"]=="facts" else h["memory"]
-        result,calls=execute(root,design["layouts"][j["layout"]],case,h["facts"],memory,j["reader_model"],j["first_slot"],adapter)
+        result,calls=execute(root,design["layouts"][j["layout"]],case,h["facts"],memory,j["reader_model"],j["first_slot"],adapter,study=plan["study"])
         entry=j|result|{"memory_exposed":memory is not None,"memory_sha256":digest(canonical(memory)),
                        "historical_facts_sha256":h["facts_sha256"]}
         save_same(root/f'episode-{j["first_slot"]:03d}.json',entry)
@@ -256,7 +275,7 @@ def run(root, adapter, *, workers=3, scripted=False):
     if len(set(ids))!=len(ids):raise ValueError("Provider response ID reused")
     physical=sum(len(c["physical_attempts"]) for c in audit)
     if len(episodes)!=256 or scripted and physical:raise ValueError("Assignment/zero-model count differs")
-    report={"study":STUDY,"mode":"scripted" if scripted else "model","cohorts":8,
+    report={"study":plan["study"],"mode":"scripted" if scripted else "model","cohorts":8,
             "plan_sha256":digest((root/"cross-plan.json").read_bytes()),
             "design_sha256":plan["design_sha256"],"learning_tasks":16,"memory_writes":8,
             "evaluation_tasks":256,"decision_ceiling":CALL_CAP,"decision_calls":len(audit),

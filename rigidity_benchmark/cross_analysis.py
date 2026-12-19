@@ -59,7 +59,7 @@ def reconstruct(report,plan,graphs,ledger):
     jobs={j["first_slot"]:j for j in plan["schedule"]}
     rows=[];seen=set()
     with TemporaryDirectory() as directory:
-        root=Path(directory)/"physical";prepare(root,seed=plan["seed"])
+        root=Path(directory)/"physical";prepare(root,seed=plan["seed"],study=plan["study"])
         design,reproduced=open_design(root)
         if plan!=reproduced or graphs!=design:raise ValueError("Deterministic physical data differs")
         cases={(c["layout"],c["world"],c["openness"]):c for c in design["evaluation"]}

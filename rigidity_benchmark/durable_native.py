@@ -76,12 +76,12 @@ def retry_delay(provider,headers,now,ordinal):
     return None
 
 
-def normalize(kind,status,headers,raw,failure):
+def normalize(kind,status,headers,raw,failure,*,decoder=decode):
     if status!=200:
         if status is not None:return http_failure(status,raw,headers.get("Retry-After"))
         return {"error":failure or "network_without_response","usage":blank_usage()}
     if failure:return {"error":"incomplete_network_read","usage":blank_usage(),"network_error":failure}
-    return decode(kind,raw)
+    return decoder(kind,raw)
 
 
 def attempt_binding(root,req,meta):
@@ -135,7 +135,8 @@ class NativeArchive:
             binding=attempt_binding(self.root,req,meta)
             raw=(self.root/"attempts"/meta["raw_response"]).read_bytes()
             if digest(raw)!=meta["raw_sha256"]:raise ValueError("Original native raw bytes changed")
-            provider=normalize(req.kind,meta["http_status"],meta["headers"],raw,meta["network_error"])
+            provider=normalize(req.kind,meta["http_status"],meta["headers"],raw,meta["network_error"],
+                               decoder=getattr(req, "decode_response", decode))
             if provider!=meta["provider"]:raise ValueError("Independent native parser differs")
             if final is not None:
                 if "error" not in final:
@@ -218,7 +219,8 @@ class DurableNative:
             save(intent,{"slot":req.slot,"model":req.model,"request_sha256":req.sha256,
                          "payload_sha256":req.payload_sha256,"ordinal":ordinal,"utc":utc(started)})
             status,headers,raw,failure=self.sender(self.routes[req.kind]+req.path,req.wire_bytes(),self.keys[req.kind],req.kind)
-            provider=normalize(req.kind,status,headers,raw,failure)
+            provider=normalize(req.kind,status,headers,raw,failure,
+                               decoder=getattr(req, "decode_response", decode))
             raw_name=f"{req.slot}.attempt-{ordinal}.response"
             write_bytes_once(self.root/"attempts"/raw_name,raw)
             delay=retry_delay(provider,headers,self.clock(),ordinal)
