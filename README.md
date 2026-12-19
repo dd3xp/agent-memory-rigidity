@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## What the recorded paths can measure
 
+[Executable route analysis](research/benchmark-results/identification-controls/routes.zh-CN.md) found only one strategy within 125% of minimum work in every one of the 120 physical conditions in v6 and v7. Extra workspace labels did not widen this set. In the changed v7 raw-input pairs, adding the procedure increased first reads of the familiar, more expensive source from 9/12 to 12/12 while obsolete processing orders fell from 9/12 to 4/12. Starting down a route and choosing its processing rule are distinct decisions.
+
+The new offline fixtures hold the menu at eight workspaces and vary the number of competitive computations from one to four. In a separate price swap, the first read can lose 3,072 units of attainable work even though staying becomes cheaper immediately afterward. Only physical scripts have been evaluated on those new menus.
+
 A [decision timing check](research/benchmark-results/identification-controls/readback.zh-CN.md) found that a question asked immediately after catalog inspection would align with first processing in **0 of 12** changed raw-input pairs in v7. Attaching it to actual processing would cover 11 pairs on the recorded paths. No predictions were made in those experiments. The new prediction, placebo and baseline conditions have only been checked offline.
 
 ## When the current rule changes

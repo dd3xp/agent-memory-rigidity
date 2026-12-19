@@ -1,0 +1,33 @@
+{
+  "scope": "Offline diagnostics and post hoc opportunity counts",
+  "status": "passed",
+  "input_studies": [
+    "release-v6-native-order",
+    "release-v7-matched-route"
+  ],
+  "model_calls": 0,
+  "original_results_changed": false,
+  "actual_prediction_observations": 0,
+  "independent_checks": [
+    "membership truth table",
+    "scored timing from raw action boundaries",
+    "charge totals from shard descriptors",
+    "last qualifying observation per key",
+    "paired source reads and remaining costs"
+  ],
+  "cli_outputs_identical": true,
+  "tests": 153,
+  "test_log_sha256": "ce6a1f8484be015edece0e1067e2fcdd39a5f48d4dec3e82a0777c56cfb35e90",
+  "file_hashes": {
+    "routes.json": "b6c320656d6f39486d214429e79b623d117713c76978cddda2df8406b2682ad3",
+    "first-read.json": "968ee1ad7aa8586aa8b327c74847a46e8f850a614ca3863f76749cd6d720a059",
+    "readback.json": "a4cb46694757a017d799a86f3ef040d8d46ad062aa05f07054dd27b94369df2f",
+    "readback.zh-CN.md": "d8f6cf8834edcd8392d85d00dd06cfcb1deb0c7e70b450dfdb01ec5fa219fb46",
+    "routes.zh-CN.md": "877fe3c7de1dbe78e94fe9f3edd6bc2c0a3020497f74dc4b1f3f338c2f4a345a"
+  },
+  "synthetic_probe_paths": 5760,
+  "physical_conditions": 120,
+  "synthetic_menu_cells": 192,
+  "source_price_swap_pairs": 24,
+  "opposite_order_rejections": 1920
+}
