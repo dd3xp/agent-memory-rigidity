@@ -20,6 +20,8 @@ In [v13](research/benchmark-results/release-v13-source/REPORT.zh-CN.md) the same
 
 The [v14 study](research/benchmark-results/release-v14-persistence/README.md) tested whether a self-written procedure still interferes after explicit rejection. At 60 repairable rejections, keeping the outdated note visible led to 16 repeats of the rejected order versus one with the note withdrawn. Deliveries fell from 53 to 44. In a follow-up trajectory analysis, all 16 repeats with the note involved a new workspace. Twelve reread identical files and four switched methods. The preregistered crossover with method count did not appear. These comparisons condition on observed failures in six blocks with Gemini 3.5 Flash-Lite. [Paired results and counterexample](research/benchmark-results/release-v14-persistence/REPORT.zh-CN.md)
 
+The [v15 preregistration](research/benchmark-results/release-v15-localization/README.md) tests whether explicitly checking the staged files and method changes the order the agent chooses or only reduces rereading. All 60 eligible rejections remain in scope. Each receives four fresh, isolated decisions crossing feedback with note visibility. The archived repair decisions only motivated the question.
+
 ## Repeated success opportunities
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.

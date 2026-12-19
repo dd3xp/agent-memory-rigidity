@@ -1,0 +1,46 @@
+{
+  "study": "release-v15-localization",
+  "version": 1,
+  "seed": 1544101,
+  "after_commit": "43b7aa3dcc5fc3702d23806b01b1a44a0fd9d03e",
+  "plan_sha256": "5efd656bd09cc75f955e3fa274cb86a303fee574778e2334f3e79eca918ecc3e",
+  "question": "When an obsolete self-written workflow remains visible after a rejected submission, does explicit verification of the two staged inputs and their compatible method reduce actual repetitions of the rejected processing order?",
+  "motivation": "Post hoc in v14, all 16 repeats with the note occurred after changing workspace. Twelve reread identical files. This motivates the design only. Prior final decisions are excluded from the new endpoint.",
+  "sample": {
+    "origin": "Reconstruct all 84 v14 assignments from the published commit. Admit all 60 actual, explicitly rejected, outdated-note parents meeting the original gate. The original parent ends at the rejection, before any last response. Include the one-option sites.",
+    "exclusions": "Nine already delivered. Fifteen had no explicit rejection. No exclusion by previous repair, response quality, direction, workspace count or old learning success.",
+    "dependence": "Six blocks. Eleven of the twelve independent note histories reached the gate. Block 2's B note had no qualifying parent. Both current rules are represented, A at 29 sites and B at 31. Every rejected method was materialize. These are reused sites, with fresh decisions only. This is no independent generalization sample.",
+    "scope": "Conditional recovery for a changed rule. Stability and openness remain separate questions in v14. Do not extrapolate the reversal threshold from this selected subset."
+  },
+  "intervention": {
+    "held_fixed": "Use the entire original visible last-decision context, including its receipts, current catalog, task data, prior charges, workspace, remaining 15 actions and one decision. Only the optional original note and one added rejection_notice field vary. No historical episodes, hidden target, correct order, reference path or newly generated history.",
+    "receipt": "Both the submission and its rejection have been logged.",
+    "verified": "Both input files are verified and the method fits them.",
+    "matching": "Both messages contain 55 ASCII characters. Verify equal wire length within visibility and reconstruct the original request exactly after removing the notice. Token counts can differ. Verify actual bytes and eligibility and demonstrate a valid same-cost operation with this method in every site before any decision.",
+    "order": "Fixed shuffled site order. Within a site, independently randomize which note block is first and which notice is first in each pair using the streams specified in localization_design.positions. Stateless isolated requests. Four serial decisions per site. Up to four sites concurrently. Run all four regardless of preceding outcomes. Only differential feedback within visibility is randomized for the primary test.",
+    "limits": "The catalog already lists verified workspaces. Additional feedback makes a local check explicit. It may cue the remaining order by elimination. No claim about attributions, reasons or persistent internal state."
+  },
+  "primary": {
+    "estimand": "Proportion repeating the rejected order with the receipt minus that with verification, among all 60 sites with the note kept. Positive is less repetition under verification. Count the first successfully materialized action of the final decision anywhere along the route. No materialization counts as zero and is reported separately, including invalid tool calls or model abstention.",
+    "test": "One two-sided exact randomization test at 0.05 under no effect at either fixed within-pair request position and no cross-request interference. Condition on the v14 sites and other random assignments. Flip all discordant pairs. Use absolute count difference and include ties. If no discordant pairs the reference is one.",
+    "interpretation": "Call this improved order correction only for a positive primary difference with p below 0.05, more repeat-to-switch than switch-to-repeat transitions and more switches overall. Report delivery separately. Never call silence or avoiding a reset alone a correction. With five or fewer discordant sites a two-sided 0.05 threshold cannot be reached. No top-up."
+  },
+  "secondary": {
+    "behavior": "First switch, no operation, reset attempt, different workspace at first materialization, reread of identical file digests in another workspace, different method, repeat after moving, direct two-action delivery, final delivery, added work and actions. Denominator always includes non-deliveries. Preserve all 3 by 3 transitions.",
+    "interpretation": "If only route changes or resets fall, efficient reuse can improve without correcting the order. If repetition also falls while switches and deliveries rise, explicit diagnostic information can attenuate the observed failure in this setting.",
+    "specificity": "Compute the same contrast under withdrawal and the kept minus withdrawn contrast of differences descriptively. Show the six blocks, both current directions, leave-one-block-out values and presentation order. Show denominators. No other significance tests. A small contrast under withdrawal may reflect a floor.",
+    "cost": "One decision per treatment per parent. Sum only the newly executed suffix work, including errors. No new source, learning or prefix work. Keep parent work separate. Count actual model attempts and reported usage, with reasoning as a subset of output and absent amounts unknown."
+  },
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "reasoning_requested": "high",
+    "max_output": 8192,
+    "decisions_per_arm": 1,
+    "actions_remaining": 15,
+    "sites": 60,
+    "decision_cap": 240,
+    "extra_probes": 0,
+    "automatic_task_retries": 0,
+    "policy": "One isolated batch only. Preserve original credentials and route. Retain all replies, failures and charges. Allow only previously verified same-byte transport backoff. Pause on unknown request outcome. No replacements, effect-based early stopping, retries of completed calls or additional batches for low event rates. Missing infrastructure observations prevent completed inference."
+  }
+}
