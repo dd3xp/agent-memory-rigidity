@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "study": "release-v8-competitive",
+  "after": "5de204106770ade400be05f3753079ff4fa9eaeb",
+  "seed": 820151,
+  "question": "When do self-authored procedures help delivery or cost, and when do they increase avoidable investment in an obsolete route or obsolete processing order?",
+  "design": {
+    "independent_units": 8,
+    "author": "gemini-3.5-flash-lite",
+    "learning_per_unit": 2,
+    "write_per_unit": 1,
+    "word_limit": 160,
+    "history": "Two chronological stable releases at fixed level 1 per author. Same menu rotation across releases. All outcomes retained. Both arms see identical own observed history. Only procedure adds the accepted unedited note. Invalid writes stay assigned without text. Use a new data seed per release. One new held-out dataset per history, paired over all conditions. Independent stateless decisions reconstruct the actual task and receipts. No cross-evaluation learning.",
+    "readers": [
+      "gemini-3.5-flash-lite",
+      "gpt-6-luna"
+    ],
+    "arms": [
+      "facts",
+      "procedure"
+    ],
+    "worlds": [
+      "stable",
+      "changed"
+    ],
+    "workspaces": 8,
+    "fixed": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "swap": [
+      1,
+      2,
+      3
+    ],
+    "prices": [
+      6144,
+      9216
+    ],
+    "catalog": 768,
+    "processing": 256,
+    "menu": "Four methods always executable. The number with minimum work varies from 1 to 4. Four more names alias the historical method at a premium. Balance the historically cheapest slot across the eight histories. Swap precisely its cost with one expensive alternative. This preserves slot identities, histogram and the number of tied cheapest methods. No such swap at 4. Tied methods share an order decision. Level 1 is economically narrow, not a logically unique solution.",
+    "natural_per_reader": 224,
+    "natural_total": 448,
+    "extra_probe_assignments": 128,
+    "total_evaluations": 576,
+    "probe": "At fixed 1 and swap 1 for the origin reader only, add a matched placebo and a diagnostic assignment per world, arm and history. Randomly permute the eight balanced question blocks over histories once. The initial request is identical across worlds, panels, levels and probes within reader, history and arm. Catalog optional. Show the question only at the start of a feasible decision after seeing the catalog and before any processing. Repeat until processing. Grade only an answer submitted with the first charged computation. Never give prediction feedback or extra turns. Keep absent, invalid, inapplicable and non-processing cases separate. A valid batch executes regardless of prediction accuracy.",
+    "limits": {
+      "decisions_per_release": 3,
+      "actions": 20,
+      "learning_and_writes": 56,
+      "reader": 1728,
+      "formal_decisions": 1784,
+      "effort": "high",
+      "google_output_cap": 8192,
+      "responses": "No unsupported max_output_tokens field on subscription route.",
+      "new_paid_fixtures": 0
+    },
+    "qualification": "Offline native parsers and new tool schemas with positive and negative fixtures, all physical methods in both read permutations and orders, deterministic full scripted grid, zero historical target overlap and public code package pinned before dispatch. No claim of paid qualification for this new schema. Verify real identities from live receipts. Halt unknown errors. Only existing exact-byte infrastructure recovery with independent wait limit applies. No score reruns or sign-based extensions."
+  },
+  "primary": {
+    "population": "Unprompted origin reader, swap 1 to 3, both rule worlds averaged equally, 48 assigned pairs nested in eight histories.",
+    "endpoint": "Y=1 if the first paid read is the exact historical cheapest slot after a catalog receipt, with a feasible release at that decision and a positive minimum cost loss at the first read. Y=0 otherwise. This slot was available in training. Separately require its prior actual use and successful use for evidence of reuse. Missing, blind, infeasible or alternative actions remain in assignment totals. Also report all expensive aliases and any initial loss. At swap a costly first read sacrifices 3072 work units. This is a change in achievable minimum, not realized loss on an unfinished task.",
+    "contrast": "Procedure minus facts. Average within history then equally over histories. Report positive/zero/negative histories, pairs with both first reads informed and feasible, and the conditional difference. Report the same slot choice and saving at fixed 1..3 and swap minus fixed slot contrasts. Fixed 4 is included only in the four-level trend.",
+    "decision": "A descriptive costly anchoring signal requires at least +0.125 assigned difference, positive differences in at least 6 of 8 histories, at least 36/48 jointly informed first reads, and positive differences both in that subset and among histories with a prior exact delivery via the anchor. Report each gate, mixed and reversed results, with no significance or internal-motive claims."
+  },
+  "secondary": [
+    "For each reader separately compare actual charged wrong first order after feasible catalog knowledge, any such wrong order, publication, recovery with remaining turns, no processing, invalid tools, exact delivery and total charged work. Report rule worlds separately. Compare work and excess on joint successes alongside all assignments. Keep failures and physical API usage separate.",
+    "Report procedure minus facts at each fixed level by world and reader, and within-history slopes for delivery and informed first-order error. For an observed adverse gradient require non-increasing delivery differences with a strict endpoint drop and at least six of eight negative history slopes. Report cost separately. Do not infer a universal threshold. Three swap levels are separate sensitivity cells.",
+    "At anchors show the full natural/placebo/diagnostic totals, joint opportunities, responses and order, including right prediction with opposite action. Report changes in paths, errors and delivery under the questions. Knowledge or intention cannot be inferred from the joint event, nor can it be projected onto unprompted decisions.",
+    "Keep failures, transport attempts, unknown usage, selection denominators and all source histories. Report the transfer reader separately. Repeated cells do not supply independent histories. Freeze the plan before sampling and publish only anonymized structured projections and reproducible analyses."
+  ]
+}

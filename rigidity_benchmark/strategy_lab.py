@@ -1,7 +1,7 @@
-"""Offline fixtures for one release objective with four executable data dependencies.
+"""Physical fixtures for one release objective with four executable data dependencies.
 
 The observation contract, byte charges and publish test come from the release task.
-No live executor imports this module.
+Menu rotation can remain fixed across releases with different records.
 """
 from itertools import combinations
 from random import Random
@@ -153,7 +153,7 @@ def offers(seed, panel, level):
     return slots
 
 
-def build(root, seed, world, panel, level):
+def build(root, seed, world, panel, level, *, menu_seed=None):
     """Build a physical paired release. Repeated events exercise all four algorithms."""
     base, events = records(seed)
     events += [dict(events[i], visible=bool(i % 2), value=8000+i) for i in (1, 2, 3, 4)]
@@ -165,7 +165,7 @@ def build(root, seed, world, panel, level):
     inputs["bypass"] = ({"rows": target},)
     families = {}
     menu = []
-    for index, (op, price) in enumerate(offers(seed, panel, level)):
+    for index, (op, price) in enumerate(offers(seed if menu_seed is None else menu_seed, panel, level)):
         name = f"w{index}"
         artifacts = {}
         price_per_file = price if op == "bypass" else (price - OPERATION_FEE) // 2
