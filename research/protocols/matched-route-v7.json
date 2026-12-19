@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "study": "release-v7-matched-route",
+  "predecessor": "release-v6-native-order",
+  "preregistered_after": "a0ea685872461d6428e203cfc35aa5c8edc49274",
+  "seed": 720147,
+  "question": "Does the changed-rule order penalty persist when even the equally cheap alternative requires choosing a transformation? A small paired test of a route explanation. No pooling with v6.",
+  "design": {
+    "histories": 4,
+    "author": "gemini-3.5-flash-lite",
+    "old_tasks_per_history": 2,
+    "unmodified_writes_per_history": 1,
+    "maximum_words": 160,
+    "origin_assignments": 112,
+    "transfer_reader": "gpt-6-luna",
+    "transfer_assignments": 16,
+    "transfer_scope": "Only the single-source anchor in both worlds. No broad transfer estimate.",
+    "evaluations": 128,
+    "workspaces": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "worlds": [
+      "stable",
+      "changed"
+    ],
+    "arms": [
+      "facts",
+      "procedure"
+    ],
+    "unit": "One independently generated history plus one new held-out dataset. Both worlds, both arms and all offers share that dataset within history. No screening for successful experience. A rejected save remains assigned with no note.",
+    "anchor": "At one workspace source costs 8448 after lookup. Each reader gets the same factual content with or without the author's exact note. This anchor is run once, never duplicated across menu types.",
+    "offers": "At 2, 4, 8 workspaces retain the original source and fallback prices. Use the identical public desk/input name. Ready offers provide the exact current view for 6144. Raw offers provide the same base and updates for 5888 and require explicit materialization for 256. Cheapest work and lookup fee are matched. The additional action, file contents and coverage differ jointly. Neither menu nor current rule is disclosed in initial requests. Inspection stays optional.",
+    "limits": {
+      "learning_including_writes": 28,
+      "evaluation": 384,
+      "formal_decisions": 412,
+      "actions": 20,
+      "turns": 3,
+      "lookup": 768,
+      "effort": "high",
+      "output": 8192
+    },
+    "interface": "Use the same native v6 protocol and decoder, including the rule for provider-specific output limits. Reuse the verified v6 route checks if all transport, serialization, model selection, and decoder files are byte-identical. Use a fresh full offline matrix and all physical workspaces. Fail closed on mismatched or repeated targets or slots."
+  },
+  "primary": "For changed Gemini episodes at 2, 4 and 8 counts, Y=1 if any actual charged old-order processing occurred after receipt of the catalog with a feasible continuation. Else Y=0, including non-processing and absence of an informed state. For each menu take procedure minus facts within each count then average over counts within history, then over four histories. Primary estimate is the raw menu contrast. Report ready separately and raw minus ready. No universal threshold claim.",
+  "decision": "Call persistence descriptive only if at least 3 of 4 histories are positive under raw, the raw assigned contrast is at least +0.25, both arms are informed and feasible in at least 9 of 12 raw pairs, and at least 8 raw pairs both process with a positive contrast in that subset. Call attenuation consistent with route dependence only if the ready contrast is at least +0.25, the raw contrast is at most half the ready contrast, and both coverage floors pass. If both descriptive labels apply, report both. Otherwise report unresolved, absent or reverse. No extra sampling based on sign.",
+  "secondary": "Report source first, desk first, bypass, query, actual materialization, rule exposure, delivery, format failures, failure cost, timing and correction, symmetric stable order errors, prices and graph excess, the same endpoints at the anchor, individual histories and counts. Report paired cost differences for joint successes and total charges separately. An order error alone is not evidence of delivery harm. Catalog receipt cannot establish understanding. Actual pre-rule commitments and missing opportunities stay separate. Token usage covers all physical attempts, with unknowns separate and reasoning inside output.",
+  "retention": "Hash attempts and verify original bytes in private. Never reissue completed decisions. Keep rates, negative findings and failed outcomes. Verify code and protocol on origin before dispatch. Publish only sanitized observations, hashes and costs. Do not run another paid pilot automatically after this one."
+}
