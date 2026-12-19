@@ -8,6 +8,8 @@ Among the 12 changed-rule pairs requiring processing at widths 2, 4 and 8, Gemin
 
 A [post hoc check](analysis/prefix-v7.json) aligns 9 of those 12 pairs on identical physical state, receipt, reads, feedback and cost before the final decision. Obsolete orders fell from 7 to 2 and submission attempts increased from 4 to 8. Selection into that state can depend on the memory condition. See the [earlier matched subset](analysis/prefix-v6.json) and [diagnostic checks](posthoc-verification.json). The original verification covers the primary analysis before the extra diagnostics.
 
+The [last-decision branch check](../terminal-edits/) separately tests changing the operation order, appending a submission, or doing both within the existing action budget. These are offline alternatives to the observed ending.
+
 ## Reproduce from the repository root
 
 Use a fresh output directory. These commands run offline.

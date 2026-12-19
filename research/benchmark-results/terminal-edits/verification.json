@@ -1,0 +1,17 @@
+{
+  "post_hoc": true,
+  "scope": "Unchanged environments. Same physical inputs, catalog charges, operation fees and decision limits.",
+  "verified_input_commit": "0fd27c14ba832d8155c35ccfb0b0348813e9d149",
+  "model_calls": 0,
+  "tests": 137,
+  "test_log_sha256": "b3d875991448c675c03823ef653ad2d00344bfd6c8d9d75c020c7c4a3cadeff6",
+  "assignments": 384,
+  "physical_branches": 1536,
+  "independent_partition_by_candidate_hash": true,
+  "checked_table_rows": 10,
+  "files": {
+    "research/benchmark-results/terminal-edits/v6.json": "0ed5dd659ddcaffeb61ca3f19c8cd8335cfe095c54971ddc8665c00b206b3aaf",
+    "research/benchmark-results/terminal-edits/v7.json": "d87184463c2bf46df06d5619f1a0413c23a8f75963d557d6ae0dcebf0503da16",
+    "research/benchmark-results/terminal-edits/README.md": "8e83f0d71e61fd99db8b30175e2c35dbb179935105824df3adae185986ad3465"
+  }
+}

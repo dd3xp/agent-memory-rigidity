@@ -10,6 +10,8 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 The procedure penalty in the eight-history study below did **not** generalize to four fresh histories. When processing was required, Gemini 3.5 Flash-Lite used the obsolete order after receiving the new rule in **9/12** assignments with facts alone and **4/12** with its procedure added. Correct deliveries rose from 1/12 to 7/12. Where an equally priced ready view was available, obsolete orders also fell slightly (4/12 to 3/12). Neither prespecified mechanism criterion was met. The two studies differ in histories, target records and route presentation. Neither establishes a threshold at which more workspaces make experience harmful.
 
+An [offline check of the last decision](research/benchmark-results/terminal-edits/) found five of twelve facts-only assignments in that processing condition needed both a different order and a submission. Neither change alone could produce a valid delivery in those five cases. No extra decisions were used.
+
 ## Native tool replication with eight fresh histories
 
 [Study and data](research/benchmark-results/release-v6-native-order/) · [中文报告](research/benchmark-results/release-v6-native-order/REPORT.zh-CN.md) · [Protocol](research/protocols/native-order-v6.json)
