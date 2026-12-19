@@ -12,6 +12,8 @@ In [v11](research/benchmark-results/release-v11-catalog/REPORT.zh-CN.md), Gemini
 
 [Protocol and reproduction](research/benchmark-results/release-v11-catalog/README.md) · [Decision paths](research/benchmark-results/release-v11-catalog/figures/catalog.pdf) · [Exploratory openness comparison](research/benchmark-results/release-v11-catalog/openness/openness.pdf) · [Why reverse the learned rule?](research/benchmark-results/identification-controls/catalog-mirror.zh-CN.md)
 
+The [v12 preregistration](research/benchmark-results/release-v12-mirror/README.md) reverses the learned rule in eight new paired blocks. Both histories then face the same held-out inputs and current rules. The comparison separates an error that follows previous experience from a preference for one fixed order. It also fixes the lower versus upper menu comparison before collecting new outcomes.
+
 ## Repeated success opportunities
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.
