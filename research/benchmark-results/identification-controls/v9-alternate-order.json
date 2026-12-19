@@ -1,0 +1,2915 @@
+{
+  "study": "release-v9-repetition",
+  "type": "offline policy simulation",
+  "new_model_calls": 0,
+  "groups": {
+    "origin/changed/procedure": {
+      "assigned": 112,
+      "original_exact": 55,
+      "original_work": 1137408,
+      "eligible": 68,
+      "added_exact": 24,
+      "saved_work": 284416,
+      "increased_work": 3,
+      "alternative_exact": 79,
+      "alternative_work": 852992
+    },
+    "origin/changed/facts": {
+      "assigned": 112,
+      "original_exact": 72,
+      "original_work": 1068288,
+      "eligible": 62,
+      "added_exact": 14,
+      "saved_work": 207360,
+      "increased_work": 2,
+      "alternative_exact": 86,
+      "alternative_work": 860928
+    },
+    "origin/stable/procedure": {
+      "assigned": 112,
+      "original_exact": 97,
+      "original_work": 801792,
+      "added_exact": 0,
+      "eligible": 0,
+      "saved_work": 0,
+      "increased_work": 0,
+      "alternative_exact": 97,
+      "alternative_work": 801792
+    },
+    "origin/stable/facts": {
+      "assigned": 112,
+      "original_exact": 98,
+      "original_work": 761856,
+      "added_exact": 0,
+      "eligible": 0,
+      "saved_work": 0,
+      "increased_work": 0,
+      "alternative_exact": 98,
+      "alternative_work": 761856
+    }
+  },
+  "unit": "Full path within arm. Never add across v10 arms because the prefix is shared.",
+  "note": "v10 procedure rows exist only for the prospectively randomized branches.",
+  "rows": [
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 119,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 128,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 14,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 131,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 134,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 158,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 164,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 9984,
+      "alternative_work": 10240,
+      "saved_work": -256
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 179,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 9984,
+      "alternative_work": 10240,
+      "saved_work": -256
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 200,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 224,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 2,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 242,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 12800,
+      "alternative_work": 7168,
+      "saved_work": 5632
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 245,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 257,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 275,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 14,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 299,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 2,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 308,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 311,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 317,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 323,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 332,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 338,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 344,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 350,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 16,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 356,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 374,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 389,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 392,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 395,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 401,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 416,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 419,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 428,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 440,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 455,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 3,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 458,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 467,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 470,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 485,
+      "commands": [
+        [
+          "lookup",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 497,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 503,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 509,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 518,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 2,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 533,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 539,
+      "commands": [
+        [
+          "lookup",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 554,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 557,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 599,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 605,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 608,
+      "commands": [
+        [
+          "anti_join",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 635,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 665,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 9984,
+      "alternative_work": 10240,
+      "saved_work": -256
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 668,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 1,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 671,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 689,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 3,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 701,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 710,
+      "commands": [
+        [
+          "anti_join",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 713,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 716,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 725,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 728,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 746,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 749,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 3,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 755,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 785,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 788,
+      "commands": [
+        [
+          "lookup",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 791,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 794,
+      "commands": [
+        [
+          "anti_join",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 812,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 815,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 8,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 833,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 839,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 845,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 848,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 857,
+      "commands": [
+        [
+          "lookup",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 869,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 875,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 908,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 16,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 914,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 920,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 947,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 953,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 998,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1010,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1016,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 9984,
+      "alternative_work": 10240,
+      "saved_work": -256
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 1019,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 16,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1028,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 3,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1031,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1040,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1043,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 1052,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1055,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 1061,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 3,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1067,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 1076,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 1124,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1133,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 1142,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 14,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1148,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 2,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1154,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 1169,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1172,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1175,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 7,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1193,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 13,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1202,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 28416,
+      "alternative_work": 10240,
+      "saved_work": 18176
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 1214,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 1,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 1226,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 2,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 1229,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1238,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1250,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 3,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 1253,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1265,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 11,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1271,
+      "commands": [
+        [
+          "anti_join",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 2,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1280,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 13056,
+      "alternative_work": 7168,
+      "saved_work": 5888
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1286,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 1289,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 15,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 1298,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 1,
+      "panel": "swap",
+      "first_slot": 1301,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1331,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 1334,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 5,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1358,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 10240,
+      "alternative_work": 10240,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 1367,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 6912,
+      "alternative_work": 7168,
+      "saved_work": -256
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 14,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 1370,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 1,
+      "level": 3,
+      "panel": "fixed",
+      "first_slot": 1379,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 7168,
+      "saved_work": 8960
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 16,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1394,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1406,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 2,
+      "panel": "swap",
+      "first_slot": 1412,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 9,
+      "level": 4,
+      "panel": "fixed",
+      "first_slot": 1418,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 16128,
+      "alternative_work": 10240,
+      "saved_work": 5888
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 6,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1427,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 12,
+      "level": 2,
+      "panel": "fixed",
+      "first_slot": 1430,
+      "commands": [
+        [
+          "advance",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": false,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    },
+    {
+      "arm": "procedure",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 4,
+      "level": 1,
+      "panel": "fixed",
+      "first_slot": 1442,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 7168,
+      "alternative_work": 7168,
+      "saved_work": 0
+    },
+    {
+      "arm": "facts",
+      "reader": "origin",
+      "world": "changed",
+      "cohort": 10,
+      "level": 3,
+      "panel": "swap",
+      "first_slot": 1451,
+      "commands": [
+        [
+          "materialize",
+          "select_then_replay"
+        ],
+        [
+          "publish"
+        ]
+      ],
+      "original_exact": true,
+      "original_work": 19200,
+      "alternative_work": 10240,
+      "saved_work": 8960
+    }
+  ]
+}
