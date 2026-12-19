@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Repeated success opportunities
+
+The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.
+
+An [offline counterexample (中文)](research/benchmark-results/identification-controls/route-identity.zh-CN.md) shows why the original choices cannot uniquely identify the underlying policy. Three scripts make identical first reads in all 112 physical menus. Moving the discount to another copy of the same algorithm and independently reordering the directory separates their predictions. These scripted checks use no live model outputs.
+
 ## Competitive routes with a fixed menu
 
 The [v8 study](research/benchmark-results/release-v8-competitive/) tests the same eight independent histories under stable and changed rules. Gemini 3.5 Flash-Lite writes each procedure after two old tasks. It and GPT-6 Luna then receive the same historical evidence with or without that note. The [preregistered design](research/protocols/competitive-v8.json) separates 448 unprompted assignments from 128 assignments with a concurrent prediction. The unit of replication is the history. All conditions within a history share one held-out dataset.
