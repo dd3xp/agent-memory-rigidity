@@ -6,7 +6,7 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
-In [v10](research/benchmark-results/release-v10-repair/REPORT.zh-CN.md), a model reached 28 genuine rejections it could still fix. From each state it made two fresh decisions, with and without its own earlier note. It repeated the rejected order once with the note and never without it. Both arms delivered 26 times. The [next design](research/benchmark-results/identification-controls/catalog-intervention-next.zh-CN.md) moves the comparison to the first decision after a voluntary catalog lookup.
+In [v10](research/benchmark-results/release-v10-repair/REPORT.zh-CN.md), a model reached 28 genuine rejections it could still fix. From each state it made two fresh decisions, with and without its own earlier note. It repeated the rejected order once with the note and never without it. Both arms delivered 26 times. The [v11 preregistration and frozen tasks](research/benchmark-results/release-v11-catalog/README.md) move the comparison to the first decision after a voluntary catalog lookup.
 
 ## Repeated success opportunities
 

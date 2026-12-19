@@ -1,0 +1,42 @@
+{
+  "study": "release-v11-catalog",
+  "version": 1,
+  "after": "4f50b581ef6ed6d51e8947e8f53b3910d3641449",
+  "seed": 1153043,
+  "question": "Does offering an agent its own prior workflow only after a voluntary catalog inspection accelerate immediate publication under a stable rule and delay it under a changed rule?",
+  "motivation": "The v8 and v9 post hoc subsets conditioned on voluntary inspections after note exposure. v10 isolated correction after a rejection and only one of 28 pairs differed on the primary endpoint. Old data inform the question and feasibility only. No old model decision or old note serves as a new control.",
+  "design": {
+    "units": "16 fresh acquisition histories on gemini-3.5-flash-lite. Each does two stable releases, then writes a private note from its observed outcomes (1 to 160 words, unedited). The same materialize entry is cheapest twice, but choice is voluntary. Keep failures, missing notes and actual exposure separately. One new held-out record set per history crossed with stable/changed processing order and 1,2,3,4 cheapest distinct methods on a fixed panel with eight workspaces. Same artifacts and prices in each matched stable/changed pair.",
+    "allocation": "Python Random(seed) shuffles the eight anchor positions twice. Use first matching menu in the fixed window of 1000 per history. Random(seed+19) shuffles all 128 assignments. Independent fair bits from Random(seed+31) determine which of the two fresh second decisions is requested first for each potential pair. No treatment labels, branch positions or probe questions visible.",
+    "gate": "Issue one natural facts-only decision for every assignment, before any trial note exposure. Check identical initial payloads within a history. Eligible only after a single successful voluntary catalog inspection with an empty workspace, no candidate, 19 actions and 2 decisions remaining. Freeze every gate, branch order, state and request digests before requesting any second decision. A nonterminal noninspection continues only on facts even if it inspects later. Count every terminal decision, missing write and missed opportunity. No inducement of failures, no conditioning on responses to treatment.",
+    "intervention": "Clone the identical post-inspection state. Both receive actual historical facts, current catalog, previous tool feedback and remaining budget. Only the procedure arm receives the corresponding original saved_experience, at decision two only. Compare decoded payloads before dispatch. If writing failed, both assigned branches proceed with facts. Collect both second decisions before any final correction. Omit the note from every third decision, using the corresponding branch's actual actions and feedback. No cross-branch information or reuse of one response. Third-decision states may differ and are never treated as identical.",
+    "limits": {
+      "histories": 16,
+      "learning_tasks": 32,
+      "memory_writes": 16,
+      "held_out_assignments": 128,
+      "learning_and_memory_slots": 112,
+      "reader_slots": 640,
+      "max_total_decisions": 752,
+      "actions_per_path": 20,
+      "decisions_per_path": 3,
+      "effort_requested": "high",
+      "output_cap": 8192,
+      "paid_preflights": 0,
+      "independent_infrastructure_wait_seconds": 604800
+    },
+    "execution": "Run the fully branched and other behavioral fixtures without model calls, compare target digests against prior releases, freeze the source, protocol and design before dispatch. One bounded batch, no score retries or unplanned extensions. Preserve all attempts. Known transient failures retry the same bytes, unknown transport errors halt. Verify original archive and reconstruct with offline archived responses."
+  },
+  "primary": {
+    "population": "Pair by history and level. Include a level in the primary only if both rules passed their prospective inspection gate. No response-based exclusions. Count unmatched opportunities in the separate all-eligible summaries. Do not replace a missing history. Estimate undefined if no complete stratum exists.",
+    "outcome": "One for an exact publication within the second decision, including an initial wrong order corrected in that same batch. Zero otherwise, including invalid model responses, no operation or later publication. Infrastructure records with unknown outcomes pause the study.",
+    "contrast": "For each eligible history-level-rule calculate note minus facts for immediate publication. Subtract the changed-rule difference from the stable-rule difference at the same level. Average this contrast over qualifying levels within a history, then equally across histories with at least one complete level. Also report both signed rule means on the exact same support, paired-cell counts, positive/tied/negative histories, leave-one-history-out range and a stratum-weighted sensitivity.",
+    "inference": "Conditional on the frozen gates, independent presentation bits, fixed response positions and no interference, report an exact two-sided reference probability for the sharp null of no effect on any immediate outcome. Independently flip each discordant rule-specific contrast, preserving history weights 12/n for n complete levels and the negative sign for the changed rule. Include ties. This is not a test of the weaker null of equal nonzero effects. No pseudo-replication of histories or selection by p-value.",
+    "interpretation": "Only describe a sample sign reversal if stable benefit is positive and changed benefit negative. A positive difference alone does not establish this. Missing opportunity is undefined, not a zero effect. No replacement endpoint or monotonic threshold claim."
+  },
+  "secondary": [
+    "Report five disjoint outcomes of the second decision per arm, paired transitions and signed differences: first materialization correct/wrong crossed with immediate delivery yes/no, plus no materialization. Always show absence separately. Count wrong-first then correct within the decision as a wrong first. A rise only in deferral or a decline only in deferral supports a timing explanation without demonstrating obsolete-rule reuse.",
+    "Separate first workspace cost, alias and method changes, response failures, eligibility by rule and level, final publication and extra work including failed paths. Show equal-success paired costs alongside unconditional work, sharing each prefix once. Record token components and unknowns separately from environmental charges. Show changes in the final gap after the one-turn intervention without ascribing them to identical repair states.",
+    "Open levels are descriptive. Report stability across the 16 independent acquisitions, price opportunities vs actual route histories, reader and design limits. An unedited note changes content and length together. No claim of an internal mechanism or transfer across architectures."
+  ]
+}

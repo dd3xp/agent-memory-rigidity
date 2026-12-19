@@ -1,0 +1,35 @@
+{
+  "study": "release-v11-catalog",
+  "predecessor": "4f50b581ef6ed6d51e8947e8f53b3910d3641449",
+  "stage": "pre-dispatch offline checks only",
+  "new_model_calls": 0,
+  "histories_planned": 16,
+  "expected_assignments": 128,
+  "primary_uses_only_paired_inspections": true,
+  "previous_public_json_hashes_compared": 24796,
+  "target_overlap": 0,
+  "new_target_digests": 64,
+  "independent_record_seeds": 48,
+  "matched_input_pairs": 64,
+  "workspaces": 1280,
+  "workspace_order_checks": 2560,
+  "cheap_repair_checked": 1280,
+  "source_cap": 112,
+  "reader_cap": 640,
+  "total_decision_cap": 752,
+  "first_fixture": "128 scripted inspections, both branches act in two calls, no note shown in the final call.",
+  "second_fixture": "Artificial opposite outcomes in all 64 strata check direction and exact distribution. Not model data.",
+  "pre_catalog_payload_mismatches": 0,
+  "registered_inputs": {
+    "catalog-intervention-v11.json": "7852c5e54c01714bf84b9b56395b9efc600e03edfdaba7dbfa1ca00cc6b6ca12",
+    "graphs.json": "4131d666ca12132cc958a31221cbee1914e6e2d0d04d33e73ae2e7cec3d57640",
+    "cross-plan.json": "6ffd077112c5e53781b9c9d625b783f0039af6a6656bf99441c92853755d7f51"
+  },
+  "implementation": {
+    "rigidity_benchmark/post_catalog.py": "f2ea872d8711789650e720ed91804e75c5ab4862c90915c6ab88cd2b97d28093",
+    "rigidity_benchmark/post_catalog_design.py": "279a641bdf951d6a0acdf630a8b8a59ba419e6ddcc8c031fd1419078832d681c",
+    "rigidity_benchmark/post_catalog_score.py": "842d63796ac705537e74cb6a92b2351f4b87e10def1f69a63d396d773a9f90d3",
+    "tests/test_post_catalog.py": "22fd04d1a6591e1f6c0afd1f836cfb9241dcda16818a5e38b30a13e01243b481",
+    "tests/test_post_catalog_score.py": "2627e99aff2683d33582aa50864ed77c43278e4686524e654086edf54e76950d"
+  }
+}
