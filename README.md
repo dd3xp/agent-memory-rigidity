@@ -18,7 +18,7 @@ In [v13](research/benchmark-results/release-v13-source/REPORT.zh-CN.md) the same
 
 [Reproduce v13](research/benchmark-results/release-v13-source/README.md) · [Figure](research/benchmark-results/release-v13-source/figures/sources.pdf) · [Feasible methods versus duplicated entrances](research/benchmark-results/identification-controls/method-width-v1.zh-CN.md)
 
-The [v14 design](research/benchmark-results/release-v14-persistence/README.md) pairs two independent responses after a real, repairable rejection. One keeps the obsolete note visible and the other withdraws it. Freshly acquired histories face one to four viable methods, with duplicated workspaces as a control for the number of entrances.
+The [v14 study](research/benchmark-results/release-v14-persistence/README.md) tested whether a self-written procedure still interferes after explicit rejection. At 60 repairable rejections, keeping the outdated note visible led to 16 repeats of the rejected order versus one with the note withdrawn. Deliveries fell from 53 to 44. In a follow-up trajectory analysis, all 16 repeats with the note involved a new workspace. Twelve reread identical files and four switched methods. The preregistered crossover with method count did not appear. These comparisons condition on observed failures in six blocks with Gemini 3.5 Flash-Lite. [Paired results and counterexample](research/benchmark-results/release-v14-persistence/REPORT.zh-CN.md)
 
 ## Repeated success opportunities
 

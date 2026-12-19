@@ -43,3 +43,23 @@
 ```sh
 python -m unittest tests.test_persistence
 ```
+
+## 结果与公开复算
+
+[实测结果](REPORT.zh-CN.md) · [方法与判定](METHOD.zh-CN.md) · [图表 PDF](figures/persistence.pdf) · [核验回执](verification.json) · [全部场景](analysis/assignments.csv) · [所有纠错对](analysis/recovery.csv) · [统计](analysis/summary.json)
+
+从仓库根目录运行以下命令，输出目录请使用新名称。复算模型行为只需已发布的数据和 Python 标准库。绘图还需要 Matplotlib。复算不会调用模型。
+
+```sh
+python -m unittest tests.test_persistence tests.test_persistence_trial tests.test_persistence_analysis tests.test_persistence_cost tests.test_persistence_policy tests.test_persistence_routes
+python -m rigidity_benchmark.persistence_analysis research/benchmark-results/release-v14-persistence v14-check
+python -m rigidity_benchmark.persistence_witness research/benchmark-results/release-v14-persistence v14-check/witnesses.json
+python -m rigidity_benchmark.persistence_cost research/benchmark-results/release-v14-persistence v14-check/costs.json
+python -m rigidity_benchmark.persistence_policy research/benchmark-results/release-v14-persistence v14-check/policies.json
+python -m rigidity_benchmark.persistence_routes research/benchmark-results/release-v14-persistence v14-check/routes.json
+python -m rigidity_benchmark.persistence_figure v14-check v14-check/figures
+```
+
+`v14-check` 下的三张主表对应 [analysis](analysis/summary.json) 目录。四个补充分析分别对应[换路与错序](routes.json)、[局部修正](witnesses.json)、[工作量](costs.json)和[规则标签策略](policies.json)。图表的版本与指纹见[绘图清单](figures/manifest.json)。
+
+[冻结执行器](executor-source.zip)与[版本清单](source-manifest.json)在正式请求之前发布。服务器的凭据和原始记录不包含在该压缩包里。使用[决策账本](model-decisions.json)和[脱敏轨迹](result.json)即可复核公开结果。
