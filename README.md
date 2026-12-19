@@ -4,7 +4,13 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
-## Cross-model transfer: a localized trajectory signal
+## Native tool replication with eight fresh histories
+
+[Study and data](research/benchmark-results/release-v6-native-order/) · [中文报告](research/benchmark-results/release-v6-native-order/REPORT.zh-CN.md) · [Protocol](research/protocols/native-order-v6.json)
+
+After receiving a changed rule Gemini 3.5 Flash-Lite applied the obsolete processing order **17/32 times with its own procedure versus 6/32 with historical facts alone**. Seven of eight history contrasts were positive. GPT-6 Luna showed no such events in either arm. Most first errors came on the last decision. Extra workspaces did not consistently amplify the difference. Route selection and the chance to correct an error both matter.
+
+## Earlier cross-model transfer study
 
 The completed 256-task study found that Gemini 3.5 tried its old processing order after observing the changed contract in **12/16 tasks with its own procedure, versus 1/16 with facts alone**. Each of four independent source histories showed this pattern. Eleven of the twelve procedure errors later corrected, so eventual success hid most of the detour.
 

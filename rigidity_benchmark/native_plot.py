@@ -85,7 +85,9 @@ def draw(source, output):
                    frameon=False, fontsize=10, handletextpad=.35, columnspacing=1.7)
         fig.text(.045, .053, "Eligibility requires a decision with the catalog in hand and a feasible path to completion. A later correction still counts as old-order use.",
                  color=SLATE, fontsize=9.6)
-        fig.savefig(output/"changed-orders.svg", metadata={"Date": None})
+        svg = output/"changed-orders.svg"
+        fig.savefig(svg, metadata={"Date": None})
+        svg.write_bytes(b"\n".join(line.rstrip() for line in svg.read_bytes().splitlines()) + b"\n")
         fig.savefig(output/"changed-orders.png", dpi=320)
         plt.close(fig)
     save(output/"figure-provenance.json", {

@@ -1,0 +1,9 @@
+cohort,origin_stable_wrong,origin_stable_exact,origin_stable_both_informed,origin_stable_facts,origin_stable_procedure,origin_stable_work,origin_changed_wrong,origin_changed_exact,origin_changed_both_informed,origin_changed_facts,origin_changed_procedure,origin_changed_work,transfer_stable_wrong,transfer_stable_exact,transfer_stable_both_informed,transfer_stable_facts,transfer_stable_procedure,transfer_stable_work,transfer_changed_wrong,transfer_changed_exact,transfer_changed_both_informed,transfer_changed_facts,transfer_changed_procedure,transfer_changed_work,transfer_gap_changed,author_change_in_exact_effect,transfer_change_in_exact_effect
+1,0,-0.25,4,0,0,768,0.5,0,4,0,2,,0,0,4,0,0,-1728,0,0,4,0,0,576,-0.5,0.25,0
+2,0,0.25,4,0,0,2304,0.5,0.25,4,0,2,2304,0,0,4,0,0,0,0,0,4,0,0,-2112,-0.5,0.0,0
+3,0,-0.25,4,0,0,0,0.5,-0.5,4,0,2,1408,0,0,4,0,0,-576,0,0,4,0,0,0,-0.5,-0.25,0
+4,0,0,4,0,0,576,0.25,-0.5,4,2,3,,0,0,4,0,0,0,0,0,4,0,0,576,-0.25,-0.5,0
+5,0,0,4,0,0,-768,0.5,-0.25,4,1,3,2304,0,0,4,0,0,0,0,0,4,0,0,-64,-0.5,-0.25,0
+6,0,-0.25,3,0,0,1280,0.25,0,4,1,2,2304,0,0,4,0,0,-1152,0,0,4,0,0,-576,-0.25,0.25,0
+7,0,0.25,4,0,0,768,-0.25,0.25,4,1,0,0,0,0,4,0,0,576,0,0,4,0,0,-576,0.25,0.0,0
+8,0,0,4,0,0,1728,0.5,-0.25,4,1,3,-2304,0,-0.25,4,0,0,768,0,0,4,0,0,576,-0.5,-0.25,0.25

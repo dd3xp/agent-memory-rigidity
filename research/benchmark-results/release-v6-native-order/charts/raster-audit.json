@@ -1,0 +1,52 @@
+{
+  "checks": [
+    {
+      "actual": 319.9892,
+      "detail": "DPI basis: embedded metadata. Metadata DPI is not a quality measure; effective DPI depends on final physical size.",
+      "expected": {
+        "max": null,
+        "min": 300.0
+      },
+      "name": "dpi",
+      "status": "pass"
+    }
+  ],
+  "input": {
+    "name": "changed-orders.png",
+    "path": "C:\\Codes\\agent-memory-rigidity\\research\\benchmark-results\\release-v6-native-order\\charts\\changed-orders.png",
+    "size_bytes": 277913,
+    "suffix": ".png"
+  },
+  "metadata": {
+    "bands": [
+      "R",
+      "G",
+      "B",
+      "A"
+    ],
+    "compression": null,
+    "dpi_x": 319.9892,
+    "dpi_y": 319.9892,
+    "exif_present": false,
+    "format": "PNG",
+    "frames": 1,
+    "has_alpha": true,
+    "height_mm_from_metadata": 173.99587236069218,
+    "height_px": 2192,
+    "icc_profile_bytes": 0,
+    "icc_profile_present": false,
+    "kind": "raster",
+    "mode": "RGBA",
+    "pixel_count": 9118720,
+    "width_mm_from_metadata": 330.21114462613116,
+    "width_px": 4160
+  },
+  "notice": "This deterministic metadata screen checks only the supplied constraints. It does not verify visual quality, scientific integrity, accessibility, embedded-raster resolution in vector files, or journal compliance.",
+  "schema_version": "1.0",
+  "screening_summary": {
+    "fail": 0,
+    "pass": 1,
+    "unknown": 0,
+    "warning": 0
+  }
+}
