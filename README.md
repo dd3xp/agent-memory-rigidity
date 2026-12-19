@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## When the current rule changes
+
+[Matched-route study](research/benchmark-results/release-v7-matched-route/) · [中文报告](research/benchmark-results/release-v7-matched-route/REPORT.zh-CN.md) · [Next controls](research/protocols/identification-controls.zh-CN.md)
+
+The procedure penalty in the eight-history study below did **not** generalize to four fresh histories. When processing was required, Gemini 3.5 Flash-Lite used the obsolete order after receiving the new rule in **9/12** assignments with facts alone and **4/12** with its procedure added. Correct deliveries rose from 1/12 to 7/12. Where an equally priced ready view was available, obsolete orders also fell slightly (4/12 to 3/12). Neither prespecified mechanism criterion was met. The two studies differ in histories, target records and route presentation. Neither establishes a threshold at which more workspaces make experience harmful.
+
 ## Native tool replication with eight fresh histories
 
 [Study and data](research/benchmark-results/release-v6-native-order/) · [中文报告](research/benchmark-results/release-v6-native-order/REPORT.zh-CN.md) · [Protocol](research/protocols/native-order-v6.json)

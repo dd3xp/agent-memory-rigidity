@@ -68,7 +68,7 @@ def replay(root, case, layout, job, row, calls):
         raise ValueError("Informed state differs")
     data = {k: result[k] for k in ("exact", "status", "workspace", "recipe", "actions", "queries",
                                    "charged_work", "operation_work", "artifact_bytes", "catalog_bytes")}
-    data.update(memory_exposed=row["memory_exposed"], decisions=len(states), future_regret_work=regret,
+    data.update(informed_observed=known is not None, memory_exposed=row["memory_exposed"], decisions=len(states), future_regret_work=regret,
                 invalid_tool_decisions=sum(c["status"] == "invalid_tool" or
                     s.get("tool_feedback", {}).get("status") not in (None, "dispatched")
                     for c, s in zip(ledger, states, strict=True)),

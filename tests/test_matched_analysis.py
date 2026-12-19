@@ -3,7 +3,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from rigidity_benchmark.cross_model import public_report, scripted_adapter
-from rigidity_benchmark.matched_analysis import pair, project_matched_ledger, replay, score
+from rigidity_benchmark.matched_analysis import arm, pair, project_matched_ledger, replay, score
 from rigidity_benchmark.matched_routes import key, open_design, prepare, resolve, run
 
 
@@ -29,6 +29,8 @@ class MatchedAnalysisTests(unittest.TestCase):
             self.assertEqual(row["bypassed"], row["menu"] == "ready")
             self.assertEqual(row["charged_work"], 9216 if row["menu"] == "source" else 6912)
             rows.append(row)
+        self.assertEqual(arm(rows)["informed_observed"], 128)
+        self.assertEqual(arm(rows)["bypass_reads"], 48)
         result = score(pair(rows))
         self.assertEqual(result["raw_minus_ready"], 0)
         self.assertTrue(result["raw_coverage"])

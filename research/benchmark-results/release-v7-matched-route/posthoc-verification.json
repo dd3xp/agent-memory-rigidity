@@ -1,0 +1,28 @@
+{
+  "post_hoc": true,
+  "model_calls": 0,
+  "analysis_files_reproduced": true,
+  "tests_passed": 132,
+  "test_log_sha256": "7b1f8c40c4e9fa3d5d6ea74cd6a82ae80cd031ffef5cba61c83b6424ba5d7f7a",
+  "scripts": {
+    "rigidity_benchmark/prefix_diagnostics.py": {
+      "bytes": 4027,
+      "sha256": "45027f4276382ada18a1e6c979270e40d602819b21c64b03aa76e86713e14ada"
+    },
+    "tests/test_prefix_diagnostics.py": {
+      "bytes": 1391,
+      "sha256": "dd0d19921ef47958c1108ede74e987779a3ab950fa341cfc7c62a504868fca92"
+    }
+  },
+  "outputs": {
+    "analysis/prefix-v6.json": {
+      "bytes": 2431,
+      "sha256": "538d8454a0f654504298e15cb72a874e3ca1bc6294ad6bc35aa45659fdd7d06d"
+    },
+    "analysis/prefix-v7.json": {
+      "bytes": 6150,
+      "sha256": "99cb049039650dbac40eabc948c87c24a36b0a2aed722c547b3a3b3b9ef3af2a"
+    }
+  },
+  "diagnostic_scope": "Same pre-final state. Conditioning on earlier choices can select different histories across studies. The primary analysis is unchanged."
+}
