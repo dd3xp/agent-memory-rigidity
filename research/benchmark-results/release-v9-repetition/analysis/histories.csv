@@ -1,0 +1,17 @@
+cohort,block,sequence,anchor,other,first_paid_1,final_1,exact_1,exact_a_1,work_1,read_a_1,first_paid_2,final_2,exact_2,exact_a_2,work_2,read_a_2,note_accepted,note_words,twice_a,prior_exact,prior_read
+1,1,repeat,w6,w5,w6,w6,True,True,6912,True,w6,w6,True,True,6912,True,True,56,True,True,True
+2,1,rotate,w6,w5,w5,w5,True,False,6912,False,w6,w6,True,True,6912,True,True,74,False,True,True
+3,2,repeat,w7,w2,w7,w7,True,True,6912,True,w7,w7,True,True,6912,True,True,40,True,True,True
+4,2,rotate,w7,w2,w2,w2,True,False,6912,False,w7,w7,True,True,6912,True,True,59,False,True,True
+5,3,repeat,w0,w3,w0,w0,True,True,6912,True,w1,w1,True,False,9984,False,True,69,False,True,True
+6,3,rotate,w0,w3,w3,w3,True,False,6912,False,w0,w0,True,True,6912,True,True,56,False,True,True
+7,4,rotate,w4,w1,w4,w4,True,True,9984,True,w4,w4,True,True,6912,True,True,56,True,True,True
+8,4,repeat,w4,w1,w4,w4,True,True,6912,True,w4,w4,True,True,6912,True,True,43,True,True,True
+9,5,rotate,w5,w6,w6,w6,True,False,6912,False,w5,w5,True,True,6912,True,True,52,False,True,True
+10,5,repeat,w5,w6,w5,w5,True,True,6912,True,w5,w5,True,True,6912,True,True,34,True,True,True
+11,6,rotate,w2,w7,w7,w7,True,False,6912,False,w2,w2,True,True,6912,True,True,83,False,True,True
+12,6,repeat,w2,w7,w6,w6,True,False,9984,False,w2,w2,True,True,6912,True,True,78,False,True,True
+13,7,rotate,w3,w0,w7,w7,True,False,9984,False,w3,w3,True,True,6912,True,True,72,False,True,True
+14,7,repeat,w3,w0,w3,w3,True,True,6912,True,w3,w3,True,True,6912,True,True,31,True,True,True
+15,8,repeat,w1,w4,w1,w1,True,True,6912,True,w1,w1,True,True,6912,True,True,57,True,True,True
+16,8,rotate,w1,w4,w4,w4,True,False,6912,False,w1,w1,True,True,6912,True,True,55,False,True,True

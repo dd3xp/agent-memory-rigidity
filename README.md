@@ -8,6 +8,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.
 
+[v9 results and trajectories (中文)](research/benchmark-results/release-v9-repetition/REPORT.zh-CN.md) · [Paired work accounting](research/benchmark-results/identification-controls/path-accounting.zh-CN.md) · [Recovery after rejection](research/benchmark-results/identification-controls/rejection-paths.zh-CN.md)
+
+After a price increase, adding the note increased informed first reads of the old entry from 23/48 to 31/48 under repeated discounts. Counts stayed at 8/48 under rotated discounts. The registered interaction was +22.92 percentage points (eight blocks, two-sided randomization reference 0.3125). Under changed rules, delivery fell from 72/112 to 55/112 with the note. Exploratory paths show that a reader can change workspaces and still repeat the obsolete processing order after a rejection. One block accounts for the net increase among identical paths to rejection. The four levels do not show a consistent openness threshold.
+
 An [offline counterexample (中文)](research/benchmark-results/identification-controls/route-identity.zh-CN.md) shows why the original choices cannot uniquely identify the underlying policy. Three scripts make identical first reads in all 112 physical menus. Moving the discount to another copy of the same algorithm and independently reordering the directory separates their predictions. These scripted checks use no live model outputs.
 
 ## Competitive routes with a fixed menu

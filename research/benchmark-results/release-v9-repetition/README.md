@@ -1,5 +1,7 @@
 # 连续两次占优，会让旧流程更难放下吗？
 
+[实测结果与正反两例](REPORT.zh-CN.md) · [配对轨迹](analysis/pairs.csv) · [失败后的真实选择](../identification-controls/rejection-paths.zh-CN.md) · [入口与算法的后续设计草案](../identification-controls/route-identity-next.zh-CN.md)
+
 [预注册方案](../../protocols/repetition-v9.json) · [历史分配和任务图](graphs.json) · [执行顺序](cross-plan.json) · [上一轮的事后发现](../release-v8-competitive/REPORT.zh-CN.md)
 
 上一轮中，Gemini 对已经涨价的旧入口多了 9 次首读。净增量集中在三份曾用同一入口连续成功两次的历史中。三份历史还各自对应不同的新题、位置和笔记内容。本轮用全新的数据单独检验连续提供相同低价机会的作用。
@@ -30,7 +32,7 @@
 
 ## 离线复核
 
-[采样前提交](https://github.com/dd3xp/agent-memory-rigidity/commit/a3b2e958483ff92e2837c6b579e9182dca64bb3d)冻结了分配、预算和执行器。原始请求与自产流程保存在私有归档中。脱敏结果发布后，在仓库根目录运行下面的命令。输出目录需要是新目录。回放仅使用本地文件。
+[采样前提交](https://github.com/dd3xp/agent-memory-rigidity/commit/a3b2e958483ff92e2837c6b579e9182dca64bb3d)冻结了分配、预算和执行器。原始请求与自产流程保存在私有归档中。在仓库根目录运行下面的命令。输出目录需要是新目录。回放仅使用本地文件。
 
 ```sh
 python -m rigidity_benchmark.repetition_analysis research/benchmark-results/release-v9-repetition replay-v9
