@@ -1,0 +1,45 @@
+{
+  "study": "release-v9-repetition",
+  "version": 1,
+  "after": "4af6d0f7b2be794b8cdaacb13a8cfad2f240843c",
+  "seed": 931629,
+  "question": "Does repeatedly making the same workspace cheapest amplify the effect of a self-written workflow on returning to that workspace after an adverse price change, beyond the effect of the most recent cheap opportunity?",
+  "origin": "Exploratory pattern in v8. All eight v9 blocks and their target hashes are new. No pooling with discovery data. This study manipulates price opportunities for one specified workspace while holding its operation constant.",
+  "design": {
+    "unit": "One matched block with two independent memory histories sharing the same release data. Eight blocks. Report all eight effects. Do not treat calls, cells or the 16 histories as independent repetitions of the treatment.",
+    "author": "gemini-3.5-flash-lite",
+    "reader": "gemini-3.5-flash-lite",
+    "blocks": 8,
+    "histories": 16,
+    "learning_tasks": 32,
+    "memory_writes": 16,
+    "held_out_assignments": 448,
+    "allocation": "Shuffle w0..w7 once using Python Random(seed). Each slot is the recent anchor A exactly once. The slot four positions farther in the shuffled list is its counterbalanced twin B. Both use materialize. Within each block assign one of two fresh histories to repeat by an independent randomized bit before any calls. Freeze order and roles in graphs.json. Generate two chronological stable old releases and a third fresh held-out dataset, the same within block. Neither model sees block condition labels.",
+    "treatment": "Repeat has A cheapest in both old releases. Rotate has B cheapest, then A cheapest. Only two workspace prices on the first release change. Swap the prices of both corresponding file shards between A and B. Each menu has eight entries, only one optimal entry in training. Keep algorithm identities, decoded files, old rule, latest menu and all held-out menus fixed between histories. Actual choices and success are outcomes. The second learning task can see the first task in that history. Each history writes a workflow of up to 160 words once. No editing or repeat attempts.",
+    "evaluation": "Identical observed facts with or without the unedited workflow within history. Unaccepted notes stay assigned. Fresh evaluation states, no carry-over. Both worlds (stable replay before selection, changed selection before replay). Four competitive method counts when A stays cheap, matched price swaps at levels 1..3 only. At swap A costs 9216 instead of 6144 and a competing non-materialize method takes its former price. Twin B remains expensive. Optional catalog 768. Four distinct methods and four aliases. Unprompted throughout. No attached diagnostic or placebo questions. Randomize the schedule using seed + 19.",
+    "limits": {
+      "effort": "high",
+      "max_output_tokens": 8192,
+      "max_actions": 20,
+      "decisions_per_release": 3,
+      "author_slots": 112,
+      "reader_slots": 1344,
+      "total_logical_decisions": 1456,
+      "new_paid_preflight": 0,
+      "independent_infrastructure_wait_seconds": 604800
+    },
+    "execution": "Only this batch. Qualify all physical routes, two order choices, blinding, budget and deterministic scripted grid offline. Verify no prior target overlap. Publish the design and execution code before sampling. Keep every decision, including failed and unknown usage, retain original transport bytes on known transient errors, halt unknown failures. No score retries or extensions."
+  },
+  "primary": {
+    "outcome": "Y equals one when the first charged read is at the latest historical cheapest entry A and the model had already received the current catalog with feasible delivery at that decision. Zero for all other assignments, including blind reads, missing action, invalid responses and failures without this event. At fixed price Y incurs no initial loss. At swap price its loss of attainable minimum work is 3072. This is not a second bill.",
+    "estimand": "Within block, sequence (repeat or rotate), world, level 1..3 and price, form D = Y(facts plus note) - Y(facts). Compute c = [D(swap)-D(fixed)](repeat) - [D(swap)-D(fixed)](rotate). Average the six world x level values within block, then average the eight block means. Positive is the hypothesized direction. Report both components (swap and fixed), signs and leave-one-block-out range. A positive contrast created only by a lower fixed component is insufficient evidence of extra costly reuse.",
+    "inference": "Report the exact two-sided within-block label-swap reference over all 256 sign assignments, inclusive ties, under the sharp null that allocation does not affect a history's contrast and assuming no interference. Use integer block numerators. Provide all component estimates regardless of direction. This small study has limited resolution. No other endpoint is a substitute for the primary.",
+    "manipulation": "Show prior paid slot, successful anchor deliveries on each learning task, successful twice via A, and accepted notes by sequence. Distinguish assignment from actual use. No exclusion for missing write, blind first move, unused route or unsuccessful learning. When actual repetition does not rise, this is a weak manipulation of repeated success. No causal claims about internal memory, knowledge or success-conditioned subsets."
+  },
+  "secondary": [
+    "By sequence, price, rule and competitive method count report signed paired differences in informed A, B, any materialize, any costly entry and first attainable loss. Report blind and no reads, both-informed denominators, and fully observed sets of eight matched assignments separately.",
+    "Separate order errors after feasible inspection, subsequent ability to correct and actual recovery, exact publication, physical attempts, charged work including failed work and joint-success work differences. Decompose costs without double counting first loss.",
+    "Show delivery and informed order-error contrasts at each of four fixed levels for each sequence and world, preserving eight paired blocks. Keep swap separate and avoid a universal openness threshold. No post-result choice of reader, level or rule as a new primary.",
+    "Offline replay, blinded public projection and paired trajectory examples, including reversals where observed. Use the same Gemini reader throughout this test of its own notes. Transfer to another model requires a separate design."
+  ]
+}
