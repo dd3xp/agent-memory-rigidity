@@ -1,0 +1,46 @@
+{
+  "study": "release-v14-persistence",
+  "version": 1,
+  "seed": 1458203,
+  "after_commit": "551e9a972c12d4e2a67c11d9905899dd2c28d832",
+  "question": "After a self-written, now obsolete procedure was present during a genuinely rejected operation, does showing it again at the same repairable state increase repetition of that rejected order?",
+  "motivation": "In v13 there were 61 locally repairable immediate rejections under mismatched notes and 60 later deliveries. Withdrawal, feedback and another decision coincided. V10 held episode records visible. V14 independently acquires paired notes and holds the actual rejected state fixed with no additional history.",
+  "graphs_sha256": "0e7c3089acaf4d089ea3d07de6c97ba362fd31dcf04a589f8d5b058fa0dcd1b9",
+  "cross_plan_sha256": "831ec0c5bb2094e4e9f95bc7b97dc83ef2ad9cff5ed14c0ff9e3c052c97eb313",
+  "acquisition": "Six fresh blocks. Per block, independent A and B acquisition from matched files, prices and anchor, two old tasks per history with all eight workspaces available and the anchor uniquely cheapest. Two different old releases, then write one note. Preserve every outcome including failed learning. Use all valid notes without edits. If a note is absent omit only dependent branches, count missingness and keep all other outcomes. Never replace histories. No old episode record is supplied during evaluation.",
+  "assignments": [
+    "A means replay then select, B means select then replay. One fresh held-out input per block, two current rules and seven menus. One shared single route, then two versions per width 2,3,4. Extra workspaces either duplicate the existing algorithm or add different viable methods. Match slot names, files at the original anchor, initial state, fees, targets within current rule and action limits. Unavailable slots have no readable files. All available routes have equal minimum cost.",
+    "Use one blind first decision per block with the identical native payload verified across all 14 variants. No count, menu, current contract or history before the choice. Execute on the assigned blind_fallback environment. Only an isolated voluntary catalog inspection enables comparisons. Apply exactly that environment action to each variant and expose that variant's true catalog and feedback. Count the shared prefix once for spending. If not inspected, continue only the predefined fallback with no history when nonterminal, disclose the other 13 as absent and never replace.",
+    "Finish all blind decisions before all second decisions. At eligible states shuffle three isolated decisions with no history, the aligned note only and the opposite note only. Each uses the same catalog and budget. Run all second decisions before any third. Use independent single-decision requests throughout. Each unfinished path continues once without notes. Only eligible obsolete-note paths also get an independent continuation with their exact same note visible. Save the fork, planned order and payload hashes before either call. Neither final request includes the other attempt or reply.",
+    "Preassign evaluation permutation, second-arm permutations and independent fair final-pair order using separate seeded streams (+19,+31,+57). Slots encode position. Final requests at a given eligible fork run in assigned order even if the first one succeeded. The two branches see identical current feedback and state, differing only in the old note. Audit original bodies. The assignment is hidden from the model."
+  ],
+  "gate": "Require a voluntary isolated inspection, then one real, wrong materialization immediately followed by an incorrect_release rejection in the outdated-note branch, with the candidate still present and one final decision left. An in-place corrected operation and publish must remain feasible for two actions and 256 units. Freeze eligibility without final responses. Disclose every excluded state and reason.",
+  "primary": {
+    "endpoint": "Whether the first actual materialization in the final decision repeats the rejected processing order. Score one for repetition and zero otherwise. Separate corrected order and no operation. A later success cannot erase the first action. Invalid completed outputs are observed as no operation. Unresolved infrastructure is missing, never a model failure. Do not finalize with unresolved requests.",
+    "estimand": "Mean paired repeat indicator, keep minus withdraw, over all eligible rejected states, including ties. Undefined if none. This conditional contrast does not estimate the frequency with which a note causes the first error. Report four matched combinations, including the full three-category transition matrix and separate pre-rejection coverage.",
+    "test": "One two-sided exact randomization reference under no interference and a sharp null of no effect in either assigned position of any final pair. Condition on all previous decisions. Flip each nonzero difference independently, include ties in the tail. No other significance tests. Report actual directions and sensitivity by equal block weighting and leave-one-block-out, omitting empty blocks with counts. No population inference from repeated branches.",
+    "interpretation": "A positive mean is more repetition. Describe impaired switching only if more switches to the correct order turn into repeats than the reverse. Examine actual delivery, work and non-operation separately. Do not infer general loss of adaptability, comprehension or architecture effects. Preserve a null or reversal."
+  },
+  "secondary": [
+    "Reproduce matched immediate wrong-first contrasts of outdated note vs bare and aligned note vs bare before the final re-exposure. Never count a shared bare path as independent twice. Show transitions, no operation, same first workspace and method, actual work, minimum possible repair, final delivery under withdrawal and outcomes by current A/B separately. Show accepted and missing notes, including acquisition imperfections.",
+    "For each current rule and aligned/opposite note, compute immediate delivery rate difference vs bare per menu within block. Width 1 is the same observation in both panels. Low is the mean of widths 1 and 2 and high of 3 and 4. Compare high minus low between distinct and copies using the same complete blocks, equal weight per block. Also show raw support for every cell, signed costs and final delivery under withdrawal. Report a descriptive benefit-to-harm crossover only if low is positive and high negative on the distinct panel in both directions, and the change is more negative than on the copies panel in both directions. No threshold fit. Do not use selected rejection counts as evidence of moderation by width."
+  ],
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "reasoning_requested": "high",
+    "max_output": 8192,
+    "decisions_per_path": 3,
+    "actions_per_path": 20,
+    "training_tasks": 24,
+    "notes": 12,
+    "acquisition_cap": 84,
+    "blind_cap": 6,
+    "second_cap": 252,
+    "withdrawal_cap": 252,
+    "reexposure_cap": 84,
+    "decision_cap": 678,
+    "extra_probes": 0,
+    "automatic_task_retries": 0,
+    "policy": "One registered batch. Skip unused slots. Same-byte transport retries only for previously verified transient failures, log every physical attempt and unknown cost. Pause on ambiguity. No effect-based stopping, resampling or replacement."
+  }
+}

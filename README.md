@@ -18,6 +18,8 @@ In [v13](research/benchmark-results/release-v13-source/REPORT.zh-CN.md) the same
 
 [Reproduce v13](research/benchmark-results/release-v13-source/README.md) · [Figure](research/benchmark-results/release-v13-source/figures/sources.pdf) · [Feasible methods versus duplicated entrances](research/benchmark-results/identification-controls/method-width-v1.zh-CN.md)
 
+The [v14 design](research/benchmark-results/release-v14-persistence/README.md) pairs two independent responses after a real, repairable rejection. One keeps the obsolete note visible and the other withdraws it. Freshly acquired histories face one to four viable methods, with duplicated workspaces as a control for the number of entrances.
+
 ## Repeated success opportunities
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.
