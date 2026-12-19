@@ -4,6 +4,10 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## What the recorded paths can measure
+
+A [decision timing check](research/benchmark-results/identification-controls/readback.zh-CN.md) found that a question asked immediately after catalog inspection would align with first processing in **0 of 12** changed raw-input pairs in v7. Attaching it to actual processing would cover 11 pairs on the recorded paths. No predictions were made in those experiments. The new prediction, placebo and baseline conditions have only been checked offline.
+
 ## When the current rule changes
 
 [Matched-route study](research/benchmark-results/release-v7-matched-route/) · [中文报告](research/benchmark-results/release-v7-matched-route/REPORT.zh-CN.md) · [Next controls](research/protocols/identification-controls.zh-CN.md)
