@@ -1,5 +1,9 @@
 # 新实验 · 旧经验在何时会增加成本
 
+[完整中文报告](REPORT.zh-CN.md) · [逐份历史对照图](figures/histories.pdf) · [全部配对](analysis/pairs.csv) · [复核记录](verification.json)
+
+576 次评测已完成。旧入口涨价后，Gemini 在查过目录后仍先读旧入口的次数从 10/48 增至 19/48。8 份历史中只有 4 份增加，未达到预注册的 6 份。四档开放度也没有出现预期的持续下降。
+
 [预注册方案](../../protocols/competitive-v8.json) · [固定任务表](cross-plan.json) · [执行器清单](source-manifest.json)
 
 每份经验由 Gemini 3.5 Flash-Lite 自己做两道旧题后写成。8 份经验分别对应一批新数据。每批都让原模型和 GPT-6 Luna 各做两遍对照，一边看到历史事实，另一边在同一份事实之外还能看到原模型写的流程。每次评测从空的工作区状态开始，不能看到前一次评测的操作或结果。
@@ -31,11 +35,18 @@ python -B -m unittest discover -s tests -p test_competitive.py
 python -B -m unittest discover -s tests -p test_competitive_analysis.py
 ```
 
-模型结果发布后，从仓库根目录把公开记录复算到新目录。计分只依赖 Python 标准库，生成图还需 Matplotlib。全程不调用模型。
+从仓库根目录把公开记录复算到新目录。计分只依赖 Python 标准库，生成图还需 Matplotlib。全程不调用模型。
 
 ```sh
 python -B -m rigidity_benchmark.competitive_analysis research/benchmark-results/release-v8-competitive scratch/v8-tables
 python -B -m rigidity_benchmark.competitive_figure scratch/v8-tables/pairs.csv scratch/v8-figures
+```
+
+以下两条命令单独复算事后分组和逐份历史图。第一条将 JSON 写到标准输出，与 [followup.json](followup.json) 比对。第二条生成独立的 PNG 和 PDF。使用新的输出目录以保留原图。
+
+```sh
+python -B research/benchmark-results/release-v8-competitive/followup.py
+python -B research/benchmark-results/release-v8-competitive/history_figure.py scratch/v8-histories
 ```
 
 ### 怎样读表

@@ -8,13 +8,17 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 The [v8 study](research/benchmark-results/release-v8-competitive/) tests the same eight independent histories under stable and changed rules. Gemini 3.5 Flash-Lite writes each procedure after two old tasks. It and GPT-6 Luna then receive the same historical evidence with or without that note. The [preregistered design](research/protocols/competitive-v8.json) separates 448 unprompted assignments from 128 assignments with a concurrent prediction. The unit of replication is the history. All conditions within a history share one held-out dataset.
 
+[Results and paired trajectories (中文)](research/benchmark-results/release-v8-competitive/REPORT.zh-CN.md) · [Per-history figure](research/benchmark-results/release-v8-competitive/figures/histories.pdf) · [Reproduction instructions](research/benchmark-results/release-v8-competitive/README.md)
+
+After the familiar entry became more expensive, Gemini chose it on the first feasible read after inspection in 10/48 assigned cases with facts alone and 19/48 with the added procedure. Only four of eight histories showed an increase, below the preregistered six. GPT-6 Luna showed the same aggregate increase across six histories using the same evidence. Neither reader showed the preregistered decline in delivery as more methods tied for minimum cost. The 576 completed evaluations include 111 unsuccessful outcomes.
+
 ## What the recorded paths can measure
 
 [Executable route analysis](research/benchmark-results/identification-controls/routes.zh-CN.md) found only one strategy within 125% of minimum work in every one of the 120 physical conditions in v6 and v7. Extra workspace labels did not widen this set. In the changed v7 raw-input pairs, adding the procedure increased first reads of the familiar, more expensive source from 9/12 to 12/12 while obsolete processing orders fell from 9/12 to 4/12. Starting down a route and choosing its processing rule are distinct decisions.
 
 The offline identification fixtures hold the menu at eight workspaces and vary the number of competitive computations from one to four. In a separate price swap, the first read can lose 3,072 units of attainable work even though staying becomes cheaper immediately afterward. These identification checks used only scripted decisions. The separate v8 study evaluates live models.
 
-A [decision timing check](research/benchmark-results/identification-controls/readback.zh-CN.md) found that a question asked immediately after catalog inspection would align with first processing in **0 of 12** changed raw-input pairs in v7. Attaching it to actual processing would cover 11 pairs on the recorded paths. No predictions were made in those experiments. The new prediction, placebo and baseline conditions have only been checked offline.
+A [decision timing check](research/benchmark-results/identification-controls/readback.zh-CN.md) found that a question asked immediately after catalog inspection would align with first processing in **0 of 12** changed raw-input pairs in v7. Attaching it to actual processing would cover 11 pairs on the recorded paths. No predictions were made in those experiments. The v8 results distinguish probe-induced changes in actions from agreement between predictions and execution.
 
 ## When the current rule changes
 
