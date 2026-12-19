@@ -43,3 +43,11 @@ python -m rigidity_benchmark.repetition_analysis research/benchmark-results/rele
 - `summary.json` 给出全部 256 种组内交换、逐组剔除结果、同档主比较和四档描述。双侧参考概率在分配不影响各份历史的价格对照且历史互不干扰的强零假设下计算，包含并列。单独检查换价项能排除仅因保价时少选 A 而出现的正差值。
 
 公开复算可核验旧题和新题的状态转移、成本与公开计分。旧笔记的原文和个人凭据均不公开。笔记实际进入指定请求的检查依赖私有回执。
+
+### 绘图复核
+
+使用 Matplotlib 渲染下面两张图。绘图程序逐一核对 224 对的组别、档位和配对差值，复算八组主对照，并与统计表核对。符号表示每组内加流程后该事件增加、相同或减少。第 4 档没有跨算法换价观测。
+
+```sh
+python -m rigidity_benchmark.repetition_figure replay-v9 replay-v9-figures
+```
