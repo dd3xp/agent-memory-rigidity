@@ -20,3 +20,19 @@ python -m unittest tests.test_post_catalog tests.test_post_catalog_score
 ```
 
 [生成与分配](../../../rigidity_benchmark/post_catalog_design.py) · [独立分支执行器](../../../rigidity_benchmark/post_catalog.py) · [主指标](../../../rigidity_benchmark/post_catalog_score.py) · [源文件清单](source-manifest.json)
+
+## 结果与复算
+
+[中文结果](REPORT.zh-CN.md) · [逐项表](analysis/assignments.csv) · [配对统计](analysis/summary.json) · [交付差异分解](margins.json) · [环境轨迹](result.json) · [脱敏决策账本](model-decisions.json) · [核验记录](verification.json)
+
+在仓库根目录使用新的输出路径。复算使用公开的环境文件、脱敏动作和决策摘要。绘图另需 Matplotlib。
+
+```sh
+python -m unittest tests.test_post_catalog tests.test_post_catalog_score tests.test_post_catalog_replay tests.test_post_catalog_margins tests.test_post_catalog_levels
+python -m rigidity_benchmark.post_catalog_analysis research/benchmark-results/release-v11-catalog replay-v11
+python -m rigidity_benchmark.post_catalog_margins replay-v11 margins-v11.json
+python -m rigidity_benchmark.post_catalog_figure replay-v11 figures-v11
+python -m rigidity_benchmark.post_catalog_levels research/benchmark-results/release-v11-catalog openness-v11
+```
+
+第二条重建从旧任务到留出任务的决策状态、加工顺序、收费与交付，读取原始分配表，按预注册计算历史等权差及精确参考概率。第三条把即时和最终净交付差做描述性分解。第四条从复算表生成主图。第五条使用公开结果目录检查四档共同样本，绘制探索性的开放度对照图。公开复算不调用模型。核对真实模型请求只差一份笔记、每个决策的原始回执和调用先后需要私有归档，核验摘要在上方链接中。

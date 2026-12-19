@@ -6,7 +6,11 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
-In [v10](research/benchmark-results/release-v10-repair/REPORT.zh-CN.md), a model reached 28 genuine rejections it could still fix. From each state it made two fresh decisions, with and without its own earlier note. It repeated the rejected order once with the note and never without it. Both arms delivered 26 times. The [v11 preregistration and frozen tasks](research/benchmark-results/release-v11-catalog/README.md) move the comparison to the first decision after a voluntary catalog lookup.
+In [v10](research/benchmark-results/release-v10-repair/REPORT.zh-CN.md), a model reached 28 genuine rejections it could still fix. From each state it made two fresh decisions, with and without its own earlier note. It repeated the rejected order once with the note and never without it. Both arms delivered 26 times.
+
+In [v11](research/benchmark-results/release-v11-catalog/REPORT.zh-CN.md), Gemini 3.5 Flash-Lite had already checked the current rule. Showing its old note for one decision reduced immediate delivery under a changed rule from 20/56 to 3/56. After feedback and one last decision, the counts were 48/56 and 47/56. In 15 of the 16 pairs where the first processing order changed from correct to wrong, the first workspace stayed the same. Immediate delivery under the stable rule rose from 40/56 to 44/56, with little gain after weighting all 16 histories equally.
+
+[Protocol and reproduction](research/benchmark-results/release-v11-catalog/README.md) · [Decision paths](research/benchmark-results/release-v11-catalog/figures/catalog.pdf) · [Exploratory openness comparison](research/benchmark-results/release-v11-catalog/openness/openness.pdf) · [Why reverse the learned rule?](research/benchmark-results/identification-controls/catalog-mirror.zh-CN.md)
 
 ## Repeated success opportunities
 
