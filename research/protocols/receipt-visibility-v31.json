@@ -1,0 +1,47 @@
+{
+  "study": "release-v31-receipt-visibility",
+  "parent_commit": "ed05b560565d90315a892796e68f61aede293a2d",
+  "seed": 31468973,
+  "plan_sha256": "c8625ce5fca77eef7a1ccd05e9b752d873f3c795b9d83c480ad21a92020ea1f4",
+  "canonical_plan_sha256": "01ff20e5c6c26d7fdc92090fc6087bc0a444671d40d0d6a3e76d8da92bb4235f",
+  "question": "With current goal and real mismatch held visible, does displaying the two concrete failed order arguments add more copying of that failed recipe than withholding them? Is a compatible workflow still useful at this point?",
+  "budget": {
+    "acquisition": 24,
+    "decision_slots": 216,
+    "infrastructure_wait_seconds": 604800,
+    "maximum_output_tokens": 8192,
+    "maximum_physical_sends": 232,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 4,
+    "model": "gemini-3.5-flash-lite",
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage.",
+    "evaluation_per_eligible_block": 48,
+    "maximum_histories": 8,
+    "maximum_panels": 4,
+    "maximum_primary_pairs": 32,
+    "maximum_file_sets": 16,
+    "comparisons_per_world": 3
+  },
+  "rationale": "Changing a failed product also changes the displayed order. Here the product is held fixed and only its explicit order is shown or withheld. The question was posed ahead of v30 analysis. This independent registration follows the v30 results.",
+  "design": [
+    "Four learning panels, each joining a pair of recipes on the square 00-01-11-10-00. East precedes West, 0 replay then select, 1 select then replay. Each endpoint gets a separate history of two tasks and a self-written workflow. Within panel both authors have matched old workspace names. None reappear in the held-out menu. All learning files distinct.",
+    "At least one delivery plus a valid workflow from each of the two authors is required for their whole panel. Count all old decisions. Do not replace authors, edit notes or filter on the text. Lock learning results, enrollment and input digests before any transfer. An empty enrollment yields no estimate.",
+    "Four file sets per panel, one per method width from 1 to 4. All use four workspaces, eight equal-cost shortest corrections, and their own new files. In each set use both endpoint goals with the same eight input artifacts and the same menu. The opposite endpoint supplies the physically staged failed recipe I. Both directions give a one-field mismatch. Each of the four order pairs produces a distinct file.",
+    "Use a real failed product after two reads, materialize and catalog inspection. The cache is cold, earlier work 13056, minimum additional repair 12288, one batch of at most 16 commands left. Keep the failed product, verdict, goal, contract and menu unchanged within a display pair. No past episode facts. Disclose I in state.recipe and both arguments of the computation receipt, or replace its parameters by withheld at both locations. Preserve the command and status. No feedback or memory from earlier new decisions.",
+    "Off has no note. Current uses the plan-assigned author with a matching historical requirement. Stale uses the other author's note. Each note reverses role when the target reverses. Source labels make no assertion about note content. Check native bytes after masking only note, then also displayed arguments, then target contract. Each file set has 4, 2 and 1 unique masked requests respectively. Identical notes reduce distinct unmasked bytes only, with no exclusions.",
+    "Four parallel lanes, one per panel. Fixed seeded file-set shuffle. One pre-acquisition OS draw frozen in the schedule. At set index i use bit i of goal for the first target direction. In directed world j=2*i+side, order[j] selects one of the six permutations of (off,current,stale) in itertools order. For each pair k=3*j+canonical history index use independent bit k of display for whether the first position shows the order. Bits numbered from least significant, each pair occupies two consecutive isolated slots.",
+    "Freeze native Google tool interface, parser including paired pipe syntax, independent response histories, same request bytes for known transient errors only, budget and route. Each settled decision contributes once. Unknown transport or ownership halts, no replay of uncertain decisions. Check final publication and every prior operation against the state graph and actual local files."
+  ],
+  "primary": {
+    "unit": "One no-note pair per fixed directed world. Eight per eligible panel. Up to 32 pairs.",
+    "indicator": "1 only if the live product at the executed publish action was actually rebuilt as I. Direct publication, any other error, delivery, reset, overwrite, rejection before publication, invalid action list, output limit, refusal, or no submission scores zero. No unresolved transport may be coded as a zero.",
+    "contrast": "Mean of shown minus withheld indicators over all enrolled no-note pairs. Positive means greater repetition when displayed. The causal treatment is disclosure including its wording and information. This comparison alone cannot establish a benefit for delivery or an effect of historical notes.",
+    "inference": "Two-sided exact conditional paired randomization test at alpha 0.05. Under the sharp null of no display effect on either position and no interference, condition on the other assignments, positions, files, eligibility, histories and goals and flip signs of every discordance independently. All ties give p=1, no eligible pairs gives null p and rate. Never extend, top up or stop by outcome."
+  },
+  "secondary": [
+    "Report all six routes, including direct resubmission, single-error substitution J=I XOR 3, both-wrong and absent. Trace first action, last method and workspace, publication, shortest successful work, paid failures, excess on success, terminal and known and unknown request costs. Report changes to success in both directions within every display comparison. Never condition the primary denominator on delivery or action choice.",
+    "Within each display and goal compare current and stale notes individually to no note and to each other, with matched gains and losses. A stable source matches the current goal even though the active product fails in every case. Inspect role reversals of the same author on identical files. Test whether a useful stable workflow coexists with a harmful stale one using descriptive paired outcomes. No claim of internal copying.",
+    "Describe methods 1 to 4, goal symmetry, failed side, order, panel and leave-one-panel-out sensitivity. Repeated files and notes limit independence. Only one primary test. No claims of threshold, causal mediation or population replication from secondary contrasts."
+  ],
+  "following": "Preserve exclusions and failures, analyze the single cohort, publish sanitized actions and independent checks. No pooling, adaptive extensions or charge for synthetic controls."
+}
