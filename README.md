@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### Does an agent know when to reuse a result?
+
+[Round 29](research/benchmark-results/release-v29-selective-reuse/REPORT.zh-CN.md) gave Gemini 3.5 Flash-Lite the same rule change on two sets of files. A real check distinguished a usable product from one needing repair. The model handled both at minimum cost in **5/32 pairs** with historical facts and **8/32** with the same facts plus its workflow (two-sided exact p = 0.508). The incremental effect remains uncertain. Of 64 decisions requiring repair, **27** paid to rebuild and resubmitted the old orders. Fifteen of these switched methods. On all 27 paths, changing one argument in the final computation restored delivery at unchanged cost. The old orders appeared in both the history and the current receipt. [Paired outcomes](research/benchmark-results/release-v29-selective-reuse/figures/selective-reuse.pdf) · [Reproduction](research/benchmark-results/release-v29-selective-reuse/README.md)
+
 ### Do written procedures change what gets submitted?
 
 [Round 28](research/benchmark-results/release-v28-competing/REPORT.zh-CN.md) swapped two self-written procedures, each outdated on one of two streams. Across 32 matched scenes with Gemini 3.5 Flash-Lite, **22 of 64 decisions** submitted the specific wrong product associated with the available history and **1** submitted its rival's product (prespecified two-sided randomization p = 0.000061). Compared with no history, a compatible note gained 19 deliveries and lost 2. An East mismatch gained 9 and lost 9, hiding those changes in an identical success rate. All four pairs in which both errors followed their source shared one current goal. [Paired outcomes](research/benchmark-results/release-v28-competing/figures/contrasts.pdf) · [All scenes](research/benchmark-results/release-v28-competing/figures/competing.pdf) · [Reproduction](research/benchmark-results/release-v28-competing/README.md)

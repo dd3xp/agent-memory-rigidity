@@ -18,3 +18,24 @@ python -B -m rigidity_benchmark.reuse29_check research/benchmark-results/release
 ```
 
 The scripted comparison in the qualification file is a test fixture. It contains no provider decisions. Original notes, prompts, replies, transport records and credentials remain private.
+
+## Reproduce the observed paths
+
+[Chinese report](REPORT.zh-CN.md) · [Paired outcomes](figures/selective-reuse.pdf) · [Decision table](analysis/decisions.csv) · [Finite actions](actions.json) · [Request counts](analysis/costs.json)
+
+The registered comparison uses one memory-order draw for both checks in each quartet. A positive difference means more joint successes with facts alone. The chart shows both decisions per condition at each method count. A dash would indicate missing enrollment. Treatment order, world order, rule, changed side, history and time splits are descriptive.
+
+Run from the repository root on Python 3.12 with Matplotlib installed. Choose an empty output directory. These commands require no provider or private execution files.
+
+```sh
+python -B -m unittest tests.test_reuse29_public tests.test_reuse29_interventions
+python -B -m rigidity_benchmark.reuse29_public research/benchmark-results/release-v29-selective-reuse local-v29/analysis
+python -B -m rigidity_benchmark.reuse29_interventions research/benchmark-results/release-v29-selective-reuse local-v29/analysis/substitutions.json
+python -B -m rigidity_benchmark.reuse29_figure research/benchmark-results/release-v29-selective-reuse local-v29/figures
+```
+
+The first analysis command reads plan.json, actions.json and model-decisions.json. The figure additionally checks the published scores and strata against a fresh reconstruction. [Reproduction record](reproduction.json) lists the input and output hashes from an isolated rebuild. Font and plotting library versions can affect rendered bytes.
+
+[Secondary file checks](analysis/substitutions.json) evaluate two deterministic changes to submitted commands. One publishes an already verified result immediately. The other applies the current catalog orders at the last computation before publication. Both preserve refusals, invalid batches, missing submissions and early rejections. This is an offline diagnostic. It does not replace a model outcome or identify how a model would respond to a different prompt.
+
+[Verification](verification.json) summarizes private checks of the original execution, arm masking, response identity, attempt ledger and file paths. Public data permit independent scoring of the released actions. They exclude provider text and learned procedures, so their provenance cannot be independently re-established from the public export alone.
