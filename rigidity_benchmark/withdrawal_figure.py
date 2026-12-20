@@ -8,6 +8,11 @@ from .runner import load, save
 from .withdrawal_audit import MENUS, METHODS, audit
 
 
+def display_columns():
+    """Keep distinct methods together and use the shared single entrance only once."""
+    return tuple(sorted(MENUS, key=lambda v: (v[0] == "copies", v[1])))
+
+
 def checked(source):
     result = load(source/"result.json")
     assigned = load(source/"analysis/assignments.json")
@@ -65,16 +70,16 @@ def draw(rows, summary):
         labels = {r["block"]: r["learned"] for r in rows}
         left = .04+.484*j
         label(left, .386, title, 11, bold=True)
-        label(left+.14, .386, "Methods", 10, GRAY)
-        label(left+.282, .386, "Copies", 10, GRAY)
+        label(left+.181, .386, "Methods", 10, GRAY, align="center")
+        label(left+.330, .386, "Copies", 10, GRAY, align="center")
         label(left+.412, .386, "Net", 10, GRAY, False, "center")
-        for col, (_, width) in enumerate(MENUS):
+        for col, (_, width) in enumerate(display_columns()):
             label(left+.123+col*.039+.012*(col >= 4), .356, width, 10, GRAY, False, "center")
         for block in range(1, 9):
             y = .321-(block-1)*.030
             label(left, y, f"H{block}   ({labels[block]})", 10)
             net = 0
-            for col, (panel, width) in enumerate(MENUS):
+            for col, (panel, width) in enumerate(display_columns()):
                 x = left+.123+col*.039+.012*(col >= 4)
                 a, b = (grid[block, panel, width, k] for k in ("gate", "always"))
                 net += a-b

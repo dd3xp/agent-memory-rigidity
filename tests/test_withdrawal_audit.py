@@ -31,6 +31,11 @@ class Accounting(unittest.TestCase):
     def setUpClass(cls):
         cls.data = sample(maximum_adapter)
 
+    def test_display_groups_do_not_interleave_copy_controls(self):
+        from rigidity_benchmark.withdrawal_figure import display_columns
+        self.assertEqual(display_columns(), (("shared", 1), ("distinct", 2), ("distinct", 3), ("distinct", 4),
+                                             ("copies", 2), ("copies", 3), ("copies", 4)))
+
     def test_every_pair_and_shared_prefix(self):
         rows, check = audit(*self.data)
         self.assertEqual(len(rows), 112*4)
