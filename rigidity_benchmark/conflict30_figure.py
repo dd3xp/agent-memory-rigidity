@@ -4,6 +4,7 @@ from pathlib import Path
 
 from research.build_reuse import canonical, digest
 from .conflict30_design import STUDY
+from .conflict30_mirrors import cells, draw as draw_mirrors
 from .conflict30_public import details, restore, stratify
 from .receipt_conflict_control import ARMS, OUTCOMES
 from .post_catalog_figure import GRAY, INK, LINE, DPI
@@ -14,7 +15,7 @@ COLORS = ("#087365", "#C8D3DC", "#955316", "#633F99", "#455F80", "#747C83")
 NAMES = ("No note", "Note from I", "Note from J")
 
 
-def checked(source):
+def data_for_plot(source):
     plan = load(source/"plan.json")
     acts = load(source/"actions.json")
     ledger = load(source/"model-decisions.json")
@@ -24,7 +25,11 @@ def checked(source):
     for filename, data in (("scores", stats), ("strata", summary)):
         if canonical(data) != canonical(load(source/("analysis/"+filename+".json"))):
             raise ValueError("Graph and chart disagree")
-    return stats["registered"], summary
+    return stats["registered"], summary, cells(items, summary)
+
+
+def checked(source):
+    return data_for_plot(source)[:2]
 
 
 def draw(score, summary):
@@ -50,7 +55,7 @@ def draw(score, summary):
          "Only a third order can deliver.", 13, GRAY)
     n = score["n"]
     text(.045, .821, "A    Final product", 16, bold=True)
-    text(.955, .821, f"{n} matched trios   /   {3*n} independent decisions", 11, GRAY, align="right")
+    text(.955, .821, f"{n} matched trios   /   {3*n} isolated decisions", 11, GRAY, align="right")
     # Give rare categories a numeric label even if their bar is too narrow for text.
     for i, (arm, label) in enumerate(zip(ARMS, NAMES)):
         y = .758-.055*i
@@ -98,26 +103,27 @@ def draw(score, summary):
 def render(source, output):
     import matplotlib as mpl
 
-    data = checked(source)
+    score, summary, mirrors = data_for_plot(source)
     output.mkdir(parents=True, exist_ok=False)
     files = {}
     with mpl.rc_context({"font.family": "DejaVu Sans", "pdf.fonttype": 42}):
-        fig = draw(*data)
-        fig.canvas.draw()
-        boxes = []
-        for text in fig.axes[0].texts:
-            box = text.get_window_extent(fig.canvas.get_renderer())
-            if (not fig.bbox.contains(box.x0, box.y0) or not fig.bbox.contains(box.x1, box.y1)
-                    or any(box.overlaps(previous) for previous in boxes)):
-                raise ValueError("Clipped or overlapping text at "+text.get_text())
-            boxes.append(box)
-        for fmt in ("png", "pdf"):
-            path = output/("receipt-conflict."+fmt)
-            with path.open("xb") as stream:
-                meta = {"CreationDate": None, "ModDate": None} if fmt == "pdf" else {}
-                fig.savefig(stream, format=fmt, facecolor="white", dpi=DPI, metadata=meta)
-            files[path.name] = digest(path.read_bytes())
-        fig.clear()
+        for stem, fig in (("receipt-conflict", draw(score, summary)),
+                          ("mirrors", draw_mirrors(mirrors))):
+            fig.canvas.draw()
+            boxes = []
+            for text in fig.axes[0].texts:
+                box = text.get_window_extent(fig.canvas.get_renderer())
+                if (not fig.bbox.contains(box.x0, box.y0) or not fig.bbox.contains(box.x1, box.y1)
+                        or any(box.overlaps(previous) for previous in boxes)):
+                    raise ValueError("Clipped or overlapping text at "+text.get_text())
+                boxes.append(box)
+            for fmt in ("png", "pdf"):
+                path = output/(stem+"."+fmt)
+                with path.open("xb") as stream:
+                    meta = {"CreationDate": None, "ModDate": None} if fmt == "pdf" else {}
+                    fig.savefig(stream, format=fmt, facecolor="white", dpi=DPI, metadata=meta)
+                files[path.name] = digest(path.read_bytes())
+            fig.clear()
     sources = ("plan.json", "actions.json", "model-decisions.json", "analysis/scores.json", "analysis/strata.json")
     save(output/"manifest.json", dict(study=STUDY, files=files, raster_dpi=DPI, inches=[15, 10],
          sources={n: digest((source/n).read_bytes()) for n in sources}, matplotlib=mpl.__version__))
