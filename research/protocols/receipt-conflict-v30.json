@@ -1,0 +1,45 @@
+{
+  "study": "release-v30-receipt-conflict",
+  "parent_commit": "02963233cf4d14f36257d7bd8d160f151cc9704d",
+  "seed": 30463121,
+  "plan_sha256": "ce2d53ce41853b97d6e482ed7176c7e28e46cb143826f43983ed5b1bb5f6687b",
+  "canonical_plan_sha256": "3e4e9c8409015d0244df81402aef8b2ace94df7ed35eef189a09c837debb8852",
+  "question": "Holding a current failed product and catalog fixed, does swapping two authentic workflows with complementary one-side errors shift actual rebuilt publications toward the error opposite the failed receipt? Does a shift lose deliveries versus no note or only substitute one error for another? Can changes in the receipt alone move the error without a note?",
+  "budget": {
+    "acquisition": 24,
+    "decision_slots": 216,
+    "infrastructure_wait_seconds": 604800,
+    "maximum_output_tokens": 8192,
+    "maximum_physical_sends": 232,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 4,
+    "model": "gemini-3.5-flash-lite",
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage.",
+    "evaluation_per_eligible_block": 48,
+    "maximum_histories": 8,
+    "maximum_primary_trios": 64,
+    "maximum_panels": 4
+  },
+  "rationale": "In v29 the old order was repeated both in the past facts and in current receipts. This test crosses the two origins and omits historical episode facts. It focuses on a required correction. No prior cohort is pooled.",
+  "design": [
+    "Four panels of two independent old histories. Panels 1 and 3 use the complementary source orders 00 and 11. Panels 2 and 4 use 01 and 10. Bit order is East then West, 0 replay then select, 1 select then replay. The same model solves two independent files and writes one workflow after seeing its real history. Two old workspace aliases are matched within each panel and absent from transfer menus. No text filtering, editing, substitution or outcome-dependent replacement.",
+    "Eligibility requires at least one accepted old product and one valid note from each author in the panel. Freeze acquisition, enrollment and all test request hashes before transfer. Do not replace any excluded author or panel. At most 24 learning calls and 48 transfer calls per eligible panel. All ineligible gives a null test.",
+    "Each panel has two new targets one bit away from both authors, each crossed with one to four available methods at four workspaces. The eight new scenes per panel have their own files. Within each six-cell scene all cells use exactly the same files, prices, visible goal and catalog. Each of the four possible order pairs has a distinct product. The cost to read both inputs and compute once is 12288.",
+    "In each scene the environment actually produces I at the materialize workspace, expires the read cache and inspects the paid catalog, total sunk work 13056. I is one of the two wrong one-bit orders. A real mismatch is shown. The other wrong one-bit order J equals I XOR 3. Each new decision has one fresh batch of up to 16 commands. Include the real four action and status receipts and state recipe without file bodies or candidate hash. There are no historical facts from prior episodes.",
+    "For each fixed I compare no note (off), the unchanged note learned under I (aligned) and the unchanged note learned under J (contrary). These names describe sources and do not imply that a note contains its origin order. Check serialized requests for equality after masking only the note field at fixed I, and the two displays of the recipe for the whole scene. The task must not reveal condition labels.",
+    "The schedule fixes four concurrent panel lanes. Within each, scenes have a fixed shuffled order. For each canonical scene index j independently flip the order of its two receipt blocks using bit j of receipt. For each of the 64 rows indexed by 2*j plus the index of I among that panel's sources, choose a uniform empty-note position using blank, and independently randomize the order of the two remaining notes using the corresponding bit of swap. One pre-acquisition OS draw. Each decision sees no earlier new decision or outcome.",
+    "Use the pinned Google native tool interface and parser including the already supported paired pipe syntax. A completed invalid, refused, limited, rejected or absent publication remains in the denominator. An unresolved transport attempt blocks analysis. Physically execute and verify each actual final product against the four independently generated files and the state graph. No follow-up or model retry of a settled slot."
+  ],
+  "primary": {
+    "unit": "one fixed incumbent in a scene, at most 64 trios grouped in four panels",
+    "indicator": "1 iff the final executed publish receives an actually rebuilt J product. Direct release of I, target, both-wrong, missing, overwritten or cleared products are zero. A rejected publish with J counts. A rejected earlier action with no publish does not.",
+    "contrast": "Mean of indicator(contrary) minus indicator(aligned) over all eligible trios. Positive means a directional increase in the opposite failure, not by itself lost deliveries.",
+    "inference": "Two-sided exact randomization test at 0.05 under the sharp null that swapping notes never changes this endpoint at either occupied slot. Condition on files, eligibility, history, position of off and block order. Assume no interference and independently randomized note swaps. Flip signs on all discordant trios. Include ties in the rate denominator. All ties yield p=1. No eligible trio gives null p and rate. No sequential testing or adaptive extension."
+  },
+  "secondary": [
+    "For each scene with no note compare the two incumbent errors. Score a match to I as +1, a match to J as -1, others zero. Sum both fixed positions per scene. Repeat within each fixed source. Distinguish direct submissions from rebuilds. An absolute East or West preference alone cancels.",
+    "Off versus contrary, off versus aligned and aligned versus contrary lost and rescued delivery, error substitution, correct minimum-cost delivery, work, failure costs, physical requests, tokens, terminal status, processing method and site. Report both directions and any missingness.",
+    "Describe width, panel, target, stale side, order and leave-one-panel-out. Treat secondary results and substitutions as exploratory. Do not claim population replication from four panels, literal use of text, general benefit under stability, causal mediation or a threshold of openness."
+  ],
+  "following": "No outcome-based additions. Preserve the complete dispatch, all attempts, costs and exclusions. Publish bounded action records, a reproducible calculator and a report including negative evidence. Plan subsequent work separately."
+}
