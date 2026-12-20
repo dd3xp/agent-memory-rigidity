@@ -1,0 +1,81 @@
+{
+  "additional_offline_tests": {
+    "audit": 5,
+    "exploratory": 3
+  },
+  "analysis_commit": "d1d51f5025849dbdeef1db4bb0f8ef11413ecddd",
+  "archive": {
+    "bytes": 5612743,
+    "members": 2669,
+    "raw_members": 2668,
+    "sha256": "2dae51a655a72771b6034b6bb5656159f12d9546c866d8ad0d331f3bb360c75e",
+    "utc": "2026-12-20T02:21:03.996099+00:00"
+  },
+  "automatic_task_retries": 0,
+  "driver_exit": 0,
+  "exploratory_commit": "36ce9d974dd9952c4f3ea4b85c418c2c98244191",
+  "figure_commit": "9a56e693daab09b3965b89f3b86d14ce078a3518",
+  "formal_decisions": 423,
+  "formal_physical": 423,
+  "implementation_commit": "4d9ec5f3ad93e35bd2f1ecb67e3c3891f4daf438",
+  "independent_audit_commit": "a3bf196d4bd0d84bd4ab8876227259f3fe389b55",
+  "members_verified": 2668,
+  "offline_replay_tests": 2,
+  "offline_reproduction": {
+    "code": "9a56e693daab09b3965b89f3b86d14ce078a3518",
+    "inputs": {
+      "cross-plan.json": "abb0f9bdbf765e3f22f17a312fa599d659a99945f0876f86cdf5ac3419ff158c",
+      "graphs.json": "df9bc1eefb26a9e8ebd018425ef08f5de0eaaf439a13e40995fc22b8de9270f0",
+      "model-decisions.json": "a24413cfd9b8c25e9216dec53aa97de3f8fef148a3d944763aba8f8aad56b586",
+      "result.json": "2ef97a455e7c7ee9fd2e29c3b22b8f0ed96fc273e687b9241e3fd6cd6ebd7792"
+    },
+    "model_calls": 0,
+    "offline": true,
+    "outputs": {
+      "analysis/assignments.json": "fec9926b2dad9f856faa037303b7753698926d642499c28280cf431a1defb865",
+      "analysis/scores.json": "b500e533f92f76e9d6e76e5070b6da5bafe9a1dd51932157d27766e97b1801d4",
+      "analysis/strata.json": "41a7ac8ec31abc5f66b05b5fc3fb7db5c11f59bffd08068e6f4aa7e52fed1fba",
+      "audit/check.json": "c3f6d724ed2ebb489f3874677ed197da117cdac749f241b3014f9ffbbff2c2bc",
+      "audit/paths.csv": "3b5a87affce05cca3f388e7c0f0a85038c1666f62192ae3dae6fa3989921aef9",
+      "exploratory/repairs.json": "ae8a791321983468f20b0e9e9bef43d08001b4c4c27c8c0e9442fc9e8422e448",
+      "figures/manifest.json": "aa0c7e4aad44d5741e332deb4e1b2fbd578e3506bb1d5d87e33655988f3cd302",
+      "figures/withdrawal.pdf": "739a2907d13f5a200a4fd7a43296f36730f455bff97b7343a953edbab7c7b82f",
+      "figures/withdrawal.png": "7c841e9963d3f332570001f1fe35b88338b34f8a181b668e58a2bd9183a3fe53"
+    }
+  },
+  "original_audit_sha256": "029b5a89b6e9afd2616affdb84aa157f61c75a4cdb2d850d10c15d64e5de34c1",
+  "original_report_sha256": "e72cec62d64a64d3daaa015497d73e8fe32a2883621783e0affd8627ba06af85",
+  "path_tests": 4,
+  "physical_statuses": {
+    "completed": 423
+  },
+  "preflight_separate": 0,
+  "private_notes_and_replies_removed": true,
+  "private_verification": "Local comparison of archived payloads, responses, notes and checkpoints. Public replay uses environment actions and digests only.",
+  "provider_echo": {
+    "gemini-3.5-flash-lite/None": 423
+  },
+  "registration_commit": "1494e141bf436c6368f486bfe4cad9fda5071d21",
+  "registration_tests": 315,
+  "replay_model_calls": 0,
+  "same_byte_recovered_rpcs": 0,
+  "same_byte_transient_events": 0,
+  "server_offline": {
+    "model_calls": 0,
+    "paired": 112,
+    "slots": 624,
+    "tasks": 112,
+    "tests": 82
+  },
+  "source_pins_verified": 58,
+  "status": "verified",
+  "study": "release-v17-withdrawal",
+  "test_log_sha256": "33e642357a483bc93aeabfbf15322e754c9ab80f4757196073e472dffeaa7f1e",
+  "tool_shapes": {
+    "execute": 387,
+    "inspect_catalog": 25,
+    "invalid_native": 3,
+    "save_workflow": 8
+  },
+  "verified_native_model_and_high_requests": 423
+}

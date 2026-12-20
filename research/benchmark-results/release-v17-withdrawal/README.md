@@ -43,3 +43,20 @@ python -B -m unittest tests.test_withdrawal_trial
 ```
 
 [构造任务](../../../rigidity_benchmark/withdrawal_design.py) · [执行分支](../../../rigidity_benchmark/withdrawal_trial.py) · [计分规则](../../../rigidity_benchmark/withdrawal_policy.py)
+
+## 封存结果与动作复算
+
+[中文报告](REPORT.zh-CN.md) · [八段经历逐项结果](audit/paths.csv) · [核验记录](verification.json) · [可行修复路径](exploratory/repairs.json)
+
+从仓库根目录执行，输出目录请使用新名称。前三个命令只用 Python 标准库，最后一个需要 Matplotlib。下列脚本不会请求模型。
+
+```sh
+python -B -m rigidity_benchmark.withdrawal_paths research/benchmark-results/release-v17-withdrawal .runs/recheck17/analysis
+python -B -m rigidity_benchmark.withdrawal_audit research/benchmark-results/release-v17-withdrawal .runs/recheck17/audit
+python -B -m rigidity_benchmark.withdrawal_witness research/benchmark-results/release-v17-withdrawal .runs/recheck17/exploratory/repairs.json
+python -B -m rigidity_benchmark.withdrawal_figure research/benchmark-results/release-v17-withdrawal .runs/recheck17/figures
+```
+
+第一条从公开环境动作重建分支并重算策略。第二条直接从回执中的读取字节、加工、提交核算轨迹，用递推法重算主检验。最后两条分别核查图上的最短纠错路径并制图。第二和第四条默认读取发布目录内的派生文件。独立复现时也可以把 `graphs.json`、`cross-plan.json`、`result.json` 和 `model-decisions.json` 放到新目录，以这个目录同时作为四条命令的输入和各输出子目录的父目录，按顺序重建。发布前已在断网临时副本中这样生成 9 个文件并核对其 SHA-256。
+
+公开资料包含命令、环境状态、计数与摘要。原请求、原回复和笔记只在私有归档中核验。仅凭公开散列不能恢复或独立验证未公开正文。图中的 H1 至 H8 按注册顺序排列，A、B 是旧任务规则，1 至 4 是方法数或副本入口数。
