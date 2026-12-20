@@ -1,0 +1,48 @@
+{
+  "question": "With both original episode records and today's failed product held fixed, does adding the author's own unchanged workflow increase actual rebuild and publication of their now-wrong order? Which changes cause delivery loss, rescue or replacement of a different error?",
+  "rationale": "The v32 display interaction was inconclusive. Its descriptive losses contrast old text against no history, so prior task facts or a symmetric default could explain the outputs. The new test holds facts fixed on the entire previously used panel. It estimates the incremental effect of the whole note conditional on facts, including any repetition, length, or salience, not the isolated effect of a prescription. Endpoint and sample are motivated by v32. This is a prospective intervention on known histories and goals, not a fresh population replication.",
+  "design": [
+    "Take all eight qualified authors and both original episode records per author from the frozen v32 archive, including the one failed acquisition episode. Include all 16 file sets from four panels and both goal directions. Reuse artifacts, actual evidence of the failed product, current contract and fixed menu for each goal. Four method widths, four workspaces and eight shortest corrections at every width. No new learning or editing. No model sees results from another test decision.",
+    "Each directed goal has both authors. Compatible means that the author's training target equals today's target T. Changed means that it equals J, the other target for those files. Both conditions start with an actual mismatch, I = J XOR 3. J and I miss different fields of T. The failed product remains available. Hide its two arguments in the same places in state and receipt in all decisions. Prior paid work 13056. Minimum additional work 12288. One decision at most 16 commands. Use the same native interface and parser as v32.",
+    "Each of 64 pairs holds the author, target and facts constant. Facts-only includes that author's two historical records. Plus includes those two records and the unedited workflow. Remove the note and require identical native bytes. Remove the facts and require the two corresponding v32 withheld views. Require all 192 archived policy views to match their saved payload and request digests before any provider dispatch. Use fresh slots formal-3301 through formal-3428. Do not send placeholders or previous requests.",
+    "Four serial lanes, one per panel. Before any sends, shuffle scenes in each panel using the recorded independent seed. For scene i, goal bit i sets the first direction, and for direction s the role bit 2*i+s sets the first author (0 compatible, 1 changed). For pair k = 2*(2*i+s)+role the independent note bit k assigns the note to the first slot when set and the second otherwise. OS draws, least significant bit first. No conditioning on order balance or results.",
+    "Only the new 128 decisions are charged in this cohort. Keep old learning and v32 costs in their original study. Unknown or missing decisions pause the experiment. No substitutions, extensions, exclusion of hard authors or adaptation to counts."
+  ],
+  "primary": {
+    "unit": "32 changed author and directed-goal pairs with complete fixed enrollment. Keep every settled pair irrespective of delivery, tool validity or publication. No filtering on input text or estimated exposure.",
+    "event": "One when the last rebuilt product at actual publication equals J. Zero for a correct product, other errors, direct resubmission, overwritten or missing publication, confirmed refusal, truncation or invalid tool. Unresolved transport is not a zero.",
+    "contrast": "Mean of the event under facts plus note minus facts alone. Positive means more stale products with the note. A changed delivery rate is a different quantity.",
+    "inference": "One two-sided conditional randomization test at alpha .05. Under no interference and the sharp null of no change to the indicator in either position for each pair, independently swap note assignment in the changed pairs conditional on all nuisance order and other assignments. Count both equally extreme tails of the signed total among discordances, retaining ties in the denominator. With all ties p=1. No equivalence, causal mediation or population inference. No optional stopping."
+  },
+  "secondary": [
+    "Show the six-by-six terminal transition table separately for compatible and changed authors. Report lost and rescued delivery, T to J, J to T, other errors to J and inverse, and remaining gains and losses. For compatible authors matching the source means T. Never call a substitution between errors a lost delivery.",
+    "Report first decisions, actual workspace, method, submitted order, endpoint and extra cost. Check final parameter corrections on the same graph with identical work without awarding credit. Show both directions of equal-cost and common-path delivery changes. Separate work from reported tokens, reasoning as a subset, unknown fields and failed sends.",
+    "Stratify by number of methods, same versus different sides of the source recipe, target, writer, panel and order. Include omitted-panel ranges and descriptive opportunity ceilings. Analyze across reversed goals for the same author with its own facts-only controls. Repeated authors, files and individual template choices limit scope. No further significance tests or pooling with v32.",
+    "If facts alone yield many J, check the available upward headroom. If adding the note increases J but does not reduce delivery, examine error substitution. If it reduces J report it explicitly, including whether more goals succeeded. Record adverse and null evidence equally."
+  ],
+  "following": "Release finite actions, transition identities, reconstructed results, cost ledger and scoped interpretation. Do not release workflows, original episode messages, credentials, raw arguments outside the finite vocabulary or transport bodies. After this bounded crossing prioritize validity and paper synthesis over more repetitions of this sample.",
+  "study": "release-v33-facts-workflow",
+  "parent_commit": "ffb699b097df2f0f7c138ac1483a2318e032264b",
+  "seed": 2267598730,
+  "source_study": "release-v32-competing-visibility",
+  "source_plan_sha256": "62c1a7143f203d73bf8e21b6d0b8298e9cfbfb94549e9df3d7af869f1a2042c6",
+  "plan_sha256": "b2b7f2693fdaeb2eea5edce3ed1c5d64a7332a3548ef81233f2634bd6c0ce608",
+  "canonical_plan_sha256": "07c182c652b4314100750c358a96e01780b35ba2effc765e4f01ad22fafee886",
+  "budget": {
+    "maximum_workers": 4,
+    "acquisition": 0,
+    "maximum_physical_sends": 144,
+    "decision_slots": 128,
+    "maximum_output_tokens": 8192,
+    "maximum_request_body_bytes": 32768,
+    "infrastructure_wait_seconds": 604800,
+    "panels": 4,
+    "histories": 8,
+    "file_sets": 16,
+    "directions": 2,
+    "actions_left": 16,
+    "decisions_left": 1,
+    "model": "gemini-3.5-flash-lite",
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage."
+  }
+}

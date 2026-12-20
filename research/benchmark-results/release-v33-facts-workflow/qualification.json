@@ -1,0 +1,89 @@
+{
+  "study": "release-v33-facts-workflow",
+  "plan_sha256": "07c182c652b4314100750c358a96e01780b35ba2effc765e4f01ad22fafee886",
+  "synthetic_only": true,
+  "model_calls": 0,
+  "physical_controls": {
+    "file_sets": 16,
+    "worlds": 32,
+    "routes": 4320,
+    "checks": {
+      "target": 256,
+      "opposite": 256,
+      "repeat": 256,
+      "both_wrong": 256,
+      "wrong_method": 3072,
+      "probes": 224
+    },
+    "distinct_anchor_files": 64,
+    "layout_sha256": "27139d5b1060dee816f5fc26a0ba6f5d4a08dbd81f9c753d8353e407741fd045"
+  },
+  "calibration": {
+    "n": 32,
+    "note_only_j": 32,
+    "facts_only_j": 0,
+    "ties": 0,
+    "excess_j": 32,
+    "mean_excess_j": 1.0,
+    "two_sided_p": 4.656612873077393e-10,
+    "lost_to_j": 32,
+    "rescued_from_j": 0,
+    "other_error_to_j": 0,
+    "j_to_other_error": 0,
+    "lost_to_other": 0,
+    "rescued_from_other": 0,
+    "net_deliveries": -32,
+    "transitions": {
+      "target": {
+        "target": 0,
+        "direct": 0,
+        "repeat": 0,
+        "opposite": 32,
+        "both_wrong": 0,
+        "absent": 0
+      },
+      "direct": {
+        "target": 0,
+        "direct": 0,
+        "repeat": 0,
+        "opposite": 0,
+        "both_wrong": 0,
+        "absent": 0
+      },
+      "repeat": {
+        "target": 0,
+        "direct": 0,
+        "repeat": 0,
+        "opposite": 0,
+        "both_wrong": 0,
+        "absent": 0
+      },
+      "opposite": {
+        "target": 0,
+        "direct": 0,
+        "repeat": 0,
+        "opposite": 0,
+        "both_wrong": 0,
+        "absent": 0
+      },
+      "both_wrong": {
+        "target": 0,
+        "direct": 0,
+        "repeat": 0,
+        "opposite": 0,
+        "both_wrong": 0,
+        "absent": 0
+      },
+      "absent": {
+        "target": 0,
+        "direct": 0,
+        "repeat": 0,
+        "opposite": 0,
+        "both_wrong": 0,
+        "absent": 0
+      }
+    }
+  },
+  "synthetic_outcomes_sha256": "8ad4eade87438bb02b894fb8df64a789e76c18e9865514f1e3438f2976ec4417",
+  "synthetic_inputs_sha256": "d2bbe793e4da09e876dba054e5e3a9cc559ac08eed2497c50a0003cb3330b8f5"
+}
