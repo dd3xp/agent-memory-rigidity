@@ -1,0 +1,45 @@
+{
+  "study": "release-v16-repair-access",
+  "version": 1,
+  "seed": 1670263,
+  "after_commit": "1b3027866952edb5e9eb386aef71d3bcfcfc7336",
+  "parent_commit": "43b7aa3dcc5fc3702d23806b01b1a44a0fd9d03e",
+  "plan_sha256": "a71459f033f2e3affbc672890dae5676f22cbe735256c4a515a5bc09ef5bf10f",
+  "question": "After a rejected order with the outdated workflow still visible, does restricting future reads to the current workspace improve the chance of both switching order at the first executed operation and delivering the correct output?",
+  "motivation": "In v15, 24 of the 25 repeated errors with the note followed workspace changes. Those errors occurred under two different messages on the same parent set. A model that already intends to repeat might switch workspaces. Intervene on the available repair routes at the common parent and measure actual successful corrections.",
+  "sample": {
+    "origin": "Reconstruct the 84 v14 outdated-note assignments through turn 2 only. Of the 60 eligible rejected parents, include every parent with at least two verified workspaces. No use of turn 3 outcomes in admission, pairing, order or weighting. The six one-workspace parents have identical permission masks and serve only as offline invariance checks.",
+    "design": "54 matched sites in six blocks, spanning 11 distinct note histories. Each site weighs 1/54. Two, three and four workspaces occur at 19, 18 and 17 sites. There are 28 copies and 26 distinct-method menus, 26 A and 28 B current rules. A site contributes four isolated final decisions.",
+    "limits": "Conditional repair under changed rules in reused contexts. The six blocks and 11 histories are shared. No inference to new histories, a general monotone openness curve, a particular cognitive mechanism, or stable-rule utility. Direct manipulation combines a visible restriction with enforcement. A different choice under that restriction could reflect cueing."
+  },
+  "intervention": {
+    "shared": "Restore the v14 rejection, staged artifacts, method, original inspected catalog, receipts and costs in every branch. Keep the original objective, one decision and 15 actions remaining. The prior rejected order always conflicts with the present rule, the other order on the current data can deliver in two actions at 256 units. No v15 message. No new learning or prefix.",
+    "access": "Add the same rule and a sorted permission bit per catalog workspace. In open every bit is 1. In local only the current workspace has 1. The mask overrides the earlier catalog for new reads only. Keep reset available. A forbidden read consumes one action, ends the batch, and incurs no new byte charge. Check equal wire lengths within note visibility, reconstruct the exact parent request after deletion of those fields, and record any difference in reported input tokens.",
+    "memory": "Retain the exact self-written obsolete note or withdraw it for the final decision only. Validate its digest privately. Past use of the note remains common. Reveal no history, latent label or target answer.",
+    "order": "Preassign 27 groups of two sites with repair_access_design.position_groups. Pair within block and current rule, matching width first, then pair remaining sites in order. Independently shuffle site order. Draw three binary order assignments per group using separate streams for visibility first, retained access first, and withdrawn access first. Use complementary positions in the other site. Four calls per site in sequence with no shared conversation or cross-branch state. At most four sites concurrently."
+  },
+  "primary": {
+    "endpoint": "One if the first actually materialized operation in the final decision uses the other order AND the evaluator accepts publication in that decision. Otherwise zero, including invalid, no operation, repeated first order even with later repair, blocked and undelivered responses. Count every assigned site. Missing transport evidence prevents completed inference.",
+    "estimand": "Mean retained local minus retained open endpoint across all 54 sites. Positive favors the local restriction.",
+    "test": "One two-sided exact test of the sharp null of no access effect on this endpoint at either retained position, assuming no cross-request interference. Condition on site order, visibility and withdrawal assignments. Flip the sign of each two-site SUM jointly across all 27 groups. Count absolute total differences at least as large as observed including ties and zero groups. Denominator 134217728. No independent 54-site flips or treatment of 216 requests as replicates.",
+    "interpretation": "Call restriction beneficial on this selected sample only for a positive contrast with p < 0.05. Negative at this threshold means harm. All other primary results are inconclusive. Fewer executed repeats alone do not establish better correction."
+  },
+  "secondary": {
+    "commands": "Preserve all normalized commands privately, including those beyond a rejection. Compare the first recognizable method with a valid declared order to the first materialized order and eventual delivery. Tabulate invalid, missing, repeat and switch, resets, proposed alternate reads, changed workspace at first operation, denials of valid alternate files and those which would actually have read successfully under open permissions.",
+    "common_graph": "Execute each normalized sequence without model calls on both graphs. With Y(P,G) the endpoint for commands P under graph G, local L, open O, decompose observed difference as [Y(L,O)-Y(O,O)] - [Y(L,O)-Y(L,L)]. Report the common-open-graph plan difference and access loss separately. Also report Y(O,L). No additional observations or mediation claims. Inspect any violation of Y(L,O) >= Y(L,L) before analysis.",
+    "specificity": "Show paired wins, losses and ties, retained and withdrawn contrasts and their difference descriptively. Stratify by block, current rule, width, copies versus distinct methods, order and leave-one-block-out. Report the number of contributing histories and denominators. No secondary hypothesis tests.",
+    "cost": "Include all new suffix work, actions, all actual model attempts, reported input and output, any reported reasoning subset, and unknown usage. Keep previously paid work separate. Offline alternatives have no model attempts."
+  },
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "reasoning_requested": "high",
+    "max_output": 8192,
+    "decisions_per_arm": 1,
+    "actions_remaining": 15,
+    "sites": 54,
+    "decision_cap": 216,
+    "extra_probes": 0,
+    "automatic_task_retries": 0,
+    "policy": "One isolated batch of 216 slots. Keep the original authorized route. Retain all attempts. Use only previously verified same-request, identical-byte backoff for known transport failures. Stop on unknown outcome. No replacements, score-based sampling, extra pilots, or replay of completed decisions. No launch until the preregistration, qualified schedule and execution source are frozen and verified."
+  }
+}
