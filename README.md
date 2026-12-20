@@ -6,6 +6,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### When a failed action and an old workflow suggest different errors
+
+[Results and worked example](research/benchmark-results/release-v32-competing-visibility/REPORT.zh-CN.md) · [Protocol and reproduction](research/benchmark-results/release-v32-competing-visibility/README.md)
+
+On the same 32 directed goals with the rejected arguments hidden, Gemini 3.5 Flash-Lite delivered 29 with no note, 29 with a compatible note and 12 with a stale note. In 12 of 18 paired losses against no note it rebuilt and submitted the old target. Whether hiding those arguments increased the excess of old-target submissions remains uncertain (+4/32, two-sided randomization p = 0.34375). All 192 transfer decisions, including nonpublications, enter the tables.
+
 ### When showing the last failure changes the next answer
 
 [Round 31](research/benchmark-results/release-v31-receipt-visibility/REPORT.zh-CN.md) keeps the actual mismatch visible. Without notes, displaying the two failed arguments led to 16 repeated wrong submissions after rebuilding in 32 decisions, versus one when withheld. With arguments withheld, compatible notes yielded 30 deliveries, no notes 23 and stale notes 16. The [paired paths and independent reproduction](research/benchmark-results/release-v31-receipt-visibility/README.md) separate a repeated product from the effects of prior experience.
