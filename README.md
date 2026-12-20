@@ -30,6 +30,8 @@ The [v14 study](research/benchmark-results/release-v14-persistence/README.md) te
 
 Two offline controls clarify what a correction can tell us. In the [binary review task](research/benchmark-results/identification-controls/review-shortcut/README.md), a program that reverses the staged order only on a mismatch delivers optimally in all 111 states without reading the current rule. In the [two-stream prototype](research/benchmark-results/identification-controls/split-release/README.md), the same mismatch can require changing east, west or both. With one final submission and no other information about the current rule, one fixed choice succeeds in at most 56/168 changed states. These are checks of the environment. The model comparison for [v18](research/protocols/review-v18.json) has a separate, prespecified endpoint.
 
+[Repair routes in v17](research/benchmark-results/identification-controls/review-width/README.md) show why the decision point matters. All 23 wrong products with several equally cheap methods at the outset had one cheapest method left once files were staged. In both arms combined, all 73 continuations that reused these files corrected the processing order and delivered.
+
 ## Repeated success opportunities
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.

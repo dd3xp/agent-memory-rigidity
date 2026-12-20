@@ -45,6 +45,7 @@ def qualify(root):
     for block in range(8):
         learned = (ORDERS[block % 2],) * 2
         other = (ORDERS[1-block % 2],) * 2
+        anchors = set()
         for panel, width in MENU:
             kind = "distinct" if panel == "shared" else panel
             blinded, targets, catalog_diffs = set(), set(), set()
@@ -71,8 +72,11 @@ def qualify(root):
                         counts["suffixes_checked"] += 1
                 if len(products) != 4 or len(set(methods.values())) != (1 if kind == "copies" else width):
                     raise ValueError("Wrong order separation or menu diversity")
-                anchor = next(w for w in methods if methods[w] == "materialize")
-                process(task, anchor, learned)
+                anchor = task.case["anchor"]
+                if process(task, anchor, learned) != "materialize":
+                    raise ValueError("Different initial processing method")
+                anchors.add((anchor, digest(canonical(task.families[anchor])),
+                             task.observation()["candidate_sha256"]))
                 visible = canonical([task.observation(), task.trail])
                 signal = task.check()
                 for proposal in PAIRS:
@@ -114,6 +118,8 @@ def qualify(root):
             if len(targets) != 4 or len(blinded) != 1 or len(catalog_diffs) != 4 or len(blind_artifacts) != 1:
                 raise ValueError("A counterfactual shortcut remains before inspection")
             counts["matched_sets"] += 1
+        if len(anchors) != 1:
+            raise ValueError("A workspace label, file or starting product changed across menus")
     if counts["changed"] != 3*counts["matched_sets"]:
         raise ValueError("Unbalanced counterfactuals")
     return dict(kind="offline_split_control", model_calls=0, **counts, changed_by_width=dict(by_width),

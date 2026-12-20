@@ -81,13 +81,15 @@ def build(root, seed, menu_seed, panel, width, target):
         raise ValueError("Invalid target or workspace panel")
     logs = {name: _records(2*seed+i) for i, name in enumerate(STREAMS)}
     views = {name: representations(*log) for name, log in logs.items()}
-    families, menu = {}, []
+    families, menu, anchor = {}, [], None
     for index, (op, price) in enumerate(offers(menu_seed, "fixed", width)):
         if price != MINIMUM:
             continue
+        workspace = f"w{index}"
+        if op == "materialize":
+            anchor = workspace
         if panel == "copies":
             op = "materialize"
-        workspace = f"w{index}"
         artifacts = {}
         for tag in range(2):
             key = f"{workspace}/{tag}"
@@ -101,7 +103,9 @@ def build(root, seed, menu_seed, panel, width, target):
     contracts = {s: CONTRACTS[o] for s, o in zip(STREAMS, target, strict=True)}
     reference = [dict(stream=s, rows=materialize(*logs[s], contracts[s])) for s in STREAMS]
     catalog = dict(current_view_contract=contracts, verified_workspaces=menu)
-    case = dict(world="split", active=list(families), openness=len(families),
+    if anchor is None or len(families) != width:
+        raise ValueError("Expected the original materialize workspace in every panel")
+    case = dict(world="split", active=list(families), openness=len(families), anchor=anchor,
                 target_sha256=digest(canonical(reference)),
                 catalog=write_packet(root, "catalog.gz", catalog, CATALOG_FEE, compressed=True))
     return SplitRelease(root, {"variants": {"split": {"families": families}}}, case)

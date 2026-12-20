@@ -30,6 +30,19 @@ class SplitReleaseTest(unittest.TestCase):
         self.assertEqual(masks[1], masks[2])
         self.assertEqual(len(targets), 3)
 
+    def test_anchor_precedes_copy_substitution(self):
+        for seed in range(8):
+            anchors = set()
+            for width in range(1, 5):
+                panels = [build(self.root / str(seed) / str(width) / kind, 302, seed,
+                                kind, width, PAIRS[0]) for kind in ("distinct", "copies")]
+                self.assertEqual(panels[0].case["active"], panels[1].case["active"])
+                for task in panels:
+                    anchor = task.case["anchor"]
+                    self.assertEqual(process(task, anchor, PAIRS[0]), "materialize")
+                    anchors.add((anchor, tuple(e.get("artifact_sha256") for e in task.trail)))
+            self.assertEqual(len(anchors), 1)
+
     def test_cost_and_failed_submission(self):
         task = build(self.root, 123, 456, "distinct", 1, PAIRS[2])
         with self.assertRaises(ValueError):
