@@ -26,6 +26,8 @@ The [v14 study](research/benchmark-results/release-v14-persistence/README.md) te
 
 [A full-assignment analysis](research/benchmark-results/identification-controls/withdrawal-policy/README.md) compares showing a note once, showing it continuously and withdrawing it only after a rejected submission. On 84 changed-rule assignments from v14, 15 continuations were missing under both latter policies. The same missing branches cancel in their difference. Withdrawal after rejection recovered nine deliveries and saved 119,040 units of work on the recorded paths.
 
+[The v17 protocol](research/benchmark-results/release-v17-withdrawal/README.md) follows eight new histories across 56 stable and 56 changed assignments. It measures all unfinished continuations, including those without an explicit rejection, to compare four policies for showing a self-written note.
+
 ## Repeated success opportunities
 
 The [v9 protocol](research/protocols/repetition-v9.json) pairs two newly generated histories per block. We vary the first price opportunity while holding the latest one fixed. The [registered grid](research/benchmark-results/release-v9-repetition/) contains 448 held-out assignments with eight independent blocks. The primary contrast asks whether a self-authored procedure increases costly reuse more after repeated opportunities than after rotated ones.

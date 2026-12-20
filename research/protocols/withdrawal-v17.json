@@ -1,0 +1,81 @@
+{
+  "study": "release-v17-withdrawal",
+  "version": 1,
+  "seed": 1706241,
+  "after_commit": "7561e7c3b467b018d59eebdcd46a477801c7c95a",
+  "graphs_sha256": "df9bc1eefb26a9e8ebd018425ef08f5de0eaaf439a13e40995fc22b8de9270f0",
+  "plan_sha256": "abb0f9bdbf765e3f22f17a312fa599d659a99945f0876f86cdf5ac3419ff158c",
+  "question": "Does withdrawing a self-written workflow only after an observed publication rejection improve final delivery over continuing to show it under a changed rule? How does it compare with showing it once and never showing it?",
+  "motivation": "The v14 complete-grid contrast was +9/84 under changed rules, but 15 unfinished non-submissions lacked keep decisions. V16 restricted access in repairable rejected states. Here access remains unchanged and both continuations are measured in all unfinished note-exposed states.",
+  "sample": {
+    "blocks": 8,
+    "learned_rules": {
+      "A": 4,
+      "B": 4
+    },
+    "learning_releases_per_history": 2,
+    "notes_per_history": 1,
+    "unique_anchors": 8,
+    "heldout_releases": 8,
+    "current_rules": [
+      "A",
+      "B"
+    ],
+    "contracts": {
+      "A": "latest_state",
+      "B": "visible_events"
+    },
+    "relation": "stable if current equals learned, changed otherwise, including failed learning and absent or incorrect notes. The physical world key labels the contract only.",
+    "menus": [
+      "shared/1",
+      "distinct/2",
+      "copies/2",
+      "distinct/3",
+      "copies/3",
+      "distinct/4",
+      "copies/4"
+    ],
+    "assignments": 112,
+    "stable": 56,
+    "changed": 56,
+    "independence": "Eight new learning histories and held-out datasets. The 14 environments in each block intentionally share data and the blind opening action. The record template, positional index and feedback mechanism recur from v14. No claim of 112 independent histories, novel task families or a representative population."
+  },
+  "intervention": {
+    "learning": "Two actual tasks in order, no replacement. Write one procedure from the observed history only. Retain all attempts regardless of quality. Use the same accepted note of 1..160 words for that history only. No historical facts injected in evaluation.",
+    "opening": "One real blind first decision per block, shared across its 14 identical initial requests. Apply its action separately on each graph with local receipts. No mandatory inspection. No subsequent note exposure without an isolated successful first catalog inspection and an accepted note. Ineligible assignments use the complete available bare trajectory for every policy.",
+    "second": "On eligible assignments fork the identical post-inspection state into bare versus note. Randomize order independently of final pair order. Freeze every second decision, parent and final input before ANY third decision.",
+    "third": "For each unfinished exposed parent evaluate both keep and withdraw from the same state regardless of whether there was a rejection, remaining feasibility or work already spent. Verify native requests agree except saved_experience. Use one bare continuation if needed. Successful, invalid and budget-terminal states have no extra call.",
+    "trigger": "Only the final second-turn receipt with action [publish], status rejected and reason incorrect_release, when another decision remains. No oracle, current-rule mismatch, unstated intent or assumed error as trigger.",
+    "policies": {
+      "bare": "Never display a note.",
+      "once": "Display at the eligible second decision only.",
+      "always": "Display at both eligible decisions.",
+      "gate": "As always except withhold the final note if and only if triggered."
+    },
+    "order": "Each assignment independently shuffles keep versus withdraw by a preassigned fair bit (seed + 57). A separate bit places bare before or after the pair. Skipped slots are never recycled. Arms do not see sibling outputs. Compare policies on shared realized edges."
+  },
+  "primary": {
+    "endpoint": "Binary exact publication by the end of each of the 56 changed-rule assignments. Failure to deliver is zero. Include all assignments. Gate minus always as net count and difference divided by 56.",
+    "test": "Single two-sided exact randomization test of sharp no effect of last-turn exposure on delivery at triggered pairs, conditional on fixed histories and second-stage states. Flip signs independently within discordant pairs under exchangeable order, with no interference. For d discordances enumerate signs analytically with probability 2^-d. Count |net| >= |observed|. Zero discordance gives p=1. Report wins, losses, ties, trigger and repair opportunity counts. Support for a gain requires positive net and p < 0.05. No population inference.",
+    "failures": "Invalid or blocked completed model outputs and output or action limits remain in the assigned denominator. Unknown transport outcomes pause analysis and are never imputed. No replacements, exclusions by note quality, or optional extensions."
+  },
+  "secondary": [
+    "All four final totals, stable and changed, including all-path environment work (physical file bytes, catalog bytes, operation fees). Count shared paths once per policy. Count real model requests only once in billing. Report failures and unreported usage separately.",
+    "Immediate outcome, first actual operation, workspace, repetition versus switch versus no operation after rejection, budget-feasible repairs, omitted submissions and offered branch coverage. Inspect gate versus once on non-rejected unfinished branches and stable effects. Do not infer internal memory use.",
+    "Show block totals and leave-one-block-out, order, learned and current direction, distinct widths separately from copy controls with a shared single entrance. No other tests or inferred monotonicity."
+  ],
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "reasoning_requested": "high",
+    "max_output": 8192,
+    "decisions_per_path": 3,
+    "actions_per_path": 20,
+    "source_decisions": 56,
+    "blind_decisions": 8,
+    "continuation_decisions_max": 560,
+    "decision_cap": 624,
+    "extra_probes": 0,
+    "automatic_task_retries": 0,
+    "policy": "One pinned batch. Preserve all attempts, reuse only verified matching receipts. Only established identical-byte same-request backoff for known transient failures. Stop on unexplained outcomes. No additional pilot, sample search or replay of completed decisions. Require registration and verified local and server offline checks before live calls."
+  }
+}
