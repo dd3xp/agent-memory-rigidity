@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### When a failed order competes with an old workflow
+
+[Round 30](research/benchmark-results/release-v30-receipt-conflict/REPORT.zh-CN.md) gave Gemini 3.5 Flash-Lite two different failed products on the same files, with a current catalog and a real mismatch in both cases. Even without history, it **recomputed and resubmitted the failed order 26 times in 48 calls**. It never submitted the competing single-error order in that condition. At a fixed failed order, switching the source of an old workflow changed the competing error count from 2 to 4 of 48 (preregistered two-sided p = 0.6875). The experiment identifies a way to mistake sensitivity to a recent action for an effect of long-term memory. [All mirrored outcomes](research/benchmark-results/release-v30-receipt-conflict/figures/mirrors.pdf) · [Reproduction](research/benchmark-results/release-v30-receipt-conflict/README.md)
+
 ### Does an agent know when to reuse a result?
 
 [Round 29](research/benchmark-results/release-v29-selective-reuse/REPORT.zh-CN.md) gave Gemini 3.5 Flash-Lite the same rule change on two sets of files. A real check distinguished a usable product from one needing repair. The model handled both at minimum cost in **5/32 pairs** with historical facts and **8/32** with the same facts plus its workflow (two-sided exact p = 0.508). The incremental effect remains uncertain. Of 64 decisions requiring repair, **27** paid to rebuild and resubmitted the old orders. Fifteen of these switched methods. On all 27 paths, changing one argument in the final computation restored delivery at unchanged cost. The old orders appeared in both the history and the current receipt. [Paired outcomes](research/benchmark-results/release-v29-selective-reuse/figures/selective-reuse.pdf) · [Reproduction](research/benchmark-results/release-v29-selective-reuse/README.md)
