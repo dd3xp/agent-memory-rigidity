@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### When showing the last failure changes the next answer
+
+[Round 31](research/benchmark-results/release-v31-receipt-visibility/REPORT.zh-CN.md) keeps the actual mismatch visible. Without notes, displaying the two failed arguments led to 16 repeated wrong submissions after rebuilding in 32 decisions, versus one when withheld. With arguments withheld, compatible notes yielded 30 deliveries, no notes 23 and stale notes 16. The [paired paths and independent reproduction](research/benchmark-results/release-v31-receipt-visibility/README.md) separate a repeated product from the effects of prior experience.
+
 ### When a failed order competes with an old workflow
 
 [Round 30](research/benchmark-results/release-v30-receipt-conflict/REPORT.zh-CN.md) gave Gemini 3.5 Flash-Lite two different failed products on the same files, with a current catalog and a real mismatch in both cases. Even without history, it **recomputed and resubmitted the failed order 26 times in 48 calls**. It never submitted the competing single-error order in that condition. At a fixed failed order, switching the source of an old workflow changed the competing error count from 2 to 4 of 48 (preregistered two-sided p = 0.6875). The experiment identifies a way to mistake sensitivity to a recent action for an effect of long-term memory. [All mirrored outcomes](research/benchmark-results/release-v30-receipt-conflict/figures/mirrors.pdf) · [Reproduction](research/benchmark-results/release-v30-receipt-conflict/README.md)
