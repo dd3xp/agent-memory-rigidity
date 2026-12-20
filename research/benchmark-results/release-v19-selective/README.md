@@ -17,3 +17,34 @@
 [预注册方案](../../protocols/selective-v19.json) · [冻结顺序](plan.json) · [离线模拟自检](qualification.json)
 
 本页登记的是计划。自检中用脚本模拟行为，模型调用为零。重复菜单共享历史与任务数据。实验只估计给定旧成品后的纠错表现，无法估计模型自然做出这个错误的概率。
+
+## 正式结果与离线复算
+
+[中文报告](REPORT.zh-CN.md) · [双向纠错图](figures/selective.pdf) · [图上最低成本](GRAPH.zh-CN.md) · [三个输入与八份输出的 SHA-256](reproduction.json)
+
+实际 8 份历史中有 2 份合格。两组各通过 1/14 套双向纠错，原样提交错误产品在只给事实时为 7/28 次，附上自写流程时为 18/28 次。双向纠错的预注册检验未检出净差异。所有旧任务尝试和评测均已封存，研究结论以中文报告为准。
+
+在仓库根目录用 Python 3.12 和 Matplotlib 3.10.8，保存下列代码为临时脚本运行。只需三份输入即可复算评测轨迹、指标、用量及图表。脚本使用全新的临时目录，不调用模型。复算验证了公开记录到结果的过程。私有笔记、服务端回复和真实调用身份的核对由原始归档完成。字体、平台或渲染库不同可能改变图表文件的字节。
+
+```python
+from pathlib import Path
+import hashlib
+import json
+import shutil
+import tempfile
+
+from rigidity_benchmark.selective_public import derive
+from rigidity_benchmark.selective_figure import render
+
+source = Path("research/benchmark-results/release-v19-selective")
+record = json.loads((source / "reproduction.json").read_bytes())
+with tempfile.TemporaryDirectory() as temp:
+    folder = Path(temp)
+    for name, expected in record["inputs"].items():
+        shutil.copyfile(source / name, folder / name)
+        assert hashlib.sha256((folder / name).read_bytes()).hexdigest() == expected
+    print(derive(folder, folder / "analysis"))
+    render(folder, folder / "figures")
+    for name, expected in record["outputs"].items():
+        print(name, hashlib.sha256((folder / name).read_bytes()).hexdigest() == expected)
+```
