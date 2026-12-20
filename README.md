@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### Do written procedures change what gets submitted?
+
+[Round 26](research/benchmark-results/release-v26-diversity/REPORT.zh-CN.md) tested eight fresh histories with Gemini 3.5 Flash-Lite. On 96 matched tasks with changed rules, adding the agent’s procedure to the same past facts increased rejected submissions of the exact old recipe from **16 to 34** (27 vs 9 discordant pairs, two-sided randomization p = 0.00393). Correct deliveries went from 61 to 62. Without the procedure, 19 decisions never submitted a product. With it, all 96 did. The [paired figure](research/benchmark-results/release-v26-diversity/figures/diversity.png) separates those outcomes across four levels of method diversity with the number of shortest routes held fixed.
+
 ### What survives a change of method?
 
 [Round 25](research/benchmark-results/release-v25-producer/REPORT.zh-CN.md) changed the producer named in an expired product's receipt. The learning method and a preassigned alternative had identical physical outputs, costs and verdicts. In **6/64 decisions under each producer**, the agent used a non-learning method to submit both obsolete processing orders. Four pairs went each way, and the prespecified two-sided p was 1.
