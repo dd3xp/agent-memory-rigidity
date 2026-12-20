@@ -1,0 +1,21 @@
+{
+  "study": "release-v20-acquisition",
+  "plan_sha256": "2c0af0e28a8e48abbc00174b6e30b05826c12c2313f13fdc8be228cb9f359ef5",
+  "states": 16,
+  "lookup": {
+    "skip_catalog": 9,
+    "inspect_catalog": 7
+  },
+  "unique_requests": 64,
+  "model_calls": 0,
+  "input_commitment": "198f712457a63e8b1574efb172b3cab92424f035e2224a3741e7c0fd7060b68c",
+  "controls": {
+    "physical_submissions": 256,
+    "worlds": 64,
+    "one_input": 9,
+    "catalog_solvable": 28,
+    "four_inputs": 7
+  },
+  "legacy_matches_verified_v19": 16,
+  "scripted_checks_passed": 14
+}

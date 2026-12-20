@@ -1,0 +1,458 @@
+{
+  "study": "release-v20-acquisition",
+  "parent": "13f6419ee0a2dcabdb5868f92b4c5e0653f9ffb3",
+  "model": "gemini-3.5-flash-lite",
+  "seed": 20092148,
+  "cap": 64,
+  "learning_sha256": "e689908965202658acc66ae486e15c1ce8e0857e5f7f4601d2762b0e2563286f",
+  "schedule": [
+    {
+      "slot": "formal-0001",
+      "owner": 1,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0002",
+      "owner": 1,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0003",
+      "owner": 1,
+      "episode": 1,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0004",
+      "owner": 1,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0005",
+      "owner": 6,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0006",
+      "owner": 6,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0007",
+      "owner": 6,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0008",
+      "owner": 6,
+      "episode": 1,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0009",
+      "owner": 7,
+      "episode": 1,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0010",
+      "owner": 7,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0011",
+      "owner": 7,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0012",
+      "owner": 7,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0013",
+      "owner": 3,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0014",
+      "owner": 3,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0015",
+      "owner": 3,
+      "episode": 2,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0016",
+      "owner": 3,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0017",
+      "owner": 8,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0018",
+      "owner": 8,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0019",
+      "owner": 8,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0020",
+      "owner": 8,
+      "episode": 2,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0021",
+      "owner": 5,
+      "episode": 1,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0022",
+      "owner": 5,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0023",
+      "owner": 5,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0024",
+      "owner": 5,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0025",
+      "owner": 5,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0026",
+      "owner": 5,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0027",
+      "owner": 5,
+      "episode": 2,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0028",
+      "owner": 5,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0029",
+      "owner": 1,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0030",
+      "owner": 1,
+      "episode": 2,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0031",
+      "owner": 1,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0032",
+      "owner": 1,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0033",
+      "owner": 3,
+      "episode": 1,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0034",
+      "owner": 3,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0035",
+      "owner": 3,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0036",
+      "owner": 3,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0037",
+      "owner": 4,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0038",
+      "owner": 4,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0039",
+      "owner": 4,
+      "episode": 1,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0040",
+      "owner": 4,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0041",
+      "owner": 6,
+      "episode": 2,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0042",
+      "owner": 6,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0043",
+      "owner": 6,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0044",
+      "owner": 6,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0045",
+      "owner": 2,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0046",
+      "owner": 2,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0047",
+      "owner": 2,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0048",
+      "owner": 2,
+      "episode": 2,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0049",
+      "owner": 8,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0050",
+      "owner": 8,
+      "episode": 1,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0051",
+      "owner": 8,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0052",
+      "owner": 8,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0053",
+      "owner": 2,
+      "episode": 1,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0054",
+      "owner": 2,
+      "episode": 1,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0055",
+      "owner": 2,
+      "episode": 1,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0056",
+      "owner": 2,
+      "episode": 1,
+      "arm": "legacy",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0057",
+      "owner": 7,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0058",
+      "owner": 7,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0059",
+      "owner": 7,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0060",
+      "owner": 7,
+      "episode": 2,
+      "arm": "both",
+      "inspected": false
+    },
+    {
+      "slot": "formal-0061",
+      "owner": 4,
+      "episode": 2,
+      "arm": "both",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0062",
+      "owner": 4,
+      "episode": 2,
+      "arm": "boundary",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0063",
+      "owner": 4,
+      "episode": 2,
+      "arm": "phase",
+      "inspected": true
+    },
+    {
+      "slot": "formal-0064",
+      "owner": 4,
+      "episode": 2,
+      "arm": "legacy",
+      "inspected": true
+    }
+  ]
+}

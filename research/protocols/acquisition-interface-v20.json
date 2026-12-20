@@ -1,0 +1,39 @@
+{
+  "study": "release-v20-acquisition",
+  "parent_commit": "13f6419ee0a2dcabdb5868f92b4c5e0653f9ffb3",
+  "plan_sha256": "2c0af0e28a8e48abbc00174b6e30b05826c12c2313f13fdc8be228cb9f359ef5",
+  "input_commitment": "198f712457a63e8b1574efb172b3cab92424f035e2224a3741e7c0fd7060b68c",
+  "question": "Does clarifying the two decision phases increase exact publication on old releases before an agent even has a workflow to transfer?",
+  "rationale": "The v19 learning roster had 5 illegal catalog commands in final batches and 6 missing publications. Interface failures can filter the histories available for subsequent rigidity tests. This diagnostic does not estimate a memory effect or acquisition from scratch.",
+  "sample": "Freeze all 16 final-decision states from the eight v19 histories, including successes and failures. Reconstruct the old first release's finite observed history once for the second release. Never feed a v20 outcome into another trial. Keep previous facts, original catalog choice, actual read budget, files, current contract, objective and tools fixed. No v19 final answer or writer note is included. All 16 legacy payloads must match the archived input hashes.",
+  "randomization": "Seed 20092148 shuffles 16 states. Seed 20092149 independently permutes the four conditions within each state. Send calls serially within each state, without chat carryover or shared memory. No allocation code is shown. All inputs locked before any dispatch. Enforce exact slots, unique receipts and physical verification.",
+  "arms": {
+    "legacy": "Unmodified v19 final interface, newly sampled as a contemporaneous control. Keep its 16 prior outcomes entirely separate.",
+    "phase": "Replace only the obsolete catalog-choice sentence with a retrospective phase marker.",
+    "boundary": "Append only a sentence clarifying that no results will return for another decision after this batch.",
+    "both": "Use both edits. No suggested command sequence, rule, answer, example, extra lookup or extra action."
+  },
+  "primary": {
+    "endpoint": "Exact physical publication before rejection or budget exhaustion in this single batch. Valid tools, file reads, calculations and writer eligibility do not suffice. Missing publication, model refusal, malformed command, output limit, wrong release and other task failures score zero. Unresolved infrastructure failures pause collection, never scored as zero.",
+    "test": "Compare both minus legacy over all 16 states. Report gains, losses, ties and net. Condition on the two primary positions in each state. Under the sharp null and no cross-call interference flip the assignment within each discordant pair. Compute two-sided exact p from absolute net. Support improvement only with positive net and p <= 0.05, after sealed archive verification and independent replay. No generalization to a population of histories. Report the contribution of each owner and leave-one-owner-out net.",
+    "resolution": "Five gains with no losses give p = 0.0625, six gains and no losses give p = 0.03125. This is a small test of strong change at the frozen inputs. Lack of a detected difference does not imply equivalence."
+  },
+  "secondary": [
+    "Show all four cells. Distinguish invalid lookup-in-final, other invalid tools, rejected executable paths, stopped after reads, stopped after materialization, published wrong and published correct from actual paths. Do not infer intent from text.",
+    "Show phase and boundary contrasts at each setting of the other factor. Report stable fixed slices by inspection, episode, prior evidence and owner, with numerators, denominators and work. Diagnostic only, no additional success rule.",
+    "Report eventual decisions, each physical attempt, charged catalog work already spent, incremental work, successful and failed spending, reported tokens and unknown usage. Reasoning is part of output.",
+    "Construct four possible current contracts for each state offline, holding all prior facts fixed. Test exact wire equality within each arm and cross-check all four recipes against the actual judge. Counterfactual worlds are not model trials and cannot be pooled with observed publications."
+  ],
+  "limits": "Changing wording can change input length and tool salience. A skipped catalog can hide the present rule. Earlier outcomes may predict current rules in the actual fixed cohort. These conditional comparisons neither identify a universal accuracy ceiling nor cleanly separate a language mechanism. Never replace an earlier v19 history or reinterpret its frozen score.",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "effort": "high",
+    "interface": "native",
+    "maximum_output_tokens": 8192,
+    "decisions": 64,
+    "workers": 4,
+    "infrastructure_wait_seconds": 604800,
+    "stop": "One fixed roster, 16 states by 4 independent final decisions. Never resample failures or add histories. Only recognized transient same-call identical-byte retries under the existing policy. Unknown failures pause with all receipts retained. No extra live probes, writer calls or model changes."
+  },
+  "following": "If invalid actions fall without better publication, retain the distinction between following instructions and knowing the processing rule. If publication improves, freeze the clarified interface before collecting separate new histories for selective repair. Registry and results of v19 stay closed."
+}
