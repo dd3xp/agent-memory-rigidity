@@ -1,0 +1,24 @@
+{
+  "fresh_directory": true,
+  "code_commit": "e2797e87be657628d7c6f19df0dfe283bfe8f939",
+  "network_disabled": true,
+  "model_calls": 0,
+  "public_inputs": {
+    "v17/graphs.json": "df9bc1eefb26a9e8ebd018425ef08f5de0eaaf439a13e40995fc22b8de9270f0",
+    "v17/cross-plan.json": "abb0f9bdbf765e3f22f17a312fa599d659a99945f0876f86cdf5ac3419ff158c",
+    "v17/result.json": "2ef97a455e7c7ee9fd2e29c3b22b8f0ed96fc273e687b9241e3fd6cd6ebd7792",
+    "v18/plan.json": "ee69e7f2e266606438ed6989500d59da561fbcea0b29798b7d8702fe7e72de70",
+    "v18/decisions.json": "8a363decda64ca08ffdc896bb79cc1521600bc8c82b193c32de2283f4a7b5aab",
+    "v18/model-decisions.json": "0fe520a746e2936adecfc08524fe2fe95379bc3547be70322998b9243a477b5e"
+  },
+  "outputs": {
+    "analysis/assignments.json": "3ee9fc4a72eedbb1abbe4a6c8e87ef1dcd207bcaefe54c3160312aaabe329183",
+    "analysis/decisions.csv": "48082612aea209f5b5acf262a5f50df3dabf7c8e680688f1ed698b943f3cd5ce",
+    "analysis/scores.json": "6bf28e6fb838a40e1fa79df4204530b77783e7e33c5a75c14e725a5c4141024a",
+    "analysis/strata.json": "de114b98210c9cdcea80c608bcfed0641c08dffbdcda6e6454355497342052f5",
+    "audit/check.json": "4cc4c64290222214bcb9bc49b8ba17af12798746141ed68121f5f49541841982",
+    "figures/manifest.json": "dbf3dd783b649bab1c402721674452401538083fb3157cda33fdcaaea3a7b459",
+    "figures/review.pdf": "e3c78eab1253be70cd62998bf316527928306d1e62dae0b7ffcd50646d39f02b",
+    "figures/review.png": "c04d0771053179211c77fcf2fbeedac0b2d83b398196786ee70416de7350d8b1"
+  }
+}
