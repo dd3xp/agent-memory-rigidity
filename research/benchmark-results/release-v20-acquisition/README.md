@@ -1,5 +1,11 @@
 # 第 20 轮｜旧任务做不完，问题出在工具说明吗？
 
+## 已完成
+
+[阅读中文报告](REPORT.zh-CN.md) · [查看逐项数据](analysis/decisions.csv) · [查看四组全部现场](figures/acquisition.pdf)
+
+以下保留采样前的设计。已完成 64 次正式决策。原说明与两处都改的正确交付分别是 4/16 与 9/16，主比较双侧精确 p = 0.125。
+
 [第 19 轮](../release-v19-selective/REPORT.zh-CN.md)中，8 份历史只有 2 份能拿去测记忆僵化。5 次旧任务把查目录的选择放进了最后一批动作，另有 6 次没有提交。若工具说明影响交付，研究者就可能只看到少数能适应这个界面的模型经历。本轮先检查这一点。
 
 ## 做一个只改两句话的实验
@@ -29,3 +35,28 @@
 python -B -m unittest tests.test_acquisition_interface
 python -B -m rigidity_benchmark.acquisition_control research/benchmark-results/release-v20-acquisition/plan.json research/benchmark-results/release-v19-selective/learning.json interface-check.json
 ```
+
+## 隔离复算
+
+[分析代码](https://github.com/dd3xp/agent-memory-rigidity/tree/8d0511a6505baad1e1113d6e55d4591775cf88d8)使用 Python 3.12.9 和 Matplotlib 3.10.8。以下命令在仓库根目录运行，只读三份公开输入，并在临时目录中重建结果。不同的字体和绘图库版本可能改变图表字节。输入校验与输出哈希见 [reproduction.json](reproduction.json)。
+
+```python
+import hashlib, json, shutil, tempfile
+from pathlib import Path
+from rigidity_benchmark.acquisition_public import derive
+from rigidity_benchmark.acquisition_figure import render
+
+root = Path("research/benchmark-results/release-v20-acquisition")
+record = json.loads((root / "reproduction.json").read_bytes())
+with tempfile.TemporaryDirectory() as tmp:
+    folder = Path(tmp)
+    for name, expected in record["inputs"].items():
+        shutil.copyfile(root / name, folder / name)
+        assert hashlib.sha256((folder / name).read_bytes()).hexdigest() == expected
+    print(derive(folder, folder / "analysis"))
+    render(folder, folder / "figures")
+    for name, expected in record["outputs"].items():
+        print(name, hashlib.sha256((folder / name).read_bytes()).hexdigest() == expected)
+```
+
+公开动作以文件编号、操作类别、配方编号表示。每条路径给出在剩余动作约束下到正确交付的最低增量成本，遇到拒绝即停止。路径中的真实目标由评测环境掌握，不能推断模型已知该目标。仅从结构化工具调用识别误选目录。脱敏后无法从公开数据重新检查原始模型文本和请求同一性，此部分使用私有封存件独立核验。
