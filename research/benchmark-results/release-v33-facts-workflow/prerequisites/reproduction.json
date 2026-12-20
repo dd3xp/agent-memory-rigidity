@@ -1,0 +1,35 @@
+{
+  "offline": true,
+  "commit": "55127dbe73dd65c25be618e53044539b39bd5e24",
+  "python": "3.12.9",
+  "model_calls": 0,
+  "synthetic_tests": 7,
+  "post_hoc": true,
+  "inputs": {
+    "research/benchmark-results/release-v32-competing-visibility/plan.json": "87e668ec8600028b6367130acbb47d71b30bad5e31fe03905e3cf7b85afbd981",
+    "research/benchmark-results/release-v32-competing-visibility/actions.json": "87f9f36bbe4d6044a3450e393b7380605ab1ce31717bde3ecc1855d7e2ea8d44",
+    "research/benchmark-results/release-v32-competing-visibility/model-decisions.json": "b4b826db2f16c4d8abf397a42ae05e35fd76b8c468e614eec9ec8c8d5ebd4468",
+    "research/benchmark-results/release-v33-facts-workflow/plan.json": "b2b7f2693fdaeb2eea5edce3ed1c5d64a7332a3548ef81233f2634bd6c0ce608",
+    "research/benchmark-results/release-v33-facts-workflow/actions.json": "3c1c916741039f3faa573eeb733373ffdee395b87e20e2e4c187a2fbc33f1e72",
+    "research/benchmark-results/release-v33-facts-workflow/model-decisions.json": "4b40c4dddc16e8fef14e0f0dab4b8725083abd2b093a1749142ab9f3bbf26a42"
+  },
+  "outputs": {
+    "check.json": "146b42d2328390451dabb22ff56ee4a4db726db4dab1d6eb0b6e50ee6d06e966"
+  },
+  "v33": {
+    "total": 128,
+    "blocked": 33,
+    "full_suffix": 33,
+    "over_budget": 0,
+    "positive_prefixes": 96,
+    "negative_controls": 288
+  },
+  "v32": {
+    "total": 192,
+    "blocked": 11,
+    "full_suffix": 10,
+    "over_budget": 1,
+    "positive_prefixes": 38,
+    "negative_controls": 114
+  }
+}

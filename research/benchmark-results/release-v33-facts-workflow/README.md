@@ -14,6 +14,10 @@ The previous product I failed verification. The model sees the mismatch and has 
 
 Every author and directed goal has its own two decisions. Both receive the same historical episode records. One also receives the author's original workflow. A fair bit set before dispatch chooses which position carries the note. All outcomes are retained. Only the 32 changed pairs enter the registered sign test. Under the sharp null and no interference, the discordant signs can be flipped independently. The 32 compatible pairs, cost comparisons, individual authors and method widths provide context. The role of narrative form cannot be separated from extra length, salience or repetition here.
 
+## When a missing publication hides the same old order
+
+In both changed pairs that stopped submitting J after the workflow was added, the unexecuted command still named J. The first action failed before reading either input. The [post hoc file check](prerequisites/README.zh-CN.md) retains every command and tests all workspaces supporting that method. Across both arms, 30 of 33 blocked first operations would deliver after two reads. One lacks a publication command and two would submit J. These are offline paths. The registered endpoint still counts only observed publications.
+
 ## Offline reproduction
 
 Run from the repository root using Python 3.12. Only rendering requires Matplotlib. Use a fresh output directory outside the published files. The three input files are [plan.json](plan.json), [actions.json](actions.json) and [model-decisions.json](model-decisions.json).
