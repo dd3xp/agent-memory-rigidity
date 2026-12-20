@@ -6,6 +6,14 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### A mismatched product and the decision to repair it
+
+[Round 21](research/benchmark-results/release-v21-incumbent/REPORT.zh-CN.md) tested eight fresh histories with Gemini 3.5 Flash-Lite. The environment prepared a product using a verified old recipe, showed the current catalog and marked the product correct or mismatched. Both conditions received the same historical facts. In 21 of 64 changed pairs, the agent repaired the product with facts alone but submitted it unchanged with its own workflow. The reverse happened zero times (prespecified two-sided randomization p = 0.000000954). This direction held in all eight histories. Total delivery fell from 38/64 to 12/64 on changed tasks and stayed at 32/32 in both conditions on stable tasks. The paired loss counts across one to four methods were 7, 5, 3 and 6. The data show no monotone gradient with method count. The workflow also lengthened the input.
+
+[All paired decisions](research/benchmark-results/release-v21-incumbent/figures/incumbent.pdf) · [Reproduction](research/benchmark-results/release-v21-incumbent/README.md) · [Earlier two-stream study](research/benchmark-results/release-v19-selective/REPORT.zh-CN.md) · [Learning interface check](research/benchmark-results/release-v20-acquisition/REPORT.zh-CN.md)
+
+### Earlier experiments
+
 In [v10](research/benchmark-results/release-v10-repair/REPORT.zh-CN.md), a model reached 28 genuine rejections it could still fix. From each state it made two fresh decisions, with and without its own earlier note. It repeated the rejected order once with the note and never without it. Both arms delivered 26 times.
 
 In [v11](research/benchmark-results/release-v11-catalog/REPORT.zh-CN.md), Gemini 3.5 Flash-Lite had already checked the current rule. Showing its old note for one decision reduced immediate delivery under a changed rule from 20/56 to 3/56. After feedback and one last decision, the counts were 48/56 and 47/56. In 15 of the 16 pairs where the first processing order changed from correct to wrong, the first workspace stayed the same. Immediate delivery under the stable rule rose from 40/56 to 44/56, with little gain after weighting all 16 histories equally.

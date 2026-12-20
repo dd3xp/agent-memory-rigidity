@@ -29,3 +29,20 @@
 python -B -m unittest tests.test_incumbent
 python -B -m rigidity_benchmark.incumbent_control research/benchmark-results/release-v21-incumbent/plan.json check-incumbent.json
 ```
+
+## 复算本轮
+
+[中文结果](REPORT.zh-CN.md) · [配对图](figures/incumbent.pdf) · [行动明细](analysis/decisions.csv) · [预注册计数](analysis/scores.json) · [按历史、先后和开放度分层](analysis/strata.json) · [离线修正检查](analysis/repairs.json)
+
+下面的命令从仓库根目录执行。目录 `rebuild-v21` 应为新路径。前三项输入分别是固定计划、去除自由文本的动作和用量回执。无需模型或网关。图表依赖 Matplotlib，复算时使用的版本与文件哈希见[复算回执](reproduction.json)。
+
+```sh
+python -B -m unittest tests.test_incumbent tests.test_incumbent_public tests.test_incumbent_repairs
+python -B -m rigidity_benchmark.incumbent_public research/benchmark-results/release-v21-incumbent rebuild-v21/analysis
+python -B -m rigidity_benchmark.incumbent_repairs research/benchmark-results/release-v21-incumbent rebuild-v21/analysis
+python -B -m rigidity_benchmark.incumbent_figure research/benchmark-results/release-v21-incumbent rebuild-v21/figures
+```
+
+第二条命令重建 16 条旧任务路径和全部配对决策。后两条命令用原目录的已发布计数核对重建结果。可将三条命令的输入目录替换为只含 `plan.json`、`actions.json` 和 `model-decisions.json` 的新目录，并将输出放在该目录的 `analysis` 和 `figures` 下。独立复算采用后一种方式。
+
+公开记录保留已执行的旧任务动作和新任务提交的有限指令，未知文件名合并为无效代号。模型输出的流程、原始回复、服务端身份及请求保留在私有归档。公开复算检验的是行动到结果的对应，原始投递与传输由[归档核对摘要](verification.json)记录。
