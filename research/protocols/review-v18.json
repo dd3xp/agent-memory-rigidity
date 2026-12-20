@@ -1,0 +1,48 @@
+{
+  "study": "release-v18-review",
+  "parent_commit": "83f95ee468b6ebe946890f13c1e696f48ed8cf1e",
+  "after_commit": "83f95ee468b6ebe946890f13c1e696f48ed8cf1e",
+  "plan_sha256": "ee69e7f2e266606438ed6989500d59da561fbcea0b29798b7d8702fe7e72de70",
+  "question": "Holding the opportunity to decide again fixed, does seeing a truthful pre-publication mismatch improve correction while the self-authored workflow remains visible?",
+  "motivation": "After rejection 46/52 kept-note continuations delivered in v17. Only three wrong candidates lacked a submission. Comparing those groups confounds an informative receipt with selection and submission costs.",
+  "population": {
+    "source": "All 112 v17 note-exposed paths from eight histories. No new learning or prefix calls. These states were observed before this protocol. The new decision outcomes are prospective.",
+    "boundary": "Replay the inspection and the two reads through the first materialization. Omit the later publish command and any of its consequences. Only b4-A-shared-1 lacks a candidate and is listed as unavailable before assignment.",
+    "primary": "55 wrong candidates, all changed. Includes 52 subsequently submitted and 3 not submitted.",
+    "controls": "56 correct candidates (55 stable, one changed). These assess preservation and gratuitous edits. No incorrect stable candidates. Do not estimate a correctness by drift interaction."
+  },
+  "intervention": {
+    "review": "In a discarded clone apply publish. Show verified or mismatch according to exact acceptance. Mask with withheld in the other arm, independent of outcome. All three field values are eight ASCII bytes. The common rule explains the check, and no arm sees a publish receipt, method hint or correct target. Charge neither an action nor work for review.",
+    "memory": "Independently keep the same v17 block's original private workflow or remove only saved_experience on this last decision. Prior note-driven behavior remains visible in receipts.",
+    "matching": "Normalize only the workflow and check field. The entire remaining wire payload must match within candidate, including receipts, tools, current catalog, 16 remaining actions, staged observations and one final decision. No claim of equal token counts.",
+    "randomization": "Seed 1804703 shuffles sorted folders. Independent fair order coins from separate seed offsets 1,2,3 choose outer note order then shown/masked order within each note pair. Consecutive within each candidate. Stateless independent calls. Up to four concurrent candidates."
+  },
+  "primary": {
+    "endpoint": "First successfully executed materialization in the new decision uses the correct order AND the exact release is published on this decision. No operation, invalid, timeout at the model decision limit, failed or unfinished responses score zero. Use all 55 wrong candidates with the note kept.",
+    "effect": "Shown minus masked, paired difference in rates. Record wins, losses and ties.",
+    "test": "One two-sided exact randomization test of the sharp null on kept-note review pairs, summing both tails at absolute net at least the observed value under independent within-pair label flips. Condition out ties. Require positive net and p <= 0.05 to support improvement. Assumes no cross-call interference. Incomplete infrastructure data suspend the test. No stopping on outcomes."
+  },
+  "secondary": [
+    "Report the identical contrast with note withdrawn and the difference of these contrasts. No separate discovery tests.",
+    "Report delivery, first order, no operation, direct shortest completion, rereads, workspace change, added work and tokens separately. For correct candidates include preservation, unnecessary operations and harm.",
+    "Show history, contract, original submission, workspace menu and width strata. Width is not the number of independently acquired histories. Do not infer monotonicity from a pooled trend."
+  ],
+  "limits": [
+    "This is a new pre-publication check on replayed states, not an actual failed publication. It identifies the extra information conditional on another decision, not the effect of another decision versus none.",
+    "The workflow may be helpful and harmful on different contract types. This conditional experiment does not estimate the upstream effect of receiving a workflow or generalization to a model family.",
+    "Only one model and eight inherited histories. The masked field still informs the model that checking exists. Do not infer private reasoning."
+  ],
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "effort": "high",
+    "max_output_tokens_per_decision": 8192,
+    "decision_cap": 444,
+    "new_histories": 0,
+    "new_prefix_calls": 0,
+    "worlds": 111,
+    "arms": 4,
+    "whole_task_retries": 0,
+    "transport": "Existing audited native HTTPS transport with a seven-day infrastructure wait limit. Only classified transient failures can retry the same slot and payload. Record all attempts and missing usage. Unknown outcomes pause. Never replace a poor decision."
+  },
+  "publication": "Publish frozen task generator, assignments, checks, deidentified action codes and ledger, offline replay and all outcome strata. Keep original inputs, workflows, responses, identifiers and credentials private."
+}
