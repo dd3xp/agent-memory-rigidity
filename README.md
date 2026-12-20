@@ -10,6 +10,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### What changes when past examples cover every possible order?
+
+[Matched decisions](research/benchmark-results/release-v34-common-records/REPORT.zh-CN.md) · [Two policies, identical paths](research/benchmark-results/release-v34-common-records/demonstrations/README.zh-CN.md) · [Follow-up design checks](research/benchmark-results/identification-controls/record-bank/README.zh-CN.md)
+
+Gemini 3.5 Flash-Lite delivered 32 of 32 tasks with eight shared records and 63 of 64 with the same records plus a workflow outdated on one side. The one missed delivery stopped at a file read. Every target order had a successful precedent. In an offline check, looking up a whole example and combining partial examples after excluding exact matches produced identical shortest paths in all 32 scenes. These paths alone cannot tell us which strategy the model used.
+
 ### Adding a self-written workflow to the same two historical records
 
 [Results and example](research/benchmark-results/release-v33-facts-workflow/REPORT.zh-CN.md) · [Protocol and reproduction](research/benchmark-results/release-v33-facts-workflow/README.md)

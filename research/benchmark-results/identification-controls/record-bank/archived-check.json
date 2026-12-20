@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-20T23:01:31.244487+00:00",
+  "parent": "release-v34-common-records",
+  "source": "archived_inputs_only",
+  "new_model_calls": 0,
+  "model_calls": 0,
+  "registered": false,
+  "generated_new_tasks": 0,
+  "original_slots": 128,
+  "sizes": {
+    "empty": [
+      4223,
+      5017
+    ],
+    "masked": [
+      9277,
+      10923
+    ],
+    "full": [
+      9277,
+      10923
+    ]
+  },
+  "payloads": 384,
+  "historical_operands_hidden": 2304,
+  "unchanged_assigned_notes": 288,
+  "no_prompts_saved": true,
+  "original_body_sha_confirmed": true,
+  "masked_and_full_bytes_equal_length": true,
+  "mask": "[operand withheld]"
+}
