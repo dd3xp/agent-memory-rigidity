@@ -1,0 +1,15 @@
+{
+  "offline": true,
+  "model_calls": 0,
+  "commit": "806b1816e94550e67b212f46ca8ddde56d9d5693",
+  "inputs": {
+    "actions.json": "83c0932be1bdeec6854dc02008a8cddfddcc3027cbd74f5a2481ab1fc80fd35c",
+    "model-decisions.json": "206a989735bd358440fa456bdcaf036bd87eb72f4bcde7a2fd58c0aaa6f1ea9c",
+    "plan.json": "2bb1ee87f2e9ff83265ae8bb0bc57058b1d0f0fb116735746109e9d851cfa109"
+  },
+  "outputs": {
+    "exploration/prefix-completion.json": "ee62d2a458ed35ed42b53982027cd1db3a90296a3ec79c44086a0742ba458f35"
+  },
+  "post_hoc": true,
+  "verified": true
+}

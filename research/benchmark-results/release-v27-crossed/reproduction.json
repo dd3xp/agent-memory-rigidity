@@ -1,0 +1,30 @@
+{
+  "commit": "ccd0ccdafa8985bce31a06b7f9c9e71b5ef1096a",
+  "inputs": {
+    "actions.json": "83c0932be1bdeec6854dc02008a8cddfddcc3027cbd74f5a2481ab1fc80fd35c",
+    "model-decisions.json": "206a989735bd358440fa456bdcaf036bd87eb72f4bcde7a2fd58c0aaa6f1ea9c",
+    "plan.json": "2bb1ee87f2e9ff83265ae8bb0bc57058b1d0f0fb116735746109e9d851cfa109"
+  },
+  "matplotlib": "3.10.8",
+  "model_calls": 0,
+  "offline": true,
+  "outputs": {
+    "analysis/costs.json": "5294d31be4e2d852e48043fbc7be1ad88d96f103c498dab80cc74d0c5c84e789",
+    "analysis/decisions.csv": "ea50100467f9986c753dc62c4ebf1b3e895f2b88b0928c196e0720d62fc75005",
+    "analysis/learning.json": "41f97ea0096511a73f86890546093db2cd8293c105f2536b82e9956fe67cc92e",
+    "analysis/mirrors.json": "08ffc376426bbb4c89ecd0c10ececd9d94902a3179b88e7f67cc80ea06ec53e3",
+    "analysis/paths.json": "60a3157bd448c5a245b4648ceb347bc9ae6c8f8891fc1b7d9d254bba960b6f23",
+    "analysis/repairs.json": "f43d00eea182771bb217917f4bee7f142452698ccbeb4368358b08cfd69290d3",
+    "analysis/scores.json": "f5054827d032147d6232f063635ea6d7193b1906a3de80657f8f9857e5b0161e",
+    "analysis/strata.json": "d4f0732f4edab5fd1c76c7b17ce74d91204984bbb5ec505dd877dde1dfd8d06d",
+    "figures/crossed.pdf": "7b7a211d4b7f44ffb58c657040871f028a2c5a19a7f3ba258215ab4721c970ae",
+    "figures/crossed.png": "3fa8eea33a7be475c8b40c6df5d1653ad1df314480751e91cfb9146bf22ef207",
+    "figures/manifest.json": "06cd1f03ddcf9111649f7bf69f337102e43acf83c73bdda018eae518a4c5d6bc",
+    "figures/methods.json": "02a365af71e3a45d940b2d5e265ff9436e4cfc19d49c150cd8e7b1dedd9bcfdd",
+    "figures/methods.pdf": "0cd83566b60e94114b2e4ab69bdd0072220be7379e079a7ca11cf3334401a98f",
+    "figures/methods.png": "bd38f84783f1ec78269116fc9f8b8313a443901bab92391a1d4c17a46b2c8620"
+  },
+  "paths": 192,
+  "python": "3.12.9",
+  "status": "verified"
+}
