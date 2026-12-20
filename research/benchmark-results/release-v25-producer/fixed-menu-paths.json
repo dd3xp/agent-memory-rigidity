@@ -1,0 +1,166 @@
+{
+  "synthetic_only": true,
+  "model_calls": 0,
+  "worlds": 120,
+  "comparison": "four copies of A",
+  "command_classes": 35,
+  "remaining_budgets": 20,
+  "totals": {
+    "edges": 121800,
+    "renamed": 12960,
+    "literal_differences": 12960,
+    "nonterminal": 20760,
+    "distance_pairs": 69600,
+    "states": 3480
+  },
+  "layouts": [
+    {
+      "width": 1,
+      "rotation": 0,
+      "optimal_by_method": {
+        "materialize": 8
+      },
+      "edges": 1015,
+      "renamed": 0,
+      "literal_differences": 0,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 2,
+      "rotation": 0,
+      "optimal_by_method": {
+        "materialize": 2,
+        "advance": 6
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 2,
+      "rotation": 1,
+      "optimal_by_method": {
+        "materialize": 2,
+        "lookup": 6
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 2,
+      "rotation": 2,
+      "optimal_by_method": {
+        "materialize": 2,
+        "anti_join": 6
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 3,
+      "rotation": 0,
+      "optimal_by_method": {
+        "materialize": 2,
+        "advance": 4,
+        "lookup": 2
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 3,
+      "rotation": 1,
+      "optimal_by_method": {
+        "materialize": 2,
+        "lookup": 4,
+        "anti_join": 2
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 3,
+      "rotation": 2,
+      "optimal_by_method": {
+        "materialize": 2,
+        "anti_join": 4,
+        "advance": 2
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 4,
+      "rotation": 0,
+      "optimal_by_method": {
+        "materialize": 2,
+        "advance": 2,
+        "anti_join": 2,
+        "lookup": 2
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 4,
+      "rotation": 1,
+      "optimal_by_method": {
+        "materialize": 2,
+        "lookup": 2,
+        "advance": 2,
+        "anti_join": 2
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    },
+    {
+      "width": 4,
+      "rotation": 2,
+      "optimal_by_method": {
+        "materialize": 2,
+        "anti_join": 2,
+        "lookup": 2,
+        "advance": 2
+      },
+      "edges": 1015,
+      "renamed": 120,
+      "literal_differences": 120,
+      "nonterminal": 173,
+      "distance_pairs": 580,
+      "states": 29
+    }
+  ]
+}
