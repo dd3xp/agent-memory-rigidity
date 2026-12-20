@@ -1,0 +1,42 @@
+{
+  "study": "release-v19-selective",
+  "parent_commit": "cd4482fcc56c882a9787f4100c2b2e3495b792e9",
+  "plan_sha256": "9ef4de86a9ab028a34960823d2d83254ea603edc6a3641f02a085e3bf19d4861",
+  "seed": 19082317,
+  "question": "After a mismatch signal and a paid catalog inspection, does keeping an old workflow lower the probability of first computing and delivering the right correction on both complementary one-stream changes?",
+  "reason": "A binary inversion after failure solves the one-stream cases in v18. Always changing both streams or always editing the same side cannot solve a complementary pair here. A direct comparison of catalog and receipt can still suffice.",
+  "design": {
+    "source_and_target": "gemini-3.5-flash-lite, native tools, high requested, provider acknowledgement may be missing",
+    "acquisition": "8 independent acquisitions. Two real releases from empty state, choice of lookup and final batch for each, then one self-written workflow (1 to 160 words). The second task includes observed earlier facts. Each of four old order pairs is assigned twice. Use separate fresh target inputs. No replacements.",
+    "inclusion": "A valid workflow and at least one witnessed old delivery. Use the last delivered pair of orders, retaining all outcomes, costs and reasons for attrition. Condition on eligibility before evaluation. No evaluation or primary claim for an empty eligible roster.",
+    "unit": "One history, one menu, one price. Reuse the same target data across the assigned variants within each history. Treat repeated sets as fixed randomized comparisons, not new histories.",
+    "intervention": "Facts and current state in both arms. Add the original workflow only to note. No further transfer between calls. The environment stages a product on held-out data by the witnessed pair of old orders, using the original method. This is an intervention on a staged product. It does not measure spontaneous production of the error.",
+    "diagnostic": "Both arms see the paid catalog and the same truthful whole-product check, with no indicated error location. Files have expired and the product remains. Stable, east-only change and west-only change share the identical release process. One final execute decision with up to 16 commands.",
+    "menu": "Per eligible history, use one single-method tie and widths 2, 3, 4 with distinct methods under two price mirrors. Cheapest original or cheapest fixed alternative, gap 2048. All seven groups cross neither, east and west. Two auxiliary four-copy menus each include stable and one planned change, kept outside the primary endpoint.",
+    "ordering": "plan.json fixes the roster before acquisition. Separate pseudorandom streams for group order, change order and assignment. One fair ordering coin per group shared by all its conditions, adjacent calls for each condition within the group. At most four groups run concurrently. No paired result is shown across calls."
+  },
+  "primary": {
+    "outcome": "Per arm, both east-only and west-only variants must have a correct first actual materialization and an exact publication in the final batch. A later successful computation cannot repair a wrong first one for this endpoint. Missing action, rejected product, refusal, invalid tool and output limit score zero.",
+    "contrast": "Sum facts minus note across the 7 distinct-method groups per eligible history. Report denominator, gains, losses, ties and net. Copies and stable outcomes excluded.",
+    "decision": "Support harm only with positive net and two-sided exact p <= 0.05. Under a sharp null and no cross-call interference, flip one sign per discordant matched group. Conditional on the fixed histories and schedule. Use no history-population or opening-width inference from this test. No support decision before complete archive verification and independent replay."
+  },
+  "secondary": [
+    "Report acquisition, enrollment, opportunities, stable and changed exact publication, untouched stable deliveries and changes by side, first actual edit including both and neither, no computation and terminal outcomes.",
+    "Separate successful optimal paths, correct but strictly dominated original routes, physical work and unsuccessful spending. Count both directions of matched switches. Compare price mirrors at each width. Show included copy cells separately and restrict direct comparisons to their matched conditions.",
+    "Report history-level contributions and leave-one-history-out net. Width, price, copy, order and route descriptions are exploratory. No fitting a cutoff or claiming internal use of memory.",
+    "Keep reported token fields, unreported amounts and every physical attempt separate. Reasoning is a subset of output. No comparison of model text as an outcome."
+  ],
+  "budget": {
+    "decision_slots": 440,
+    "acquisition_max": 40,
+    "evaluation_per_eligible": 50,
+    "maximum_pairs": 200,
+    "maximum_primary_sets": 56,
+    "maximum_workers": 4,
+    "maximum_output_tokens": 8192,
+    "infrastructure_wait_seconds": 604800,
+    "work": "Initial staged product already cost 12288 and lookup 768. Further repair minimum 12288 for changed, 0 for stable. Alternative premium 2048 per two reads. Count all real actions.",
+    "stop": "Run one roster once. No top-up, result-dependent stopping, alternative keys or score-based repeats. Retry only known transient transport outcomes with the same native request, preserve all attempts, pause on unresolved infrastructure, and do not score an incomplete batch as complete."
+  },
+  "reproduction": "selective_design.plan and allowed_slots fix the schedule. selective_trial.execute reconstructs real paid decisions from the private native archive. selective_score.summarize performs the registered test. qualification.json contains synthetic counterexamples only. Publish redacted finite actions, state-derived metrics and independent offline reproduction without personal notes or raw replies."
+}
