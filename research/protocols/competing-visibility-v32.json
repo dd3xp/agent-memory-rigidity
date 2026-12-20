@@ -1,0 +1,48 @@
+{
+  "study": "release-v32-competing-visibility",
+  "parent_commit": "3cfd21c9f40ddec787857bdeef8ab1fc67f791ec",
+  "seed": 32581237,
+  "plan_sha256": "87e668ec8600028b6367130acbb47d71b30bad5e31fe03905e3cf7b85afbd981",
+  "canonical_plan_sha256": "62c1a7143f203d73bf8e21b6d0b8298e9cfbfb94549e9df3d7af869f1a2042c6",
+  "question": "Does withholding the failed order I change the excess probability of rebuilding the stale author's order J relative to no note when I and J miss different fields? Does that change reflect substitution between errors, increased harm to delivery or changes in the no-note control?",
+  "budget": {
+    "acquisition": 24,
+    "decision_slots": 216,
+    "infrastructure_wait_seconds": 604800,
+    "maximum_output_tokens": 8192,
+    "maximum_physical_sends": 232,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 4,
+    "model": "gemini-3.5-flash-lite",
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage.",
+    "evaluation_per_eligible_block": 48,
+    "maximum_histories": 8,
+    "maximum_panels": 4,
+    "maximum_primary_pairs": 32,
+    "maximum_file_sets": 16,
+    "comparisons_per_world": 3
+  },
+  "rationale": "The aligned study confounded the failed recipe and the source of the stale note. Here J and I differ on both fields and each misses one distinct field of the target. Two three-decision blocks isolate the display effect on a contrast. The six synthetic counterexamples were published before the draw. No pooled data.",
+  "design": [
+    "Four learning panels, each joining a pair of recipes on the square 00-01-11-10-00. East precedes West, 0 replay then select, 1 select then replay. Each endpoint gets a separate history of two tasks and a self-written workflow. Within panel both authors have matched old workspace names. None reappear in the held-out menu. All learning files distinct.",
+    "At least one delivery plus a valid workflow from each of the two authors is required for their whole panel. Count all old decisions. Do not replace authors, edit notes or filter on the text. Lock learning results, enrollment and input digests before any transfer. An empty enrollment yields no estimate.",
+    "Four file sets per panel, one per method width from 1 to 4. All use four workspaces, eight equal-cost shortest corrections, and their own new files. In each set use both endpoint goals with the same eight input artifacts and the same menu. The opposite endpoint supplies the stale source J. The physically staged failed recipe I equals J XOR 3. Both directions give a one-field mismatch. Each of the four order pairs produces a distinct file.",
+    "Use a real failed product after two reads, materialize and catalog inspection. The cache is cold, earlier work 13056, minimum additional repair 12288, one batch of at most 16 commands left. Keep the failed product, verdict, goal, contract and menu unchanged within a display pair. No past episode facts. Disclose I in state.recipe and both arguments of the computation receipt, or replace its parameters by withheld at both locations. Preserve the command and status. No feedback or memory from earlier new decisions.",
+    "Off has no note. Current has the author of the goal, stale the other author trained on J. The same note reverses role with goal reversal on identical files. A source label describes a learning assignment, never a guarantee of literal content. Delete note, then display arguments, then the current view contract from native requests to obtain 4, 2, then 1 distinct masked bodies per file set. Check an untransmitted substitution swapping the actual failed product to J on the same inputs. Hidden request bytes must match, shown must differ. Keep the live product I throughout real evaluation.",
+    "One independent lane per panel, four at most. Before learning freeze all slot ordering. Seeded permutation of file sets within panel. A fair bit of goal at zero-based scene i determines the order of target sides. For directed world j=2*i+side a uniform index order[j] in the six itertools permutations of (off,current,stale) fixes the order within each of two identical three-slot blocks. One independent fair bit j of display decides if the first entire block shows I. The second gets the other display. Bits are least-significant first. All draws from the OS before learning. Isolated calls with no transfer of responses or new-task feedback.",
+    "Freeze native Google tool interface, parser including paired pipe syntax, independent response histories, same request bytes for known transient errors only, budget and route. Each settled decision contributes once. Unknown transport or ownership halts, no replay of uncertain decisions. Check final publication and every prior operation against the state graph and actual local files."
+  ],
+  "primary": {
+    "unit": "One fixed directed goal, two three-position blocks. Eight units per eligible panel. No filtering by wording, completion or action.",
+    "indicator": "One only for a physical submission of the last rebuilt product with order J=I XOR 3. Success, direct republication, other wrong products, overwritten products that do not reach publication, no submission and all confirmed invalid, refused or truncated decisions count as zero. Unresolved transport is never a zero.",
+    "contrast": "Within each block, stale indicator minus off indicator. For each directed goal subtract the shown block difference from the withheld block difference. Mean over enrolled goals, signed terms in {-2,-1,0,1,2}. Positive means more excess J under concealment. Only this contrast is primary.",
+    "inference": "Fix files, goals, positions, histories, enrollment and history permutations. Under no interference and the sharp null that display cannot change the stale-minus-off difference at either block position, flip each whole directed goal's sign independently. Two-sided conditional randomization test at 0.05 using Pr(|sum| >= |observed sum|), preserving magnitudes and zero ties. Never flip histories separately. All ties give p=1. No enrolled units give no estimate or p-value. Does not test the weak mean null."
+  },
+  "secondary": [
+    "Report all six routes, including direct resubmission, single-error substitution J=I XOR 3, both-wrong and absent. Trace first action, last method and workspace, publication, shortest successful work, paid failures, excess on success, terminal and known and unknown request costs. Report changes to success in both directions within every display comparison. Never condition the primary denominator on delivery or action choice.",
+    "Within each display and goal compare current and stale notes individually to no note and to each other, with matched gains and losses. A stable source matches the current goal even though the active product fails in every case. Inspect role reversals of the same author on identical files. Test whether a useful stable workflow coexists with a harmful stale one using descriptive paired outcomes. No claim of internal copying.",
+    "Describe methods 1 to 4, goal symmetry, failed side, order, panel and leave-one-panel-out sensitivity. Repeated files and notes limit independence. Only one primary test. No claims of threshold, causal mediation or population replication from secondary contrasts.",
+    "Report source J and I separately in both stale and off, transitions on hiding including target-to-J, J-to-target, I-to-J and J-to-I. A positive contrast without higher stale J is compatible with control drift. Error substitution alone cannot establish delivery harm. Report off success lost to J under stale and all reverse rescues. Also report the same author's gain-then-loss relative to own controls in mirrored goals, exact matched work and repair cost. No inference of internal copying. Do not treat the deliberately symmetric two-sided file design as independent population draws."
+  ],
+  "following": "Preserve exclusions and failures, analyze the single cohort, publish sanitized actions and independent checks. No pooling, adaptive extensions or charge for synthetic controls."
+}
