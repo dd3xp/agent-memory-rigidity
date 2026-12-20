@@ -43,3 +43,9 @@ competing_contrasts.render(out, out / "figures")
 ```
 
 [Scoring](analysis/scores.json) uses the assignment as registered. [Breakdowns](analysis/strata.json) include every eligible panel. [Publication counts](analysis/publications.json) and [fixed-route repairs](analysis/repairs.json) are diagnostics. A repaired input is a hypothetical action. [Learning](analysis/learning.json), [work](analysis/paths.json) and [usage](analysis/costs.json) keep costs on failed decisions. The public action alphabet and accounting fields support outcome reconstruction. Only the private audit has access to the actual written notes, native bodies and identity checks.
+
+## When do two recipes produce the same result?
+
+[Fixed-command control](FILE-EQUIVALENCE.zh-CN.md) · [Figure](exploration/equivalence.pdf) · [Data](exploration/file-equivalence.json)
+
+This separate offline analysis moves hidden records within each identity and executes the original commands on the resulting files. The two layouts accepting exactly two recipes give 14 and 29 deliveries in the East-stale position. Only the strict layout was presented in the original study. This post hoc control changes no registered outcome.
