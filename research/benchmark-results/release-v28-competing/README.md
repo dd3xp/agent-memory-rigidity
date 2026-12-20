@@ -49,3 +49,5 @@ competing_contrasts.render(out, out / "figures")
 [Fixed-command control](FILE-EQUIVALENCE.zh-CN.md) · [Figure](exploration/equivalence.pdf) · [Data](exploration/file-equivalence.json)
 
 This separate offline analysis moves hidden records within each identity and executes the original commands on the resulting files. The two layouts accepting exactly two recipes give 14 and 29 deliveries in the East-stale position. Only the strict layout was presented in the original study. This post hoc control changes no registered outcome.
+
+[Proposed selective reuse control](SELECTIVE-REUSE.zh-CN.md) pairs the same nominal rule change with two real verdicts. The [offline fixtures](exploration/selectivity-checked.json) use no live decisions.
