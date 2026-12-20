@@ -35,3 +35,14 @@ for file in ("v31.json", "v32.json"):
 ```
 
 [Private-text aggregate](origin-v32.json) adds only counts. Its lexical indicators cannot be recovered from the public actions. The [public subset](public-origin-v32.json) is independently reproducible. The offline factual-control check constructed new inputs locally and made no model calls. No task bodies, workflows, wire payloads or raw responses are included.
+
+## Proposed follow-up and counterexamples
+
+[Design note](NEXT.zh-CN.md) · [Synthetic margins and sensitivity](factual-control.json)
+
+No new provider outcomes are included. Three synthetic samples have identical old-target contrasts and factual controls, but lose eight deliveries, break even or gain eight. The code checks all 36 elementary transitions and 561 configurations of the paired signs. A single marginal contrast cannot establish net harm. Reproduce the examples with a fresh output path.
+
+```sh
+python -m unittest discover -s tests -p test_factual_note_margins.py
+python -m rigidity_benchmark.factual_note_margins reproduced/factual-control.json
+```
