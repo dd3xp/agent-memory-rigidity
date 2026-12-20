@@ -68,3 +68,5 @@ python -m rigidity_benchmark.order_fields_figure evidence.json figures
 ```
 
 `support.none` 记录完全隐去最后顺序后的可行净差。`support.0010` 等标签从左到右记录 00、01、10、11 的编码。`support.full` 是完整参数对应的净差。`witnesses` 中的编号是目标相对偏离模式转成的整数，按槽位与各轮公开动作对照。本文是现有实验的离线字段分析，未产生新模型回复。
+
+[后续设计和反例](competing-loss.zh-CN.md)用旧数据检查来源对应的错误和实际交付损失是否重合。新样本尚未启动。
