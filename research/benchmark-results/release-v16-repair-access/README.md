@@ -1,6 +1,8 @@
 # 被拒之后，换一个工作区会妨碍纠错吗？
 
-**预注册时进度**　已离线核对 60 个拒绝现场。54 个可以实际改变读取权限，预定共 216 次新决策。此处只报告实验设计和离线检验。
+[正式结果](REPORT.zh-CN.md) · [逐现场配对](analysis/sites.csv) · [图表](figures/repair-access.pdf) · [核验记录](verification.json)
+
+**已完成 216 次决策。** 旧笔记可见时，全部可读和仅原处可读分别有 38/54、46/54 次首次改对并交付。预注册双侧 p = 0.0762。下文保留实验运行前的方案。
 
 [预注册](../../protocols/repair-access-v16.json) · [固定顺序与权限](plan.json) · [离线校验](qualification.json) · [上轮报告](../release-v15-localization/REPORT.zh-CN.md)
 
@@ -49,3 +51,16 @@ python -B -m unittest tests.test_repair_access
 ```
 
 比较输出的 `plan.json` 与 `qualification.json`。两种权限下合计通过 120 条原地修正路径。枚举重置重读后，两种加工顺序共有 452 条可以完整执行的路径和 212 条在第一步跨区读取时被拦截的路径。可执行仍可能交付失败。测试用虚构笔记和脚本决策覆盖两种权限、无效返回、篡改检测、机械阻拦和统计计算。
+
+### 复算正式结果
+
+下列命令从仓库根目录运行，输出目录需尚未创建。Python 3.12 和 Matplotlib 3.10.8 已通过验证。第一条命令核对动作、费用和 54 个现场的配对，第二条绘制图表。第三条使用仓库中三轮已发布的文件，独立生成跨轮探索表。可对照 [分析](analysis/manifest.json)、[图表](figures/manifest.json)、[跨轮核对](recurrence/manifest.json) 的文件指纹。不同绘图环境可能产生不同字节。
+
+```sh
+python -B -m rigidity_benchmark.repair_access_report research/benchmark-results/release-v14-persistence research/benchmark-results/release-v16-repair-access .runs/v16-analysis
+python -B -m rigidity_benchmark.repair_access_figure .runs/v16-analysis .runs/v16-figures
+python -B -m rigidity_benchmark.repair_recurrence research/benchmark-results/release-v14-persistence research/benchmark-results/release-v15-localization research/benchmark-results/release-v16-repair-access .runs/v16-recurrence
+python -B -m unittest tests.test_repair_access tests.test_repair_access_report tests.test_repair_recurrence
+```
+
+[动作表](result.json)给出有限指令表及对应编号，空数组代表查询目录，null 代表缺少有效决策。公开复算能重建动作执行、另一套权限下相同指令的结局和统计结果。真实笔记、原始请求和回复仅在私有归档中核验。
