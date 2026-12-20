@@ -1,0 +1,57 @@
+{
+  "cohorts": [
+    "release-v31-receipt-visibility",
+    "release-v32-competing-visibility"
+  ],
+  "controls": {
+    "binary_examples": 256,
+    "local_factual_pairs": {
+      "candidate_not_sent": true,
+      "current_pairs": 32,
+      "model_calls": 0,
+      "native_packets": 128,
+      "prior_requests_matched": 192,
+      "stale_pairs": 32,
+      "worlds": 32
+    }
+  },
+  "declared_secondary": true,
+  "independent_rebuild": {
+    "codebase": "be914adcd2c233cf3323f5b6eb9fb477e5566033",
+    "files": {
+      "rigidity_benchmark/history_order_audit.py": "af49ee42973d0524f2fcc58082a557aed3131b3b73914ff21757d2d9614f9b44",
+      "rigidity_benchmark/paired_author_orders.py": "438a1074f90ea9a96aa7ee70f1e6d008e990c846bd3eacce318b80fe01d9a165",
+      "rigidity_benchmark/paired_episode_facts.py": "1632dab12b9cae07389c11988abf8611acb546cb28da7ec35acd7dea3efc535a",
+      "tests/test_history_order_audit.py": "6c58e9372c7c5f2646b0cc70db22da0ac6ae002a8c631f31d588237b49231555",
+      "tests/test_paired_author_orders.py": "4a3fe472f7d78de2dbcaef054185aadedfd0e3c3db8a692a27569e9531a4c2dd",
+      "tests/test_paired_episode_facts.py": "1dd2a84bfe256933a49351828b695dff588222f651ac39bb745df6ada967940f"
+    },
+    "inputs": {
+      "v31/actions.json": "4702fb0feac9d2413c59a1c89219a6b334e27846559534944cdd3872e219fde3",
+      "v31/analysis/decisions.csv": "f5ddeaf002ac19427d5322eb463213c60389fa171929fd0be34f7e5386157bb0",
+      "v31/model-decisions.json": "304ce8c9f46d082bc481b0a2c596d7fe48b726cd191b28db3f0e334fe4906ea5",
+      "v31/plan.json": "c8625ce5fca77eef7a1ccd05e9b752d873f3c795b9d83c480ad21a92020ea1f4",
+      "v31/reproduction.json": "2a1152f194b99b6eb2062976311bde99eecdd236257292e848c17d998208ccf4",
+      "v32/actions.json": "87f9f36bbe4d6044a3450e393b7380605ab1ce31717bde3ecc1855d7e2ea8d44",
+      "v32/analysis/decisions.csv": "d354e5db3b4243865072e3ee5704ce2723b232199d079f5ccf16076ab176c834",
+      "v32/model-decisions.json": "b4b826db2f16c4d8abf397a42ae05e35fd76b8c468e614eec9ec8c8d5ebd4468",
+      "v32/plan.json": "87e668ec8600028b6367130acbb47d71b30bad5e31fe03905e3cf7b85afbd981",
+      "v32/reproduction.json": "bb2a6494e92dfbdd1aa583c3e5d9d9dd206797482d4b7e37a15e98c1a05254c3"
+    },
+    "offline": true,
+    "outputs": {
+      "public-origin-v32.json": "278964e9a0c5f4e7d49a14e5f5075fa69468d2385ba52ece29129788ea44a473",
+      "v31.json": "258d74b59d2094f956d22bb00de5333ce2b488a85bb2ec30c4ab1b44c6ce85ad",
+      "v32.json": "46e0204f48aa51170fb893229c476a0be2190c7a0a8856c94888aaff15728751"
+    },
+    "skips": 0,
+    "tests": 129
+  },
+  "model_calls": 0,
+  "pooling": false,
+  "private_summary": {
+    "private_notes_released": false,
+    "public_component": "public-origin-v32.json",
+    "sha256": "6ddf4f6f8328e0be476996d925ac8a3e043995abe3450e7164a830286a726bea"
+  }
+}

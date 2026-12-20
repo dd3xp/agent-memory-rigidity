@@ -28,6 +28,8 @@ SCHEMAS = {
                                      ("off", "aligned", "contrary")),
     "release-v31-receipt-visibility": ("arm", "writer", "submitted", ("scene", "direction", "display"),
                                        ("off", "current", "stale")),
+    "release-v32-competing-visibility": ("arm", "writer", "submitted", ("scene", "direction", "display"),
+                                        ("off", "current", "stale")),
 }
 
 

@@ -59,3 +59,20 @@ class OriginAudit(TestCase):
         rows[0]["delivered"] = "False"
         with self.assertRaises(ValueError):
             comparisons(plan, acts, rows)
+
+    def test_competing_origin_is_not_the_most_recent_error(self):
+        plan = dict(study="release-v32-competing-visibility",
+                    acquisition=[dict(lesson=dict(owner=i+1, orders=PAIRS[i])) for i in range(2)])
+        acts = dict(enrolled=[dict(owner=i+1, staged=True) for i in range(2)])
+        rows = [dict(scene="0", direction="0", arm=a, writer=str(i), submitted=order,
+                     delivered=str(order == "0"), target="0", display="shown", incumbent="2", route=route)
+                for i, (a, order, route) in enumerate((("off", "0", "target"),
+                                                      ("current", "0", "target"),
+                                                      ("stale", "2", "repeat")))]
+        pairs = comparisons(plan, acts, rows)[-1]
+        failure = tally(pairs)["stale_shown"]
+        self.assertEqual(failure["losses"], 1)
+        self.assertEqual(failure["loss_rebuilt_origin"], 0)
+        rows[-1].update(submitted="1", route="opposite")
+        matched = tally(comparisons(plan, acts, rows)[-1])["stale_shown"]
+        self.assertEqual(matched["loss_rebuilt_origin"], 1)

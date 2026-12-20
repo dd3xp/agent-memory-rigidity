@@ -28,3 +28,5 @@ python -m rigidity_benchmark.compvis32_figure research/benchmark-results/release
 ```
 
 [Reproduction hashes](reproduction.json) cover the three public inputs and thirteen derived outputs. [Verification](verification.json) records the separate checks against the sealed originals. The release excludes private histories, native payloads and provider responses.
+
+[Exploratory two-author comparison and factual controls](../identification-controls/author-orders/README.md)
