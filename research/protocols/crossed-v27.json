@@ -1,0 +1,42 @@
+{
+  "study": "release-v27-crossed",
+  "parent_commit": "0e9df56bc6ad101c52e67f0cf5417fcbc6eda97e",
+  "seed": 27151811,
+  "plan_sha256": "2bb1ee87f2e9ff83265ae8bb0bc57058b1d0f0fb116735746109e9d851cfa109",
+  "question": "On exactly the same new task does an agent more often submit a specific incompatible product when given its own procedure from the incompatible history than when given its own procedure from the compatible history?",
+  "rationale": "Round 26 found more obsolete publications but almost unchanged total deliveries when the workflow was added to historical facts. Separate completion and errors by changing which note is shown, omitting historical events and sharing a no-history reference. Relative to the earlier seven-view simulation this design samples twice as many source pairs within a smaller decision budget. It does not estimate the effect of adding notes to facts.",
+  "budget": {
+    "acquisition": 48,
+    "decision_slots": 240,
+    "infrastructure_wait_seconds": 604800,
+    "maximum_output_tokens": 8192,
+    "maximum_physical_sends": 256,
+    "maximum_primary_pairs": 64,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 4,
+    "model": "gemini-3.5-flash-lite",
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage.",
+    "evaluation_per_eligible_block": 24,
+    "maximum_baseline_slots": 64,
+    "maximum_histories": 16
+  },
+  "design": {
+    "acquisition": "Gemini 3.5 Flash-Lite performs two old jobs on distinct old files per history. The second sees its own first record. It writes a procedure of 1 to 160 words based on those two episodes. Each source must have at least one verified successful delivery and a valid self-written note. Check its last successful orders. A block enters only if both qualify. Keep every decision and cost. No replacement, no note screening for content, confidence or agreement, no rewriting, no sharing among learners.",
+    "mirrors": "Use four pairs of orders on two streams. Each edge of the square of contracts is used twice, with reversed history indices on its second appearance. One stream differs. For each block of two new histories use one new file set, with both of their contracts as current targets in turn. A compatible history delivered the required orders in learning. Its partner delivered the other, incompatible orders. Each source has four compatible and four incompatible exposures. Score products generated on present files by their actual byte identity. The scoring reference on each scene is the incompatible pair of orders, fixed even for matched and no-history decisions.",
+    "assignment": "Seed 27151811. Sources 2i+1 and 2i+2 in zero-based block i have file seeds seed + 5i through seed + 5i + 3. Reserve +4 for held-out files. Seed +17 shuffles the four ranks. Opposite presentation of the same edge uses the complementary rank. Choose the first matching menu seed with aliases absent from both old lessons. Use a seeded permutation of the eight target-by-width scenes per block (+1), independent permutations of all three positions within each scene (+2) and a permutation of rotations [0,1,2,0,1,2,0,1] across blocks (+3). Never change assignments after learning. Freeze all inputs before held-out decisions. Serial execution within each block, up to four parallel blocks, each call in a fresh context with no transmission of held-out feedback.",
+    "exposure": "Present the same inspected catalog, task and empty workspace. No old orders, prefilled product, observed history or previous review outside the assigned note. O has no note, M receives only the original compatible note and S only the original incompatible note. No source or role label is shown. Raw note identity is verified privately. Dropping the assigned note gives equal native bodies. After masking only the current contract, mirrored goals have equal bodies, with identical workspace files. Removing the two method vectors as well gives the same body across widths. The notes can differ in length and style. Roles reverse without rewriting any text.",
+    "graph": "Each task pays 768 to read its current catalog, has 19 primitive commands remaining in one terminal batch, and starts with no files or previous product. A rejected operation ends the batch. Both syntaxes from round 26 apply throughout. Four workspaces and eight shortest routes of cost 12288 throughout. Widths 1 to 4 vary the number of distinct processing methods. Use identical menus for opposite targets. Check all four products on the actual files, both read orders and every method at each site. Resolve public commands independently using a finite state graph. Labels, methods and representation vary together. There is no intervention on path count."
+  },
+  "primary": {
+    "contrast": "Only one primary contrast. A binary event Y is a real submission and rejection of the exact product of the incompatible source's two old orders. Compare S minus M on every eligible scene (up to 64). For both decisions score against the very same incompatible product. Include ties. Report S-only, M-only, both, neither, net and mean, and the estimate leaving each block out. No estimate without complete eligible blocks.",
+    "failure": "Every alternative error, withheld product, model block, invalid tool call or output limit has Y=0 and remains a delivery failure. Unknown transport, unmatched eligible slots, failed masks, unverified inputs, changed payloads or failed audit preclude inference. No survival filter on delivery.",
+    "test": "Under the sharp null of no effect on Y of swapping the two notes at any fixed position and assuming no interference, condition on the learned histories, scenes and location of O. Exchange S and M with probability one half independently per scene. Exact two-sided probability of at least the absolute observed net difference. Support increased stale exposure only if net positive and p <= 0.05. Negative net at that threshold supports the opposite direction. This is a within-cohort test on the note swap. Do not combine prior tests or infer transport to other models or arbitrary histories."
+  },
+  "secondary": [
+    "Count O exactly once per scene. Relative to that single reference, separately report compatible and incompatible delivery gains, losses and failure substitutions, including other wrong products and withheld submissions. More incompatible submissions need not cost more deliveries. For a descriptive net delivery penalty require fewer S deliveries than O, for a benefit require more M deliveries than O. Also report both reverse signs.",
+    "Report stable and changed roles by block, flipped stream, absolute contract, window order and method count. Compare first investment, final processing method, order choices, correct minimum-work delivery, extra work and failed work. Check the fixed-route repair opportunity by replacing the two arguments of the last real calculation only. This is not evidence that the agent would make the repair. No threshold or monotonicity claim.",
+    "Capture all physical attempts and reported token costs, including acquisition failures and non-submissions. Preserve unknown fields. Reasoning is a subset of output. High is requested, only report a provider acknowledgment if returned. Strict grammar results conditional on actual histories are a sensitivity check.",
+    "Exact illustrative detection probabilities for hypothetical iid scenes are provided independently of outcomes. They do not guarantee power under the shared histories or permit any changes to enrollment."
+  ],
+  "following": "No top-up. If incompatible products increase, distinguish displaced successes from displaced non-publications and examine fixed costs. If not, check whether matched and incompatible notes help completion similarly, possible instruction-length and baseline preferences, and the limits of the available discordant pairs. Preserve both signs and all results."
+}
