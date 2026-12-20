@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+[Which trajectory fields are necessary?](research/benchmark-results/identification-controls/order-fields/README.zh-CN.md) · [Figure](research/benchmark-results/identification-controls/order-fields/figures/order-fields.pdf) · [Exact sets and reproduction](research/benchmark-results/identification-controls/order-fields/reproduction.json)
+
+Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
+
 ### Adding a self-written workflow to the same two historical records
 
 [Results and example](research/benchmark-results/release-v33-facts-workflow/REPORT.zh-CN.md) · [Protocol and reproduction](research/benchmark-results/release-v33-facts-workflow/README.md)
