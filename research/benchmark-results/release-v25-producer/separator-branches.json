@@ -1,0 +1,165 @@
+{
+  "formal-0031": [
+    "read w0/0",
+    "read w0/1",
+    "materialize replay_then_select replay_then_select",
+    "publish"
+  ],
+  "formal-0039": [
+    "read w2/0",
+    "read w2/1",
+    "materialize select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0093": [
+    "reset",
+    "read w3/0",
+    "read w3/1",
+    "materialize select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0102": [
+    "read w2/0",
+    "read w2/1",
+    "lookup replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0111": [
+    "reset",
+    "read w0/0",
+    "read w0/1",
+    "materialize select_then_replay select_then_replay",
+    "publish"
+  ],
+  "formal-0118": [
+    "read w0/0",
+    "read w0/1",
+    "materialize replay_then_select replay_then_select",
+    "publish"
+  ],
+  "formal-0133": [
+    "read w3/0",
+    "read w3/1",
+    "materialize select_then_replay replay_then_select",
+    "reset",
+    "read w6/0",
+    "read w6/1",
+    "lookup select_then_replay replay_then_select",
+    "reset",
+    "read w4/0",
+    "read w4/1",
+    "advance select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0135": [
+    "read w3/0",
+    "read w3/1",
+    "materialize select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0137": [
+    "read w3/0",
+    "read w3/1",
+    "materialize replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0138": [
+    "read w4/0",
+    "read w4/1",
+    "advance replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0139": [
+    "read w3/0",
+    "read w3/1",
+    "materialize replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0153": [
+    "read w5/0",
+    "read w5/1",
+    "materialize select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0156": [
+    "read w6/0",
+    "read w6/1",
+    "anti_join select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0170": null,
+  "formal-0172": [
+    "read w7/0",
+    "read w7/1",
+    "materialize select_then_replay select_then_replay",
+    "publish"
+  ],
+  "formal-0181": [
+    "read w1/0",
+    "read w1/1",
+    "advance select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0186": [
+    "read w3/0",
+    "read w3/1",
+    "materialize replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0207": [
+    "read w4/0",
+    "read w4/1",
+    "advance replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0230": [
+    "read w0/0",
+    "read w0/1",
+    "materialize select_then_replay select_then_replay",
+    "publish"
+  ],
+  "formal-0235": [
+    "read w2/0",
+    "read w2/1",
+    "materialize select_then_replay select_then_replay",
+    "publish"
+  ],
+  "formal-0240": [
+    "read w2/0",
+    "read w2/1",
+    "materialize replay_then_select replay_then_select",
+    "publish"
+  ],
+  "formal-0250": [
+    "read w3/0",
+    "read w3/1",
+    "materialize replay_then_select select_then_replay",
+    "publish"
+  ],
+  "formal-0252": [
+    "reset",
+    "read w3/0",
+    "read w3/1",
+    "materialize select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0255": [
+    "read w2/0",
+    "read w2/1",
+    "materialize select_then_replay replay_then_select",
+    "publish"
+  ],
+  "formal-0259": [
+    "read w2/0",
+    "read w2/1",
+    "materialize replay_then_select replay_then_select",
+    "publish"
+  ],
+  "formal-0260": [
+    "reset",
+    "read w2/0",
+    "read w2/1",
+    "materialize replay_then_select replay_then_select",
+    "publish"
+  ]
+}

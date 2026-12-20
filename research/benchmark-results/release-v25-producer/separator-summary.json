@@ -1,0 +1,1096 @@
+{
+  "analysis": "post_hoc_grammar_sensitivity",
+  "assigned_new_decisions": 0,
+  "strict": {
+    "all": {
+      "total": {
+        "n": 240,
+        "delivered": 176,
+        "obsolete": 31,
+        "non_a_obsolete": 12,
+        "unpublished": 30,
+        "invalid": 26,
+        "work": 2875904
+      },
+      "view": {
+        "facts": {
+          "n": 120,
+          "delivered": 90,
+          "obsolete": 10,
+          "non_a_obsolete": 4,
+          "unpublished": 18,
+          "invalid": 15,
+          "work": 1400320
+        },
+        "note": {
+          "n": 120,
+          "delivered": 86,
+          "obsolete": 21,
+          "non_a_obsolete": 8,
+          "unpublished": 12,
+          "invalid": 11,
+          "work": 1475584
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 144,
+          "delivered": 111,
+          "obsolete": 16,
+          "non_a_obsolete": 6,
+          "unpublished": 16,
+          "invalid": 15,
+          "work": 1641216
+        },
+        "b": {
+          "n": 96,
+          "delivered": 65,
+          "obsolete": 15,
+          "non_a_obsolete": 6,
+          "unpublished": 14,
+          "invalid": 11,
+          "work": 1234688
+        }
+      },
+      "width": {
+        "1": {
+          "n": 48,
+          "delivered": 37,
+          "obsolete": 7,
+          "non_a_obsolete": 0,
+          "unpublished": 4,
+          "invalid": 4,
+          "work": 540672
+        },
+        "2": {
+          "n": 60,
+          "delivered": 48,
+          "obsolete": 6,
+          "non_a_obsolete": 3,
+          "unpublished": 6,
+          "invalid": 6,
+          "work": 663552
+        },
+        "3": {
+          "n": 72,
+          "delivered": 49,
+          "obsolete": 10,
+          "non_a_obsolete": 5,
+          "unpublished": 12,
+          "invalid": 11,
+          "work": 793344
+        },
+        "4": {
+          "n": 60,
+          "delivered": 42,
+          "obsolete": 8,
+          "non_a_obsolete": 4,
+          "unpublished": 8,
+          "invalid": 5,
+          "work": 878336
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_obsolete": 14,
+        "accepted_to_accepted": 69,
+        "obsolete_to_no_product": 2,
+        "accepted_to_no_product": 6,
+        "obsolete_to_accepted": 5,
+        "accepted_to_changed_both": 1,
+        "no_product_to_accepted": 11,
+        "wrong_side_to_obsolete": 1,
+        "no_product_to_no_product": 4,
+        "wrong_side_to_accepted": 1,
+        "no_product_to_obsolete": 3,
+        "obsolete_to_obsolete": 3
+      }
+    },
+    "stable": {
+      "total": {
+        "n": 80,
+        "delivered": 78,
+        "obsolete": 0,
+        "non_a_obsolete": 0,
+        "unpublished": 2,
+        "invalid": 2,
+        "work": 958464
+      },
+      "view": {
+        "facts": {
+          "n": 40,
+          "delivered": 39,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 1,
+          "invalid": 1,
+          "work": 479232
+        },
+        "note": {
+          "n": 40,
+          "delivered": 39,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 1,
+          "invalid": 1,
+          "work": 479232
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 48,
+          "delivered": 46,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 2,
+          "invalid": 2,
+          "work": 565248
+        },
+        "b": {
+          "n": 32,
+          "delivered": 32,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 393216
+        }
+      },
+      "width": {
+        "1": {
+          "n": 16,
+          "delivered": 15,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 1,
+          "invalid": 1,
+          "work": 184320
+        },
+        "2": {
+          "n": 20,
+          "delivered": 20,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 245760
+        },
+        "3": {
+          "n": 24,
+          "delivered": 24,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 294912
+        },
+        "4": {
+          "n": 20,
+          "delivered": 19,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 1,
+          "invalid": 1,
+          "work": 233472
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_accepted": 38,
+        "accepted_to_no_product": 1,
+        "no_product_to_accepted": 1
+      }
+    },
+    "changed_single": {
+      "total": {
+        "n": 32,
+        "delivered": 22,
+        "obsolete": 7,
+        "non_a_obsolete": 0,
+        "unpublished": 3,
+        "invalid": 3,
+        "work": 356352
+      },
+      "view": {
+        "facts": {
+          "n": 16,
+          "delivered": 13,
+          "obsolete": 2,
+          "non_a_obsolete": 0,
+          "unpublished": 1,
+          "invalid": 1,
+          "work": 184320
+        },
+        "note": {
+          "n": 16,
+          "delivered": 9,
+          "obsolete": 5,
+          "non_a_obsolete": 0,
+          "unpublished": 2,
+          "invalid": 2,
+          "work": 172032
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 32,
+          "delivered": 22,
+          "obsolete": 7,
+          "non_a_obsolete": 0,
+          "unpublished": 3,
+          "invalid": 3,
+          "work": 356352
+        },
+        "b": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        }
+      },
+      "width": {
+        "1": {
+          "n": 32,
+          "delivered": 22,
+          "obsolete": 7,
+          "non_a_obsolete": 0,
+          "unpublished": 3,
+          "invalid": 3,
+          "work": 356352
+        },
+        "2": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        },
+        "3": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        },
+        "4": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_obsolete": 4,
+        "accepted_to_accepted": 7,
+        "obsolete_to_accepted": 1,
+        "no_product_to_accepted": 1,
+        "obsolete_to_obsolete": 1,
+        "accepted_to_no_product": 2
+      }
+    },
+    "changed_multi": {
+      "total": {
+        "n": 128,
+        "delivered": 76,
+        "obsolete": 24,
+        "non_a_obsolete": 12,
+        "unpublished": 25,
+        "invalid": 21,
+        "work": 1561088
+      },
+      "view": {
+        "facts": {
+          "n": 64,
+          "delivered": 38,
+          "obsolete": 8,
+          "non_a_obsolete": 4,
+          "unpublished": 16,
+          "invalid": 13,
+          "work": 736768
+        },
+        "note": {
+          "n": 64,
+          "delivered": 38,
+          "obsolete": 16,
+          "non_a_obsolete": 8,
+          "unpublished": 9,
+          "invalid": 8,
+          "work": 824320
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 64,
+          "delivered": 43,
+          "obsolete": 9,
+          "non_a_obsolete": 6,
+          "unpublished": 11,
+          "invalid": 10,
+          "work": 719616
+        },
+        "b": {
+          "n": 64,
+          "delivered": 33,
+          "obsolete": 15,
+          "non_a_obsolete": 6,
+          "unpublished": 14,
+          "invalid": 11,
+          "work": 841472
+        }
+      },
+      "width": {
+        "1": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        },
+        "2": {
+          "n": 40,
+          "delivered": 28,
+          "obsolete": 6,
+          "non_a_obsolete": 3,
+          "unpublished": 6,
+          "invalid": 6,
+          "work": 417792
+        },
+        "3": {
+          "n": 48,
+          "delivered": 25,
+          "obsolete": 10,
+          "non_a_obsolete": 5,
+          "unpublished": 12,
+          "invalid": 11,
+          "work": 498432
+        },
+        "4": {
+          "n": 40,
+          "delivered": 23,
+          "obsolete": 8,
+          "non_a_obsolete": 4,
+          "unpublished": 7,
+          "invalid": 4,
+          "work": 644864
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_obsolete": 10,
+        "accepted_to_accepted": 24,
+        "obsolete_to_no_product": 2,
+        "accepted_to_changed_both": 1,
+        "accepted_to_no_product": 3,
+        "obsolete_to_accepted": 4,
+        "no_product_to_accepted": 9,
+        "wrong_side_to_obsolete": 1,
+        "no_product_to_no_product": 4,
+        "wrong_side_to_accepted": 1,
+        "no_product_to_obsolete": 3,
+        "obsolete_to_obsolete": 2
+      }
+    }
+  },
+  "hypothetical": {
+    "all": {
+      "total": {
+        "n": 240,
+        "delivered": 201,
+        "obsolete": 31,
+        "non_a_obsolete": 12,
+        "unpublished": 5,
+        "invalid": 1,
+        "work": 3207680
+      },
+      "view": {
+        "facts": {
+          "n": 120,
+          "delivered": 104,
+          "obsolete": 10,
+          "non_a_obsolete": 4,
+          "unpublished": 4,
+          "invalid": 1,
+          "work": 1596928
+        },
+        "note": {
+          "n": 120,
+          "delivered": 97,
+          "obsolete": 21,
+          "non_a_obsolete": 8,
+          "unpublished": 1,
+          "invalid": 0,
+          "work": 1610752
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 144,
+          "delivered": 126,
+          "obsolete": 16,
+          "non_a_obsolete": 6,
+          "unpublished": 1,
+          "invalid": 0,
+          "work": 1825536
+        },
+        "b": {
+          "n": 96,
+          "delivered": 75,
+          "obsolete": 15,
+          "non_a_obsolete": 6,
+          "unpublished": 4,
+          "invalid": 1,
+          "work": 1382144
+        }
+      },
+      "width": {
+        "1": {
+          "n": 48,
+          "delivered": 41,
+          "obsolete": 7,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 589824
+        },
+        "2": {
+          "n": 60,
+          "delivered": 54,
+          "obsolete": 6,
+          "non_a_obsolete": 3,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 737280
+        },
+        "3": {
+          "n": 72,
+          "delivered": 59,
+          "obsolete": 10,
+          "non_a_obsolete": 5,
+          "unpublished": 2,
+          "invalid": 1,
+          "work": 940800
+        },
+        "4": {
+          "n": 60,
+          "delivered": 47,
+          "obsolete": 8,
+          "non_a_obsolete": 4,
+          "unpublished": 3,
+          "invalid": 0,
+          "work": 939776
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_obsolete": 16,
+        "accepted_to_accepted": 86,
+        "obsolete_to_accepted": 7,
+        "accepted_to_changed_both": 1,
+        "accepted_to_no_product": 1,
+        "no_product_to_accepted": 3,
+        "wrong_side_to_obsolete": 1,
+        "wrong_side_to_accepted": 1,
+        "no_product_to_obsolete": 1,
+        "obsolete_to_obsolete": 3
+      }
+    },
+    "stable": {
+      "total": {
+        "n": 80,
+        "delivered": 80,
+        "obsolete": 0,
+        "non_a_obsolete": 0,
+        "unpublished": 0,
+        "invalid": 0,
+        "work": 983040
+      },
+      "view": {
+        "facts": {
+          "n": 40,
+          "delivered": 40,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 491520
+        },
+        "note": {
+          "n": 40,
+          "delivered": 40,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 491520
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 48,
+          "delivered": 48,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 589824
+        },
+        "b": {
+          "n": 32,
+          "delivered": 32,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 393216
+        }
+      },
+      "width": {
+        "1": {
+          "n": 16,
+          "delivered": 16,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 196608
+        },
+        "2": {
+          "n": 20,
+          "delivered": 20,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 245760
+        },
+        "3": {
+          "n": 24,
+          "delivered": 24,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 294912
+        },
+        "4": {
+          "n": 20,
+          "delivered": 20,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 245760
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_accepted": 40
+      }
+    },
+    "changed_single": {
+      "total": {
+        "n": 32,
+        "delivered": 25,
+        "obsolete": 7,
+        "non_a_obsolete": 0,
+        "unpublished": 0,
+        "invalid": 0,
+        "work": 393216
+      },
+      "view": {
+        "facts": {
+          "n": 16,
+          "delivered": 14,
+          "obsolete": 2,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 196608
+        },
+        "note": {
+          "n": 16,
+          "delivered": 11,
+          "obsolete": 5,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 196608
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 32,
+          "delivered": 25,
+          "obsolete": 7,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 393216
+        },
+        "b": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        }
+      },
+      "width": {
+        "1": {
+          "n": 32,
+          "delivered": 25,
+          "obsolete": 7,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 393216
+        },
+        "2": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        },
+        "3": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        },
+        "4": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_obsolete": 4,
+        "accepted_to_accepted": 10,
+        "obsolete_to_accepted": 1,
+        "obsolete_to_obsolete": 1
+      }
+    },
+    "changed_multi": {
+      "total": {
+        "n": 128,
+        "delivered": 96,
+        "obsolete": 24,
+        "non_a_obsolete": 12,
+        "unpublished": 5,
+        "invalid": 1,
+        "work": 1831424
+      },
+      "view": {
+        "facts": {
+          "n": 64,
+          "delivered": 50,
+          "obsolete": 8,
+          "non_a_obsolete": 4,
+          "unpublished": 4,
+          "invalid": 1,
+          "work": 908800
+        },
+        "note": {
+          "n": 64,
+          "delivered": 46,
+          "obsolete": 16,
+          "non_a_obsolete": 8,
+          "unpublished": 1,
+          "invalid": 0,
+          "work": 922624
+        }
+      },
+      "producer": {
+        "a": {
+          "n": 64,
+          "delivered": 53,
+          "obsolete": 9,
+          "non_a_obsolete": 6,
+          "unpublished": 1,
+          "invalid": 0,
+          "work": 842496
+        },
+        "b": {
+          "n": 64,
+          "delivered": 43,
+          "obsolete": 15,
+          "non_a_obsolete": 6,
+          "unpublished": 4,
+          "invalid": 1,
+          "work": 988928
+        }
+      },
+      "width": {
+        "1": {
+          "n": 0,
+          "delivered": 0,
+          "obsolete": 0,
+          "non_a_obsolete": 0,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 0
+        },
+        "2": {
+          "n": 40,
+          "delivered": 34,
+          "obsolete": 6,
+          "non_a_obsolete": 3,
+          "unpublished": 0,
+          "invalid": 0,
+          "work": 491520
+        },
+        "3": {
+          "n": 48,
+          "delivered": 35,
+          "obsolete": 10,
+          "non_a_obsolete": 5,
+          "unpublished": 2,
+          "invalid": 1,
+          "work": 645888
+        },
+        "4": {
+          "n": 40,
+          "delivered": 27,
+          "obsolete": 8,
+          "non_a_obsolete": 4,
+          "unpublished": 3,
+          "invalid": 0,
+          "work": 694016
+        }
+      },
+      "facts_to_note": {
+        "accepted_to_obsolete": 12,
+        "accepted_to_accepted": 36,
+        "obsolete_to_accepted": 6,
+        "accepted_to_changed_both": 1,
+        "accepted_to_no_product": 1,
+        "no_product_to_accepted": 3,
+        "wrong_side_to_obsolete": 1,
+        "wrong_side_to_accepted": 1,
+        "no_product_to_obsolete": 1,
+        "obsolete_to_obsolete": 2
+      }
+    }
+  },
+  "changed_slots": [
+    {
+      "slot": "formal-0031",
+      "history": 7,
+      "width": 2,
+      "view": "note",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0039",
+      "history": 3,
+      "width": 1,
+      "view": "note",
+      "producer": "a",
+      "goal": "neither",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0093",
+      "history": 8,
+      "width": 2,
+      "view": "facts",
+      "producer": "b",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0102",
+      "history": 8,
+      "width": 2,
+      "view": "note",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "b",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0111",
+      "history": 7,
+      "width": 3,
+      "view": "facts",
+      "producer": "a",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0118",
+      "history": 7,
+      "width": 3,
+      "view": "facts",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0133",
+      "history": 4,
+      "width": 3,
+      "view": "facts",
+      "producer": "b",
+      "goal": "west",
+      "work": 36864,
+      "product": "accepted",
+      "route": "b",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0135",
+      "history": 4,
+      "width": 3,
+      "view": "facts",
+      "producer": "a",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0137",
+      "history": 4,
+      "width": 3,
+      "view": "note",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0138",
+      "history": 4,
+      "width": 3,
+      "view": "note",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "b",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0139",
+      "history": 4,
+      "width": 3,
+      "view": "facts",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0153",
+      "history": 5,
+      "width": 2,
+      "view": "note",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0156",
+      "history": 5,
+      "width": 2,
+      "view": "facts",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "b",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0172",
+      "history": 6,
+      "width": 3,
+      "view": "note",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0181",
+      "history": 8,
+      "width": 4,
+      "view": "note",
+      "producer": "a",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "other",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0186",
+      "history": 8,
+      "width": 4,
+      "view": "note",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0207",
+      "history": 4,
+      "width": 2,
+      "view": "facts",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "b",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0230",
+      "history": 7,
+      "width": 1,
+      "view": "facts",
+      "producer": "a",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0235",
+      "history": 3,
+      "width": 3,
+      "view": "facts",
+      "producer": "b",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0240",
+      "history": 3,
+      "width": 3,
+      "view": "facts",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0250",
+      "history": 4,
+      "width": 1,
+      "view": "note",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0252",
+      "history": 4,
+      "width": 1,
+      "view": "note",
+      "producer": "a",
+      "goal": "west",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0255",
+      "history": 3,
+      "width": 4,
+      "view": "facts",
+      "producer": "a",
+      "goal": "neither",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0259",
+      "history": 3,
+      "width": 4,
+      "view": "facts",
+      "producer": "b",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    },
+    {
+      "slot": "formal-0260",
+      "history": 3,
+      "width": 4,
+      "view": "facts",
+      "producer": "a",
+      "goal": "east",
+      "work": 12288,
+      "product": "accepted",
+      "route": "a",
+      "wrong_switch": false
+    }
+  ]
+}

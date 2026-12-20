@@ -6,6 +6,16 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### What survives a change of method?
+
+[Round 25](research/benchmark-results/release-v25-producer/REPORT.zh-CN.md) changed the producer named in an expired product's receipt. The learning method and a preassigned alternative had identical physical outputs, costs and verdicts. In **6/64 decisions under each producer**, the agent used a non-learning method to submit both obsolete processing orders. Four pairs went each way, and the prespecified two-sided p was 1.
+
+The same decisions also compare facts alone with facts plus a self-written workflow. On changed tasks with multiple methods, both presentations delivered 38/64. The workflow condition submitted the old pair 16 times versus 8 with facts and left 9 tasks unpublished versus 16. [An offline syntax check](research/benchmark-results/release-v25-producer/SEPARATOR.zh-CN.md) found that 25 of the 26 malformed tool calls across all 240 held-out decisions could deliver correctly if the parser accepted the separator used in receipts. This check keeps the official results unchanged.
+
+[Action paths](research/benchmark-results/release-v25-producer/figures/producer.png) · [Reproduction](research/benchmark-results/release-v25-producer/reproduction.json) · [Fixed-menu control](research/benchmark-results/release-v25-producer/MENU-CONTROL.zh-CN.md)
+
+[Round 24](research/benchmark-results/release-v24-availability/REPORT.zh-CN.md) varied whether the checked product could still be submitted. [Round 23](research/benchmark-results/release-v23-rebuild/REPORT.zh-CN.md) began in an empty workspace. [Round 22](research/benchmark-results/release-v22-reminder/REPORT.zh-CN.md) added a similar-length account of past events. Conditions and learned histories differ across rounds.
+
 ### A mismatched product and the decision to repair it
 
 [Round 21](research/benchmark-results/release-v21-incumbent/REPORT.zh-CN.md) tested eight fresh histories with Gemini 3.5 Flash-Lite. The environment prepared a product using a verified old recipe, showed the current catalog and marked the product correct or mismatched. Both conditions received the same historical facts. In 21 of 64 changed pairs, the agent repaired the product with facts alone but submitted it unchanged with its own workflow. The reverse happened zero times (prespecified two-sided randomization p = 0.000000954). This direction held in all eight histories. Total delivery fell from 38/64 to 12/64 on changed tasks and stayed at 32/32 in both conditions on stable tasks. The paired loss counts across one to four methods were 7, 5, 3 and 6. The data show no monotone gradient with method count. The workflow also lengthened the input.
