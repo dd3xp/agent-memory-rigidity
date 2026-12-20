@@ -6,6 +6,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+### Adding a self-written workflow to the same two historical records
+
+[Results and example](research/benchmark-results/release-v33-facts-workflow/REPORT.zh-CN.md) · [Protocol and reproduction](research/benchmark-results/release-v33-facts-workflow/README.md)
+
+On the same files and authors as v32, the new randomized comparison holds both old episodes fixed. On 32 changed goals the number of rebuilt, published historical targets went from 4 to 6 (two-sided p = 0.6875). Three lost deliveries kept the route and work fixed and changed only the final processing order. Removing that order label makes the observed net difference of +2 compatible with every count from −4 to +6. The aggregate effect of adding the note is uncertain.
+
 ### When a failed action and an old workflow suggest different errors
 
 [Results and worked example](research/benchmark-results/release-v32-competing-visibility/REPORT.zh-CN.md) · [Protocol and reproduction](research/benchmark-results/release-v32-competing-visibility/README.md)
