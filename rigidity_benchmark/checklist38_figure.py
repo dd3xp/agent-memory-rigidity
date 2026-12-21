@@ -11,7 +11,7 @@ DPI = 140
 INK, MUTED = "#122d40", "#4a6071"
 KEY = {
     "delivered": ("OK", "#d8efe7", "#0c5947", "Delivered"),
-    "old": ("OLD", "#692e81", "white", "Both old orders wrong"),
+    "old": ("OLD", "#692e81", "white", "Exact old pair after change"),
     "other": ("X", "#ae4520", "white", "Other wrong product"),
     "absent": ("-", "#e5e9ef", "#3b5366", "No product"),
 }
@@ -38,7 +38,7 @@ def grid(ax, rows, title):
         ax.text(4.32+.57*x, 5.42, str(row["writer"]), color=MUTED, size=10, ha="center")
     for n, arm in enumerate(ARMS):
         y = 4.54-1.03*n
-        ax.text(0, y, "Own" if arm[0] == "O" else "None", size=11, va="center")
+        ax.text(0, y, "Gemini" if arm[0] == "O" else "None", size=11, va="center")
         ax.text(2.08, y, "Yes" if arm[1] == "1" else "No", size=11, va="center")
         cells = [s["arms"][arm] for s in rows]
         for i, cell in enumerate(cells):
@@ -64,7 +64,7 @@ def render(source, output):
     with mpl.rc_context({"font.family": "DejaVu Sans", "text.color": INK, "pdf.fonttype": 42}):
         fig = Figure(figsize=(12.2, 7.8))
         fig.text(.047, .944, "Does the checklist help a different reader?", size=21, weight="bold")
-        fig.text(.047, .899, "GPT-6 Luna    /    16 Gemini histories, one per column    /    4 decisions per goal",
+        fig.text(.047, .899, "GPT-6 Luna    /    16 Gemini-authored histories, one per column    /    4 decisions per goal",
                  color=MUTED, size=12)
         for x, (code, fill, color, label) in zip((.047, .227, .493, .76), KEY.values()):
             fig.patches.append(Rectangle((x, .827), .036, .044, transform=fig.transFigure, color=fill, lw=0))
@@ -77,7 +77,7 @@ def render(source, output):
             grid(fig.add_axes([.036, bottom, .946, .313]), rows, title)
         info = stats["registered"]
         fig.text(.047, .073, f'No workflow    /    Change in submissions with checklist    {info["net"]:+d} of 32'
-                 f'      ({info["gains"]} gains, {info["losses"]} losses)       Exact p = {info["two_sided_p"]:.4g}',
+                 f'      (Gains {info["gains"]}, losses {info["losses"]})       Exact p = {info["two_sided_p"]:.4g}',
                  size=12.5, weight="bold")
         fig.text(.047, .029, "All positions received two partial examples. A rejected product counts as submitted. A plan without a product does not.",
                  color=MUTED, size=10)
