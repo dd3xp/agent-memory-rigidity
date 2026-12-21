@@ -1,5 +1,7 @@
 # 记忆僵化测评的两个识别问题
 
+[同一场景换两份过期流程，错误会跟着换吗](symmetric-repair/README.zh-CN.md)
+
 [不看旧流程也会改出旧答案吗](blind-repair/README.zh-CN.md)
 
 [如何区别重做刚失败的成品和重新采用旧流程](mirror-correction/README.zh-CN.md)
