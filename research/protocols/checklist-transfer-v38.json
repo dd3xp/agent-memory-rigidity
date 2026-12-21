@@ -1,0 +1,79 @@
+{
+  "study": "release-v38-checklist-transfer",
+  "parent_commit": "b7f227a131ddb3bca1361338c07e01ddf0e7b62a",
+  "parent": "release-v37-checklist",
+  "draws": {
+    "f_bits": 1708798653,
+    "o_bits": 1122254059,
+    "order_seed": 12502361652424017628
+  },
+  "plan_sha256": "becb316d36e29b319dbd1ac2a6a967940b02c6cbeb86c8fded413bb9021f222b",
+  "canonical_plan_sha256": "af06eab7c6646e8ea0b5dd230dc4e9bc02698e03d402c076dde89c062796fd95",
+  "budget": {
+    "model": "gpt-6-luna",
+    "same_native_route": false,
+    "high_requested": true,
+    "panels": 4,
+    "histories": 16,
+    "learning": 0,
+    "scenes": 32,
+    "decision_slots": 128,
+    "maximum_logical": 128,
+    "maximum_physical_sends": 144,
+    "maximum_workers": 4,
+    "maximum_request_body_bytes": 32768,
+    "infrastructure_wait_seconds": 604800,
+    "actions_left": 19,
+    "decisions_left": 1,
+    "widths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "arms": [
+      "F0",
+      "F1",
+      "O0",
+      "O1"
+    ],
+    "existing_histories": 16,
+    "exposure_modes": [
+      "fixed_pair"
+    ],
+    "new_learning": 0,
+    "same_author_pairs": 16,
+    "writer": "gemini-3.5-flash-lite",
+    "maximum_accepted_output_tokens": 8192,
+    "provider_output_cap": null,
+    "route": "Responses",
+    "high_echo_required": true
+  },
+  "assignment": "The single draw determines position, not selection. It contains one 64-bit order draw and 32 independent fair exchanges per note condition. The earlier role and scene IDs remain in the scoring ledger, never in reader content.",
+  "qualification": "Validate all 128 matched inputs against the original binding before launch. Repeat graph controls (32 worlds, 4096 routes) and 128 synthetic native decisions. Require a separate live process identity, archive verification, independent offline reconstruction and a single terminal result per assigned slot.",
+  "decoder": "A single completed execute call with arguments checked as in v37. Both spaces and a literal pipe between the two order names are allowed. No order correction or inference from text. Require completed provider identity, high echo and reported output budget. Local rejection above 8192 is scored as a limit, with use retained. Unknown response binding, incomplete assignment or unresolved transport pauses release. No provider-side cap on this route.",
+  "data": "Only bounded action symbols, enumerated labels, aggregate counts, hashes and numerical costs will be published. Retain all attempts, refusal and limit cases. No private text, prompts, raw responses, identities or secrets.",
+  "source_material": {
+    "study": "release-v37-checklist",
+    "source_model": "gemini-3.5-flash-lite",
+    "author_study": "release-v34-common-records",
+    "plan_sha256": "13afa63e6dc2d1a2ab6c64e10ea49257ed8efa53792f35a383364d4697b626e4",
+    "bridge_sha256": "0e7bb6f77875cf27bb48677aa57012c0529db3cb71cca418fee3b9c15cd7d253",
+    "prior_release": "ab819a0227e6e046b61bc610fc43490013fe9962"
+  },
+  "graph": "The final executed product defines submission and the exact goal defines delivery. Use the same graph, menu, two complementary demonstrations and transition prices as v37. A string containing publish without executing on a materialized product is not a submission.",
+  "preregistered_criterion": "Exactly one primary submission comparison. An archived complete sample is required. Secondary tables and all cross-reader differences are descriptive. Preserve failures, ties and signs.",
+  "question": "Do task-completion gains from a task-argument-free three-step checklist survive when the same Gemini 3.5 author evidence is read by GPT-6 Luna instead of its source runtime? Does a prior workflow ever help in the stable scene and lead to a wrong old product under matched change?",
+  "hypotheses": [
+    "A task-argument-free completion plan may still rescue missing submissions with a different reader, even without the old workflow.",
+    "Alternatively the new reader may submit already. With F0 >= 27/32 the primary positive criterion cannot be met by any F1 outcomes.",
+    "Old workflow rigidity requires the same author's stable benefit AND changed-condition loss to the exact old product, relative to the matched same-outline control. Mere absence, lower scores, any wrong rule or similar paths alone do not suffice."
+  ],
+  "design": "Recover the exact previous v37 user content and system text for all 128 slots. Compare the native execute argument and tool descriptions. Keep each history, old workflow where present, example order, paid catalog, target, files, width, menu and cost fixed across readers. All four conditions for each stable and changed goal are retained. Four concurrent serial panels, stateless within panel.",
+  "randomization": "One order_seed=secrets.randbits(64), two independent f_bits,o_bits=secrets.randbits(32) each. Draw once before any call, freeze. checklist_transfer.roster shuffles the eight scene windows per panel. Conditional on positions and schedule, two independent fair exchanges per scene for F and O. Separate slots formal-5001 through formal-5128, original ids bound but absent from model input. Four concurrent serial panels. Abandon label permutation claims if interference occurs.",
+  "primary": "Any product actually submitted (including a rejected wrong product) under F1 vs F0. Sum of 32 paired submission differences divided by 32, positive and two-sided exact sign randomization p<=.05 under a sharp null and no interference. Count invalid, unreachable and output-limit as zero. Report ties, gains and losses over all 32 scenes, exact tail and best attainable p given F0. Incomplete batches descriptive only.",
+  "secondary": "Correct delivery, stages, actual orders, errors, matched author opportunity, strict pipe sensitivity, same-scene workflow rescue overlap and forced bounds, width and panel contributions, graph work including failures, all provider costs incl unknown. Retain all four arm denominators. Report cross-runtime changes by same source_slot, separating API differences and ceiling. Preserve wrong results and exploratory labels.",
+  "scope": "Matched evaluation of the full v37 materials using a reader on a different runtime. The new model did not write the workflows. API differences and reused histories limit attribution. No inference to a population of new writers.",
+  "decision": "No widening if the baseline ceiling binds, weak or reversed results, or no crossover opportunities. If checklist improves submission but not delivery isolate the graph error. If both readers show little old-product interference design a separate contrast of when a correction opportunity is available and what parameter was actually reused. Move to reproducibility and limits before extra spending.",
+  "precommit": "One register, one fresh worker, one batch, no performance-based extension or replacement. Following the matched reader comparison, report ceiling diagnostics and only descriptive additional checks, including strict separator coding. No superiority or equivalence test between models."
+}

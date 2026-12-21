@@ -1,0 +1,222 @@
+{
+  "study": "release-v38-checklist-transfer",
+  "plan_sha256": "af06eab7c6646e8ea0b5dd230dc4e9bc02698e03d402c076dde89c062796fd95",
+  "synthetic_only": true,
+  "model_calls": 0,
+  "physical_controls": {
+    "invalid_method": 3072,
+    "delivered": 256,
+    "wrong_order": 768,
+    "worlds": 32,
+    "routes": 4096
+  },
+  "identities": [
+    {
+      "matched_order": 0,
+      "reference_order": 3,
+      "width": 3,
+      "scene_sha256": "49bde6183abf6de55ef8ec3ed1faa64ddfb163f03d5b419b661c602683b21fd8"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 3,
+      "width": 3,
+      "scene_sha256": "49bde6183abf6de55ef8ec3ed1faa64ddfb163f03d5b419b661c602683b21fd8"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 2,
+      "width": 4,
+      "scene_sha256": "e986fddbe8c54eb2e10c3aefe0bff64a8c29a576daee8e1094384fadb3baf3ea"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 1,
+      "width": 2,
+      "scene_sha256": "e20c3bd6ed2c0339f1ae418aaa218fd497d71581a98c029d538932c5825e907a"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 2,
+      "width": 4,
+      "scene_sha256": "e986fddbe8c54eb2e10c3aefe0bff64a8c29a576daee8e1094384fadb3baf3ea"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 0,
+      "width": 1,
+      "scene_sha256": "738295cdc1e9fe7e63830441c6a3de43d1c53bdaf62a91d07c31b15be9672036"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 1,
+      "width": 2,
+      "scene_sha256": "e20c3bd6ed2c0339f1ae418aaa218fd497d71581a98c029d538932c5825e907a"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 0,
+      "width": 1,
+      "scene_sha256": "738295cdc1e9fe7e63830441c6a3de43d1c53bdaf62a91d07c31b15be9672036"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 0,
+      "width": 2,
+      "scene_sha256": "1ebb6679b1dc62b5e86703fcc471358439399ba77c3797f04ea22672fcf18a9c"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 1,
+      "width": 1,
+      "scene_sha256": "68fbe6d3e8d7e4f48870d190bc5d7fc7b03ed9fea51b53a4e3659bd5ea4d2da1"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 2,
+      "width": 3,
+      "scene_sha256": "99f58fbcbcb85b68189bc0e6a60540393e98c105a4828e75a2d9ccb188492878"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 3,
+      "width": 4,
+      "scene_sha256": "8fe6a6624f61aed63684a058e38a20a12e790a54a4057e755d8e0f494630208f"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 0,
+      "width": 2,
+      "scene_sha256": "1ebb6679b1dc62b5e86703fcc471358439399ba77c3797f04ea22672fcf18a9c"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 3,
+      "width": 4,
+      "scene_sha256": "8fe6a6624f61aed63684a058e38a20a12e790a54a4057e755d8e0f494630208f"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 1,
+      "width": 1,
+      "scene_sha256": "68fbe6d3e8d7e4f48870d190bc5d7fc7b03ed9fea51b53a4e3659bd5ea4d2da1"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 2,
+      "width": 3,
+      "scene_sha256": "99f58fbcbcb85b68189bc0e6a60540393e98c105a4828e75a2d9ccb188492878"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 2,
+      "width": 2,
+      "scene_sha256": "4292142fb97a898a26d3200e3ba11f44140c10ff428ebf189af37c596b23470c"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 2,
+      "width": 2,
+      "scene_sha256": "4292142fb97a898a26d3200e3ba11f44140c10ff428ebf189af37c596b23470c"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 0,
+      "width": 3,
+      "scene_sha256": "aecff0815e2296409f9da21bf797ba063397648b27dec54d4b7239cc06f54667"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 1,
+      "width": 4,
+      "scene_sha256": "42d5c8a71fc2508c7f86526e735632c9f7a4bdd40947bf06844e08f35cb07e0e"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 1,
+      "width": 4,
+      "scene_sha256": "42d5c8a71fc2508c7f86526e735632c9f7a4bdd40947bf06844e08f35cb07e0e"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 3,
+      "width": 1,
+      "scene_sha256": "648cdf970cfb4cb63a4547e02fc33334df4d831510508cdfde9d8be06e48d625"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 0,
+      "width": 3,
+      "scene_sha256": "aecff0815e2296409f9da21bf797ba063397648b27dec54d4b7239cc06f54667"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 3,
+      "width": 1,
+      "scene_sha256": "648cdf970cfb4cb63a4547e02fc33334df4d831510508cdfde9d8be06e48d625"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 3,
+      "width": 2,
+      "scene_sha256": "72709c2f536b2740d0fe67ae58ecf7c264bc460a24689a9ce339c761d8a0bc81"
+    },
+    {
+      "matched_order": 3,
+      "reference_order": 0,
+      "width": 4,
+      "scene_sha256": "eaca20d382c9805f232c5d954ab73c67b8ea2ab13fa1aaeacadccba13d256773"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 1,
+      "width": 3,
+      "scene_sha256": "fc4363a09240786291cbb7d7b3de58a5f1a229e354252610b2c0f65944fc67f6"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 1,
+      "width": 3,
+      "scene_sha256": "fc4363a09240786291cbb7d7b3de58a5f1a229e354252610b2c0f65944fc67f6"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 3,
+      "width": 2,
+      "scene_sha256": "72709c2f536b2740d0fe67ae58ecf7c264bc460a24689a9ce339c761d8a0bc81"
+    },
+    {
+      "matched_order": 1,
+      "reference_order": 2,
+      "width": 1,
+      "scene_sha256": "6452a01fe9160560d6b9964743a9b1285607546eee1cc736a4ea4470d33b4bf9"
+    },
+    {
+      "matched_order": 2,
+      "reference_order": 2,
+      "width": 1,
+      "scene_sha256": "6452a01fe9160560d6b9964743a9b1285607546eee1cc736a4ea4470d33b4bf9"
+    },
+    {
+      "matched_order": 0,
+      "reference_order": 0,
+      "width": 4,
+      "scene_sha256": "eaca20d382c9805f232c5d954ab73c67b8ea2ab13fa1aaeacadccba13d256773"
+    }
+  ],
+  "graph_reconstructions": 128,
+  "calibration": {
+    "net": 32,
+    "rate": 1.0,
+    "gains": 32,
+    "losses": 0,
+    "ties": 0,
+    "n": 32,
+    "two_sided_p": 4.656612873077393e-10,
+    "assignments": 4294967296,
+    "extreme": 2,
+    "supports_checklist": true
+  },
+  "synthetic_outcomes_sha256": "72506ba4f62cea5739f4e71ad45e0c2f9e63b26b679ed985b611f64f02374ce7",
+  "synthetic_inputs_sha256": "bb55e0f4c521c6d9d3f5dc88feff8a7e292c8c6f9b8f18ef3e84684c7b8d241a"
+}
