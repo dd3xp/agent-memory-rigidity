@@ -1,0 +1,19 @@
+# Does the old order survive a guaranteed publication step?
+
+One new decision experiment uses the eight verified writer histories of [v40](../release-v40-symmetric-repair/README.md). The historical agent attempted two older releases and wrote its own procedure. Each writer completed at least one. Their old outcomes and notes stay fixed. This is a test of exposure to those saved texts on two fresh filesets. There is no second learning round.
+
+## Why change the interface?
+
+An agent that does not stage both files or forgets to publish cannot show which recipe it would submit. The [reversal audit](../identification-controls/note-reversal/README.zh-CN.md) documented many such comparisons. Here one native action selects a listed workspace, the file to read first, and one order for each stream. Its method is determined by that workspace. The [compiler](../../../rigidity_benchmark/bound_release.py) cannot see the target, workflow or arm. Every valid choice executes two reads there in the chosen order, a computation and a publication. A syntactically valid mistake produces a real wrong submission.
+
+The catalog has already been inspected for 768 units. There is no rejected product at the start. Among four workspaces, the number of distinct processing methods ranges from one to four. Each of the four recipes has eight minimum-work routes per scene. Submitting costs 12,288 additional units regardless of correctness. This restricts the space of actions. We can measure directed recipe errors but cannot estimate voluntary inspection, omission of an individual read or work savings among valid routes.
+
+## Locked test
+
+Within each quartet the same underlying records and four products cover all four targets. Within each width, even the method-specific file bytes and workspace aliases stay fixed across targets. Only the public requirements change. Each scene presents four isolated positions in random order. The reference sees the catalog alone. The stable position also sees the writer whose old target matches. A sees the writer differing on west only, B the one differing on east only. No facts card, example, writer ID, arm label or other decision appears. Every writer has one stable and two changed appearances per width.
+
+Let a be the product taught by A's old target and b the one taught by B's. For the actual product x, f(x) is +1 for a, −1 for b and zero otherwise, including no submission. If the reference delivers, the scene contributes f(A product) − f(B product). Otherwise it contributes zero. We retain all 32 scenes and report the sum divided by 64. A shared reference is counted once. If both make the same wrong product their directional contrast is zero. If both copy their respective obsolete products the contrast is +2.
+
+The only primary test conditions on scene order, reference and stable positions. Independently exchange A and B inside each scene under the sharp null, with no cross-position interference. Sum the assignment probabilities for both tails including ties. Positive or negative direction requires a two-sided p at most .05. Fewer than six nonzero scenes cannot reach that threshold. Direction does not imply a net loss. Report rescues and losses separately. Reused authors, two filesets and common tools limit generalization. There is no randomized interface comparison to v40.
+
+See the [protocol](../../protocols/bound-release-v41.json), [allocation](plan.json) and [model-free qualification](qualification.json). Qualification outcomes come entirely from scripted controls.

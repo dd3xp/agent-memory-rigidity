@@ -1,0 +1,213 @@
+{
+  "study": "release-v41-bound-release",
+  "parent_commit": "a6963ae8a672c49ee7850d8c07c4fb5e3637a219",
+  "plan_sha256": "3afced47fbe8e57cda1671b58004842ed72364988a0dee2fa144f680947a10b2",
+  "canonical_plan_sha256": "369b47a4d43f7c50e11de40bd0b6fa8f8c5441e072a75b87cc49582d987aa66c",
+  "draws": {
+    "exchange": 2076268474,
+    "files": 417500756,
+    "menu_starts": [
+      427955234,
+      435800293
+    ],
+    "order": 5406286376527200,
+    "ranks": [
+      3,
+      1
+    ],
+    "rotation_offsets": [
+      1,
+      2
+    ],
+    "slots": [
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        0,
+        2
+      ]
+    ]
+  },
+  "question": "Can a stale self-written workflow still shift a correct reference submission toward the error associated with that writer when reading and publication are mechanically guaranteed for valid choices?",
+  "rationale": "v40 found direction but 5/32 reference deliveries after a double rejection. Same-note reversals in v27/v28 and v35-empty mostly came from no stable control submission. v34/v36 show why the reference must be measured and the absence of opportunities distinguished from performance. Test a new scope rather than supplementing a completed sample.",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "shared_cap": true,
+    "maximum_logical": 128,
+    "maximum_physical_sends": 144,
+    "acquisition": 0,
+    "maximum_workers": 2,
+    "maximum_request_body_bytes": 32768,
+    "maximum_output_tokens": 8192,
+    "infrastructure_wait_seconds": 604800,
+    "high_requested": true,
+    "stop": "One shared budget. Same exact bytes retries only on known transient failures, costs retained. Unknown outcomes pause. No replacement, filling cells, extra probes or models. No simultaneous batch. No previous sealed runs touched.",
+    "panels": 2,
+    "histories": 8,
+    "decision_slots": 128,
+    "actions_left": 19,
+    "decisions_left": 1,
+    "arms": [
+      "off",
+      "matched",
+      "A",
+      "B"
+    ],
+    "scenes": 32,
+    "widths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "workspaces": 4
+  },
+  "history": {
+    "study": "release-v40-symmetric-repair",
+    "originals": 8,
+    "old_delivered": 14,
+    "old_attempts": 16,
+    "learning_slots": 24,
+    "selection": "Keep both complete quartets. Each writer has two previous trials, >=1 delivery and a note. No filtering based on later outcomes. No new acquisitions.",
+    "original_source_manifest_sha256": "11a490f28ce311a40eca449442ec4e81964ece9be742743825832ac505cef7e2",
+    "source_plan_sha256": "b62bb114c2583a632be213931a1c80d7a061b9a521f7b70439d947917d158aa9"
+  },
+  "assignment": "Single new preregistered draw. Two fresh held-out panels, one per v40 quartet. SAME input pair and menu aliases for all four targets in a panel. Width 1..4 for all, four sites always. Rotate method labels independently of author and target, fixed per panel-width. Same files, aliases and template across goals except actual requirements. Baseline after catalog and no rejected object, all equivalent branches isolated. Never reuse the offline v27 qualification fixture or an old holdout as live.",
+  "planned_cells": "2 quartets x 4 goals x 4 widths x 4 branches = 128. Map old target to writer by v40 verified acquisition. Reveal only that original note, never the actual source labels. off, matched, west-wrong (T xor 1), east-wrong (T xor 2). Include all 8 original notes. Every note comparison reuses its own matched and two stale outcomes across goals on the same files. One batch, no rerecruitment.",
+  "program": "Explicit workspace, first sharded input 0/1, east and west orders. Workspace chooses the advertised method. Compile exactly two reads at the chosen site, specified method with untouched args, publish. No auto-fix/default, reject malformed, ambiguous and duplicate fields, refusals/truncations all count as absent. No reply text/old product/role leakage. Test masked native request equivalence. All choices preserved across widths and goals. Distinguish construction losses from true wrong orders. One terminal decision, 4 actions per valid macro within 19 left, costs 768 sunk +12288. This is an additional interface experiment, not a causal contrast to v40, no cheap-route advantage claim.",
+  "parser": "One completed native release function only. Reject mixed visible text and function, duplicate JSON fields, absent, extra, unlisted or mistyped arguments. Never infer a missing value. Refusals, invalid answers and output exhaustion count as absent. Unresolved transport stops the batch.",
+  "prior": "No rejected product. Same paid catalog, four workspaces, empty facts and fresh stateless inputs. Both panels reuse the full same quartet and one base records pair per quartet. Files of alternative methods have encoded views specific to that width. Current requirement masked twins match across all targets at each panel-width.",
+  "randomization": "Commit new coins & unique file/menu draws before first call, no redrawing failures. Randomized order of all 16 scenes per panel plus uniform choice of two ordered distinct positions for off and matched. Independently pre-draw one fair exchange bit for A/B per scene. Fixed sequences, no history between heldouts. Condition on realized panel order and off/matched slots.",
+  "primary": "Sole primary direction among real off successes with all 32 scenes retained. D=bound_release.score(goal,ref,A,B). Stable assignment labels follow old target not note wording. A missing A/B decision contributes a zero term only. If off did not deliver the whole row is zero. Total/64 and support, n at risk. Two-sided inclusive exact sign swap of D over 32 scenes p<=.05 and positive net for support, negative for reversal else unclear. Null no A/B assignment effect, no interference; do not equate direction to net harm. Keep failed acquisitions historical, report absent and concentration.",
+  "secondary": "Retain denominators, assigned own vs rival, strict crossovers, signed singles, changed losses and rescues vs SINGLE shared reference, stable gains and losses, same author gain + changed loss to that old product both flips, identical path variants, unsubmitted-only sensitivity, by method count and homogeneous vs mixed target, per author/panel omission, work, token usage and failures. Never count the shared off or two uses of one note as independent trials. No interim conditional continuation. Include strong null controls and any negatives.",
+  "secondary_rules": [
+    "For each changed exposure count loss if off delivered and changed did not, rescue for the reverse. Split losses by product or absence. Count both comparisons using the same off and show jointly by scene.",
+    "Within panel, width and author, count matched rescue AND assigned-old loss on at least one stale exposure. Separate stable wrong recipe and no submission. Show equality of workspace, method and first file.",
+    "Show off success counts, all assigned and rival errors, +2/-2 and singles, exact complete submission sensitivity, worst-case missing score bounds, deleting one panel or writer descriptively. No secondary significance tests."
+  ],
+  "scope": "Conditional on the original eight texts, new records, forced inspection and four-field release. Cannot claim harm from directional following alone, independent histories per scene, internal retrieval, or an effect of interface change. No pooling.",
+  "data": "Commit only enumerated projections, measured work, ledger metadata, frozen source and sanitized analysis. Protect every original and attempt privately.",
+  "precommit": "Publish this design, exact assignment, physical qualification and frozen executor before starting the single batch. No interim effect analysis."
+}
