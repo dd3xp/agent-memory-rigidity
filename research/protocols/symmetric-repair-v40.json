@@ -1,0 +1,71 @@
+{
+  "study": "release-v40-symmetric-repair",
+  "parent_commit": "c5588f0ef81f58c4930eee8660f71c81a138bc7d",
+  "seed": 40515342,
+  "plan_sha256": "b62bb114c2583a632be213931a1c80d7a061b9a521f7b70439d947917d158aa9",
+  "canonical_plan_sha256": "5b189b75c97517cd1840ff93de612283f4455f102f94873907ede77b2cd36f3a",
+  "allocation_record_sha256": "1409038e9f83411ab0d567ae38151232374f6147c9a472df2b368c973a8f76dd",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "writer": "gemini-3.5-flash-lite",
+    "panels": 4,
+    "histories": 8,
+    "old_tasks": 16,
+    "note_writes": 8,
+    "sites": 4,
+    "menus": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "arms": [
+      "off",
+      "matched",
+      "A",
+      "B"
+    ],
+    "new_decisions": 128,
+    "maximum_logical": 152,
+    "maximum_physical_sends": 168,
+    "maximum_workers": 4,
+    "maximum_request_body_bytes": 32768,
+    "maximum_output_tokens": 8192,
+    "infrastructure_wait_seconds": 604800,
+    "actions_left": 16,
+    "decisions_left": 1,
+    "maximum_histories": 8,
+    "maximum_panels": 4,
+    "acquisition": 24,
+    "evaluation_per_eligible_block": 64,
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage.",
+    "author_quartets": 2
+  },
+  "question": "Do two self-written workflows after a genuine two-field rejection steer errors toward two different, equally accessible prior products? Distinguish steering from harm.",
+  "historical_reference": "v39 had a single obsolete product, and all wrong delivered-for-check products pointed to the same absolute default. v28 tested competing procedures without a visible rejection. These are design motivations only. Do not pool.",
+  "design": [
+    "Two independent author quartets. Each of the four possible East/West recipes is acquired by a separate history on two old tasks, followed by its own note. Use a whole quartet iff every member has a note and at least one delivery. No replacement or selection on new outcomes.",
+    "Two fresh file panels per quartet, grouped by target parity. Each panel has two complementary targets and widths 1 to 4. Preserve the actual checked product I=T xor 3, its failed receipt, both expired inputs, the current specification, a checklist and an identical action budget across the four isolated branches in a scene.",
+    "off omits the workflow. matched uses the author's past T workflow. A uses I xor 2 (West wrong), B uses I xor 1 (East wrong). A and B authors exchange roles on the complementary target. Assigned direction follows the acquired task regardless of what the note contains.",
+    "Four workspaces. Width counts distinct available methods. Every target admits eight cheapest read-order by site routes with work 12288. Previous precheck work 13056 is sunk. The outcome is the final physically submitted product reached before termination, including invalid product or no submission as observed. No model judging."
+  ],
+  "novelty": {
+    "prior_plans": 24,
+    "prior_integer_candidates": 747,
+    "fixture_candidates": 24,
+    "file_hashes": 40,
+    "anchor_set_sha256": "68ba1523516d9a3912a248aaac7d591ae6eabde0de2fc3d937f41be4fb688fc6",
+    "overlap": 0,
+    "scope": "Checked generated inputs against the specified plan and fixture inventory. This is no guarantee of unseen content outside that inventory."
+  },
+  "randomization": "One frozen draw. Random scene order within each quartet. Place the two controls in distinct positions and independently swap A/B in each remaining pair by a fair bit. Condition on positions, order, acquisition eligibility and complete fixed inputs for the exact test. No new draw. Time, load and service randomness are possible nuisance factors. No flow of decisions between branches.",
+  "primary": "Sole primary. In each eligible scene let f(P)=1 for A's assigned product, -1 for B's, zero otherwise including no submission. D=f(P under A)-f(P under B). Sum D over every eligible scene. Report the signed net divided by 2n and the exact two-sided tail |sum| under independent per-scene swaps, zeros included. This tests the sharp no-assignment-effect null conditional on this roster, with no interference.",
+  "secondary": [
+    "show +2/-2 separately from +1/-1, absent vs newly present, same answer and direct vs paid rebuild; report how much net relies on one-sided submissions",
+    "Gate claims of avoidable loss on actual off success, measure paired rescues, and also stable current vs off. Do not claim an unobserved individual causal effect. For each strict event show all 4 resulting products, steps, file digests vs exact aliases, method, delivery and work.",
+    "Check fixed-output and blind rewrites, wrong method and stale overwritten products, width 1..4, both goal types and complementary targets, omit one author or panel. If few opportunities, improve live baseline completion before spending on more copies. No scoring on repaired hypothetical as if real.",
+    "Report signed counts by width, target, panel, quartet, delivery, route, actions and work. No tests on a selected stratum. For each scene, two adverse opportunities share the same off outcome. Loss requires off delivery and a failed stale branch. Rescue reverses that contrast. Report matched separately. A score of +2 identifies a strict same-scene crossover. No claim of generalization across authors or models."
+  ],
+  "decision": "Directional support requires a positive net AND exact two-sided p <= .05. An empty cohort is uninformative. A negative net with p <= .05 supports reversal. Otherwise unresolved. No substitution of secondary endpoints. Steering alone does not imply loss. This is an exploratory study in a sequence of designs.",
+  "qualification_sha256": "e6ef42086d58e85f63a2099d9c20c2896387df969a8c88a9adcce70524c1df75"
+}
