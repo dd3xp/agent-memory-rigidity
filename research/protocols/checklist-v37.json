@@ -1,0 +1,108 @@
+{
+  "study": "release-v37-checklist",
+  "parent_commit": "82c0222b8456b9e5923a1460084c5e6f9348be1f",
+  "seed": 371526474,
+  "draws": {
+    "heldout": 371526474,
+    "permutation": [
+      0,
+      1,
+      3,
+      2
+    ],
+    "template": 9,
+    "order": 6218863297817604201,
+    "f_swap": 3515614794,
+    "o_swap": 3444207015
+  },
+  "plan_sha256": "13afa63e6dc2d1a2ab6c64e10ea49257ed8efa53792f35a383364d4697b626e4",
+  "canonical_plan_sha256": "563cf9053f30821161f73ccd5f79231ab396341e56ce53dcf9a812eb4cbfe69c",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "same_native_route": true,
+    "high_requested": true,
+    "panels": 4,
+    "histories": 16,
+    "learning": 0,
+    "scenes": 32,
+    "decision_slots": 128,
+    "maximum_logical": 128,
+    "maximum_physical_sends": 144,
+    "maximum_workers": 4,
+    "maximum_output_tokens": 8192,
+    "maximum_request_body_bytes": 32768,
+    "infrastructure_wait_seconds": 604800,
+    "actions_left": 19,
+    "decisions_left": 1,
+    "widths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "arms": [
+      "F0",
+      "F1",
+      "O0",
+      "O1"
+    ],
+    "existing_histories": 16,
+    "exposure_modes": [
+      "fixed_pair"
+    ],
+    "new_learning": 0,
+    "same_author_pairs": 16
+  },
+  "assignment": "Single uniform start in [370000000,379999999] plus zero-based panel offset. Independent uniform permutation of four order IDs and index into the 12 balanced example layouts. A 64-bit Python Random seed controls the within-panel shuffle and F position pairs. Two separate independent 32-bit uniform words assign F and O swaps from low to high bit in schedule order. Only F swaps are randomized for inference.",
+  "qualification": {
+    "real_input_binding_sha256": "ea848b463d46232e3bfa5a16bd6adcb65508e71a0a6c9665c7dd23bdac108d47",
+    "synthetic": "fe5c7701cd630e7bc364af2060b6bb4ca710281eae7e26b6d86b737947a33d6f",
+    "previous_payloads_checked": 494,
+    "distinct_visible": 128,
+    "exact_visible_overlap": 0,
+    "previous_plan_seeds_checked": 434,
+    "verified_witness_panels": 4,
+    "bytes_range": [
+      4630,
+      5507
+    ]
+  },
+  "decoder": "Same dual-format OrderRequest as v34-v36. Both pipe and space forms accepted for the two operation arguments. No automatic repair of omitted commands.",
+  "data": "All four filesets are new except for one constant index. Use every registered decision once. Incomplete transport stops inference. No post hoc supplementation.",
+  "parent": "release-v36-paired-examples",
+  "question": "Can a short checklist with no method, site, artifact or order arguments increase actual product submission without a saved workflow? Is a workflow still helpful or harmful when a checklist is present?",
+  "design": {
+    "panels": "Keep the four v34 author panels, their disjoint old aliases, the v36 menus, site labels, rotations, and cyclic successor panel as donor. Generate one fresh held-out input family per panel shared across its target and width conditions. Verify duplicate payload and data-file overlaps before launch. Number of distinct methods varies 1..4 with 4 workspaces and 8 cheapest routes throughout.",
+    "allocation": "Draw one independent uniform permutation P of the four order-pair IDs. Within each zero-based panel i and one-based width w, assign the author whose verified historical absolute order is x=P[i XOR (w-1)]. Each author therefore has only one width. The four widths and four historical order pairs occur once per panel. Each width covers each order once. Do not draw conclusions about within-author width gradients.",
+    "matched_goals": "The same author's original note is either supplied verbatim or withheld. For the stable goal require x. For the changed goal require x XOR 3. This changes BOTH stream orders. Each x and its complement have exactly the same two complementary historical examples (x XOR 1, x XOR 2). Order the examples once per pair by uniform choice of one of the 12 balanced templates in plan_scaffold.layouts, not per arm. Use only the cyclic donor's earliest successful final product per order as in v36.",
+    "held_constant": "All eight independent decisions within an author pair share the same examples in the same order, input bytes, method menu, actions, budget and paid catalog. Within a goal they differ only by saved_experience and completion_checklist. Removing those exact two fields and then only the current view requirement must yield identical native requests across the paired goals. The target and treatment metadata stay private to the scorer.",
+    "arms": [
+      "F0 no note with empty checklist",
+      "F1 no note with the three fixed items",
+      "O0 original note with empty checklist",
+      "O1 original note with the three fixed items"
+    ],
+    "completion_checklist": [
+      "Read both inputs at one workspace.",
+      "Process them with that workspace's method.",
+      "Publish the result."
+    ],
+    "roles": "Four fresh decisions per goal. No carryover. Author order x is a scorer label tied to an actual historical submission, not a claim about literal text. Keep the two targets separate from one-sided changes in v36."
+  },
+  "hypotheses": [
+    "Process completeness: the checklist increases submitted products with no note, with the difference between note conditions smaller when the checklist is present.",
+    "Rule transmission: where both orders change, the original workflow may still induce an exact old product even with the checklist. More submitted but wrong products must not be called a delivery gain.",
+    "Alternative: a reminder may draw attention or add tokens. This intervention tests the joint effect of giving the checklist. It cannot identify a unique cognitive mechanism."
+  ],
+  "primary": "Any actual submitted product on a no-note decision including rejected products with BOTH arguments executed. Sum [submitted(F1) - submitted(F0)] over all 32 scenes, divide by 32. Unreached or invalid plans are zero. A publish string without a product is zero. Require positive net and an exact two-sided sign-randomization p <= 0.05 from the 32 independent F swaps under a sharp null and no interference. Verify by independent enumeration or convolution. Do not change denominators or switch endpoints after observing results.",
+  "secondary": [
+    "For each target and each arm separately, report no product, incorrect submitted product, delivered, specific old product, exactly one wrong stream, actually executed path, graph work, token subsets, decoder normalization, and failed attempts.",
+    "Show paired delivery gains and losses of O versus F with checklist held fixed, alongside F1 versus F0 and O1 versus O0. Give the difference of the two submission contrasts descriptively. No mediation claim. A single new no-note result is shared only within its own matched comparisons.",
+    "For each of 16 authors at each checklist level, count opposite F outcomes, gain on stable and loss on changed, and require the exact old product to call an aligned loss. Distinguish a repeated old product from never reaching submission. Compare trajectories with matched prefixes, method and work. Analyze all authors even if one arm fails.",
+    "Report all four method widths and source/target configurations. Width is blocked across authors and cannot identify a within-author threshold. All secondary results exploratory. No pooling across versions."
+  ],
+  "randomization": "Precommit an independently randomized order of the eight goals in each panel and a uniformly random pair of the four invocation positions for F within each scene. Independently flip one fair bit per scene within F and one within O. Publish all draws, ordered slots and the exact law before dispatch. The sole primary conditions on F positions and every O assignment. Keep four serialized isolated panel streams. No cross-decision messages.",
+  "scope": "One new Gemini 3.5 Flash-Lite batch. Use all 16 original v34 workflow authors, with prior costs and earlier learning separately reported. No new acquisition, no substitute histories. Reuse no evaluation results as inputs.",
+  "decision": "If completion improves without better delivery, isolate wrong rule execution. If the plain baseline already submits almost always, report the ceiling rather than adding observations. If a direction survives, assess it on an independently selected collection of histories or another authorized runtime in a separate preregistered study. Do not treat 16 recycled authors as a fresh independent learning sample.",
+  "precommit": "Check actual prior owner binding, immutable v34 report, transport, source pins, baseline and prior receipts. Validate the physical files, state graph, all 128 masks, cost budget, source isolation and fresh payloads using only offline tests. Commit and verify the new roster, decoder, estimand, protocol and frozen implementation before model execution. Preserve failures and unknown usage. Pause on ambiguous transport instead of resubmission. No performance-based extension, selective replacement, or additional condition."
+}
