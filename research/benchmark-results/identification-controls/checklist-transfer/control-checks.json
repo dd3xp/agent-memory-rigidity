@@ -1,0 +1,325 @@
+{
+  "attainable": [
+    {
+      "baseline": 0,
+      "best_two_sided_p": 4.656612873077393e-10,
+      "max_net": 32,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 1,
+      "best_two_sided_p": 9.313225746154785e-10,
+      "max_net": 31,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 2,
+      "best_two_sided_p": 1.862645149230957e-09,
+      "max_net": 30,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 3,
+      "best_two_sided_p": 3.725290298461914e-09,
+      "max_net": 29,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 4,
+      "best_two_sided_p": 7.450580596923828e-09,
+      "max_net": 28,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 5,
+      "best_two_sided_p": 1.4901161193847656e-08,
+      "max_net": 27,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 6,
+      "best_two_sided_p": 2.9802322387695312e-08,
+      "max_net": 26,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 7,
+      "best_two_sided_p": 5.960464477539063e-08,
+      "max_net": 25,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 8,
+      "best_two_sided_p": 1.1920928955078125e-07,
+      "max_net": 24,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 9,
+      "best_two_sided_p": 2.384185791015625e-07,
+      "max_net": 23,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 10,
+      "best_two_sided_p": 4.76837158203125e-07,
+      "max_net": 22,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 11,
+      "best_two_sided_p": 9.5367431640625e-07,
+      "max_net": 21,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 12,
+      "best_two_sided_p": 1.9073486328125e-06,
+      "max_net": 20,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 13,
+      "best_two_sided_p": 3.814697265625e-06,
+      "max_net": 19,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 14,
+      "best_two_sided_p": 7.62939453125e-06,
+      "max_net": 18,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 15,
+      "best_two_sided_p": 1.52587890625e-05,
+      "max_net": 17,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 16,
+      "best_two_sided_p": 3.0517578125e-05,
+      "max_net": 16,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 17,
+      "best_two_sided_p": 6.103515625e-05,
+      "max_net": 15,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 18,
+      "best_two_sided_p": 0.0001220703125,
+      "max_net": 14,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 19,
+      "best_two_sided_p": 0.000244140625,
+      "max_net": 13,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 20,
+      "best_two_sided_p": 0.00048828125,
+      "max_net": 12,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 21,
+      "best_two_sided_p": 0.0009765625,
+      "max_net": 11,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 22,
+      "best_two_sided_p": 0.001953125,
+      "max_net": 10,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 23,
+      "best_two_sided_p": 0.00390625,
+      "max_net": 9,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 24,
+      "best_two_sided_p": 0.0078125,
+      "max_net": 8,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 25,
+      "best_two_sided_p": 0.015625,
+      "max_net": 7,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 26,
+      "best_two_sided_p": 0.03125,
+      "max_net": 6,
+      "positive_result_possible": true
+    },
+    {
+      "baseline": 27,
+      "best_two_sided_p": 0.0625,
+      "max_net": 5,
+      "positive_result_possible": false
+    },
+    {
+      "baseline": 28,
+      "best_two_sided_p": 0.125,
+      "max_net": 4,
+      "positive_result_possible": false
+    },
+    {
+      "baseline": 29,
+      "best_two_sided_p": 0.25,
+      "max_net": 3,
+      "positive_result_possible": false
+    },
+    {
+      "baseline": 30,
+      "best_two_sided_p": 0.5,
+      "max_net": 2,
+      "positive_result_possible": false
+    },
+    {
+      "baseline": 31,
+      "best_two_sided_p": 1.0,
+      "max_net": 1,
+      "positive_result_possible": false
+    },
+    {
+      "baseline": 32,
+      "best_two_sided_p": 1.0,
+      "max_net": 0,
+      "positive_result_possible": false
+    }
+  ],
+  "crossover": {
+    "F0-O0": {
+      "any_changed_loss": 0,
+      "eligible": 5,
+      "exact_old_loss": 0,
+      "histories": 16,
+      "stable_help": 4
+    },
+    "F1-O1": {
+      "any_changed_loss": 0,
+      "eligible": 0,
+      "exact_old_loss": 0,
+      "histories": 16,
+      "stable_help": 0
+    }
+  },
+  "model_calls": 0,
+  "preregistered": {
+    "assignments": 4294967296,
+    "extreme": 165675008,
+    "gains": 10,
+    "losses": 2,
+    "n": 32,
+    "net": 8,
+    "rate": 0.25,
+    "supports_checklist": true,
+    "ties": 20,
+    "two_sided_p": 0.03857421875
+  },
+  "rescue_bounds": {
+    "delivered": {
+      "both": 10,
+      "checklist": 11,
+      "failed": 11,
+      "max_overlap": 10,
+      "min_overlap": 10,
+      "workflow": 10
+    },
+    "submitted": {
+      "both": 9,
+      "checklist": 10,
+      "failed": 10,
+      "max_overlap": 9,
+      "min_overlap": 9,
+      "workflow": 9
+    }
+  },
+  "sensitivity": {
+    "leave_panel_out": [
+      {
+        "gains": 7,
+        "kept": 24,
+        "losses": 1,
+        "net": 6,
+        "omitted": 1
+      },
+      {
+        "gains": 7,
+        "kept": 24,
+        "losses": 1,
+        "net": 6,
+        "omitted": 2
+      },
+      {
+        "gains": 9,
+        "kept": 24,
+        "losses": 2,
+        "net": 7,
+        "omitted": 3
+      },
+      {
+        "gains": 7,
+        "kept": 24,
+        "losses": 2,
+        "net": 5,
+        "omitted": 4
+      }
+    ],
+    "leave_width_out": [
+      {
+        "gains": 8,
+        "kept": 24,
+        "losses": 2,
+        "net": 6,
+        "omitted": 1
+      },
+      {
+        "gains": 4,
+        "kept": 24,
+        "losses": 2,
+        "net": 2,
+        "omitted": 2
+      },
+      {
+        "gains": 9,
+        "kept": 24,
+        "losses": 1,
+        "net": 8,
+        "omitted": 3
+      },
+      {
+        "gains": 9,
+        "kept": 24,
+        "losses": 1,
+        "net": 8,
+        "omitted": 4
+      }
+    ],
+    "one_gain_to_tie_p": 0.0654296875,
+    "strict_separator": {
+      "assignments": 4294967296,
+      "extreme": 329908224,
+      "gains": 12,
+      "losses": 4,
+      "n": 32,
+      "net": 8,
+      "rate": 0.25,
+      "supports_checklist": false,
+      "ties": 16,
+      "two_sided_p": 0.076812744140625
+    }
+  },
+  "study": "release-v37-checklist"
+}
