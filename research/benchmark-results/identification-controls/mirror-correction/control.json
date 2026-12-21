@@ -1,0 +1,27 @@
+{
+  "scope": "offline synthetic fixtures only",
+  "seed": 39211009,
+  "panels": 4,
+  "writers": 8,
+  "retained_initial_work": 13056,
+  "actions_left": 16,
+  "minimum_extra_work": 12288,
+  "distinct_data_packets": 60,
+  "shared_position_indices": 1,
+  "unique_decision_inputs": 96,
+  "matched_inputs": {
+    "fixed_goal_triples": 32,
+    "same_author_pairs": 32,
+    "same_off_pairs": 16
+  },
+  "mirrored_goals": 32,
+  "route_checks": {
+    "target": 256,
+    "repeat": 256,
+    "opposite": 256,
+    "both_wrong": 256,
+    "wrong_method": 3072,
+    "probes": 224,
+    "overwrite_checks": 192
+  }
+}

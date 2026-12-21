@@ -1,5 +1,7 @@
 # 记忆僵化测评的两个识别问题
 
+[如何区别重做刚失败的成品和重新采用旧流程](mirror-correction/README.zh-CN.md)
+
 [旧记录覆盖了哪些做法](../release-v34-common-records/demonstrations/README.zh-CN.md) · [怎样区分重新交对和停止提交](record-bank/README.zh-CN.md)
 
 [八轮实测能从日志中还原什么](order-fields/README.zh-CN.md) · [轨迹字段图](order-fields/figures/order-fields.pdf)

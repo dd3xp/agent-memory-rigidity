@@ -1,0 +1,57 @@
+[
+  {
+    "study": "release-v30-receipt-conflict",
+    "display": "shown",
+    "n": 48,
+    "target": 15,
+    "direct": 1,
+    "repeat": 26,
+    "opposite": 0,
+    "both_wrong": 2,
+    "absent": 4
+  },
+  {
+    "study": "release-v31-receipt-visibility",
+    "display": "shown",
+    "n": 32,
+    "target": 10,
+    "direct": 0,
+    "repeat": 16,
+    "opposite": 1,
+    "both_wrong": 0,
+    "absent": 5
+  },
+  {
+    "study": "release-v31-receipt-visibility",
+    "display": "withheld",
+    "n": 32,
+    "target": 23,
+    "direct": 0,
+    "repeat": 1,
+    "opposite": 0,
+    "both_wrong": 1,
+    "absent": 7
+  },
+  {
+    "study": "release-v32-competing-visibility",
+    "display": "shown",
+    "n": 32,
+    "target": 13,
+    "direct": 1,
+    "repeat": 12,
+    "opposite": 1,
+    "both_wrong": 1,
+    "absent": 4
+  },
+  {
+    "study": "release-v32-competing-visibility",
+    "display": "withheld",
+    "n": 32,
+    "target": 29,
+    "direct": 0,
+    "repeat": 0,
+    "opposite": 0,
+    "both_wrong": 1,
+    "absent": 2
+  }
+]
