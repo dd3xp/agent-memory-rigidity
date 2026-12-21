@@ -12,6 +12,12 @@ The four menu widths vary distinct methods while keeping four workspaces, eight 
 
 One Gemini 3.5 Flash-Lite batch has 128 evaluation decisions and a hard cap of 144 physical sends. Every outcome is retained. Only synthetic decisions appear in qualification. The simulation deliberately follows the supplied order, so its positive signal is a scoring check.
 
+## Missing submissions and a follow-up design
+
+[Post-hoc graph analysis in Chinese](../identification-controls/plan-endpoints/README.zh-CN.md) · [Sensitivity figure](../identification-controls/plan-endpoints/figures/endpoints.pdf) · [Next design](../identification-controls/plan-endpoints/next-control.json)
+
+Across 448 public decisions, even the most favorable completion of every missing submission leaves outdated notes behind in two v35 conditions. In v36, all 13 no-note failures before submission had enough actions left at the last legal boundary. Three plans already contained the correct arguments. The other ten specified no operation. A controlled checklist can test whether action planning accounts for part of the gap.
+
 ## Reproduction
 
 Use Python 3.12 with Matplotlib 3.10.8 at the repository root. Point each command to a fresh output location. These commands use no model calls. They only read public data. The first three analysis commands use this study alone. The final command also uses the public plans, decisions and finite actions from v34 and v35.
