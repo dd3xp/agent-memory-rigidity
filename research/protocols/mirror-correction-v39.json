@@ -1,0 +1,73 @@
+{
+  "study": "release-v39-mirror-correction",
+  "parent_commit": "cf1f3f24f8c83060ec7150797f346a2a0559f9f4",
+  "seed": 39531492,
+  "plan_sha256": "23b8b7065f56f509e5ba259803aa9614d2e713b37b759a461514b4cc915c33a9",
+  "canonical_plan_sha256": "ed15ec954f8efedd899998c36d54624fb4ce1d9a9ebc7ab24784a8fac98ad18a",
+  "allocation_record_sha256": "8209fb218e71610347b59e9d791250ce05ddbc7cf4386dcf8cf5431d65287d87",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "writer": "gemini-3.5-flash-lite",
+    "panels": 4,
+    "histories": 8,
+    "old_tasks": 16,
+    "note_writes": 8,
+    "sites": 4,
+    "menus": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "arms": [
+      "off",
+      "current",
+      "stale"
+    ],
+    "new_decisions": 96,
+    "maximum_logical": 120,
+    "maximum_physical_sends": 136,
+    "maximum_workers": 4,
+    "maximum_request_body_bytes": 32768,
+    "maximum_output_tokens": 8192,
+    "infrastructure_wait_seconds": 604800,
+    "actions_left": 16,
+    "decisions_left": 1,
+    "maximum_histories": 8,
+    "maximum_panels": 4,
+    "acquisition": 24,
+    "evaluation_per_eligible_block": 24,
+    "stop": "One fixed roster. No optional additions, top-ups, probes or resampled failures. Only known transient errors can retry the same bytes on the same logical slot with the existing protected route. Preserve each attempt and unknown usage. Unknown delivery or failure pauses. No fallback model. A single worker process with four concurrent threads shares one send counter, including retries. A cap hit pauses the study. Budget applies to requested output and wire bytes. Report actual provider usage and retain unknown failed usage."
+  },
+  "question": "After one field of a visible product fails, does a stale self-written workflow induce the other one-field edit, recreating the writer's precise old pair rather than copying the rejection?",
+  "historical_reference": "Earlier no-workflow decisions included spontaneous two-field errors. These observations motivated the test. They will not be added to any new denominator.",
+  "design": [
+    "Use the new mirror_correction module. Plan fresh disjoint learning and heldout files with one new seed chosen independently of all model scores. The public FIXTURE is for tests only. Check disjointness against earlier releases at seed and base/event hash level. Four fixed workspace labels per panel. The constant later index is not a new independent data file.",
+    "Per panel two owners on complementary goals, each two independent old episodes followed by a self-written note. Match prior alias sequence between owners. Eligibility at least one prior delivery and a valid note for each. Retain every attempt and skipped panel, no targeting by wording, no top-up or selective rerun.",
+    "Use both authors at all four method counts. For fixed panel and width, keep same files and I across mirrored contracts, show the actual failure and request with fixed three-step checklist, no historical worked examples. Check actual stage, feedback and ledger, same-author wire equivalence except target, and same-goal wire equivalence except workflow. Independently validate owner references and physical product. Treat stale label as authored task target, never infer internal use or literal note content.",
+    "A panel supplies two target orders T and T xor 3. The staged failed recipe I differs from each in exactly one component. Every width offers four workspace names and eight cheapest correct routes. Width counts distinct methods. The menu, base data, failed product and all presentation fields except both current contract fields are fixed across the two goals. Input representation can change with method.",
+    "A paid two-input read and materialization precedes the cold hold and catalog inspection. Work already spent is 13056 and an additional 12288 is sufficient. The synthetic prior error measures response conditional on a correction opportunity, not spontaneous errors or endogenous inspection."
+  ],
+  "novelty": {
+    "prior_plans": 23,
+    "prior_public_integer_values": 719,
+    "prior_candidate_file_pairs": 803,
+    "old_task_files": 32,
+    "heldout_files": 8,
+    "unique_base_event_hashes": 40,
+    "literal_seed_overlap": [],
+    "anchor_packet_overlap": [],
+    "fixture_overlap": [],
+    "anchor_set_sha256": "f0e75a2d8fa2394429fb1a2e426fa1a30f70845c14248931fe9aa0ea5040ee4d"
+  },
+  "randomization": "Before acquiring old histories, draw one independent uniform current-workflow slot from three and one independent fair off/stale swap for each of 32 scenes. Shuffle order of paired scenes independently of those assignments. Precommit before model calls. No alternative draws. Analyze complete eligible trios, 8 per eligible panel. Neither reuse an off row twice in primary nor treat reused histories as independent authors. Within each panel, scenes are shuffled using a permutation seed independent of the arm swaps. The material seed is 39000000 plus the first eight parent commit hex digits interpreted as an integer modulo 800000. Current arm positions are zero-based. Bit j of the swap integer exchanges off and stale in canonical scene j. Analysis compares off vs stale conditional on current placement and on the schedule. Assume no order interference across stateless calls under the sharp null. The units are fixed scenes, not independent draws of authors or tasks from a population.",
+  "primary": "Count live submitted products equal to T xor 3 under stale minus off regardless of correctness of the old note. I is one edit from either goal. Use both_wrong, never opposite (that equals I xor 3). Refusal/invalid/output limit, absent, direct I, rebuilt I, overwritten, I xor 3, or T score zero. Unresolved transport is missing and pauses. Positive total and conditional two-sided exact sign-randomization p<=0.05 under the sharp null and no interference. Fixed enrollment. The public scoring scaffold validates counts and probabilities, never trusts an unbound decision table. Report the number of off-only, stale-only and tied outcomes and the net divided by all retained scenes. If no panel is eligible the test is undefined. The unrounded two-sided tail is prespecified.",
+  "secondary": [
+    "Actual losses correct to T xor 3 and reverse, generic losses, gains, altered error, new submission, unchanged rejection, read path and edit side, method and work, reported usage and missingness. Leave-one-author and panel sensitivity, widths descriptive. Distinguish procedural completion from order choice.",
+    "For each author x width compare paired no-note controls. Stable miss plus changed success is an opportunity for a true reversal. Require stable recovery and changed old submission. Only one of two opposite authors can qualify per panel x width, maximum 16. Report observed denominator including zero.",
+    "Report advantages and disadvantages versus off in each compatibility condition. No additional confirmatory p-values. A directional shift without lost delivery is an error-type effect only. A directional loss cannot establish internal memory use or that a note literally specifies its author's two orders.",
+    "Describe changes in files, site, method, submitted parameters and execution work. Stop and report uncertainty for an unresolved send or unbound response. Count every physical attempt once. Missing usage stays unknown and thinking tokens are a subset of output."
+  ],
+  "decision": "After this fixed cohort do not chase significance or replenish missed slots. If directional matches are limited or mostly error substitution, pivot to cross-study identifiability and sensitivity, or an independently registered change of mechanism. Preserve all null results and describe the ceiling.",
+  "qualification_sha256": "9162324f9c7ebe2b577f04d5899371d83cc0fb8606a99274f7d4ae178c20b6cc"
+}
