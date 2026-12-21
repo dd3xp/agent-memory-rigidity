@@ -10,6 +10,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### When both repairs are one edit away
+
+[Mirror experiment](research/benchmark-results/release-v39-mirror-correction/README.md) · [中文报告](research/benchmark-results/release-v39-mirror-correction/REPORT.zh-CN.md) · [Paired outcomes](research/benchmark-results/release-v39-mirror-correction/figures/repairs.pdf)
+
+In 32 paired correction opportunities, Gemini 3.5 Flash-Lite submitted the stale writer's old order three times with the workflow and never without it (two-sided exact p = 0.25). All three changes replaced an existing error. Of the four lost deliveries, none reproduced the stale writer's order. Across all 96 decisions, 51 paid to rebuild the rejected product unchanged and another 23 submitted it directly.
+
 ### A checklist at the submission ceiling
 
 [Transfer report in Chinese](research/benchmark-results/release-v38-checklist-transfer/REPORT.zh-CN.md) · [Matched decisions](research/benchmark-results/release-v38-checklist-transfer/analysis/reader-pairs.csv) · [Reproduce](research/benchmark-results/release-v38-checklist-transfer/README.md#reproduction)

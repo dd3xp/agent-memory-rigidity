@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "offline": true,
+  "model_calls": 0,
+  "commit": "5276e6bf6ddc33e8203f97aaefd87c31da5efe36",
+  "tests": 163,
+  "modules": [
+    "tests.test_checklist37",
+    "tests.test_plan_scaffold",
+    "tests.test_pair36",
+    "tests.test_bank35",
+    "tests.test_bank_exposure",
+    "tests.test_common34",
+    "tests.test_competing_notes",
+    "tests.test_diversity",
+    "tests.test_native_transport",
+    "tests.test_native_tools",
+    "tests.test_split_release",
+    "tests.test_split_forks",
+    "tests.test_split_prices",
+    "tests.test_split_learning",
+    "tests.test_split_efficiency",
+    "tests.test_selective",
+    "tests.test_mirror39",
+    "tests.test_mirror39_public",
+    "tests.test_mirror_correction"
+  ],
+  "python": "3.12.9",
+  "matplotlib": "3.10.8",
+  "inputs": {
+    "plan.json": "23b8b7065f56f509e5ba259803aa9614d2e713b37b759a461514b4cc915c33a9",
+    "model-decisions.json": "db01efe772782940788574508d3bd757bf32e35a7eb6192421ea49bc67dde2f1",
+    "actions.json": "208927de17f3b3c74896b3e2f307a35881c75d9e06ee38040959b3e21c7f289b"
+  },
+  "outputs": {
+    "analysis/costs.json": "c330337655cce58f113f1aaeefa0254ffcf6f2c8013740d5c8a492c61daeb37e",
+    "analysis/decisions.csv": "a011a77530e777bc4ee86e301d40e62cfb2165670ce15ecc70d164790aca72a9",
+    "analysis/learning.json": "a7c365474a91674b7c210109a0732ffedcbb34348b2b001db5fb66a8c2574092",
+    "analysis/paths.json": "eaa02f8dc39401b9e44740a53810f2428be5610efdbdc18ba30e803e5b9c4d01",
+    "analysis/repairs.json": "b4e5416b222a4cac7fdcb3228fd5a33fd0d61d536e3092949d3201277369a2bb",
+    "analysis/scores.json": "80f13cb124430af728956c8d47333afd1fd524599f6418b1c17610edb49d904e",
+    "analysis/strata.json": "6e8eaeba9895ef043b9bea34c66b46a1c98be9de4c979485d83818fe7888c1fc",
+    "figures/manifest.json": "471b906f6b9e6e96772c7f9a9668aeb387e3a61052c02462aca47bdf03aa056b",
+    "figures/repairs.pdf": "6afb334a9ce81ab8fff1a5a882b56d0e24a91a7614de36d70457650e8bd5cb2c",
+    "figures/repairs.png": "b9159d6d915d4aa904e93da9a29ca64f65f5849c9e8e66194e19502f75a1d902"
+  },
+  "independent_checkouts": 2,
+  "attestation_sha256": "99fa3e6f4cdea79afdc269cd2df6f07fef7e48acc220d374c4461cc93748b5a6",
+  "paths": 96,
+  "reproduced_sha256": "9efedf2f59c7685a24ced742cd07c453259bfde090287a0cc59f19ee434506f4"
+}
