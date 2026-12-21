@@ -1,5 +1,7 @@
 # 记忆僵化测评的两个识别问题
 
+[不看旧流程也会改出旧答案吗](blind-repair/README.zh-CN.md)
+
 [如何区别重做刚失败的成品和重新采用旧流程](mirror-correction/README.zh-CN.md)
 
 [旧记录覆盖了哪些做法](../release-v34-common-records/demonstrations/README.zh-CN.md) · [怎样区分重新交对和停止提交](record-bank/README.zh-CN.md)

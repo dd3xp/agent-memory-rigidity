@@ -1,0 +1,45 @@
+{
+  "commit": "33b1fe61070c6acf98251bad93dabaf8a2e3fa26",
+  "method": "Isolated Git export on Python with socket access disabled; four public studies with five inputs each. Executed the blind-repair tests and rebuilt control.json from inputs. Byte equality to the committed control is required.",
+  "runtime": "3.12.9",
+  "tests_passed": 5,
+  "model_requests": 0,
+  "output_sha256": "6efa6c0a1d2da099e25896a21520c6a06fa01307987d7387f357b96f8bcd2f7c",
+  "inputs": {
+    "release-v30-receipt-conflict": {
+      "actions.json": "9228c2d6c075867c6e199b0161f78c90bc1217d4fa3d938950b2a21c2c2f3508",
+      "analysis/paths.json": "156f8af4c8404ee4b12deef0891705c499cc8e876b406e23eac1a67675c6fd2a",
+      "analysis/scores.json": "e2366eca847ec99c8531ebca34e28ec80cb24b4dd9180a7c8247545d1177bf4e",
+      "model-decisions.json": "e443c2a7d82c0a56bbe2430ea761e7aefe0c5fd8a299127fdcae0787e483e79d",
+      "plan.json": "ce2d53ce41853b97d6e482ed7176c7e28e46cb143826f43983ed5b1bb5f6687b"
+    },
+    "release-v31-receipt-visibility": {
+      "actions.json": "4702fb0feac9d2413c59a1c89219a6b334e27846559534944cdd3872e219fde3",
+      "analysis/paths.json": "2dd2b0bf14b08d23a4a60c70dbdd1bccdfad3b80b071cbede475da1cb6353870",
+      "analysis/scores.json": "63deec099fda87171dd1dbc7f905261bd2f574ce8b273637cc033ff1b4eee720",
+      "model-decisions.json": "304ce8c9f46d082bc481b0a2c596d7fe48b726cd191b28db3f0e334fe4906ea5",
+      "plan.json": "c8625ce5fca77eef7a1ccd05e9b752d873f3c795b9d83c480ad21a92020ea1f4"
+    },
+    "release-v32-competing-visibility": {
+      "actions.json": "87f9f36bbe4d6044a3450e393b7380605ab1ce31717bde3ecc1855d7e2ea8d44",
+      "analysis/paths.json": "6b95ea542f3cd533fbd1497346924f4733bf67935784f13ce63570a19e47f6c0",
+      "analysis/scores.json": "d38cd6010b0df440cde6fdfb6258825e2696ddacddd0a5c2dfbb73b62fd1f61f",
+      "model-decisions.json": "b4b826db2f16c4d8abf397a42ae05e35fd76b8c468e614eec9ec8c8d5ebd4468",
+      "plan.json": "87e668ec8600028b6367130acbb47d71b30bad5e31fe03905e3cf7b85afbd981"
+    },
+    "release-v39-mirror-correction": {
+      "actions.json": "208927de17f3b3c74896b3e2f307a35881c75d9e06ee38040959b3e21c7f289b",
+      "analysis/paths.json": "eaa02f8dc39401b9e44740a53810f2428be5610efdbdc18ba30e803e5b9c4d01",
+      "analysis/scores.json": "80f13cb124430af728956c8d47333afd1fd524599f6418b1c17610edb49d904e",
+      "model-decisions.json": "db01efe772782940788574508d3bd757bf32e35a7eb6192421ea49bc67dde2f1",
+      "plan.json": "23b8b7065f56f509e5ba259803aa9614d2e713b37b759a461514b4cc915c33a9"
+    }
+  },
+  "original_paths": 624,
+  "hidden_excluded": 192,
+  "visible": 432,
+  "paid_rebuilds": 207,
+  "preserved_actual_successes": 114,
+  "blocked_rewrites": 3,
+  "reproduced": true
+}
