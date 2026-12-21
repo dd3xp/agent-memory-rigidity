@@ -14,6 +14,8 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [On the same new files](research/benchmark-results/release-v42-third-contract/REPORT.zh-CN.md), Gemini 3.5 Flash-Lite delivered 14 of 16 changed jobs both without a workflow and with a workflow learned from two sides using the same operation. [The paired actions](research/benchmark-results/release-v42-third-contract/analysis/decisions.csv) show two losses and two rescues. Only one loss reproduced the supplied author's old product. A workflow from a different-operation history delivered 16 of 16. Only one of two author groups qualified. The registered contrast between the two histories was inconclusive (two-sided exact p = 0.50). Stable submissions were correct in both arms for all 16 jobs. The number of valid routes stayed fixed across the four menu widths.
 
+The next [offline ledger control](research/benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md) pairs six sets of records. Both ledgers relax the same tolerance. One gains a new valid solution at each level while the other retains just one. The nearest one-edit repair stays the same throughout.
+
 ### Can an obsolete workflow spoil a correct submission?
 
 [Full report in Chinese](research/benchmark-results/release-v41-bound-release/REPORT.zh-CN.md) · [All 128 decisions](research/benchmark-results/release-v41-bound-release/figures/products.pdf) · [Reproduction](research/benchmark-results/release-v41-bound-release/README.md#reproduction)
