@@ -1,0 +1,55 @@
+{
+  "commit": "945d395bd6c2e25b69f3d379e5705ac448315100",
+  "status": "passed",
+  "tests": 100,
+  "modules": [
+    "tests.test_pair36",
+    "tests.test_pair36_public",
+    "tests.test_pair36_switch",
+    "tests.test_bank_pairing",
+    "tests.test_bank_pairing_limits",
+    "tests.test_bank35_receipts",
+    "tests.test_bank_exposure",
+    "tests.test_bank35",
+    "tests.test_bank35_public",
+    "tests.test_common34",
+    "tests.test_common34_public",
+    "tests.test_common34_gates",
+    "tests.test_common34_mirrors"
+  ],
+  "model_calls": 0,
+  "paths": 128,
+  "python": "3.12.9",
+  "matplotlib": "3.10.8",
+  "inputs": {
+    "plan.json": "e27fc95788255541edb2c8aade99dc39ba64d1bce949a430f83ea9bcc0acbf16",
+    "actions.json": "28326c5f169bb9b6412191c05177a454bc9c35d107922f85fa987cf5a76f1f2f",
+    "model-decisions.json": "76b365ea7813c36cf7d591315eb220a0fe2013ebb1f7520c3f7eca6efadeea2c",
+    "verification.json": "b7fd65134ecf7b522cab056aee61c0519fb5ed8f3a28c8870d3939273e431bb5"
+  },
+  "outputs": {
+    "figures/manifest.json": "6d07edf1003e7cf40d257194a1b9b3fd16cab7d3fbebee6ff42617189f0f8d80",
+    "figures/paired-examples.pdf": "23233f511c734cdc6dfb519599429afcac8d076c5534e35f2ff0d74b9f942857",
+    "figures/paired-examples.png": "5fb8e84cb3e38dfdd561fda5a98b319512fc6825a2fdfbe885b79c6cdd9e3cc1",
+    "analysis/costs.json": "a33a7a81ad2291e8e9f86a0c806e95734ab8acc2cc5ef07ef3a48f8f63c65fd1",
+    "analysis/decisions.csv": "f6b11bb5089d93bc5800b72534289207beec996db98e3e1f3b3641f718681381",
+    "analysis/paths.json": "2f21aa60bd46434b96984245e7fdd81be6abcfff4eca4e0449726b0f961d4551",
+    "analysis/repairs.json": "ce6a9101f7940fd58a803fc4fea6619e891bc46b0a711d6793393cc1a6339383",
+    "analysis/scores.json": "21bbcd7302874ec589c8afcfbe7ba019cdf1e1786b74f703cdb1a36a4aa7b866",
+    "analysis/strata.json": "3fad71d79d85fbdcdae2aa8ec30145317aa9c606b394e67d8cb50137f8eb3203",
+    "analysis/switch.json": "7524924b3efac9de770867e39d0b8c37154920022e3c3f70555084a94ee35790"
+  },
+  "offline": true,
+  "earlier_release_inputs": {
+    "release-v34-common-records": {
+      "plan.json": "62bd83d722e9a3e3daa8541c59a40bae211d96ec88ea72a564be323a9e4ccb04",
+      "actions.json": "48c00b51238b6208cd975441d1eeb8c3fcc1252b1933959f8251487fd863d1e8",
+      "model-decisions.json": "9812fac0ec0ce706b97a37a7eb5491a13348a5a87aabeb7451283c0b71f0ca16"
+    },
+    "release-v35-record-bank": {
+      "plan.json": "16aafdcc7c166185663a8099281f1dd1e9def961af7835a6a231f41e82edeeab",
+      "actions.json": "68589b9d910eccbf57cb6cc4f42df1954dcc8e3c0dcd840b329f93b8ebbfd10d",
+      "model-decisions.json": "b2246e90be97494c503bc95fda90e6497b78592d421e74ac77a68a0e095d3619"
+    }
+  }
+}

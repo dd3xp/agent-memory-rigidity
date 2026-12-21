@@ -10,6 +10,14 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### Two complementary examples and an optional workflow
+
+[Results in Chinese](research/benchmark-results/release-v36-paired-examples/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v36-paired-examples/figures/paired-examples.pdf) · [Reproduction](research/benchmark-results/release-v36-paired-examples/README.md#reproduction)
+
+Gemini 3.5 Flash-Lite delivered in 18 of 32 scenes given just two worked examples. Adding a compatible workflow yielded 30/32 deliveries. The two outdated conditions together yielded 60/64. In 13 of the 14 failed no-note decisions the model never submitted a product. Among 36 outdated decisions where the no-note control succeeded, zero products matched the source author's specific error and one matched the competing error. The registered contrast was −1/64 (exact two-sided p = 1). Only one scene was informative about direction.
+
+The exploratory [same-author analysis](research/benchmark-results/release-v36-paired-examples/analysis/switch.json) connects compatible and changed goals across three releases. A switch from a gain to a loss requires opposite no-note outcomes on the two goals. This was possible in only four of sixteen goal pairs in the latest study.
+
 ### What changes when past examples cover every possible order?
 
 [Matched decisions](research/benchmark-results/release-v34-common-records/REPORT.zh-CN.md) · [Two policies, identical paths](research/benchmark-results/release-v34-common-records/demonstrations/README.zh-CN.md) · [Follow-up design checks](research/benchmark-results/identification-controls/record-bank/README.zh-CN.md)
