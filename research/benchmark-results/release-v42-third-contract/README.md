@@ -1,5 +1,11 @@
 # 当前任务完全一样时，哪一种旧流程更容易造成误交？
 
+[已完成的第 42 轮报告](REPORT.zh-CN.md) · [图表](figures/products.pdf) · [逐项决定](analysis/decisions.csv) · [复算](#reproduction)
+
+变化场景中，无流程和同序流程各交对 14/16，异序流程交对 16/16。同序流程下两次从对变错，另有两次从错变对。仅一次损失符合所给流程的旧产品。只有一组作者符合预登记条件，主检验 p = 0.50。
+
+## 冻结时的设计
+
 [第 41 轮](../release-v41-bound-release/REPORT.zh-CN.md)中，12 次损失都发生在旧任务两侧用同一种顺序、新任务两侧顺序不同的场景。旧实验只有两种顺序，每次只变一侧。这两个因素必然一起变化。
 
 本轮固定新任务与过期的那一侧，比较两种来源的自写流程。用 0 表示取最后一条记录后检查可见标志，1 表示先选可见记录再取最后一条，2 表示取最后一条且无需检查标志。两位旧作者都没见过 2。
@@ -36,3 +42,28 @@
 python -m unittest tests.test_third_view tests.test_third42_design
 python -m rigidity_benchmark.third42_qualification fresh-qualification.json
 ```
+
+## Reproduction
+
+The public inputs contain bounded learning commands, enrollment flags, submitted fields, terminal states, per-attempt token counts and hashes. They exclude free text, requests and raw replies. The original sealed records were verified privately. The independent public reconstruction begins with the permitted choices and cannot authenticate private text. The fixed executor is in [executor-source.zip](executor-source.zip), with [source hashes](source-manifest.json) and a [zero-call qualification](execution-qualification.json).
+
+Run from the repository root. The plotting command requires matplotlib. Use a fresh output directory.
+
+```sh
+src=research/benchmark-results/release-v42-third-contract
+out="$(mktemp -d)"
+cp "$src/plan.json" "$src/actions.json" "$src/model-decisions.json" "$out/"
+python -B -m unittest tests.test_third_view tests.test_third42_design tests.test_third42 tests.test_third42_public tests.test_third42_audit
+python -B -m rigidity_benchmark.third42_public "$out" "$out/analysis"
+python -B -m rigidity_benchmark.third42_audit "$out" "$out/analysis/route-checks.json"
+python -B -m rigidity_benchmark.third42_figure "$out" "$out/figures"
+diff -r "$src/analysis" "$out/analysis"
+```
+
+Treat goal, product and old as **strings** in [decisions.csv](analysis/decisions.csv). The east and west digits refer to replay then select (0), select then replay (1), and replay all (2). An absent product is blank. Writer IDs denote acquisition histories. Each changed scene shares its no-note control. The signed difference is calculated once per scene. The eight entries in `joint` use delivery bits in no-note, uniform-past, mixed-past order. The two repeat indicators use uniform-past then mixed-past. All numeric work units exclude token counts. A failed attempt with no reported usage stays unknown.
+
+The [route checks](analysis/route-checks.json) are descriptive. They enumerate each scene's eight routes and nine recipes. On each fully submitted changed triple, give the uniform author's old recipe coordinate +1, the mixed author's −1, and other products 0. Subtract the coordinate under the mixed note from the coordinate under the uniform note. Returning the same pair twice yields zero, repeating both assigned past pairs yields +2. A zero primary score can coexist with either pattern. Missing products are excluded from this diagnostic distribution only. No additional effect tests were run.
+
+[Receipt checks](verification.json) · [Reproduction hashes](reproduction.json) · [Costs and coverage](analysis/costs.json) · [Every term of the test](analysis/scores.json) · [Strata](analysis/strata.json) · [Public learning paths](analysis/learning.json)
+
+The reproduction file records the executor publication and the added analysis files by digest. Rendering bytes can vary by font or matplotlib version.

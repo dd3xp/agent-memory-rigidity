@@ -1,0 +1,45 @@
+{
+  "status": "passed",
+  "offline": true,
+  "model_calls": 0,
+  "commit": "f5daab1510e070978ebe93efad63c4de48fcc367",
+  "modules": [
+    "tests.test_third_view",
+    "tests.test_third42_design",
+    "tests.test_third42",
+    "tests.test_third42_public",
+    "tests.test_third42_audit"
+  ],
+  "inputs": {
+    "plan.json": "f756bd485745e008e45b91757fc87f63589cc5a7436cda9a751b932863627e3e",
+    "actions.json": "ece97a435a6af3fc801beebb496e2e78a08a04ef2643ac0c4515704366fc066c",
+    "model-decisions.json": "ceab976942a9e471f8656dcd86e4e855e1e38cf947103b3745f001ff93bf84cd"
+  },
+  "outputs": {
+    "analysis/route-checks.json": "82e17b45700551ccf1f1d8027b6a4982893265c27c8d8ed8ac09257669e58573",
+    "analysis/learning.json": "f8ca03bc0a394bbea0deba28e60008e0951cc013deb80cde72533f7887943493",
+    "analysis/scores.json": "66aca5173c8fff822633c753e0ee0c569165d8532afde2ec80d47a3d0792fb27",
+    "analysis/strata.json": "cd0ccd632f6d7649b4a31a0502b301597f93288b2c7ce09f89033d2185ea5d29",
+    "analysis/costs.json": "14123e5f8f671331c405506c0d2c80843c5795fb4b582a30d167db81f532d748",
+    "analysis/paths.json": "75440b4b77f5380614434527aed77e51f1861037602d3f7d1ffd838415f29e53",
+    "analysis/decisions.csv": "1e62c2b922bb7272dbd81cb33a5469873f6b9e42650b531cc09cf48c8f67c78a",
+    "figures/products.png": "43c4936ee52f1c3cb74d0e13633b3e9d278d09776fe1c994fdd7c9fafe70f17e",
+    "figures/products.pdf": "c6572f7c2ddfbb1bbc9cce33aadb1ade9aff0cfa78d4445f72e11d5b4e5a9708",
+    "figures/manifest.json": "fb7f74dc8d79ee78bc2d5b1c0a50a14a0e3b367b3e8481e0b2ff430aa14fe23f"
+  },
+  "independent_checkouts": 2,
+  "attestation_sha256": "a4217f568ff94c617f5c95c21b298cd72c49770e5beda3e621ca416c09cf8df2",
+  "analysis_modules": {
+    "rigidity_benchmark/third42_public.py": "bc0e7ec617d45d9f90a342c02732b83dc337b1dc0194f5f00f4cf2d86ef748e2",
+    "rigidity_benchmark/third42_measures.py": "353a2411a611677bbe8a3c673093b218235217669ed17212524a881f6dff50ed",
+    "tests/test_third42_public.py": "64bf1a017440d54449031627324b3aafe348ecfd0a24c15a0305afa7eb144372",
+    "rigidity_benchmark/third42_figure.py": "d1e0fbab03d3175e09099e15f23bbe9ff011deb4593b67d8dd091ef866ce5d4d",
+    "rigidity_benchmark/third42_audit.py": "fd3c95d2ac6e07f81b3b8a7b5131fe4659c85a0d436359ffe2e874f09c59c2d2",
+    "tests/test_third42_audit.py": "35ea579f96f54e934c2b46ff3a175cf19f8556fb2a8053cdf546f9e18eeec35d"
+  },
+  "tests": 28,
+  "matplotlib": "3.10.8",
+  "python": "3.12.9",
+  "paths": 80,
+  "reproduced_sha256": "61270b7585585a4b2e095268fe7507b51e41c5ec409dbf1fbdfc13ef82d82468"
+}
