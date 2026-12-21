@@ -10,6 +10,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### Submission with and without a three-step checklist
+
+[Chinese report](research/benchmark-results/release-v37-checklist/REPORT.zh-CN.md) · [All 128 decisions](research/benchmark-results/release-v37-checklist/figures/checklist.pdf) · [Reproduction](research/benchmark-results/release-v37-checklist/README.md#reproduction)
+
+With the same two partial examples and no workflow, Gemini 3.5 Flash-Lite submitted a product in 22 of 32 scenes without the checklist and 30 with it (10 gains, 2 losses, exact two-sided p = 0.03857). The checklist provided no processing arguments. Six of the eight net gains came from the two-method menu. The checklist alone recovered all ten deliveries rescued by the workflow alone. We observed no author who benefited under stable requirements and lost delivery when both requirements changed. Only five authors had an opportunity to show this reversal without the checklist, and none had one with it.
+
 ### Two complementary examples and an optional workflow
 
 [Results in Chinese](research/benchmark-results/release-v36-paired-examples/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v36-paired-examples/figures/paired-examples.pdf) · [Reproduction](research/benchmark-results/release-v36-paired-examples/README.md#reproduction)

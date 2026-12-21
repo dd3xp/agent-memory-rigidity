@@ -1,0 +1,83 @@
+{
+  "commit": "d95833867ad8822be251e8f01192fff8a9601511",
+  "status": "passed",
+  "tests": 160,
+  "modules": [
+    "tests.test_checklist37",
+    "tests.test_plan_scaffold",
+    "tests.test_pair36",
+    "tests.test_bank35",
+    "tests.test_bank_exposure",
+    "tests.test_common34",
+    "tests.test_competing_notes",
+    "tests.test_diversity",
+    "tests.test_native_transport",
+    "tests.test_native_tools",
+    "tests.test_split_release",
+    "tests.test_split_forks",
+    "tests.test_split_prices",
+    "tests.test_split_learning",
+    "tests.test_split_efficiency",
+    "tests.test_selective",
+    "tests.test_checklist37_public",
+    "tests.test_plan_endpoints",
+    "tests.test_pair36_public",
+    "tests.test_checklist37_edits"
+  ],
+  "model_calls": 0,
+  "paths": 128,
+  "python": "3.12.9",
+  "matplotlib": "3.10.8",
+  "inputs": {
+    "plan.json": "13afa63e6dc2d1a2ab6c64e10ea49257ed8efa53792f35a383364d4697b626e4",
+    "actions.json": "6472eca998e6ee90dc7ef0dc0020983447c1da99445d4f3873eaf4c6d11dac8f",
+    "model-decisions.json": "d2d2d6de8f380165e7092f694e4b6f1e4e23f6f465bab17f716608ff8b23e232"
+  },
+  "outputs": {
+    "figures/checklist.pdf": "5b7d24f9b5f8ad8db9fa4d64db6852b981a6577a46ace3651aff48893150da4c",
+    "figures/checklist.png": "973b1f8fe2ecdeb9575a31741071495193a4f6e7806b30d6990dd3408294b3c1",
+    "figures/manifest.json": "41bf9b804a0331194e7d15c30fa0865f5c0f486ff41a644fbdd0553bf47f0687",
+    "analysis/costs.json": "f30ce414b516cbfade2e365a5a9c9515277c03deade9864518491a96faa86a75",
+    "analysis/decisions.csv": "6b1faa5bb9027484be7820e39b932b35d3f21dcc8149133b7af3c48020452637",
+    "analysis/edits.json": "3ba70d217944c990009a4b1d6ae14d4faf6886f8edc24d2a2b5c8421ba5858a0",
+    "analysis/paths.json": "c0b299c0a48b59e3d87bcd19dd83aff6be420a3e292fc4d088dbd739cd11926d",
+    "analysis/scores.json": "15efb8180f0e2640c6d5863408086b9d7334f178d6653de0075a8db84076a1db",
+    "analysis/strata.json": "7e58101754a4f98807420b997b4c69266ff1b22d53734e60c70e8bd5f6a444a6"
+  },
+  "offline": true,
+  "split_checkouts": [
+    {
+      "commit": "8dcfcafd5d462d7fcc17848c141fce723b6aa36b",
+      "tests": 156,
+      "modules": [
+        "tests.test_checklist37",
+        "tests.test_plan_scaffold",
+        "tests.test_pair36",
+        "tests.test_bank35",
+        "tests.test_bank_exposure",
+        "tests.test_common34",
+        "tests.test_competing_notes",
+        "tests.test_diversity",
+        "tests.test_native_transport",
+        "tests.test_native_tools",
+        "tests.test_split_release",
+        "tests.test_split_forks",
+        "tests.test_split_prices",
+        "tests.test_split_learning",
+        "tests.test_split_efficiency",
+        "tests.test_selective",
+        "tests.test_checklist37_public",
+        "tests.test_plan_endpoints",
+        "tests.test_pair36_public"
+      ]
+    },
+    {
+      "commit": "d95833867ad8822be251e8f01192fff8a9601511",
+      "tests": 4,
+      "modules": [
+        "tests.test_checklist37_edits"
+      ]
+    }
+  ],
+  "attestation_sha256": "4807fd286618f8041474ffd45f8702b54ff8d77677d39d87137759ee0b7edbb5"
+}

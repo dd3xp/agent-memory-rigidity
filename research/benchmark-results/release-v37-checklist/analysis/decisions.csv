@@ -1,0 +1,129 @@
+slot,block,writer,scene,width,changed,arm,position,within,reference,target,first_example,first_site,first_method,route,prefix,executed,terminal,wrong_sides,stop,scheduled_correct,scheduled_pair,min_suffix_actions,inserted_read,efficient,excess,catalog,total,pipe_required,submitted,absolute,delivered,product,work,input_tokens,output_tokens,reasoning_tokens
+formal-4001,1,4,0,3,True,F0,1,1,3,0,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1071,2775,2730
+formal-4002,1,4,0,3,True,F1,2,2,3,0,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1093,2227,2181
+formal-4003,1,4,0,3,True,O1,3,3,3,0,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1249,1885,1840
+formal-4004,1,4,0,3,True,O0,4,4,3,0,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1227,3051,3006
+formal-4005,1,4,1,3,False,O1,5,1,3,3,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1249,5780,5735
+formal-4006,1,4,1,3,False,F1,6,2,3,3,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1093,1747,1702
+formal-4007,1,4,1,3,False,F0,7,3,3,3,west,w2,materialize,,,3,execute,,ended,True,3,1,,False,,768,13056,False,False,,False,absent,12288,1071,3491,3450
+formal-4008,1,4,1,3,False,O0,8,4,3,3,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1227,2055,2010
+formal-4009,1,3,2,4,True,O1,9,1,2,1,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,1,,,True,0,768,13056,True,True,1,True,delivered,12288,1238,3930,3884
+formal-4010,1,3,2,4,True,F0,10,2,2,1,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1075,2799,2754
+formal-4011,1,3,2,4,True,O0,11,3,2,1,west,w1,advance,w1/advance,read w1/0 ; read w1/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1216,5265,5221
+formal-4012,1,3,2,4,True,F1,12,4,2,1,west,w2,materialize,,,2,execute,,ended,,,2,,False,,768,12544,False,False,,False,absent,11776,1097,1751,1725
+formal-4013,1,2,3,2,False,O0,13,1,1,1,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1232,7908,7863
+formal-4014,1,2,3,2,False,F1,14,2,1,1,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1093,2963,2918
+formal-4015,1,2,3,2,False,O1,15,3,1,1,east,w1,advance,w1/advance,read w1/0 ; read w1/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1254,7904,7860
+formal-4016,1,2,3,2,False,F0,16,4,1,1,east,w1,advance,,,2,execute,,ended,,,2,,False,,768,12544,False,False,,False,absent,11776,1071,1578,1552
+formal-4017,1,3,4,4,False,O0,17,1,2,2,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1216,1948,1903
+formal-4018,1,3,4,4,False,O1,18,2,2,2,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1238,1930,1885
+formal-4019,1,3,4,4,False,F0,19,3,2,2,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1075,3478,3433
+formal-4020,1,3,4,4,False,F1,20,4,2,2,east,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1097,2899,2854
+formal-4021,1,1,5,1,True,O1,21,1,0,3,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1263,2760,2715
+formal-4022,1,1,5,1,True,O0,22,2,0,3,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1241,3130,3085
+formal-4023,1,1,5,1,True,F0,23,3,0,3,east,w3,materialize,w3/materialize,read w3/0 ; read w3/1,4,execute,both,rejected,False,0,,,False,,768,13056,False,True,0,False,old,12288,1077,7906,7861
+formal-4024,1,1,5,1,True,F1,24,4,0,3,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1099,1621,1576
+formal-4025,1,2,6,2,True,O0,25,1,1,2,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1232,2337,2292
+formal-4026,1,2,6,2,True,F1,26,2,1,2,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1093,3098,3053
+formal-4027,1,2,6,2,True,F0,27,3,1,2,west,w1,advance,,,1,execute,,ended,,,3,,False,,768,6656,False,False,,False,absent,5888,1071,3649,3631
+formal-4028,1,2,6,2,True,O1,28,4,1,2,west,w2,materialize,w2/materialize,read w2/0 ; read w2/1,4,execute,west,rejected,False,3,,,False,,768,13056,True,True,3,False,other,12288,1254,1358,1312
+formal-4029,1,1,7,1,False,O1,29,1,0,0,west,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1263,1708,1662
+formal-4030,1,1,7,1,False,F0,30,2,0,0,west,w3,materialize,w3/materialize,read w3/0 ; read w3/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1077,3793,3748
+formal-4031,1,1,7,1,False,F1,31,3,0,0,west,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1099,2359,2314
+formal-4032,1,1,7,1,False,O0,32,4,0,0,west,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1241,3602,3557
+formal-4033,2,6,8,2,False,F0,1,1,0,0,east,w0,lookup,,,7,execute,,ended,,,3,,False,,768,24320,False,False,,False,absent,23552,1071,2394,2340
+formal-4034,2,6,8,2,False,F1,2,2,0,0,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1093,3143,3098
+formal-4035,2,6,8,2,False,O1,3,3,0,0,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1267,2278,2233
+formal-4036,2,6,8,2,False,O0,4,4,0,0,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1245,2451,2406
+formal-4037,2,8,9,1,False,O0,5,1,1,1,west,w0,materialize,w5/materialize,read w0/0 ; read w0/1 ; materialize replay_then_select select_then_replay ; reset ; read w2/0 ; read w2/1 ; materialize replay_then_select select_then_replay ; reset ; read w4/0 ; read w4/1 ; materialize replay_then_select select_then_replay ; reset ; read w5/0 ; read w5/1,16,execute,neither,published,True,1,,,False,36864,768,49920,False,True,1,True,delivered,49152,1237,8010,7860
+formal-4038,2,8,9,1,False,O1,6,2,1,1,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1259,1751,1706
+formal-4039,2,8,9,1,False,F1,7,3,1,1,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1099,1851,1806
+formal-4040,2,8,9,1,False,F0,8,4,1,1,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1077,1504,1459
+formal-4041,2,7,10,3,True,F1,9,1,2,1,east,w5,anti_join,,,2,execute,,rejected_method,True,1,3,delivered,False,,768,6656,False,False,,False,absent,5888,1097,7900,7862
+formal-4042,2,7,10,3,True,O1,10,2,2,1,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1250,2279,2234
+formal-4043,2,7,10,3,True,F0,11,3,2,1,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1075,3463,3418
+formal-4044,2,7,10,3,True,O0,12,4,2,1,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1228,3327,3282
+formal-4045,2,5,11,4,False,F0,13,1,3,3,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1075,7908,7863
+formal-4046,2,5,11,4,False,F1,14,2,3,3,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1097,4651,4606
+formal-4047,2,5,11,4,False,O1,15,3,3,3,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1245,2461,2416
+formal-4048,2,5,11,4,False,O0,16,4,3,3,east,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1223,5861,5816
+formal-4049,2,6,12,2,True,O0,17,1,0,3,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1245,3280,3235
+formal-4050,2,6,12,2,True,F0,18,2,0,3,west,w0,lookup,,,3,execute,,rejected_method,True,3,3,delivered,False,,768,6656,False,False,,False,absent,5888,1071,7903,7863
+formal-4051,2,6,12,2,True,F1,19,3,0,3,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1093,3545,3500
+formal-4052,2,6,12,2,True,O1,20,4,0,3,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1267,2789,2744
+formal-4053,2,5,13,4,True,F0,21,1,3,0,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1075,3130,3084
+formal-4054,2,5,13,4,True,O1,22,2,3,0,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1245,2418,2373
+formal-4055,2,5,13,4,True,O0,23,3,3,0,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1223,3718,3673
+formal-4056,2,5,13,4,True,F1,24,4,3,0,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1097,2468,2422
+formal-4057,2,8,14,1,True,O1,25,1,1,2,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1259,1770,1724
+formal-4058,2,8,14,1,True,F0,26,2,1,2,east,w0,materialize,,,3,execute,,ended,True,2,1,,False,,768,13056,False,False,,False,absent,12288,1077,2461,2420
+formal-4059,2,8,14,1,True,F1,27,3,1,2,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1099,1684,1639
+formal-4060,2,8,14,1,True,O0,28,4,1,2,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1237,2129,2084
+formal-4061,2,7,15,3,False,O0,29,1,2,2,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1228,2144,2099
+formal-4062,2,7,15,3,False,F0,30,2,2,2,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1075,2735,2690
+formal-4063,2,7,15,3,False,O1,31,3,2,2,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1250,2618,2573
+formal-4064,2,7,15,3,False,F1,32,4,2,2,west,w4,materialize,w4/materialize,read w4/0 ; read w4/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1097,3489,3444
+formal-4065,3,12,16,2,False,O0,1,1,2,2,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1210,3166,3121
+formal-4066,3,12,16,2,False,O1,2,2,2,2,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1232,3283,3237
+formal-4067,3,12,16,2,False,F0,3,3,2,2,west,w1,anti_join,,,2,execute,,rejected_method,True,2,3,delivered,False,,768,6656,False,False,,False,absent,5888,1083,7905,7867
+formal-4068,3,12,16,2,False,F1,4,4,2,2,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1105,2907,2862
+formal-4069,3,12,17,2,True,O1,5,1,2,1,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1232,4838,4793
+formal-4070,3,12,17,2,True,F0,6,2,2,1,east,w1,anti_join,w1/anti_join,read w1/0 ; read w1/1,4,execute,neither,published,True,1,,,True,0,768,13056,True,True,1,True,delivered,12288,1083,7912,7865
+formal-4071,3,12,17,2,True,O0,7,3,2,1,east,w2,anti_join,w2/anti_join,read w2/0 ; read w2/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1210,7910,7864
+formal-4072,3,12,17,2,True,F1,8,4,2,1,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1105,1851,1806
+formal-4073,3,10,18,3,True,O0,9,1,0,3,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1233,4153,4108
+formal-4074,3,10,18,3,True,O1,10,2,0,3,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1255,2276,2231
+formal-4075,3,10,18,3,True,F1,11,3,0,3,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1101,2356,2311
+formal-4076,3,10,18,3,True,F0,12,4,0,3,west,w1,anti_join,w1/anti_join,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1079,7908,7862
+formal-4077,3,9,19,4,False,F1,13,1,1,1,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1097,1760,1715
+formal-4078,3,9,19,4,False,F0,14,2,1,1,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1075,2191,2146
+formal-4079,3,9,19,4,False,O1,15,3,1,1,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,1,,,True,0,768,13056,True,True,1,True,delivered,12288,1231,1805,1759
+formal-4080,3,9,19,4,False,O0,16,4,1,1,west,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1209,2920,2875
+formal-4081,3,9,20,4,True,F0,17,1,1,2,east,w7,materialize,w7/materialize,reset ; read w7/0 ; read w7/1,5,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1075,7910,7861
+formal-4082,3,9,20,4,True,O0,18,2,1,2,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1209,2051,2006
+formal-4083,3,9,20,4,True,O1,19,3,1,2,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1231,2335,2289
+formal-4084,3,9,20,4,True,F1,20,4,1,2,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1097,1396,1350
+formal-4085,3,11,21,1,True,O0,21,1,3,0,west,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1229,2411,2365
+formal-4086,3,11,21,1,True,F0,22,2,3,0,west,w6,materialize,w6/materialize,read w6/0 ; read w6/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1077,7909,7864
+formal-4087,3,11,21,1,True,O1,23,3,3,0,west,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1251,2902,2857
+formal-4088,3,11,21,1,True,F1,24,4,3,0,west,w1,materialize,w1/materialize,reset ; read w1/0 ; read w1/1,5,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1099,7909,7860
+formal-4089,3,10,22,3,False,F0,25,1,0,0,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1079,7756,7711
+formal-4090,3,10,22,3,False,F1,26,2,0,0,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1101,2324,2279
+formal-4091,3,10,22,3,False,O1,27,3,0,0,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1255,3617,3572
+formal-4092,3,10,22,3,False,O0,28,4,0,0,east,w7,materialize,w7/materialize,read w7/0 ; read w7/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1233,2767,2722
+formal-4093,3,11,23,1,False,O0,29,1,3,3,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1229,7909,7864
+formal-4094,3,11,23,1,False,F1,30,2,3,3,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1099,1511,1466
+formal-4095,3,11,23,1,False,F0,31,3,3,3,east,w6,materialize,w6/materialize,read w6/0 ; read w6/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1077,7908,7863
+formal-4096,3,11,23,1,False,O1,32,4,3,3,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1251,2184,2139
+formal-4097,4,16,24,2,False,O1,1,1,3,3,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1250,1892,1847
+formal-4098,4,16,24,2,False,O0,2,2,3,3,west,w0,materialize,,,3,execute,,ended,True,3,1,,False,,768,13056,False,False,,False,absent,12288,1228,2603,2562
+formal-4099,4,16,24,2,False,F1,3,3,3,3,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1093,2271,2226
+formal-4100,4,16,24,2,False,F0,4,4,3,3,west,w0,materialize,,,8,execute,,ended,,,4,,False,,768,24320,False,False,,False,absent,23552,1071,2076,2018
+formal-4101,4,15,25,4,True,F0,5,1,0,3,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1075,5486,5441
+formal-4102,4,15,25,4,True,F1,6,2,0,3,east,w0,materialize,w0/materialize,reset ; read w0/0 ; read w0/1,5,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1097,4543,4494
+formal-4103,4,15,25,4,True,O0,7,3,0,3,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,3,,,True,0,768,13056,True,True,3,True,delivered,12288,1230,1998,1952
+formal-4104,4,15,25,4,True,O1,8,4,0,3,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,3,,,True,0,768,13056,False,True,3,True,delivered,12288,1252,1501,1456
+formal-4105,4,13,26,3,True,O1,9,1,1,2,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1236,3888,3843
+formal-4106,4,13,26,3,True,F0,10,2,1,2,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1071,2454,2408
+formal-4107,4,13,26,3,True,F1,11,3,1,2,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1093,1805,1759
+formal-4108,4,13,26,3,True,O0,12,4,1,2,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1214,2544,2499
+formal-4109,4,13,27,3,False,O1,13,1,1,1,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1236,3140,3095
+formal-4110,4,13,27,3,False,O0,14,2,1,1,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1214,1405,1360
+formal-4111,4,13,27,3,False,F0,15,3,1,1,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,True,True,1,True,delivered,12288,1071,1388,1342
+formal-4112,4,13,27,3,False,F1,16,4,1,1,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1093,2125,2080
+formal-4113,4,16,28,2,True,F1,17,1,3,0,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1093,1987,1942
+formal-4114,4,16,28,2,True,O0,18,2,3,0,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1228,5855,5810
+formal-4115,4,16,28,2,True,O1,19,3,3,0,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1250,3274,3229
+formal-4116,4,16,28,2,True,F0,20,4,3,0,east,w6,advance,w6/advance,read w6/0 ; read w6/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1071,6570,6525
+formal-4117,4,14,29,1,True,F0,21,1,2,1,west,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1077,7905,7860
+formal-4118,4,14,29,1,True,O0,22,2,2,1,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1226,1368,1323
+formal-4119,4,14,29,1,True,F1,23,3,2,1,west,w6,materialize,w6/materialize,read w6/0 ; read w6/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1099,6421,6376
+formal-4120,4,14,29,1,True,O1,24,4,2,1,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,1,,,True,0,768,13056,False,True,1,True,delivered,12288,1248,1539,1494
+formal-4121,4,14,30,1,False,O1,25,1,2,2,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,True,True,2,True,delivered,12288,1248,1182,1136
+formal-4122,4,14,30,1,False,F1,26,2,2,2,east,w1,materialize,w1/materialize,read w1/0 ; read w1/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1099,7263,7218
+formal-4123,4,14,30,1,False,F0,27,3,2,2,east,w6,materialize,,,2,execute,,rejected_method,True,2,3,delivered,False,,768,6656,False,False,,False,absent,5888,1077,5770,5733
+formal-4124,4,14,30,1,False,O0,28,4,2,2,east,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,2,,,True,0,768,13056,False,True,2,True,delivered,12288,1226,2416,2371
+formal-4125,4,15,31,4,False,O1,29,1,0,0,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1252,2126,2081
+formal-4126,4,15,31,4,False,O0,30,2,0,0,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,0,,,True,0,768,13056,False,True,0,True,delivered,12288,1230,2342,2297
+formal-4127,4,15,31,4,False,F1,31,3,0,0,west,w0,materialize,w0/materialize,read w0/0 ; read w0/1,4,execute,neither,published,True,0,,,True,0,768,13056,True,True,0,True,delivered,12288,1097,1375,1329
+formal-4128,4,15,31,4,False,F0,32,4,0,0,west,w0,materialize,,,13,execute,,rejected_method,True,0,4,,False,,768,47872,False,False,,False,absent,47104,1075,3607,3498
