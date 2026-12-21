@@ -1,0 +1,66 @@
+{
+  "study": "release-v36-paired-examples",
+  "parent_commit": "21307aa6d7894ee9d19f17736596a67e7cb41879",
+  "seed": 368449390,
+  "draws": {
+    "heldout": 368449390,
+    "template": 57,
+    "order": 557641363399191984,
+    "swap": 3761450722
+  },
+  "plan_sha256": "e27fc95788255541edb2c8aade99dc39ba64d1bce949a430f83ea9bcc0acbf16",
+  "canonical_plan_sha256": "336bd1a7f8675334bc769ee333cc59bdd637ddd779c0a7fe1dea198fd0f048bd",
+  "budget": {
+    "model": "gemini-3.5-flash-lite",
+    "same_native_route": true,
+    "high_requested": true,
+    "panels": 4,
+    "histories": 16,
+    "learning": 0,
+    "scenes": 32,
+    "decision_slots": 128,
+    "maximum_logical": 128,
+    "maximum_physical_sends": 144,
+    "maximum_workers": 4,
+    "maximum_output_tokens": 8192,
+    "maximum_request_body_bytes": 32768,
+    "infrastructure_wait_seconds": 604800,
+    "actions_left": 19,
+    "decisions_left": 1,
+    "widths": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "arms": [
+      "fixed_history",
+      "matched",
+      "east",
+      "west"
+    ],
+    "existing_histories": 16,
+    "stale_pairs": 32,
+    "exposure_modes": [
+      "parts_only"
+    ],
+    "new_learning": 0
+  },
+  "question": "Can switching only which outdated workflow is supplied shift actual products to the corresponding author's wrong side when the same two successful episodes suffice by composition and the no-note control can deliver?",
+  "rationale": "Exact joint examples sufficed in the full v35 bank. Here each side is identifiable but the joint product never appears. There is no concurrent exact-example arm.",
+  "design": "Use four v35 note panels, both adjacent current targets per panel, four widths at each target. One fresh physical file set per panel, shared across targets and widths, 4 sites/8 shortest routes. Change no budgets. Use v35 target pairs and menu bindings. Independently permute across windows. Sample one of 90 balanced position templates before any model decision. Within each of 32 scenes hold the ordered pair of demonstrations fixed across F/M/E/W. Only the saved note varies. Each task can receive a separate one-turn action plan after a paid catalog. Keep menu width and operation rules separate. With changing targets the record banks also change. Do not claim a constant-bank longitudinal intervention.",
+  "reuse": "Only verified v34 acquisition (16 real workflows, 29/32 delivered). Take one disjoint donor panel per note panel in a fixed cyclic shift, no selection on evaluation outcomes. For each prior order use the earliest actual success per donor. Its public view contract and actual final materialization plus delivered status only, no private or positional labels, old workspace names or hints. Old 0011 has a reset, use the last published operation. Validate against original observed history. Projected displays identical for every donor panel. Both E and W examples appear, identical order for F/M/E/W. No change to the old notes. Check fresh file seeds against prior material and exact request overlap. Preserve originals privately.",
+  "scope": "One bounded Gemini 3.5 Flash-Lite native evaluation-only batch. Keep evidence from every attempt. No optional decision slots. No new authoring. Do not schedule a second competing layout.",
+  "identification": "Old target order defined by previous actual final publication, not note wording. The signed paired E/W contrast gates on F delivering and removes common first- or last-example copying. Always show gains and losses, unsigned and ungated counts, actual final product, non-submissions, duplicate or invalid workspace names, method choice, missed cheaper opportunities, work and token costs. Target-specific examples always absent. No effect of presence of exact example, processing threshold, internal use, individual rereading, model transfer, or author population generalization is identified. Changing a binary pairing while preserving both margins necessarily changes wrong-side example support.",
+  "primary": "Proposed single primary: for each scene if the no-note decision delivered, take contrast(target,east_product,west_product), else zero. +1 east-only mistake, -1 west-only, 0 otherwise including no product, subtract west-arm vote from east-arm vote. Always normalize by 64, 32 conditional E/W swaps. Require positive signed numerator and two-sided exact p<=.05. Sharp null and no interference. No pooling with v34/v35 or alternate run; count own and opposite matches separately. Also predefine descriptive matched vs absent, lost and gained deliveries, arms with same order but different notes, route/operation fixes on actual graph, order and menu strata. Preserve negatives. No threshold inference. Original shared order, exactness of visible input and no private leakage checked by code before calls.",
+  "assignment": "One draw before any evaluation. Base file seed uniform on [360000000,369999996], then panel offset. Template indexed from zero in 90 lexicographically ordered combinations. A separate 60-bit ordering seed permutes windows and chooses F/M positions. Thirty-two independent fair bits swap E and W within remaining positions. Store order seed as an exact integer.",
+  "secondary": "Descriptive only. Report delivery losses and gains, directed and opposite products, both-wrong and no-product outcomes, additional graph work, fixes, positions, repeated source, methods and cost. Show role reversals descriptively. No new samples based on direction, efficacy or significance.",
+  "input_checks": {
+    "prior_release_plan_seed_values": 430,
+    "fresh_packets": 28,
+    "constant_packet": 1,
+    "prior_v34_v35_unique_payloads": 366,
+    "overlap": 0,
+    "distinct_payloads": 128
+  }
+}
