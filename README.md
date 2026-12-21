@@ -10,6 +10,14 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### A checklist at the submission ceiling
+
+[Transfer report in Chinese](research/benchmark-results/release-v38-checklist-transfer/REPORT.zh-CN.md) · [Matched decisions](research/benchmark-results/release-v38-checklist-transfer/analysis/reader-pairs.csv) · [Reproduce](research/benchmark-results/release-v38-checklist-transfer/README.md#reproduction)
+
+GPT-6 Luna received the same 128 user inputs as Gemini in v37. Without a workflow, it submitted 31/32 products with the checklist and 31/32 without (one gain and one loss, exact p = 1). Even a perfect checklist could add only one submission. On changed goals, none of the 32 decisions with a Gemini workflow produced the full old order pair.
+
+In a post hoc cost analysis, the checklist reduced reported reasoning tokens in 44 of 64 matched decisions. The total fell from 28,651 to 19,071. In 41 pairs with successful, identical execution paths, 30 used fewer reasoning tokens. That subset depends on the actions taken. Its result describes resource use and cannot identify an internal memory process.
+
 ### Submission with and without a three-step checklist
 
 [Chinese report](research/benchmark-results/release-v37-checklist/REPORT.zh-CN.md) · [All 128 decisions](research/benchmark-results/release-v37-checklist/figures/checklist.pdf) · [Reproduction](research/benchmark-results/release-v37-checklist/README.md#reproduction)
