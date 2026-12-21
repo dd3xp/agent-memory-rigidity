@@ -1,5 +1,7 @@
 # 记忆僵化测评的两个识别问题
 
+[合格加工方案多，旧流程就更容易修正吗？四档开放度和一步可达的解](rollup-geometry/README.zh-CN.md)
+
 [自动读全文件和提交后还会选错吗？接口与离线核验](bound-release/README.zh-CN.md)
 
 [同一份旧流程是在哪一步从帮忙变成拖累的](note-reversal/README.zh-CN.md) · [按作者和方法数展开](note-reversal/reversals.pdf)
