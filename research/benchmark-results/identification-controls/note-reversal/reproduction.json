@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "exploratory": true,
+  "offline": true,
+  "model_calls": 0,
+  "commit": "2cabc955b6a7a6e950462978835c63509c1dfbe1",
+  "modules": [
+    "tests.test_note_reversal_routes",
+    "tests.test_note_reversal",
+    "tests.test_crossed_mirrors",
+    "tests.test_competing_notes",
+    "tests.test_common34_mirrors",
+    "tests.test_pair36_switch",
+    "tests.test_submission_selection"
+  ],
+  "isolated_checkouts": 2,
+  "all_local_outcome_tables_checked": 4096,
+  "author_width_conditions": 208,
+  "verified_decisions": 800,
+  "tests": 38,
+  "matplotlib": "3.10.8",
+  "outputs": {
+    "control.json": "81eef743770ecadbe6c1b7001dbd36737f1f9f1102533210afac8fc1a245457d",
+    "reversals.pdf": "2062ec99a3fe30ae254bb73425d370211496690d63ac315f33f3e1c4154f6713",
+    "reversals.png": "9ba13583a0af2ef7c412471bbde4f4eb305cf487b2cd5cbb1aef4d998dde1d23",
+    "routes.json": "fb91fecbbcff04100bad6ce744d7c73477f41229b0673086a487794085bc7625"
+  }
+}

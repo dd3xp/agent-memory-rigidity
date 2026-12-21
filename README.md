@@ -10,6 +10,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### What did the helpful note fix?
+
+[Same-writer contrasts](research/benchmark-results/identification-controls/note-reversal/README.zh-CN.md) · [All 208 comparisons](research/benchmark-results/identification-controls/note-reversal/reversals.pdf) · [Command witnesses](research/benchmark-results/identification-controls/note-reversal/routes.json)
+
+In v27, eight same-note comparisons combined a stable delivery gained with a changed delivery lost to the old product. Seven of the eight stable controls never submitted. In v28, five of six never submitted. The changed side sometimes differed only in processing arguments. No example in these five archived designs isolates that narrow difference on both sides. This retrospective control keeps the shared references together.
+
 ### Which error survives a rejected submission?
 
 [Symmetric repair](research/benchmark-results/release-v40-symmetric-repair/) · [中文报告](research/benchmark-results/release-v40-symmetric-repair/REPORT.zh-CN.md) · [Trace matrix](research/benchmark-results/release-v40-symmetric-repair/figures/repairs.pdf) · [Missing submissions](research/benchmark-results/identification-controls/submission-selection/README.zh-CN.md)
