@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "offline": true,
+  "model_calls": 0,
+  "commit": "ef86910a606ea466531ea6f48086e5bdbb7dfa71",
+  "modules": [
+    "tests.test_bound_release",
+    "tests.test_bound41",
+    "tests.test_bound41_public"
+  ],
+  "inputs": {
+    "plan.json": "3afced47fbe8e57cda1671b58004842ed72364988a0dee2fa144f680947a10b2",
+    "actions.json": "c8ac52b7dd4daa09249d0bed0a87b0574a5b799a2f7fd6c98a622dafe74ccf26",
+    "model-decisions.json": "4687c196c0462225ba57727231d573a341eef2d56520b29eca1c9dcb26f9cc7b"
+  },
+  "outputs": {
+    "analysis/scores.json": "390f5b1483f0cfd45a6a1bbab9d277514360b18609a5478ef06c3e0e547282e9",
+    "analysis/strata.json": "17cacce441630530d2c2e595089e47b35361118dfc6090ca95cb0a5568668c0d",
+    "analysis/costs.json": "efa5718c3fe747b25512878b226d2001733e4d7a00696799341020a0adce906c",
+    "analysis/paths.json": "18c3d7426e631f9dcd2a0a3709fe41e6fd57e79b438adc60d1caa448b52da6a7",
+    "analysis/decisions.csv": "e7bdf02231266eaac7412ceb25a1d6cb424ab599bfdcfb0ec122ae1d3af9764d",
+    "figures/products.png": "62562fee3aef4958d722acb984bb1f7351e55716265df76e42fb60e0c09c025a",
+    "figures/products.pdf": "20d18525ecbd20992c520f7e65b30c2624b059b7e8c429a86f44feea3ecb7f17",
+    "figures/manifest.json": "9571f6a7a00170c5466a699b8c647be5917047e6434314a83f35a3dfc91b2abd"
+  },
+  "independent_checkouts": 2,
+  "attestation_sha256": "834cd90e703f27bf1ac9b1cef1272010a083e3ae955ff6c21cfa185f0bc54b9d",
+  "analysis_modules": {
+    "rigidity_benchmark/bound41_public.py": "3e7e188cfc9a254aeab98bc133ee14553cce6f831201606a56344433b0efb2fe",
+    "rigidity_benchmark/bound41_measures.py": "e13ca13afb1b5a26a3144f7358e8b26478d7d9400b70defcdbe4b8b10fa5f2b5",
+    "rigidity_benchmark/bound41_figure.py": "71bc87c73812f9ed34a96c661f50ce8867d267219e7b0d7ae32f11f739abd2f7",
+    "tests/test_bound41_public.py": "12a0fa0a15079048c4e34c189ad78187454f7530010ff39ffce6defb86d5e329"
+  },
+  "tests": 16,
+  "matplotlib": "3.10.8",
+  "python": "3.12.9",
+  "paths": 128,
+  "reproduced_sha256": "b9e0e6d5e04776d578d536abf0b0c5ef62e1ced6268d0852cc7ed43e6ab8efcc"
+}

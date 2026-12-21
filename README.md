@@ -10,6 +10,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### Can an obsolete workflow spoil a correct submission?
+
+[Full report in Chinese](research/benchmark-results/release-v41-bound-release/REPORT.zh-CN.md) · [All 128 decisions](research/benchmark-results/release-v41-bound-release/figures/products.pdf) · [Reproduction](research/benchmark-results/release-v41-bound-release/README.md#reproduction)
+
+Gemini 3.5 Flash-Lite delivered in 32/32 scenes with the current catalog alone and 32/32 with a matching self-written note. Two obsolete notes per scene yielded 52/64 deliveries. All 12 losses reproduced the assigned writer's old product. None reproduced the rival product. The registered two-sided swap test for direction gave p = 0.001953125. All losses occurred when the two streams required different orders, which also meant the old note came from a uniform-order task. These two explanations remain inseparable here. An offline change to one processing order repaired each loss at fixed cost. Switching routes alone never did.
+
 ### What did the helpful note fix?
 
 [Same-writer contrasts](research/benchmark-results/identification-controls/note-reversal/README.zh-CN.md) · [All 208 comparisons](research/benchmark-results/identification-controls/note-reversal/reversals.pdf) · [Command witnesses](research/benchmark-results/identification-controls/note-reversal/routes.json)

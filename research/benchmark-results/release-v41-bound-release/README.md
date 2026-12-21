@@ -17,3 +17,27 @@ Let a be the product taught by A's old target and b the one taught by B's. For t
 The only primary test conditions on scene order, reference and stable positions. Independently exchange A and B inside each scene under the sharp null, with no cross-position interference. Sum the assignment probabilities for both tails including ties. Positive or negative direction requires a two-sided p at most .05. Fewer than six nonzero scenes cannot reach that threshold. Direction does not imply a net loss. Report rescues and losses separately. Reused authors, two filesets and common tools limit generalization. There is no randomized interface comparison to v40.
 
 See the [protocol](../../protocols/bound-release-v41.json), [allocation](plan.json) and [model-free qualification](qualification.json). Qualification outcomes come entirely from scripted controls.
+
+## Results
+
+[Chinese report](REPORT.zh-CN.md) · [Every product](figures/products.pdf) · [Scene ledger](analysis/decisions.csv) · [Verification](verification.json)
+
+All 128 decisions produced real submissions. The reference and matched branches delivered 32/32 each. The two obsolete branches delivered 24/32 and 28/32. The registered direction was +12/64 with an inclusive two-sided p of 0.001953125. The number of losses happened to equal the signed total in this sample. This is a test of which product was submitted. Its p-value does not test an overall delivery gap.
+
+## Reproduction
+
+From the repository root, use Python 3.12 with matplotlib 3.10.8 for the figure. The following POSIX shell example creates a fresh output folder. All inputs are public. The physical diagnostic runs local event processors, with no agent calls.
+
+```sh
+src=research/benchmark-results/release-v41-bound-release
+out="$(mktemp -d)"
+cp "$src/plan.json" "$src/actions.json" "$src/model-decisions.json" "$out/"
+python -B -m unittest tests.test_bound_release tests.test_bound41 tests.test_bound41_public tests.test_bound41_interventions
+python -B -m rigidity_benchmark.bound41_public "$out" "$out/analysis"
+python -B -m rigidity_benchmark.bound41_figure "$out" "$out/figures"
+python -B -m rigidity_benchmark.bound41_interventions "$out" "$out/posthoc.json"
+diff -r "$src/analysis" "$out/analysis"
+diff "$src/posthoc.json" "$out/posthoc.json"
+```
+
+The CSV uses decimal 0, 1, 2, 3 for binary 00, 01, 10, 11. A 0 bit means replay before selection. A 1 bit means selection before replay. The left bit is east. Requests, original responses and private notes are excluded. [Reproduction hashes](reproduction.json) cover the prespecified score and its public analysis and figure, with the executor commit and hashes of the analysis code. Rendering bytes can vary with the local font and plotting environment. The separate [post hoc diagnostic](posthoc.json) checks every legal program with the stateful file processor and reports differences in reported token counts. Each stale arm uses the same no-note reference. Those comparisons are dependent.
