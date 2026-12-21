@@ -1,5 +1,7 @@
 # 记忆僵化测评的两个识别问题
 
+[缺交是否足以解释旧流程的方向差](submission-selection/README.zh-CN.md) · [第 40 轮的真实拒绝实验](../release-v40-symmetric-repair/REPORT.zh-CN.md)
+
 [同一场景换两份过期流程，错误会跟着换吗](symmetric-repair/README.zh-CN.md)
 
 [不看旧流程也会改出旧答案吗](blind-repair/README.zh-CN.md)

@@ -10,6 +10,12 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+### Which error survives a rejected submission?
+
+[Symmetric repair](research/benchmark-results/release-v40-symmetric-repair/) · [中文报告](research/benchmark-results/release-v40-symmetric-repair/REPORT.zh-CN.md) · [Trace matrix](research/benchmark-results/release-v40-symmetric-repair/figures/repairs.pdf) · [Missing submissions](research/benchmark-results/identification-controls/submission-selection/README.zh-CN.md)
+
+In 32 scenes with the same failed check across branches, Gemini 3.5 Flash-Lite produced the assigned author's old product 12 times and the competing product zero times in 64 decisions (exact two-sided p = 0.00098). The direction survived all completions of the one missing submission. Only one scene switched fully between the two wrong answers. The expired workflows rescued ten deliveries and lost six against a shared reference. Directional influence and delivery loss need separate measures.
+
 ### When both repairs are one edit away
 
 [Mirror experiment](research/benchmark-results/release-v39-mirror-correction/README.md) · [中文报告](research/benchmark-results/release-v39-mirror-correction/REPORT.zh-CN.md) · [Paired outcomes](research/benchmark-results/release-v39-mirror-correction/figures/repairs.pdf)

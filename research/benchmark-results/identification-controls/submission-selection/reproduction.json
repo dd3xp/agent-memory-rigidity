@@ -1,0 +1,15 @@
+{
+  "commit": "07cd5c43af5f96cb63806bf4a365aeba24196247",
+  "status": "passed",
+  "offline": true,
+  "model_calls": 0,
+  "exploratory": true,
+  "isolated_checkouts": 2,
+  "tests": 5,
+  "complete_two_scene_cases": 256,
+  "inputs": {
+    "research/benchmark-results/release-v28-competing/analysis/scores.json": "9cccd62b1a462d50899c2f492368bc3249dce02d69917558d59e8b84b63c2418",
+    "research/benchmark-results/release-v40-symmetric-repair/analysis/scores.json": "19f74765abab0caba9166167f1b10b6d13daeb8ce5f67b14586785cc11ed660e"
+  },
+  "sha256": "0cb4ceb106157baa4b4342337f299fd844b407af756636f678cf777532e44463"
+}
