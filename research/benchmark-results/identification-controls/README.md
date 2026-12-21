@@ -1,5 +1,7 @@
 # 记忆僵化测评的两个识别问题
 
+[自动读全文件和提交后还会选错吗？接口与离线核验](bound-release/README.zh-CN.md)
+
 [同一份旧流程是在哪一步从帮忙变成拖累的](note-reversal/README.zh-CN.md) · [按作者和方法数展开](note-reversal/reversals.pdf)
 
 [缺交是否足以解释旧流程的方向差](submission-selection/README.zh-CN.md) · [第 40 轮的真实拒绝实验](../release-v40-symmetric-repair/REPORT.zh-CN.md)

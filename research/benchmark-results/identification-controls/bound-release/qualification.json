@@ -1,0 +1,106 @@
+{
+  "modules": [
+    "tests.test_bound_release",
+    "tests.test_note_reversal",
+    "tests.test_note_reversal_routes",
+    "tests.test_crossed_notes",
+    "tests.test_symmetric40"
+  ],
+  "tests": 33,
+  "verification": {
+    "physical": {
+      "seed": 27151815,
+      "menu_seed": 27156890,
+      "shared_inputs": [
+        "3422b9224ce277ab0d80bdb2dc090bb5d83880670ef573113bd56bcf427b706d",
+        "781d1a7042cdac7a5a2353403220df174ba08d90e1ad0b955a17fa5e8744ed45"
+      ],
+      "targets": [
+        "176fa5b51c5bd19289640e78e490be172b5c9b7eed79873ce6debbfa6eec0395",
+        "27e19bdb07fa086d1819feaacdf313d1506fb6607b49f6fd2b557491c91c87e7",
+        "3dc4ca4513bdb81bf1ce70fd9a2e47109958f89b69bd9d453dbf49e04815b9b8",
+        "cfb308208b658aba6a2961efcc2c440db1e18d3a61d720596c892f1518d26366"
+      ],
+      "published": 320,
+      "rejected": 960
+    },
+    "offline": true,
+    "synthetic_only": true,
+    "model_calls": 0,
+    "menu_seed": 27156890,
+    "distinct_layouts": 10,
+    "reference_target_pairs_per_layout": 16,
+    "choices_per_graph": 32,
+    "delivered_per_graph": 8,
+    "work_per_choice": 12288,
+    "graph_paths": 5120,
+    "delivered_paths": 1280,
+    "directional_outcome_tables": 500,
+    "layouts": [
+      {
+        "width": 1,
+        "rotation": 0,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 2,
+        "rotation": 0,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 2,
+        "rotation": 1,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 2,
+        "rotation": 2,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 3,
+        "rotation": 0,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 3,
+        "rotation": 1,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 3,
+        "rotation": 2,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 4,
+        "rotation": 0,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 4,
+        "rotation": 1,
+        "submitted": 512,
+        "delivered": 128
+      },
+      {
+        "width": 4,
+        "rotation": 2,
+        "submitted": 512,
+        "delivered": 128
+      }
+    ]
+  },
+  "commit": "4cb3a846d05fa10cbe40d5cd0f6cdd035c89290b",
+  "offline": true,
+  "model_calls": 0,
+  "simulated": true
+}
