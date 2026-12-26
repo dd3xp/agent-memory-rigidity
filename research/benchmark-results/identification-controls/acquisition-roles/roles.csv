@@ -1,0 +1,10 @@
+version,study,author,reader,source_version,identity,pairing,acquired,eligible,old_delivered,used,reused,author_calls,reader_calls,assigned,controls,matched,unmatched,diagnostic,failures,recovered,blocked,high_echo
+2,read_cost,gpt-5.6-luna,gpt-6-luna,2,receipt,initial_digest,8,8,16,4,0,32,277,72,72,72,0,16,0,0,0,309
+28,competing,gemini-3.5-flash-lite,gemini-3.5-flash-lite,28,native,structured_input,16,16,30,16,0,48,160,128,32,128,0,0,0,0,0,0
+40,repair,gemini-3.5-flash-lite,gemini-3.5-flash-lite,40,native,structured_input,8,8,14,8,0,24,128,96,32,96,0,0,0,0,0,0
+41,bound,gemini-3.5-flash-lite,gemini-3.5-flash-lite,40,native,structured_input,0,0,0,8,8,0,128,96,32,96,0,0,0,0,0,0
+42,third,gemini-3.5-flash-lite,gemini-3.5-flash-lite,42,native,structured_input,8,7,14,4,0,24,80,48,32,48,0,0,0,0,0,0
+43,tolerance,gemini-3.5-flash-lite,gemini-3.5-flash-lite,43,native,structured_input,6,6,12,6,0,18,192,96,96,96,0,0,0,0,0,0
+44,prices,gemini-3.5-flash-lite,gemini-3.5-flash-lite,44,native,structured_input,6,6,12,6,0,18,192,96,96,96,0,0,0,0,0,0
+45,interrupted,gemini-3.5-flash-lite,gemini-3.5-flash-lite,45,native,structured_input,6,6,12,6,0,18,175,87,88,87,1,0,27,22,1,0
+46,exchange,gemini-3.5-flash-lite,gemini-3.5-flash-lite,46,native,structured_input,12,12,24,12,0,36,144,96,48,96,0,0,0,0,0,0

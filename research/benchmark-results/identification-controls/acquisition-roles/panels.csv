@@ -1,0 +1,6 @@
+panel,studies,source_uses,distinct_used,acquisitions,unused,episodes,diagnostic,assignments,controls,controls_without_note_pair,author_calls,reader_calls,completed,sends,failed_sends,recovered_calls,blocked_before_send
+all,9,70,62,70,8,1343,16,815,528,1,218,1476,1694,1721,27,22,1
+cross_version,1,4,4,8,4,144,16,72,72,0,32,277,309,309,0,0,0
+same_version,8,66,58,62,4,1199,0,743,456,1,186,1199,1385,1412,27,22,1
+same_new_sources,7,58,58,62,4,1071,0,647,424,1,186,1071,1257,1284,27,22,1
+same_new_all_used_complete,5,48,48,48,0,816,0,512,304,0,144,816,960,960,0,0,0

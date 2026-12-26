@@ -1,0 +1,4 @@
+panel,changed_open_pairs,workflow_only_early,no_inspection,inspected,cheaper_restart,keep_minus_restart_sum,identical_workflow_inputs,repeat_switch,matched_facts_switch,diagnostic_pairs,workflow_only_switch,facts_only_switch,both_switch,neither_switch
+donor,24,1,0,1,0,-12411,0,0,0,0,0,0,0,0
+original,12,3,3,0,0,,0,0,0,4,0,0,0,4
+low_upfront,12,2,0,2,2,1552,2,1,0,4,2,1,0,1
