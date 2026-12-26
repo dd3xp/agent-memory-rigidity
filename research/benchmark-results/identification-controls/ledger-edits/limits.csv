@@ -1,0 +1,73 @@
+panel,scope,metric,minimum,maximum,distinct,attainable
+v44_up,widths,losses,8,8,1,8
+v44_up,widths,excess,96,96,1,96
+v44_up,widths,improve3,4,8,5,4 5 6 7 8
+v44_up,widths,optimal3,0,6,7,0 1 2 3 4 5 6
+v44_up,widths,save3,26,92,34,26 28 30 32 34 36 38 40 42 44 46 48 50 52 54 56 58 60 62 64 66 68 70 72 74 76 78 80 82 84 86 88 90 92
+v44_up,widths,save4,96,96,1,96
+v44_up,widths,save5,96,96,1,96
+v44_up,widths,save6,96,96,1,96
+v44_up,widths,save7,96,96,1,96
+v44_up,with_transitions,losses,8,8,1,8
+v44_up,with_transitions,excess,96,96,1,96
+v44_up,with_transitions,improve3,4,8,5,4 5 6 7 8
+v44_up,with_transitions,optimal3,0,6,5,0 2 3 5 6
+v44_up,with_transitions,save3,26,92,14,26 36 38 40 42 52 54 64 66 68 70 80 82 92
+v44_up,with_transitions,save4,96,96,1,96
+v44_up,with_transitions,save5,96,96,1,96
+v44_up,with_transitions,save6,96,96,1,96
+v44_up,with_transitions,save7,96,96,1,96
+v45_up,widths,losses,7,7,1,7
+v45_up,widths,excess,78,78,1,78
+v45_up,widths,improve3,5,6,2,5 6
+v45_up,widths,optimal3,3,6,4,3 4 5 6
+v45_up,widths,save3,46,72,8,46 52 54 58 60 64 66 72
+v45_up,widths,save4,72,78,2,72 78
+v45_up,widths,save5,72,78,2,72 78
+v45_up,widths,save6,78,78,1,78
+v45_up,widths,save7,78,78,1,78
+v45_up,with_transitions,losses,7,7,1,7
+v45_up,with_transitions,excess,78,78,1,78
+v45_up,with_transitions,improve3,5,6,2,5 6
+v45_up,with_transitions,optimal3,3,6,3,3 5 6
+v45_up,with_transitions,save3,46,72,3,46 66 72
+v45_up,with_transitions,save4,72,78,2,72 78
+v45_up,with_transitions,save5,72,78,2,72 78
+v45_up,with_transitions,save6,78,78,1,78
+v45_up,with_transitions,save7,78,78,1,78
+v46_same,widths,losses,7,7,1,7
+v46_same,widths,excess,84,84,1,84
+v46_same,widths,improve3,3,5,3,3 4 5
+v46_same,widths,optimal3,0,0,1,0
+v46_same,widths,save3,12,46,18,12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46
+v46_same,widths,save4,84,84,1,84
+v46_same,widths,save5,84,84,1,84
+v46_same,widths,save6,84,84,1,84
+v46_same,widths,save7,84,84,1,84
+v46_same,with_transitions,losses,7,7,1,7
+v46_same,with_transitions,excess,84,84,1,84
+v46_same,with_transitions,improve3,3,5,3,3 4 5
+v46_same,with_transitions,optimal3,0,0,1,0
+v46_same,with_transitions,save3,12,46,17,12 14 16 18 20 22 24 26 28 30 32 34 36 38 42 44 46
+v46_same,with_transitions,save4,84,84,1,84
+v46_same,with_transitions,save5,84,84,1,84
+v46_same,with_transitions,save6,84,84,1,84
+v46_same,with_transitions,save7,84,84,1,84
+v46_up,widths,losses,0,0,1,0
+v46_up,widths,excess,0,0,1,0
+v46_up,widths,improve3,0,0,1,0
+v46_up,widths,optimal3,0,0,1,0
+v46_up,widths,save3,0,0,1,0
+v46_up,widths,save4,0,0,1,0
+v46_up,widths,save5,0,0,1,0
+v46_up,widths,save6,0,0,1,0
+v46_up,widths,save7,0,0,1,0
+v46_up,with_transitions,losses,0,0,1,0
+v46_up,with_transitions,excess,0,0,1,0
+v46_up,with_transitions,improve3,0,0,1,0
+v46_up,with_transitions,optimal3,0,0,1,0
+v46_up,with_transitions,save3,0,0,1,0
+v46_up,with_transitions,save4,0,0,1,0
+v46_up,with_transitions,save5,0,0,1,0
+v46_up,with_transitions,save6,0,0,1,0
+v46_up,with_transitions,save7,0,0,1,0

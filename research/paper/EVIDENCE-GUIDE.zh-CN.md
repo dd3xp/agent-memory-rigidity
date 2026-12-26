@@ -6,6 +6,8 @@
 
 [名称排序与单条范例的反例](../benchmark-results/identification-controls/visible-cues/README.zh-CN.md)显示，三轮的 80 个场景都能只凭当前名称排序交对，看到一条成功范例也足以推全二元对应关系。固定名称程序解释不了同题随记录变化的选择差异。
 
+[七项提交能改多少](../benchmark-results/identification-controls/ledger-edits/README.zh-CN.md)把实际计费与替代方案分开核对。第 46 轮原价下的 7 次贵解均需改 4 项才能到最低价。原有汇总能证明其中至少 3 次改 3 项就能省一部分。精确节省总额可能泄露题位价格，只公开相容范围。
+
 ## 先辨认问题
 
 | 要判断什么 | 直接看什么 | 哪条证据限制了结论 |
