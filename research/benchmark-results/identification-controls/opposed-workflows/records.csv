@@ -1,0 +1,10 @@
+before,after,arm,positions,improve,worsen,net,newly_submitted_correct,lost_submission,old_to_correct,old_to_correct_off_both,old_to_correct_off_gains,old_to_correct_off_loses,old_to_correct_off_neither,correct_to_old,correct_to_old_off_both,correct_to_old_off_gains,correct_to_old_off_loses,correct_to_old_off_neither
+empty,masked,off,16,5,1,4,5,1,,,,,,,,,,
+empty,masked,matched,16,2,2,0,1,1,,,,,,,,,,
+empty,masked,stale,32,11,4,7,3,2,8,4,3,1,0,1,1,0,0,0
+empty,full,off,16,5,0,5,5,0,,,,,,,,,,
+empty,full,matched,16,3,0,3,2,0,,,,,,,,,,
+empty,full,stale,32,16,1,15,3,1,13,8,5,0,0,0,0,0,0,0
+masked,full,off,16,1,0,1,1,0,,,,,,,,,,
+masked,full,matched,16,3,0,3,2,0,,,,,,,,,,
+masked,full,stale,32,8,0,8,1,0,5,5,0,0,0,0,0,0,0,0

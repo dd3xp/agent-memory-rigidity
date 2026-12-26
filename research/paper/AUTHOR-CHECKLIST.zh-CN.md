@@ -1,5 +1,7 @@
 # IJCAI 2027 主会作者核对单
 
+[13 项研究的结论、分母和反例](EVIDENCE-GUIDE.zh-CN.md) · [同一路径上的加工参数](../benchmark-results/identification-controls/opposed-workflows/README.zh-CN.md)
+
 2026 年 12 月 26 日核对。供研究团队准备材料使用。所有内容都须经作者独立核查。这里的文字、仓库内的英文研究记录和旧阅读版均有 AI 生成内容，不得用作投稿初稿，也不能从中改写出投稿正文。
 
 ## 作者需要独立完成的工作

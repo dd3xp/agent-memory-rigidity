@@ -1,0 +1,16 @@
+before,after,width,positions,old_to_correct,equal_work,equal_reads,equal_stale_routes,off_both_correct,four_routes_equal,unique_comparable_scenes,four_old_to_correct,four_correct_to_old,four_opposite_to_correct,four_both_wrong_to_correct,four_both_correct,four_other,affected_scenes,affected_blocks,affected_writers
+empty,masked,all,32,8,8,6,6,18,3,2,1,0,0,0,2,0,1,1,1
+empty,masked,1,8,2,2,0,0,4,0,0,0,0,0,0,0,0,0,0,0
+empty,masked,2,8,1,1,1,1,6,2,1,0,0,0,0,2,0,0,0,0
+empty,masked,3,8,3,3,3,3,6,0,0,0,0,0,0,0,0,0,0,0
+empty,masked,4,8,2,2,2,2,2,1,1,1,0,0,0,0,0,1,1,1
+empty,full,all,32,13,13,11,11,20,4,3,2,0,0,0,2,0,2,2,2
+empty,full,1,8,3,3,1,1,4,0,0,0,0,0,0,0,0,0,0,0
+empty,full,2,8,3,3,3,3,6,2,1,0,0,0,0,2,0,0,0,0
+empty,full,3,8,3,3,3,3,6,0,0,0,0,0,0,0,0,0,0,0
+empty,full,4,8,4,4,4,4,4,2,2,2,0,0,0,0,0,2,2,2
+masked,full,all,32,5,5,5,5,28,20,11,4,0,0,1,15,0,4,4,4
+masked,full,1,8,1,1,1,1,6,0,0,0,0,0,0,0,0,0,0,0
+masked,full,2,8,2,2,2,2,8,7,4,2,0,0,1,4,0,2,2,2
+masked,full,3,8,0,0,0,0,8,8,4,0,0,0,0,8,0,0,0,0
+masked,full,4,8,2,2,2,2,6,5,3,2,0,0,0,3,0,2,2,2

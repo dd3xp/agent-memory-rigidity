@@ -1,0 +1,15 @@
+version,core_kit,endpoint,status,assignment_unit,candidate_units,included_units,positions,raw_net,weighting,estimate,two_sided,protocol,protocol_sha256
+2,1,pre_catalog_read,descriptive,layout_pair,64,64,64,9,per_position,9/64,,commitment-plan.json,544ef73e7a8eb844c5a6fefa1345b30f7c28e6922c9a12d818ee7c28a7b3039e
+10,0,obsolete_after_rejection,registered,eligible_feedback_pair,64,28,28,1,equal_eligible_history,1/32,1,repair-v10.json,eb442188a151216a50301ac969288ea266b288a8cb7b83a72c193ba616d0b71e
+28,1,own_minus_rival,registered,scene,32,32,64,21,per_position,21/64,1/16384,competing-v28.json,ee5ed977834480c378ed8e87a3c88f2b856cbd443610fe2317c7a950412129b9
+34,0,own_minus_rival_given_off,registered,scene,32,32,64,0,per_position,0,1,common-records-v34.json,844fbdebfa6a95fcaf89d97ffeffd6a5c53d16ca2fedd6836428813fcabe267b
+35,0,empty_to_full_directional_recovery,registered,stale_triplet,32,32,32,13,per_position,13/32,1/4096,record-bank-v35.json,f24bff57a5ece1c04927ce45263540c9dd9eb42e16be71f08ef5fa15277648db
+35,0,masked_to_full_directional_recovery,registered_secondary,stale_triplet,32,32,32,5,per_position,5/32,1/16,record-bank-v35.json,f24bff57a5ece1c04927ce45263540c9dd9eb42e16be71f08ef5fa15277648db
+36,0,own_minus_rival_given_off,registered,scene,32,32,64,-1,per_position,-1/64,1,paired-examples-v36.json,37e30dd82e679287a5b2b26b999b0e905fe870f19325c65043807cf0cedb4142
+40,1,own_minus_rival,registered,scene,32,32,64,12,per_position,3/16,1/1024,symmetric-repair-v40.json,070486301963e74c4e55da7b76d76b7c5b2ed9073fe50fb75dbd0457d0618eb0
+41,1,own_minus_rival_given_off,registered,scene,32,32,64,12,per_position,3/16,1/512,bound-release-v41.json,8a33f6f6c744bce5e8a13e9a3b64b0b8591cea3ba304c09e118716776693b871
+42,1,off_loss_uniform_minus_mixed,registered,changed_scene,16,16,16,2,per_position,1/8,1/2,third-contract-v42.json,aa54a7f9e8242fa9850efe1d0c88046b308e2d7c40e75ecfc266d803e8c3ccd5
+43,1,invalid_old_note_minus_off,registered,changed_pair,48,48,48,0,per_position,0,1,nested-rollup-v43.json,93983d69ed3e1a8b18435e75a7bf1d74b6ccf95ee365a82f657969854dd695e6
+44,1,costly_old_note_minus_off,registered,reversed_multiple_pair,18,18,18,8,per_position,4/9,1/128,priced-rollup-v44.json,23a2e3adccccc26514a7696db6ef4977ea2fc6092a422425848191e9164c553d
+45,1,costly_old_note_minus_off,stopped,reversed_multiple_pair,18,16,16,6,per_position,3/8,,price-replication-v45.json,686b15e2cf2f5e6d57294f08651663a00f62cc2c03c9a1bbe71a2f8bc33f34ab
+46,1,costly_old_high_minus_low,registered,two_history_scene,36,36,36,7,per_position,7/36,1/64,history-exchange-v46.json,b7024823ae705e97fcb2402cc81a2538f51daf7781b71b25f0298b778c798496
