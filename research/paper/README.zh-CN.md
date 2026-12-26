@@ -21,6 +21,7 @@
 | [固定容差，独立放开三种方案](../benchmark-results/identification-controls/menu-switches/README.zh-CN.md) | 能否只增加一种替代方案，同时保持原可行解和价格 | 离线枚举已通过。位置对照适用于两档，没有模型行为结果。 |
 | [源历史和测试记录去重](../benchmark-results/identification-controls/evidence-units/README.zh-CN.md) | 交出同样多的旧成品，交付后果是否相同 | 共用 8 份旧流程的两轮各有 12/64 次交出旧成品。相对无流程净成功分别为 +4/64、−12/64。 |
 | [同一份流程会既帮忙又拖累吗](../benchmark-results/identification-controls/validity-roles/README.zh-CN.md) | 在同一份历史上能否同时看到救回和明确的旧解损失 | 自行修复时 8 份中有 1 份。环境代为提交时，无流程组全对，没有救回机会。 |
+| [同一份旧流程调价前后的表现](../benchmark-results/identification-controls/tariff-roles/README.zh-CN.md) | 先有利再受损的两次对照能否固定到同一道新题 | 试点有两例。留出组按经验合并可见 1 至 2 例，固定新题后始终为 0。原价多解的无流程组已最省。 |
 
 ## 独立复现到了哪一步
 

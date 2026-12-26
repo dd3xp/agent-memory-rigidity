@@ -1,0 +1,13 @@
+source,panel,planned,complete,stable_only,changed_only,neither,both,both_feasible,premium,no_gain,no_gain_premium,no_old_gain,rescue_to_premium,saving_to_premium,rescue_to_failure,saving_to_failure
+v44,multiple,18,18,0,0,0,8,8,8,6,6,6,1,1,0,0
+v44,single,30,30,0,0,0,30,30,0,26,0,26,0,0,0,0
+v44,all,48,48,0,0,0,38,38,8,32,6,32,1,1,0,0
+v45,multiple,18,16,2,0,0,6,6,6,6,6,6,0,0,0,0
+v45,single,30,24,2,3,1,24,24,0,23,0,23,0,0,0,0
+v45,all,48,40,4,3,1,30,30,6,29,6,29,0,0,0,0
+v46_from22,multiple,18,18,0,0,0,0,0,0,0,0,0,0,0,0,0
+v46_from22,single,6,6,0,0,0,3,3,0,2,0,2,0,0,0,0
+v46_from22,all,24,24,0,0,0,3,3,0,2,0,2,0,0,0,0
+v46_from34,multiple,18,18,0,0,0,7,7,7,7,7,7,0,0,0,0
+v46_from34,single,6,6,0,0,0,3,3,0,3,0,3,0,0,0,0
+v46_from34,all,24,24,0,0,0,10,10,7,10,7,10,0,0,0,0

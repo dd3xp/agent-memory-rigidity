@@ -35,6 +35,8 @@
 
 补充检查[适用和过期角色的相交](../benchmark-results/identification-controls/validity-roles/README.zh-CN.md)时，先核对无流程参照有没有提供两个方向的机会。它需要仓库既有的公开作答分类，未放入只含汇总的复算包。
 
+再核对[同题反转与跨题反转](../benchmark-results/identification-controls/tariff-roles/README.zh-CN.md)。第 45 轮未完成，须同时展示缺失范围与完整配对。不要把无获益机会写成有机会但未获益。第 46 轮两组共用无流程决定，价格对调时固定写作者身份。
+
 [九组研究的样本复用与检验单位](../benchmark-results/identification-controls/evidence-units/README.zh-CN.md)单独复算。第 40 和 41 轮共用 8 份历史。请核对为什么各有 12 次旧解错误，却只有 1 个匹配位置在两轮都满足无流程能交付。分开读场景随机分配检验和跨历史推广边界。用 `python -B -m research.paper.unit_sources` 检查公开输入，用 `python -B -m research.paper.evidence_units` 检查匿名计数。
 
 ## AI 辅助与检查记录
