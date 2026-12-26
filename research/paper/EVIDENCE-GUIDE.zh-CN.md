@@ -4,6 +4,8 @@
 
 [登记指标与分母](../benchmark-results/identification-controls/opposed-workflows/endpoints.csv) · [逐动作比较](../benchmark-results/identification-controls/opposed-workflows/README.zh-CN.md) · [复算入口](claim_review.py) · [数值包范围](NUMERICAL-REVIEW.zh-CN.md) · [作者核对单](AUTHOR-CHECKLIST.zh-CN.md)
 
+[名称排序与单条范例的反例](../benchmark-results/identification-controls/visible-cues/README.zh-CN.md)显示，三轮的 80 个场景都能只凭当前名称排序交对，看到一条成功范例也足以推全二元对应关系。固定名称程序解释不了同题随记录变化的选择差异。
+
 ## 先辨认问题
 
 | 要判断什么 | 直接看什么 | 哪条证据限制了结论 |
