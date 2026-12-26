@@ -1,0 +1,5 @@
+width,planned,paired,net_min,net_max,joint_gap_min,joint_gap_max
+all,18,16,4,8,54,102
+2,6,6,1,1,12,12
+3,6,5,0,2,6,30
+4,6,5,3,5,36,60

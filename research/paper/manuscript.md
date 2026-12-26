@@ -2,7 +2,7 @@
 
 *Measuring behavioral rigidity with paired decisions and executable task graphs*
 
-Working manuscript · Price reversal pilot and incomplete replication · 26 December 2026
+AI-generated research notes for internal review only. Do not submit or use as a basis for rewriting an IJCAI paper.
 
 ## Abstract
 

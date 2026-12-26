@@ -110,7 +110,7 @@ def sections():
                 break
         if page is None:
             raise ValueError("Set a start marker for the manuscript")
-        if raw.startswith("Working manuscript"):
+        if raw.startswith(("Working manuscript", "AI-generated research notes")):
             continue
         if raw.startswith("$$"):
             page.append(("equation", raw))
@@ -246,7 +246,7 @@ def produce(path):
             output.setStrokeColor(colors.HexColor("#ACBDC0"))
             for y in (HEIGHT-45, 43):
                 output.line(LEFT, y, WIDTH-LEFT, y)
-            output.drawString(LEFT, 26, "Working manuscript    /    December 2026")
+            output.drawString(LEFT, 26, "AI-generated research notes    /    Internal use only")
             output.drawRightString(WIDTH-LEFT, 26, f"{i}   /   {len(pages)}")
             for item, y in elements:
                 item.drawOn(output, LEFT, HEIGHT-TOP-y)

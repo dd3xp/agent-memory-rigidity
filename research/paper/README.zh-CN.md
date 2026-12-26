@@ -1,6 +1,6 @@
 # 论文进度与证据边界
 
-[英文工作稿](manuscript.md) · [相关工作核对](related-work.md) · [文献库](references.bib) · [定价试点](../protocols/priced-rollup-v44.json) · [独立复现预登记](../protocols/price-replication-v45.json) · [解空间对照](../benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md)
+[作者核对单与数值表](AUTHOR-CHECKLIST.zh-CN.md) · [AI 生成的内部研究记录](manuscript.md) · [相关工作核对](related-work.md) · [文献库](references.bib) · [定价试点](../protocols/priced-rollup-v44.json) · [独立复现预登记](../protocols/price-replication-v45.json) · [解空间对照](../benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md)
 
 ## 主问题
 
@@ -41,10 +41,10 @@
 
 用 `python -B -m research.paper.reading_copy review.pdf` 将工作稿排成带书签和引文链接的 PDF。目标文件需尚未创建。排版依赖 ReportLab、Pillow 和 Matplotlib 随附的字体。此稿用于核读内容，尚未套用会议模板。数学符号、分页和表格针对当前稿件设置，修改正文后应再次检查。
 
-## 下一步
+## 作者核查
 
-1. 先审查[两份旧经验指向不同方案](../benchmark-results/identification-controls/price-exchange/README.zh-CN.md)的可识别性。固定同一道新题，比较偏向 A 的历史、偏向 B 的历史和空白条件。若选择随着历史方向翻转，才更有理由把它归到特定经验。否则还要考虑多读一段文字、某个解本身更显眼等解释。
-2. 完成论断与证据逐句核对，明确不同对照和重复使用写作者的限制。将 8 篇已核查文献与主张对齐，补齐适用范围和反例。
-3. 检查匿名模板、篇幅、附录及从全新检出生成的复现材料，安排独立通读。
+先查看[作者核对单](AUTHOR-CHECKLIST.zh-CN.md)。英文研究记录和以往的阅读版只供内部核对，不能用作投稿初稿或改写底本。请从已核实的原始数据和空白模板开始独立写作。
 
-目前有可通读的英文工作稿。版本号体现开发顺序，不能当作独立重复次数。
+1. 确认每个统计量的分母、复用过的历史和缺失范围。版本号只代表开发顺序，不能当作独立重复次数。
+2. 对照[三组分配方案](../benchmark-results/release-v46-history-exchange/README.zh-CN.md)，将昂贵旧解与便宜旧解的直接比较，同它们各自与空白组的比较分开。该方案不并入前两轮定价结果。
+3. 阅读原始文献，复查作者信息、匿名要求和辅助工具记录，安排独立复算与通读。

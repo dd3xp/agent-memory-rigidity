@@ -1,0 +1,46 @@
+{
+  "before_history_exchange": true,
+  "controls": {
+    "ambiguous": 7,
+    "decisions": 1456,
+    "opposite": 6,
+    "studies": 8
+  },
+  "inputs": {
+    "identification-controls/order-fields/evidence.json": "3419038068aa3f695e27903c3d47aa1bbcd7b6304332c20a8bdb0370750b1b03",
+    "release-v2-commitment-cost-20261209/paired-outcomes.csv": "c8699a1f93f4ee02fd2fbac5dcf4a3c12a320d0357e218372bd545694736c151",
+    "release-v2-commitment-cost-20261209/result.json": "52a567f06a39c6a127fcf1d2fcd8c4ff0e2ef7906643fe069216e24331cc806f",
+    "release-v28-competing/analysis/decisions.csv": "96f756099fe39f0be00bdd9215c2a468bfe3b0c6e40f2a0f2dd296fc8eadf9b5",
+    "release-v28-competing/analysis/scores.json": "9cccd62b1a462d50899c2f492368bc3249dce02d69917558d59e8b84b63c2418",
+    "release-v41-bound-release/analysis/decisions.csv": "e7bdf02231266eaac7412ceb25a1d6cb424ab599bfdcfb0ec122ae1d3af9764d",
+    "release-v41-bound-release/analysis/scores.json": "390f5b1483f0cfd45a6a1bbab9d277514360b18609a5478ef06c3e0e547282e9",
+    "release-v41-bound-release/plan.json": "3afced47fbe8e57cda1671b58004842ed72364988a0dee2fa144f680947a10b2",
+    "release-v42-third-contract/analysis/decisions.csv": "1e62c2b922bb7272dbd81cb33a5469873f6b9e42650b531cc09cf48c8f67c78a",
+    "release-v42-third-contract/analysis/scores.json": "66aca5173c8fff822633c753e0ee0c569165d8532afde2ec80d47a3d0792fb27",
+    "release-v43-nested-rollup/analysis/pairs.csv": "f7f2fe7fd97c82b35f23553b48eadc47db0ed92aaa02331be634231bf1c8e66c",
+    "release-v43-nested-rollup/analysis/substitutions.csv": "c9c549e87254be36a73f1ecda376758b2dfb52ff9a6a6b07a788f0962be90d39",
+    "release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0",
+    "release-v44-priced-rollup/outcomes.csv": "f33eaed1f28c6742458112ceea3db8cac98832b31e6bd0a7009dddd193a6608f",
+    "release-v45-price-replication/execution-counts.csv": "a070f0ff4de9e2144a723a3d05a726cfae57abd83219e3cb126058b444d3199b",
+    "release-v45-price-replication/stopped-groups.json": "56ebb641b440c7504adcefe20daaa95cd12e3d6512ee6faa32d1114e95bb80c0"
+  },
+  "model_calls": 0,
+  "results": {
+    "delivery.csv": "9dccf58313d7cedcd46ad91a8b88c033fe6392dee0b0bac7b0c8135069b95519",
+    "effects.csv": "860b69f5afa3bf942b5d7abd1632e212968b88602539b8718a20ffe042b2238a",
+    "partial.csv": "acf041554cd4aaf811283ad8cae3801aa4f893690363f9658475a12b0a6a3214",
+    "reads.csv": "1be1d1feb618b7c7e1f5c68cec4e51652e78492d0b7a3de065b5ca35abb39f87",
+    "references.csv": "b1bcf1de94834abdccfd90374f6f6777b09e65c2dc5f2c1de1df6233da3c1cad",
+    "reversal.csv": "2dc011c6c1d2933e245525b1386fd07e15b89f26ffbd70a7ab7d1158908dd357"
+  },
+  "studies": [
+    "bound",
+    "competing",
+    "interrupted",
+    "masked_fields",
+    "prices",
+    "read_cost",
+    "third",
+    "tolerance"
+  ]
+}

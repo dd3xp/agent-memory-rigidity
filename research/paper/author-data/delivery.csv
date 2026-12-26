@@ -1,0 +1,12 @@
+study,left,right,pairs,left_success,right_success,both,left_only,right_only,neither
+read_cost,workflow_plus_facts,facts,64,63,64,63,0,1,0
+competing,east,off,32,13,13,4,9,9,10
+competing,matched,off,32,30,13,11,19,2,0
+competing,west,off,32,23,13,9,14,4,5
+bound,A,off,32,24,32,24,0,8,0
+bound,B,off,32,28,32,28,0,4,0
+bound,matched,off,32,32,32,32,0,0,0
+third,mixed,off,16,16,14,14,2,0,0
+third,uniform,off,16,14,14,12,2,2,0
+tolerance,stable_note,stable_off,48,45,48,45,0,3,0
+tolerance,changed_note,changed_off,48,47,48,47,0,1,0

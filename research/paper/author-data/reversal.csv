@@ -1,0 +1,9 @@
+study,cell,planned,paired,note_obs,off_obs,note_success,off_success,note_best,off_best,note_old,off_old,jointly_delivered,joint_price_gap
+prices,reversed_multiple,18,18,18,18,18,18,10,18,8,0,18,96
+prices,reversed_single,30,30,30,30,30,27,30,27,30,27,27,0
+prices,stable_multiple,18,18,18,18,18,17,18,16,18,16,17,-2
+prices,stable_single,30,30,30,30,30,29,30,29,30,29,29,0
+interrupted,reversed_multiple,18,16,16,16,16,16,9,16,6,0,16,78
+interrupted,reversed_single,30,27,27,27,27,27,27,27,27,27,27,0
+interrupted,stable_multiple,18,18,18,18,18,18,17,18,17,18,18,2
+interrupted,stable_single,30,26,26,27,26,26,26,26,26,26,25,0

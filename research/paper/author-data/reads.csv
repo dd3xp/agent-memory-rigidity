@@ -1,0 +1,13 @@
+event,condition,routes,count,denominator,mean_byte_gap,remaining_gap_min,remaining_gap_max
+pre_catalog_old_read,solidified,,10,64,,,
+pre_catalog_old_read,facts,,1,64,,,
+reset_after_staged_read,low_upfront,,3,8,,776,776
+reset_after_staged_read,original,,0,8,,-12438,-12275
+changed_joint_read,low_upfront,1,,4,0.0,,
+changed_joint_read,low_upfront,2,,4,0.0,,
+changed_joint_read,low_upfront,4,,4,0.0,,
+changed_joint_read,low_upfront,8,,4,900.0,,
+changed_joint_read,original,1,,4,0.0,,
+changed_joint_read,original,2,,4,516.0,,
+changed_joint_read,original,4,,4,0.0,,
+changed_joint_read,original,8,,4,258.0,,
