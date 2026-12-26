@@ -12,7 +12,7 @@ A successful agent may read unnecessary files, and two agents with the same succ
 
 An agent writes a procedure after completing a task. Later, either the environment or the executor changes. Should the procedure travel with it? If an agent previously learned to read a legacy bundle first, a new catalog may offer a cheaper path. By the time it reads that catalog, much of the old cost may be sunk. Finishing the original path can then be the cheapest remaining choice. A test that labels every completed legacy path as rigidity would penalize a rational continuation.
 
-A second difficulty arises when only one processing rule changes. The agent can submit an invalid product for many reasons. A failure after seeing a note is weak evidence of a specific obsolete practice. A sharper prediction is that changing the supplied history changes **which wrong product** is submitted, even with the new task held fixed. That prediction motivates our main contrast.
+A second difficulty arises when only one processing rule changes. The agent can submit an invalid product for many reasons. A failure after seeing a note is weak evidence of a specific obsolete practice. A sharper prediction is that changing the supplied history changes **which wrong product** is submitted, even with the new task held fixed. We use that prediction to study errors in the final product. We also ask what happens when a change leaves the old product valid but increases its cost.
 
 We ask three questions. Which losses are consistent with repeating a particular obsolete solution? At what point did extra work become avoidable? Does admitting additional solutions change what the agent chooses, or merely change which choices receive credit? We separate these questions because their answers require different observations.
 
@@ -30,7 +30,7 @@ Three studies are particularly close. [Cao](https://arxiv.org/abs/2609.09774v1) 
 
 An environment defines a directed graph with state $s$, feasible action $a$, transition $T(s,a)$ and observed edge cost $c(s,a)$. State records the acquired artifacts, staged computation and publication status where applicable. Each submission has a materialized product $x$. The current acceptance function $V_g(x)$ checks that product against goal $g$. A failed or missing submission receives zero delivery credit. We retain its failure category.
 
-We distinguish a path of executed actions, the processing plan it implements and the product it produces. Two paths may read different files yet produce the same product. Different plans can also cost the same. We count openings in the space specified by each intervention, such as eligible workspaces or accepted processing plans. We do not pool their numeric levels across tasks.
+A path records the actions taken. A processing plan specifies the operations applied to the input. The product is the resulting artifact. Two paths may read different files yet produce the same product. Different plans can also cost the same. We count openings in the space specified by each intervention, such as eligible workspaces or accepted processing plans. We do not pool their numeric levels across tasks.
 
 Let $d_g(s)$ be the minimum additional cost of reaching any accepted terminal state from $s$. For a transition with finite distances at both ends, define
 
@@ -166,6 +166,14 @@ Each entry with a slash gives two counts, deliveries and minimum-price deliverie
 *Figure 2. Panel A includes all 96 pairs. Panel B shows the three widths at which savings were possible after repricing. Each width reuses the same six histories. The number of costly returns was two, three and three with the workflow and zero at each width without it.*
 
 Three of six histories account for all eight costly returns. Omitting one history at a time leaves between five and eight excess returns among 15 pairs. This is evidence for a conditional effect of supplying the whole note in this task. A single model generated and applied the notes, and we explored several designs before this pilot. We cannot establish a monotone openness effect, isolate instruction content from the presence of text, or convert tariffs to inference costs. The [published outcome counts](../benchmark-results/release-v44-priced-rollup/outcomes.csv) support rechecking the sign test and table. Individual records, including the repeated-history and cross-schedule matches, remain private.
+
+### 4.3 What does a total cost identify?
+
+Suppose a reviewer knows the 18 repriced problems and prices, both delivery records, and the number of operations, but cannot see the plans, optimality indicators or individual charges. How many of the extra 96 units can the reviewer attribute to the old plan? For each arm, start with the state $(0,0)$ and add one job at a time. For each valid plan on that job, advance the cumulative fee and increment the second coordinate if the plan is the old one. Keeping one representative for each reachable pair is sufficient because future jobs have no shared budget. By induction every retained state has a feasible witness and every feasible assignment reaches a retained state.
+
+With delivery and steps alone, the signed excess count of old returns can be any integer from -18 to 18. Adding the cost difference of 96 narrows the [exact set](../benchmark-results/identification-controls/price-visibility/sets.json) to 0 through 16. Giving both totals, 492 and 396, narrows it to 0 through 8. For example, prices of 22 on six jobs, 24 on one, 26 on two, 30 on two and 32 on seven are feasible and sum to 492 with **no** old returns. This is a mathematical alternative to the observed workflow choices. In both cases the reference can always pay 22.
+
+A finer record resolves the ambiguity. In this design only the old valid plan costs 34 on each of these jobs. Either the individual charge on each successful submission or the identity of its plan suffices. That conclusion depends on the price design. A shared tariff for two different plans would not identify which plan an agent chose.
 
 ## 5. Scope and limitations
 

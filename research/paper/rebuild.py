@@ -16,6 +16,7 @@ BOUND = "release-v41-bound-release"
 ORDERS = "release-v42-third-contract"
 FREE = "release-v43-nested-rollup"
 PRICED = "release-v44-priced-rollup"
+REPLICATION = "release-v45-price-replication"
 MASKS = "identification-controls/order-fields"
 
 
@@ -222,7 +223,7 @@ def plans(db, priced):
     return result
 
 
-def tariff_counts(rows):
+def tariff_counts(rows, writers=6):
     """Only scientific margins. No account, model-call or participant records are needed."""
     expected = {(s, k) for s in ("stable", "reversed") for k in ("single", "multiple")}
     views = {}
@@ -231,7 +232,7 @@ def tariff_counts(rows):
         require(key in expected and key not in views, "Invalid condition")
         x = {k: int(v) for k, v in row.items() if k not in ("schedule", "options")}
         n = x["pairs"]
-        require(n == (30 if key[1] == "single" else 18), "Unexpected paired denominator")
+        require(n == writers*(5 if key[1] == "single" else 3), "Unexpected paired denominator")
         gap = x["joint_excess_difference"]
         require(all(0 <= value <= n for k, value in x.items() if k != "joint_excess_difference"),
                 "Out-of-range count")
@@ -260,9 +261,111 @@ def tariff_counts(rows):
     scores = [1]*pos+[-1]*neg+[0]*(main["pairs"]-pos-neg)
     joint = main["both_deliver"]
     gap = main["joint_excess_difference"]
-    return dict(level="aggregate outcomes only", test=swaps(scores),
+    return dict(level="aggregate outcomes only", test=swaps(scores) if scores else None,
                 joint_price=dict(n=joint, total=gap, mean=gap/joint if joint else None),
                 boxes={s+"_"+k: v for (s, k), v in views.items()})
+
+
+def replication_counts(outcomes, profile, joint, widths):
+    """Reconcile four files of aggregate data before checking the preregistered rule."""
+    require(len(profile) == 16, "Missing ledger cells")
+    authors = int(profile[0]["pairs"])
+    require(0 <= authors <= 6, "Invalid enrollment")
+    estimate = tariff_counts(outcomes, authors)
+    arms = ("note", "off")
+    grid, totals = {}, defaultdict(Counter)
+    for row in profile:
+        condition, ledger = row["schedule"], row["ledger"]
+        x = {k: int(v) for k, v in row.items() if k not in ("schedule", "ledger")}
+        w = x["width"]
+        key = condition, ledger, w
+        require(condition in ("stable", "reversed") and ledger in ("flat", "growing")
+                and 1 <= w <= 4 and key not in grid, "Unexpected price cell")
+        multiple = ledger == "growing" and w > 1
+        require(x["feasible_plans"] == (w if multiple else 1) and x["pairs"] == authors,
+                "Wrong task or missing writer")
+        overlap, gap = x["both_deliver"], x["joint_excess_difference"]
+        deliveries = [x[a+"_delivered"] for a in arms]
+        require(0 <= overlap <= min(deliveries) and sum(deliveries)-overlap <= authors,
+                "Unrealizable delivery margins")
+        require(abs(gap) <= 12*overlap and gap % 2 == 0 and (multiple or gap == 0),
+                "Impossible group cost")
+        for a, d in zip(arms, deliveries):
+            best, old = x[a+"_best"], x[a+"_old"]
+            require(0 <= best <= d and 0 <= old <= d, "Overcounted invoice")
+            if not multiple:
+                require(best == old == d, "Single solution changed")
+            elif condition == "stable":
+                require(best == old, "Stable optimum differs")
+            else:
+                require(old+best <= d and (w != 2 or old+best == d), "Overlapping choices")
+        label = condition+("_multiple" if multiple else "_single")
+        totals[label].update(x)
+        grid[key] = x
+    for key, box in estimate["boxes"].items():
+        merged = totals[key]
+        for k in ("pairs", "both_deliver", "joint_excess_difference"):
+            require(merged[k] == box[k], "Aggregates do not match profile")
+        for a in arms:
+            require(merged[a+"_best"] == box[a+"_best"]
+                    and merged[a+"_old"] == box["both_old"]+box[a+"_only_old"]
+                    and merged[a+"_delivered"] == box["both_deliver"]+box[a+"_only_delivers"],
+                    "Action totals differ")
+    require(len(widths) == 3, "Missing width")
+    for w, r in enumerate(widths, 2):
+        x = grid["reversed", "growing", w]
+        require({k: int(v) for k, v in r.items()} ==
+                dict(feasible_plans=w, pairs=authors, note_costly_old=x["note_old"], off_costly_old=x["off_old"]),
+                "Costly old count differs by width")
+
+    categories = {"best", "old", "middle", "failure"}
+    matrix = {}
+    for row in joint:
+        name = row["workflow"]
+        require(name in categories and name not in matrix and set(row) == categories|{"workflow"},
+                "Unexpected matched categories")
+        matrix[name] = {k: int(row[k]) for k in sorted(categories)}
+        require(min(matrix[name].values()) >= 0, "Negative cell")
+    require(set(matrix) == categories, "Incomplete matched categories")
+    main = estimate["boxes"]["reversed_multiple"]
+    require(sum(sum(x.values()) for x in matrix.values()) == main["pairs"]
+            and matrix["old"]["old"] == main["both_old"], "Bad paired denominator")
+    for a in arms:
+        counts = {c: (sum(matrix[c].values()) if a == "note" else
+                      sum(row[c] for row in matrix.values())) for c in categories}
+        require(counts["old"] == main[a+"_only_old"]+main["both_old"]
+                and counts["best"] == main[a+"_best"]
+                and main["pairs"]-counts["failure"] == main["both_deliver"]+main[a+"_only_delivers"],
+                "Inconsistent primary margins")
+    paid = categories-{"failure"}
+    require(sum(matrix[i][j] for i in paid for j in paid) == main["both_deliver"], "Bad joint count")
+    saves = paid-{"old"}
+    harm = sum(matrix["old"][x] for x in saves)
+    benefit = sum(matrix[x]["old"] for x in saves)
+    protected, lost = matrix["old"]["failure"], matrix["failure"]["old"]
+    rest = main["joint_excess_difference"]-12*(harm-benefit)
+    note_middle = sum(matrix["middle"][j] for j in paid)
+    off_middle = sum(matrix[i]["middle"] for i in paid)
+    require(2*note_middle-10*off_middle <= rest <= 10*note_middle-2*off_middle, "Impossible remainder")
+    test = estimate["test"]
+    require((test["net"] if test else 0) == harm-benefit+protected-lost, "Old contrast mismatch")
+    estimate.update(enrolled=authors, matched_classes=matrix, old_vs_cheaper=harm,
+                    cheaper_vs_old=benefit, old_vs_failed=protected, failed_vs_old=lost, remainder=rest,
+                    criterion=(test["net"] > 0 and test["p"] <= .05) if test else None)
+    return estimate
+
+
+def replication_table(analysis):
+    rows = []
+    for label, key in (("Pilot", "prices"), ("Replication", "replication")):
+        study = analysis[key]
+        x, test = study["boxes"]["reversed_multiple"], study["test"]
+        plus, minus = x["note_only_old"], x["off_only_old"]
+        line = [label, str(x["pairs"]), str(plus), str(minus), str(x["pairs"]-plus-minus),
+                test["exact_tail"] if test else "NA", str(x["both_deliver"]),
+                str(x["joint_excess_difference"]) if x["both_deliver"] else "NA"]
+        rows.append("| "+" | ".join(line)+" |")
+    return "\n".join(rows)
 
 
 def tariff_table(analysis):
@@ -288,12 +391,16 @@ def read_table(analysis):
     return "\n".join(matrix)
 
 
-def reconstruct(root=ROOT, include_priced=True):
+def reconstruct(root=ROOT, include_priced=True, include_replication=False):
     db = Records(root)
     results = dict(read_cost=reads(db), competing=competing(db, False), bound=competing(db, True),
                    third=third(db), masked_fields=trace(db), tolerance=plans(db, False))
     if include_priced:
         results["prices"] = tariff_counts(db.read(PRICED, "outcomes.csv"))
+    if include_replication:
+        require(include_priced, "Report pilot and replication separately")
+        results["replication"] = replication_counts(*(db.read(REPLICATION, name+".csv") for name in
+                                                      ("outcomes", "profile", "joint-choices", "opportunities")))
     return dict(results=results, inputs=db.used, model_calls=0)
 
 
@@ -301,15 +408,19 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--priced", action="store_true", help="Include the sealed price study in a new index")
+    parser.add_argument("--replication", action="store_true", help="Include the sealed replication")
     args = parser.parse_args()
     reference_path = Path(__file__).with_name("evidence-index.json")
     reference = None if args.output else json.loads(reference_path.read_bytes())
     priced = args.priced if args.output else "prices" in reference["results"]
-    record = reconstruct(include_priced=priced)
+    replicate = args.replication if args.output else "replication" in reference["results"]
+    record = reconstruct(include_priced=priced, include_replication=replicate)
     article = Path(__file__).with_name("manuscript.md").read_text(encoding="utf-8")
     require(article.count(read_table(record["results"])) == 1, "Manuscript read table differs from raw episodes")
     if priced:
         require(article.count(tariff_table(record["results"])) == 1, "Manuscript price table differs from counts")
+    if replicate:
+        require(article.count(replication_table(record["results"])) == 1, "Replication table differs")
     if args.output:
         with args.output.open("x", encoding="utf-8", newline="\n") as stream:
             json.dump(record, stream, indent=2, sort_keys=True)

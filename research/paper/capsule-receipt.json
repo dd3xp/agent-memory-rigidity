@@ -8,15 +8,15 @@
     "third",
     "tolerance"
   ],
-  "bytes": 45311,
+  "bytes": 47121,
   "entry_point": "python -I -B verify.py",
   "members": 20,
   "model_calls": 0,
   "negative_control": "Inserting one space into the evidence index was detected.",
   "public_inputs": 14,
   "python": "3.12.9",
-  "scope": "Recompute statistics from published intermediate observations. Includes two manuscript table excerpts. The priced ledger uses only group counts. No private writer text, model response bodies or provider requests.",
-  "sha256": "082ce2ae21e13c1934667319c82ca7385a3e39f2029e12e8b77f5643453deea5",
-  "tests": 10,
+  "scope": "Recompute separate study results from published intermediate observations and check 2 manuscript tables. Price experiments use only group counts. No private writer text, model responses or provider requests.",
+  "sha256": "cc358650efac1c783796a6b8e915b5be135339c5fc0d10aad3cd0e6170fde8b4",
+  "tests": 17,
   "text_encoding": "UTF-8, CRLF normalized to LF for the paper supplement only"
 }

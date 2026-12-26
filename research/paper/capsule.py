@@ -7,7 +7,7 @@ from pathlib import Path, PurePosixPath
 import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
-from .rebuild import ROOT, paper_text, read_table, reconstruct, require, tariff_table
+from .rebuild import ROOT, paper_text, read_table, reconstruct, replication_table, require, tariff_table
 
 
 HERE = Path(__file__).resolve().parent
@@ -27,7 +27,8 @@ Verification of the extracted files is byte-exact.
 The input files contain deidentified intermediate observations and summaries. The tests use
 published actions, scores or episode records. The price experiment uses four aggregate rows. Those rows allow a repeat of the sign test
 and arithmetic but no reconstruction of individual submissions. The masked-field analysis uses published sets
-of compatible scores. The archive does not contain the authors' original notes, model responses,
+of compatible scores. When present, replication checks also reconcile the four group totals against
+the two ledgers at four widths, the matched outcome categories and the old-choice counts. The archive does not contain the authors' original notes, model responses,
 credentials or request bodies. It cannot verify delivery of those private notes, regenerate
 model decisions or independently validate the raw source of each published observation.
 
@@ -71,7 +72,8 @@ def safe_path(name):
 def files():
     index = HERE/"evidence-index.json"
     contents = json.loads(index.read_bytes())
-    expected = reconstruct(include_priced="prices" in contents["results"])
+    expected = reconstruct(include_priced="prices" in contents["results"],
+                           include_replication="replication" in contents["results"])
     require(contents == expected, "Index changed")
     table = read_table(contents["results"])
     article = (HERE/"manuscript.md").read_text(encoding="utf-8")
@@ -88,6 +90,13 @@ def files():
             "\n# Price table excerpt\n\n"
             "| Prices | Options | Pairs | Note delivered / best | Off delivered / best | Joint | Total gap |\n"
             "| --- | --- | ---: | ---: | ---: | ---: | ---: |\n" + tariffs + "\n").encode()
+    if "replication" in contents["results"]:
+        replication = replication_table(contents["results"])
+        require(article.count(replication) == 1, "Missing replication comparison")
+        payload["research/paper/manuscript.md"] += (
+            "\n# Independent replication\n\n"
+            "| Study | Pairs | Note only | Off only | Tied | Exact p | Joint | Gap |\n"
+            "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n"+replication+"\n").encode()
     for name, digest in expected["inputs"].items():
         p = (ROOT/safe_path(name)).resolve(strict=True)
         require(p.is_relative_to(ROOT.resolve()), "Unrelated data")
