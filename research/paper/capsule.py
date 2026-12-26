@@ -21,6 +21,10 @@ The check needs only Python's standard library. It verifies the included files a
 manifest, reconstructs the per-study counts and conditional tests, then compares the read-cost and price
 tables to the manuscript excerpts. A mismatch stops execution.
 
+The pricing pilot also includes its public feasible-plan grid and the masked-invoice calculation.
+The check enumerates compatible invoice totals and old-choice counts and compares the reconstructed
+sets with the stored sets. Feasible alternatives in this calculation are mathematical witnesses.
+
 The builder uses LF for text, including when a local checkout converts line breaks to CRLF.
 Verification of the extracted files is byte-exact.
 
@@ -57,6 +61,10 @@ def offline(event, args):
 sys.addaudithook(offline)
 sys.argv = ["rebuild.py"]
 runpy.run_path(str(root/"research/paper/rebuild.py"), run_name="__main__")
+if (root/"research/paper/price_visibility.py").is_file():
+    sys.path.insert(0, str(root))
+    sys.argv = ["price_visibility.py"]
+    runpy.run_module("research.paper.price_visibility", run_name="__main__")
 '''
 
 
@@ -84,6 +92,16 @@ def files():
                                                "| --- | ---: | ---: | ---: | ---: |\n"+table+"\n").encode(),
                "README.md": DOCUMENT.encode(), "verify.py": CHECK.encode()}
     if "prices" in contents["results"]:
+        from .price_visibility import derive
+
+        controls = ROOT/"identification-controls"
+        sets = controls/"price-visibility/sets.json"
+        require(derive() == json.loads(sets.read_bytes()), "Invoice identification sets changed")
+        payload["research/__init__.py"] = b""
+        payload["research/paper/__init__.py"] = b""
+        payload["research/paper/price_visibility.py"] = paper_text(HERE/"price_visibility.py")
+        for path in (sets, controls/"price-reversal/control.json"):
+            payload["research/benchmark-results/"+path.relative_to(ROOT).as_posix()] = paper_text(path)
         tariffs = tariff_table(contents["results"])
         require(article.count(tariffs) == 1, "Missing price table")
         payload["research/paper/manuscript.md"] += (

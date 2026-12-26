@@ -28,12 +28,12 @@
 ## 离线核对
 
 1. 在仓库根目录运行 `python -I -B research/paper/rebuild.py`，复算[统计索引](evidence-index.json)，并核对正文中的读取成本表和定价表。
-2. 运行 `python -B -m research.paper.capsule paper-tables.zip` 创建新文件。解压后运行 `python -I -B verify.py`。复算只需 Python 标准库。[清单](capsule-receipt.json)记录了本次构建的摘要。
+2. 运行 `python -B -m research.paper.capsule paper-tables.zip` 创建新文件。解压后运行 `python -I -B verify.py`。复算只需 Python 标准库。验证器还会从试点的可行价格逐题重建每个可达总价和旧解数量，并核对反例的所有整数范围。[清单](capsule-receipt.json)记录了本次构建的摘要。
 3. 数据粒度随实验而变。定价部分只含四行汇总，足以检查主检验和分母。包里没有逐次定价决策、私有经验和原始回复，无法独立复核文字投递、单份历史和逐项交叉结果。
 
 ## 阅读版
 
-用 `python -B -m research.paper.reading_copy review.pdf` 将工作稿排成带书签和引文链接的 PDF。目标文件需尚未创建。排版依赖 ReportLab、Pillow 和 Matplotlib 随附的字体。此稿用于核读内容，尚未套用会议模版。数学符号、分页和表格针对当前稿件设置，修改正文后应再次检查。
+用 `python -B -m research.paper.reading_copy review.pdf` 将工作稿排成带书签和引文链接的 PDF。目标文件需尚未创建。排版依赖 ReportLab、Pillow 和 Matplotlib 随附的字体。此稿用于核读内容，尚未套用会议模板。数学符号、分页和表格针对当前稿件设置，修改正文后应再次检查。
 
 ## 下一步
 

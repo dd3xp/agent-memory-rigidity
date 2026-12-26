@@ -8,15 +8,17 @@
     "third",
     "tolerance"
   ],
-  "bytes": 47121,
+  "bytes": 52504,
   "entry_point": "python -I -B verify.py",
-  "members": 20,
+  "extra_verification": "Exact compatible old-choice counts under four observation schemes from the pilot grid and group totals.",
+  "members": 25,
   "model_calls": 0,
   "negative_control": "Inserting one space into the evidence index was detected.",
   "public_inputs": 14,
   "python": "3.12.9",
   "scope": "Recompute separate study results from published intermediate observations and check 2 manuscript tables. Price experiments use only group counts. No private writer text, model responses or provider requests.",
-  "sha256": "cc358650efac1c783796a6b8e915b5be135339c5fc0d10aad3cd0e6170fde8b4",
+  "sha256": "f40a04d4911de985c51d89c80cfcc518ba74512bb43acf7a88b3f6d8dc5b01ab",
+  "supplement_inputs": 2,
   "tests": 17,
   "text_encoding": "UTF-8, CRLF normalized to LF for the paper supplement only"
 }

@@ -28,6 +28,7 @@ class ReproductionBundle(TestCase):
             clean = run(command, cwd=root, capture_output=True, timeout=45)
             self.assertEqual(clean.returncode, 0, clean.stderr[-200:])
             self.assertRegex(clean.stdout, rb"Verified [0-9]+ analyses")
+            self.assertIn(b"Masked comparisons reproduced", clean.stdout)
             target = root/"research/paper/evidence-index.json"
             target.write_bytes(target.read_bytes()+b" ")
             modified = run(command, cwd=root, capture_output=True, timeout=45)
