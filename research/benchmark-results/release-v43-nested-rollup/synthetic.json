@@ -1,0 +1,1 @@
+{"audit_sha256":"f9117aff2086d05ab30426945529221c3e0a7b9b3e11d62fc9bcb8dee3f577b4","checkpoints":199,"graph_reconstructions":192,"model_calls":0,"replay_workers":[2,1],"scripted_baselines":96,"scripted_histories":6,"scripted_matched_sets":96,"scripted_slots":210,"signed_sha256":"6eeb926729ae8a5ff7b0c901473aa9fcb9292f1eb03f2e81d83d49b9664434f6","synthetic_only":true}
