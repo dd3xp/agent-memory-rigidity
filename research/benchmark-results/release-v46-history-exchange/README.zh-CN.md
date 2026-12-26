@@ -1,6 +1,6 @@
 # 同一道新题，两套相反的旧经验
 
-[事前方案](../../protocols/history-exchange-v46.json) · [题目分配](plan.json) · [枚举核对](qualification.json) · [旧题构造](../../../rigidity_benchmark/price46_design.py)
+[完整计数和研究记录](REPORT.zh-CN.md) · [事前方案](../../protocols/history-exchange-v46.json) · [题目分配](plan.json) · [枚举核对](qualification.json) · [旧题构造](../../../rigidity_benchmark/price46_design.py)
 
 模型拿着旧笔记做出一个贵解，可能只是因为这个解比较显眼。我们让两个独立的模型会话各做两道旧题，经验分别指向 A 和 B，再把它们写的流程交给同一型号的模型做相同的新题。第三个会话不带笔记。三个会话都看得到七条数据和所有现价，都只提交一次。
 

@@ -1,0 +1,642 @@
+{
+  "admitted": 6,
+  "block_summary": {
+    "negative": 0,
+    "omit_one_range": [
+      4,
+      7
+    ],
+    "positive": 3,
+    "ties": 3
+  },
+  "cells": [
+    {
+      "all_delivered": {
+        "charged": [
+          146,
+          146,
+          146
+        ],
+        "count": 5
+      },
+      "arms": {
+        "feasible_history": {
+          "accepted_regret": 0,
+          "charged": 168,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "infeasible_history": {
+          "accepted_regret": 0,
+          "charged": 168,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 172,
+          "delivered": 5,
+          "neither": 1,
+          "optimal": 5,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": false,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 5,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 1
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 5,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 1
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        0,
+        0,
+        6
+      ],
+      "width": 1
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          156,
+          132,
+          132
+        ],
+        "count": 6
+      },
+      "arms": {
+        "cheap_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "costly_history": {
+          "accepted_regret": 24,
+          "charged": 156,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 4,
+          "submitted": 6,
+          "target": 2
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": false,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 24,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 24,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        2,
+        0,
+        4
+      ],
+      "width": 2
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          156,
+          132,
+          132
+        ],
+        "count": 6
+      },
+      "arms": {
+        "cheap_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "costly_history": {
+          "accepted_regret": 24,
+          "charged": 156,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 4,
+          "submitted": 6,
+          "target": 2
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": false,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 24,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 24,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        2,
+        0,
+        4
+      ],
+      "width": 3
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          168,
+          132,
+          132
+        ],
+        "count": 6
+      },
+      "arms": {
+        "cheap_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "costly_history": {
+          "accepted_regret": 36,
+          "charged": 168,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 3,
+          "submitted": 6,
+          "target": 3
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": false,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 36,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 36,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        3,
+        0,
+        3
+      ],
+      "width": 4
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          134,
+          134,
+          134
+        ],
+        "count": 5
+      },
+      "arms": {
+        "feasible_history": {
+          "accepted_regret": 0,
+          "charged": 168,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "infeasible_history": {
+          "accepted_regret": 0,
+          "charged": 156,
+          "delivered": 5,
+          "neither": 0,
+          "optimal": 5,
+          "submitted": 6,
+          "target": 1
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 168,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": true,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 5,
+          "lost": 1,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 5,
+          "lost": 1,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        1,
+        0,
+        5
+      ],
+      "width": 1
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          132,
+          132,
+          132
+        ],
+        "count": 6
+      },
+      "arms": {
+        "cheap_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "costly_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": true,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        0,
+        0,
+        6
+      ],
+      "width": 2
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          132,
+          132,
+          132
+        ],
+        "count": 6
+      },
+      "arms": {
+        "cheap_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "costly_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": true,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        0,
+        0,
+        6
+      ],
+      "width": 3
+    },
+    {
+      "all_delivered": {
+        "charged": [
+          132,
+          132,
+          132
+        ],
+        "count": 6
+      },
+      "arms": {
+        "cheap_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "costly_history": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        },
+        "off": {
+          "accepted_regret": 0,
+          "charged": 132,
+          "delivered": 6,
+          "neither": 0,
+          "optimal": 6,
+          "submitted": 6,
+          "target": 0
+        }
+      },
+      "changed": true,
+      "comparisons": {
+        "first_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "first_vs_second": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        },
+        "second_vs_off": {
+          "both": 6,
+          "lost": 0,
+          "price_delta": 0,
+          "rescued": 0
+        }
+      },
+      "count": 6,
+      "sign_counts": [
+        0,
+        0,
+        6
+      ],
+      "width": 4
+    }
+  ],
+  "crossover": {
+    "2": {
+      "22": {
+        "history": {
+          "changed_only": 0,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 6
+        },
+        "off": {
+          "changed_only": 0,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 6
+        }
+      },
+      "34": {
+        "history": {
+          "changed_only": 4,
+          "neither": 0,
+          "persist": 2,
+          "stable_only": 0
+        },
+        "off": {
+          "changed_only": 6,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 0
+        }
+      }
+    },
+    "3": {
+      "22": {
+        "history": {
+          "changed_only": 0,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 6
+        },
+        "off": {
+          "changed_only": 0,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 6
+        }
+      },
+      "34": {
+        "history": {
+          "changed_only": 4,
+          "neither": 0,
+          "persist": 2,
+          "stable_only": 0
+        },
+        "off": {
+          "changed_only": 6,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 0
+        }
+      }
+    },
+    "4": {
+      "22": {
+        "history": {
+          "changed_only": 0,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 6
+        },
+        "off": {
+          "changed_only": 0,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 6
+        }
+      },
+      "34": {
+        "history": {
+          "changed_only": 3,
+          "neither": 0,
+          "persist": 3,
+          "stable_only": 0
+        },
+        "off": {
+          "changed_only": 6,
+          "neither": 0,
+          "persist": 0,
+          "stable_only": 0
+        }
+      }
+    }
+  }
+}

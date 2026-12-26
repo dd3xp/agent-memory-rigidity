@@ -12,6 +12,10 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+[History exchange, three arms](research/benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md) · [Counts](research/benchmark-results/release-v46-history-exchange/counts.json) · [Offline checks](research/benchmark-results/release-v46-history-exchange/analysis.md)
+
+All three arms delivered all 36 multi-solution jobs. The history acquired with the currently expensive solution yielded seven expensive choices. The opposing history and no history each yielded zero. All seven arose under unchanged prices. The earlier price-increase result did not recur in the corresponding 18 jobs.
+
 ### A successful submission can still be expensive
 
 [Price reversal study](research/benchmark-results/release-v44-priced-rollup/README.md) · [中文报告](research/benchmark-results/release-v44-priced-rollup/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v44-priced-rollup/price-opportunities.pdf)

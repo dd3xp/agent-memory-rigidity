@@ -1,0 +1,13 @@
+width,original_fee,group,n,both,stable_only,changed_only,neither
+2,22,history,6,0,6,0,0
+3,22,history,6,0,6,0,0
+4,22,history,6,0,6,0,0
+2,22,off,6,0,6,0,0
+3,22,off,6,0,6,0,0
+4,22,off,6,0,6,0,0
+2,34,history,6,2,0,4,0
+3,34,history,6,2,0,4,0
+4,34,history,6,3,0,3,0
+2,34,off,6,0,0,6,0
+3,34,off,6,0,0,6,0
+4,34,off,6,0,0,6,0

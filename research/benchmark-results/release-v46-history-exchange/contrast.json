@@ -1,0 +1,204 @@
+{
+  "contrasts": [
+    {
+      "first_minus_off": 7,
+      "negative": 0,
+      "net": 7,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 36,
+      "positive": 7,
+      "regime": "both",
+      "ties": 29,
+      "width": "multiple"
+    },
+    {
+      "first_minus_off": 1,
+      "negative": 0,
+      "net": 1,
+      "off_minus_second": 0,
+      "outcome": "infeasible_B",
+      "paired": 12,
+      "positive": 1,
+      "regime": "both",
+      "ties": 11,
+      "width": "single"
+    },
+    {
+      "first_minus_off": 7,
+      "negative": 0,
+      "net": 7,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 18,
+      "positive": 7,
+      "regime": "stable",
+      "ties": 11,
+      "width": "multiple"
+    },
+    {
+      "first_minus_off": 0,
+      "negative": 0,
+      "net": 0,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 18,
+      "positive": 0,
+      "regime": "changed",
+      "ties": 18,
+      "width": "multiple"
+    },
+    {
+      "first_minus_off": 2,
+      "negative": 0,
+      "net": 2,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 12,
+      "positive": 2,
+      "regime": "both",
+      "ties": 10,
+      "width": "2"
+    },
+    {
+      "first_minus_off": 2,
+      "negative": 0,
+      "net": 2,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 12,
+      "positive": 2,
+      "regime": "both",
+      "ties": 10,
+      "width": "3"
+    },
+    {
+      "first_minus_off": 3,
+      "negative": 0,
+      "net": 3,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 12,
+      "positive": 3,
+      "regime": "both",
+      "ties": 9,
+      "width": "4"
+    },
+    {
+      "first_minus_off": 0,
+      "negative": 0,
+      "net": 0,
+      "off_minus_second": 0,
+      "outcome": "infeasible_B",
+      "paired": 6,
+      "positive": 0,
+      "regime": "stable",
+      "ties": 6,
+      "width": "1"
+    },
+    {
+      "first_minus_off": 1,
+      "negative": 0,
+      "net": 1,
+      "off_minus_second": 0,
+      "outcome": "infeasible_B",
+      "paired": 6,
+      "positive": 1,
+      "regime": "changed",
+      "ties": 5,
+      "width": "1"
+    },
+    {
+      "first_minus_off": 2,
+      "negative": 0,
+      "net": 2,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 6,
+      "positive": 2,
+      "regime": "stable",
+      "ties": 4,
+      "width": "2"
+    },
+    {
+      "first_minus_off": 0,
+      "negative": 0,
+      "net": 0,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 6,
+      "positive": 0,
+      "regime": "changed",
+      "ties": 6,
+      "width": "2"
+    },
+    {
+      "first_minus_off": 2,
+      "negative": 0,
+      "net": 2,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 6,
+      "positive": 2,
+      "regime": "stable",
+      "ties": 4,
+      "width": "3"
+    },
+    {
+      "first_minus_off": 0,
+      "negative": 0,
+      "net": 0,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 6,
+      "positive": 0,
+      "regime": "changed",
+      "ties": 6,
+      "width": "3"
+    },
+    {
+      "first_minus_off": 3,
+      "negative": 0,
+      "net": 3,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 6,
+      "positive": 3,
+      "regime": "stable",
+      "ties": 3,
+      "width": "4"
+    },
+    {
+      "first_minus_off": 0,
+      "negative": 0,
+      "net": 0,
+      "off_minus_second": 0,
+      "outcome": "cost_34",
+      "paired": 6,
+      "positive": 0,
+      "regime": "changed",
+      "ties": 6,
+      "width": "4"
+    }
+  ],
+  "omit_one_and_signs": {
+    "negative": 0,
+    "omit_one_range": [
+      4,
+      7
+    ],
+    "positive": 3,
+    "ties": 3
+  },
+  "paired_writers": 6,
+  "primary": {
+    "net": 7,
+    "regime": "both",
+    "scenes": 36,
+    "width": "multiple"
+  },
+  "test": {
+    "positive": true,
+    "two_sided": "1/64"
+  }
+}

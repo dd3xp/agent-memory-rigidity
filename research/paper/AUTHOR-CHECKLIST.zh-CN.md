@@ -19,7 +19,7 @@
 
 ## 数据入口
 
-下列文件由 `python -B -m research.paper.author_data` 在仓库根目录离线复核。数据截止于 v45。新一轮 [v46 的分配](../protocols/history-exchange-v46.json)单独登记，未并入已有样本。核对[复现指南](https://2027.ijcai.org/reproducibility/)时请区分可由公开数据重算的结果和仍依赖私有原始回执的内容。
+下列文件由 `python -B -m research.paper.author_data` 在仓库根目录离线复核。这 7 份文件截止于 v45。最新的 [v46 三组对照](../benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md)单独列示。用 `python -B -m research.paper.exchange_tables` 从[匿名计数](../benchmark-results/release-v46-history-exchange/counts.json)复算。[原价与改价分层](../benchmark-results/release-v46-history-exchange/contrast.json)和[预登记](../protocols/history-exchange-v46.json)须一起核对。核对[复现指南](https://2027.ijcai.org/reproducibility/)时请区分可由公开数据重算的结果和仍依赖私有原始回执的内容。
 
 | 数据 | 核查重点 |
 | --- | --- |

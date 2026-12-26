@@ -16,6 +16,7 @@
 | [拆开新旧任务的顺序](../benchmark-results/release-v42-third-contract/REPORT.zh-CN.md) | 同分能否掩盖得失，错误能否归到旧方案 | 只有一组作者入选，解释尚不确定 |
 | [隐藏轨迹中的处理顺序](../benchmark-results/identification-controls/order-fields/README.zh-CN.md) | 哪些结论在少记一个字段后仍可恢复 | 属于事后重建，不能合并为一个效应量 |
 | [旧流程改价](../benchmark-results/release-v44-priced-rollup/REPORT.zh-CN.md) | 都完成且步数相同时，旧流程是否让人付出可避免的成本 | 六份历史重复使用，不能把三个宽度当独立复现 |
+| [同题替换两份旧流程](../benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md) | 交付和操作数相同，换一份旧经验会不会多花钱 | 7 次额外贵解都在报价未变时出现。涨价分层没有复现前两轮的差异。 |
 
 ## 独立复现到了哪一步
 
