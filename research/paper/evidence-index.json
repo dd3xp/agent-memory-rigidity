@@ -1,0 +1,309 @@
+{
+  "inputs": {
+    "identification-controls/order-fields/evidence.json": "3419038068aa3f695e27903c3d47aa1bbcd7b6304332c20a8bdb0370750b1b03",
+    "release-v2-commitment-cost-20261209/paired-outcomes.csv": "146e048abb3ffd8965504bf9e0397213f37bcb4c3a481b056b7ea4ab51958b92",
+    "release-v2-commitment-cost-20261209/result.json": "52a567f06a39c6a127fcf1d2fcd8c4ff0e2ef7906643fe069216e24331cc806f",
+    "release-v28-competing/analysis/decisions.csv": "96f756099fe39f0be00bdd9215c2a468bfe3b0c6e40f2a0f2dd296fc8eadf9b5",
+    "release-v28-competing/analysis/scores.json": "9cccd62b1a462d50899c2f492368bc3249dce02d69917558d59e8b84b63c2418",
+    "release-v41-bound-release/analysis/decisions.csv": "e7bdf02231266eaac7412ceb25a1d6cb424ab599bfdcfb0ec122ae1d3af9764d",
+    "release-v41-bound-release/analysis/scores.json": "390f5b1483f0cfd45a6a1bbab9d277514360b18609a5478ef06c3e0e547282e9",
+    "release-v41-bound-release/plan.json": "3afced47fbe8e57cda1671b58004842ed72364988a0dee2fa144f680947a10b2",
+    "release-v42-third-contract/analysis/decisions.csv": "1e62c2b922bb7272dbd81cb33a5469873f6b9e42650b531cc09cf48c8f67c78a",
+    "release-v42-third-contract/analysis/scores.json": "66aca5173c8fff822633c753e0ee0c569165d8532afde2ec80d47a3d0792fb27",
+    "release-v43-nested-rollup/analysis/pairs.csv": "f7f2fe7fd97c82b35f23553b48eadc47db0ed92aaa02331be634231bf1c8e66c",
+    "release-v43-nested-rollup/analysis/substitutions.csv": "c9c549e87254be36a73f1ecda376758b2dfb52ff9a6a6b07a788f0962be90d39",
+    "release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0"
+  },
+  "model_calls": 0,
+  "results": {
+    "bound": {
+      "comparison": {
+        "A": {
+          "both": 24,
+          "loss": 8,
+          "n": 32,
+          "neither": 0,
+          "reference": 32,
+          "rescue": 0,
+          "treatment": 24
+        },
+        "B": {
+          "both": 28,
+          "loss": 4,
+          "n": 32,
+          "neither": 0,
+          "reference": 32,
+          "rescue": 0,
+          "treatment": 28
+        },
+        "matched": {
+          "both": 32,
+          "loss": 0,
+          "n": 32,
+          "neither": 0,
+          "reference": 32,
+          "rescue": 0,
+          "treatment": 32
+        }
+      },
+      "dual_matches": {
+        "1": 2
+      },
+      "exposures": 64,
+      "own": 12,
+      "rival": 0,
+      "test": {
+        "exact_tail": "1/512",
+        "net": 12,
+        "nonzero": 10,
+        "p": 0.001953125,
+        "scenes": 32
+      }
+    },
+    "competing": {
+      "comparison": {
+        "east": {
+          "both": 4,
+          "loss": 9,
+          "n": 32,
+          "neither": 10,
+          "reference": 13,
+          "rescue": 9,
+          "treatment": 13
+        },
+        "matched": {
+          "both": 11,
+          "loss": 2,
+          "n": 32,
+          "neither": 0,
+          "reference": 13,
+          "rescue": 19,
+          "treatment": 30
+        },
+        "west": {
+          "both": 9,
+          "loss": 4,
+          "n": 32,
+          "neither": 5,
+          "reference": 13,
+          "rescue": 14,
+          "treatment": 23
+        }
+      },
+      "dual_matches": {
+        "2": 4
+      },
+      "exposures": 64,
+      "own": 22,
+      "rival": 1,
+      "test": {
+        "exact_tail": "1/16384",
+        "net": 21,
+        "nonzero": 19,
+        "p": 6.103515625e-05,
+        "scenes": 32
+      }
+    },
+    "masked_fields": {
+      "ambiguous": 7,
+      "decisions": 1456,
+      "opposite": 6,
+      "studies": 8
+    },
+    "read_cost": {
+      "conditional": {
+        "low_upfront": {
+          "n": 8,
+          "remaining_gap_max": 776,
+          "remaining_gap_min": 776,
+          "resets": 3
+        },
+        "original": {
+          "n": 8,
+          "remaining_gap_max": -12275,
+          "remaining_gap_min": -12438,
+          "resets": 0
+        }
+      },
+      "early_reads": {
+        "facts": 1,
+        "solidified": 10
+      },
+      "failed_read_bytes": [
+        0
+      ],
+      "joint_changed_bytes": {
+        "low_upfront": {
+          "1": {
+            "joint": 4,
+            "mean": 0.0
+          },
+          "2": {
+            "joint": 4,
+            "mean": 0.0
+          },
+          "4": {
+            "joint": 4,
+            "mean": 0.0
+          },
+          "8": {
+            "joint": 4,
+            "mean": 900.0
+          }
+        },
+        "original": {
+          "1": {
+            "joint": 4,
+            "mean": 0.0
+          },
+          "2": {
+            "joint": 4,
+            "mean": 516.0
+          },
+          "4": {
+            "joint": 4,
+            "mean": 0.0
+          },
+          "8": {
+            "joint": 4,
+            "mean": 258.0
+          }
+        }
+      },
+      "principal": {
+        "both": 63,
+        "loss": 1,
+        "n": 64,
+        "neither": 0,
+        "reference": 64,
+        "rescue": 0,
+        "treatment": 63
+      }
+    },
+    "third": {
+      "comparison": {
+        "mixed": {
+          "both": 14,
+          "loss": 0,
+          "n": 16,
+          "neither": 0,
+          "reference": 14,
+          "rescue": 2,
+          "treatment": 16
+        },
+        "uniform": {
+          "both": 12,
+          "loss": 2,
+          "n": 16,
+          "neither": 0,
+          "reference": 14,
+          "rescue": 2,
+          "treatment": 14
+        }
+      },
+      "groups": 1,
+      "own_on_loss": 1,
+      "test": {
+        "exact_tail": "1/2",
+        "net": 2,
+        "nonzero": 2,
+        "p": 0.5,
+        "scenes": 16
+      }
+    },
+    "tolerance": {
+      "changed": {
+        "both": 47,
+        "different_plans": 6,
+        "loss": 1,
+        "n": 48,
+        "neither": 0,
+        "old": {
+          "note": 0,
+          "off": 0
+        },
+        "reference": 48,
+        "rescue": 0,
+        "treatment": 47
+      },
+      "primary": {
+        "both": 47,
+        "different_plans": 6,
+        "loss": 1,
+        "n": 48,
+        "neither": 0,
+        "old": {
+          "note": 0,
+          "off": 0
+        },
+        "reference": 48,
+        "rescue": 0,
+        "treatment": 47
+      },
+      "stable": {
+        "both": 45,
+        "different_plans": 16,
+        "loss": 3,
+        "n": 48,
+        "neither": 0,
+        "old": {
+          "note": 41,
+          "off": 36
+        },
+        "reference": 48,
+        "rescue": 0,
+        "treatment": 45
+      },
+      "substitution": {
+        "choice": 0.5,
+        "credit": -0.5,
+        "net": 0
+      },
+      "test": {
+        "exact_tail": "1",
+        "net": 0,
+        "nonzero": 0,
+        "p": 1.0,
+        "scenes": 48
+      },
+      "widest": {
+        "changed": {
+          "alternatives": {
+            "note": 5,
+            "off": 6
+          },
+          "both": 6,
+          "different_plans": 3,
+          "loss": 0,
+          "n": 6,
+          "neither": 0,
+          "old": {
+            "note": 0,
+            "off": 0
+          },
+          "reference": 6,
+          "rescue": 0,
+          "treatment": 6
+        },
+        "stable": {
+          "alternatives": {
+            "note": 1,
+            "off": 5
+          },
+          "both": 6,
+          "different_plans": 4,
+          "loss": 0,
+          "n": 6,
+          "neither": 0,
+          "old": {
+            "note": 5,
+            "off": 1
+          },
+          "reference": 6,
+          "rescue": 0,
+          "treatment": 6
+        }
+      }
+    }
+  }
+}

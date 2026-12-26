@@ -54,6 +54,8 @@ When two candidate histories A and B imply distinct wrong products, swapping the
 
 ## 3. Evidence from executed tasks
 
+The [offline table check](rebuild.py) combines public records from each study into a [separate set of counts per experiment](evidence-index.json). It preserves each experiment’s reference arm and denominator.
+
 ### 3.1 How much freedom remained after the first read?
 
 In a [GPT-6 Luna file-release experiment](../benchmark-results/release-v2-commitment-cost-20261209/paired-outcomes.csv), both conditions saw the factual history. In one, the saved procedure was also present. The agent could inspect the current catalog before making a physical read. Across 128 trials, 127 produced the exact release. The workflow arm read the old bundle before inspection on 10/64 trials, compared with 1/64 for facts alone. The one invalid action consumed no read bytes.
@@ -61,9 +63,9 @@ In a [GPT-6 Luna file-release experiment](../benchmark-results/release-v2-commit
 | Changed environment | 1 legal route | 2 routes | 4 routes | 8 routes |
 | --- | ---: | ---: | ---: | ---: |
 | Original first-read price | 0 | 516 | 0 | 258 |
-| Reduced first-read price | 0 | 258 | 0 | 900 |
+| Reduced first-read price | 0 | 0 | 0 | 900 |
 
-Entries are mean additional physical read bytes with the workflow, across four jointly exact pairs per cell. In a separate 16-episode continuation after a staged old read and a catalog inspection, finishing the old route saved 12,275–12,438 remaining bytes at the original price. The agent switched in 0/8 trials. At the reduced price, resetting instead saved 776 bytes. It switched in 3/8 trials. The continuation conditions on a particular start state and cannot estimate how frequently that state arises naturally. The four widths show no common increasing pattern.
+Entries give the mean difference in physical read bytes (workflow minus facts) across four jointly exact pairs per cell. We reconstructed each cell from the episodes and checked it against the [paired read records](../benchmark-results/release-v2-commitment-cost-20261209/paired-outcomes.csv). In a separate 16-episode continuation after a staged old read and a catalog inspection, finishing the old route saved 12,275–12,438 remaining bytes at the original price. The agent switched in 0/8 trials. At the reduced price, resetting instead saved 776 bytes. It switched in 3/8 trials. The continuation conditions on a particular start state and cannot estimate how frequently that state arises naturally. The four widths show no common increasing pattern.
 
 ### 3.2 Can the supplied history predict a particular mistake?
 
