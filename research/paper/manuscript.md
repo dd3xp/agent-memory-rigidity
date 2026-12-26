@@ -175,6 +175,12 @@ With delivery and steps alone, the signed excess count of old returns can be any
 
 A finer record resolves the ambiguity. In this design only the old valid plan costs 34 on each of these jobs. Either the individual charge on each successful submission or the identity of its plan suffices. That conclusion depends on the price design. A shared tariff for two different plans would not identify which plan an agent chose.
 
+![Two invoices and compatible differences in old choice](../benchmark-results/identification-controls/price-visibility/masked-records.png)
+
+*Figure 3. Both bills allow the same 18 deliveries and 126 operations, with a no-history bill of 396. The second workflow bill is a feasible construction. Each row on the right shows which integer contrasts remain possible. The dots carry no probability weights.*
+
+One additional aggregate can suffice. The observed workflow arm made ten cheapest deliveries. The eight remaining jobs together cost 272, exactly eight times the maximum of 34. Thus all eight used the old plan. Here, keeping the optimal count along with totals is as informative about the number of costly returns as keeping every charge. It cannot recover which jobs they occurred on.
+
 ## 5. Scope and limitations
 
 The measurement evaluates a particular writer, executor, memory intervention, task and feedback interface. The same model may behave differently under a different retrieval system. The bound decision task limits action opportunities by construction. Arbitrary tasks may admit no unique stale solution, in which case direction can remain unidentified. Conditional exact tests quantify assignment uncertainty for a fixed set of histories. Independent samples of new writers, executors and tasks are needed for broader claims. Our current results do not establish a universal openness threshold or show that upgrading an executor necessarily makes existing procedures harmful.
