@@ -27,3 +27,14 @@ When only A is feasible, the target indicator changes to the exact infeasible B.
 The private verifier reconstructs assignments and task outcomes, then passes only verified decisions to the projection. The public counter needs eight anonymous cells, each grouping all eligible writer pairs under one tariff regime and one width. It reconstructs the conditional sign test, both off contrasts, delivery and price denominators and checks crossover margins. Block-direction totals and the leave-one-block-out range receive consistency checks. Recovering individual block effects, messages or model outputs from these totals is outside its scope.
 
 A missing scene makes the complete-data procedure stop. Partial comparisons instead require compatible bounds. Failed delivery with a terminal record stays observed. A whole block excluded by the fixed acquisition rule never enters the held-out denominator.
+
+## Reading the numerical export
+
+[Offline exporter](../../paper/exchange_tables.py) · [Synthetic accounting checks](../../../tests/test_exchange_tables.py)
+
+- `actions.csv` counts submitted plans and charges seven operations only for a submitted plan. Delivered, rejected and no submission partition the sample. Neither anchor includes missing submissions with terminal outcomes. Unobserved decisions block this export. A single feasible plan always has zero accepted regret. In the multi-solution cells, each 34-unit anchor adds 12 units over the optimum. Intermediate solutions account for the residual accepted regret.
+- `comparisons.csv` orients each difference left minus right. The left history rescues a case if only the left delivers. A zero common denominator leaves the price contrast blank. Counts for all three arms delivering in `actions.csv` use the same jobs across the three arms. Pairwise prices may use different jobs.
+- `persistence.csv` follows one original target through both prices. Each width and original fee counts one pair of decisions per admitted block. The off group supplies both reference-target margins on the same jobs. A target may persist both times, only at stable prices, only after the change, or neither time.
+- `contrast.json` labels the single primary test. The aggregate and split rows refer to overlapping observations. The exact tail is independently checked by adding one positive and one negative branch at each discordance and counting sums whose absolute value is at least the observed one. The block omission range concerns the net count, without changing the registered randomization unit.
+
+Run `python -B -m research.paper.exchange_tables` from the repository root once all eight aggregate cells are available. A failed verification raises an error and writes no files.
