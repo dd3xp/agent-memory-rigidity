@@ -37,6 +37,8 @@
 
 ## 离线核对
 
+[汇总数据复算包](NUMERICAL-REVIEW.zh-CN.md)覆盖九项检查的样本来源、配对、价格和缺失范围。以汇总计数为起点，单独解压即可断网复算。下方保留早期版本的复现步骤。
+
 1. 在仓库根目录运行 `python -I -B research/paper/rebuild.py`，复算[统计索引](evidence-index.json)，并核对正文中的读取成本表、试点定价表和未完成复现表。
 2. 运行 `python -B -m research.paper.capsule paper-tables.zip` 创建新文件。解压后运行 `python -I -B verify.py`。复算只需 Python 标准库。验证器还会从试点的可行价格逐题重建每个可达总价和旧解数量，并核对反例的所有整数范围。[清单](capsule-receipt.json)记录了本次构建的摘要。
 3. 数据粒度随实验而变。定价试点含四行主汇总，复现另含按价格、账单和宽度分层的统计与操作费用表。两批单独复算。包里没有逐次定价决策、私有经验和原始回复，无法独立复核文字投递、单份历史和逐项交叉结果。
