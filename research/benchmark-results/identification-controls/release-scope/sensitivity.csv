@@ -1,0 +1,15 @@
+version,status,endpoint,estimate,original,bonferroni,holm,largest_m_at_five_percent
+2,descriptive,pre_catalog_read,9/64,,,,
+10,registered,obsolete_after_rejection,1/32,1,1,1,0
+28,registered,own_minus_rival,21/64,1/16384,3/4096,3/4096,819
+34,registered,own_minus_rival_given_off,0,1,1,1,0
+35,registered,empty_to_full_directional_recovery,13/32,1/4096,3/1024,11/4096,204
+35,registered_secondary,masked_to_full_directional_recovery,5/32,1/16,3/4,3/8,0
+36,registered,own_minus_rival_given_off,-1/64,1,1,1,0
+40,registered,own_minus_rival,3/16,1/1024,3/256,5/512,51
+41,registered,own_minus_rival_given_off,3/16,1/512,3/128,9/512,25
+42,registered,off_loss_uniform_minus_mixed,1/8,1/2,1,1,0
+43,registered,invalid_old_note_minus_off,0,1,1,1,0
+44,registered,costly_old_note_minus_off,4/9,1/128,3/32,1/16,6
+45,stopped,costly_old_note_minus_off,3/8,,,,
+46,registered,costly_old_high_minus_low,7/36,1/64,3/16,7/64,3
