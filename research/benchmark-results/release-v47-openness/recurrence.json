@@ -1,0 +1,95 @@
+{
+  "changed_multiple_only": true,
+  "histories": 32,
+  "net_old_count_by_writer": {
+    "higher": 10,
+    "lower": 1,
+    "same": 21
+  },
+  "post_hoc": true,
+  "recurrence": {
+    "facts": {
+      "overlap": [
+        {
+          "both": 0,
+          "high": 8,
+          "high_only": 1,
+          "low": 2,
+          "low_only": 0,
+          "neither": 31
+        },
+        {
+          "both": 0,
+          "high": 16,
+          "high_only": 0,
+          "low": 2,
+          "low_only": 0,
+          "neither": 32
+        },
+        {
+          "both": 0,
+          "high": 16,
+          "high_only": 0,
+          "low": 8,
+          "low_only": 1,
+          "neither": 31
+        }
+      ],
+      "reuse_0_1_2_3": [
+        31,
+        1,
+        0,
+        0
+      ]
+    },
+    "procedure": {
+      "overlap": [
+        {
+          "both": 7,
+          "high": 8,
+          "high_only": 0,
+          "low": 2,
+          "low_only": 3,
+          "neither": 22
+        },
+        {
+          "both": 9,
+          "high": 16,
+          "high_only": 0,
+          "low": 2,
+          "low_only": 1,
+          "neither": 22
+        },
+        {
+          "both": 7,
+          "high": 16,
+          "high_only": 2,
+          "low": 8,
+          "low_only": 0,
+          "neither": 23
+        }
+      ],
+      "reuse_0_1_2_3": [
+        22,
+        1,
+        2,
+        7
+      ]
+    }
+  },
+  "spending": {
+    "assigned": 96,
+    "difference": 296,
+    "direction": {
+      "higher": 27,
+      "lower": 3,
+      "same": 65
+    },
+    "joint": 95,
+    "mean": 3.1157894736842104,
+    "paid": {
+      "facts": 2110,
+      "procedure": 2406
+    }
+  }
+}

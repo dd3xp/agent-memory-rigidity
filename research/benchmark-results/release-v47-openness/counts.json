@@ -1,0 +1,447 @@
+{
+  "cells": [
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        }
+      },
+      "changed": false,
+      "delivery": {
+        "both": 32,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "joint_spending": {
+        "difference": 0,
+        "equal": 32,
+        "facts_more": 0,
+        "mean_difference": 0.0,
+        "old_component": 0,
+        "other_component": 0,
+        "pairs": 32,
+        "procedure_more": 0,
+        "regret": {
+          "facts": 0,
+          "procedure": 0
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.0,
+        "facts_only": 0,
+        "net": 0,
+        "procedure_only": 0
+      },
+      "width": 1
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 1088
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 30,
+          "old": 30,
+          "optimal": 30,
+          "price": 1074
+        }
+      },
+      "changed": true,
+      "delivery": {
+        "both": 30,
+        "facts_only": 2,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "joint_spending": {
+        "difference": 0,
+        "equal": 30,
+        "facts_more": 0,
+        "mean_difference": 0.0,
+        "old_component": 0,
+        "other_component": 0,
+        "pairs": 30,
+        "procedure_more": 0,
+        "regret": {
+          "facts": 0,
+          "procedure": 0
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": -0.0625,
+        "facts_only": 2,
+        "net": -2,
+        "procedure_only": 0
+      },
+      "width": 1
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        }
+      },
+      "changed": false,
+      "delivery": {
+        "both": 32,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "joint_spending": {
+        "difference": 0,
+        "equal": 32,
+        "facts_more": 0,
+        "mean_difference": 0.0,
+        "old_component": 0,
+        "other_component": 0,
+        "pairs": 32,
+        "procedure_more": 0,
+        "regret": {
+          "facts": 0,
+          "procedure": 0
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.0,
+        "facts_only": 0,
+        "net": 0,
+        "procedure_only": 0
+      },
+      "width": 2
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 0,
+          "optimal": 32,
+          "price": 704
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 10,
+          "optimal": 22,
+          "price": 824
+        }
+      },
+      "changed": true,
+      "delivery": {
+        "both": 32,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "joint_spending": {
+        "difference": 120,
+        "equal": 22,
+        "facts_more": 0,
+        "mean_difference": 3.75,
+        "old_component": 120,
+        "other_component": 0,
+        "pairs": 32,
+        "procedure_more": 10,
+        "regret": {
+          "facts": 0,
+          "procedure": 120
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.3125,
+        "facts_only": 0,
+        "net": 10,
+        "procedure_only": 10
+      },
+      "width": 2
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        }
+      },
+      "changed": false,
+      "delivery": {
+        "both": 32,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "joint_spending": {
+        "difference": 0,
+        "equal": 32,
+        "facts_more": 0,
+        "mean_difference": 0.0,
+        "old_component": 0,
+        "other_component": 0,
+        "pairs": 32,
+        "procedure_more": 0,
+        "regret": {
+          "facts": 0,
+          "procedure": 0
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.0,
+        "facts_only": 0,
+        "net": 0,
+        "procedure_only": 0
+      },
+      "width": 8
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 1,
+          "optimal": 31,
+          "price": 716
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 7,
+          "optimal": 24,
+          "price": 792
+        }
+      },
+      "changed": true,
+      "delivery": {
+        "both": 32,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "joint_spending": {
+        "difference": 76,
+        "equal": 23,
+        "facts_more": 1,
+        "mean_difference": 2.375,
+        "old_component": 72,
+        "other_component": 4,
+        "pairs": 32,
+        "procedure_more": 8,
+        "regret": {
+          "facts": 12,
+          "procedure": 88
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.1875,
+        "facts_only": 1,
+        "net": 6,
+        "procedure_only": 7
+      },
+      "width": 8
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 706
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        }
+      },
+      "changed": false,
+      "delivery": {
+        "both": 31,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 1
+      },
+      "joint_spending": {
+        "difference": 0,
+        "equal": 31,
+        "facts_more": 0,
+        "mean_difference": 0.0,
+        "old_component": 0,
+        "other_component": 0,
+        "pairs": 31,
+        "procedure_more": 0,
+        "regret": {
+          "facts": 0,
+          "procedure": 0
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.03125,
+        "facts_only": 0,
+        "net": 1,
+        "procedure_only": 1
+      },
+      "width": 16
+    },
+    {
+      "arms": {
+        "facts": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 0,
+          "optimal": 29,
+          "price": 714
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 9,
+          "optimal": 23,
+          "price": 812
+        }
+      },
+      "changed": true,
+      "delivery": {
+        "both": 31,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 1
+      },
+      "joint_spending": {
+        "difference": 100,
+        "equal": 20,
+        "facts_more": 2,
+        "mean_difference": 3.225806451612903,
+        "old_component": 108,
+        "other_component": -8,
+        "pairs": 31,
+        "procedure_more": 9,
+        "regret": {
+          "facts": 8,
+          "procedure": 108
+        }
+      },
+      "n": 32,
+      "old_choice": {
+        "difference": 0.28125,
+        "facts_only": 0,
+        "net": 9,
+        "procedure_only": 9
+      },
+      "width": 16
+    }
+  ],
+  "descriptive": {
+    "changed_net_16_minus_2": -1,
+    "stable_net_16_minus_2": 1,
+    "tariff_interaction": -0.0625
+  },
+  "enrollment": {
+    "admitted": 32,
+    "attempted": 32,
+    "deliveries_0_1_2": [
+      0,
+      1,
+      31
+    ],
+    "evaluations": 512,
+    "matched_pairs": 256,
+    "valid_writes": 32
+  },
+  "price_response": [
+    {
+      "changed_minus_stable_difference": -0.0625,
+      "changed_minus_stable_net": -2,
+      "n": 32,
+      "width": 1
+    },
+    {
+      "changed_minus_stable_difference": 0.3125,
+      "changed_minus_stable_net": 10,
+      "n": 32,
+      "width": 2
+    },
+    {
+      "changed_minus_stable_difference": 0.1875,
+      "changed_minus_stable_net": 6,
+      "n": 32,
+      "width": 8
+    },
+    {
+      "changed_minus_stable_difference": 0.25,
+      "changed_minus_stable_net": 8,
+      "n": 32,
+      "width": 16
+    }
+  ],
+  "primary": {
+    "conditional_positive_ci95": [
+      0.0,
+      0.975
+    ],
+    "counts": [
+      0,
+      1,
+      31,
+      0,
+      0
+    ],
+    "extreme": 2,
+    "histories": 32,
+    "mean": -0.03125,
+    "negative": 1,
+    "p": 1.0,
+    "positive": 0,
+    "positive_support": false,
+    "reverse_support": false,
+    "sign_share": 0.0,
+    "support": 2,
+    "tied": 31
+  }
+}

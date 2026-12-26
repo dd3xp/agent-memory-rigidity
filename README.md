@@ -12,6 +12,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+### More alternatives and reuse of the former solution
+
+[Wider openness comparison](research/benchmark-results/release-v47-openness/REPORT.zh-CN.md) · [Eight paired conditions](research/benchmark-results/release-v47-openness/comparisons.csv) · [Registered contrast](research/protocols/openness-v47.json) · [Solution distances](research/benchmark-results/release-v47-openness/landscape.zh-CN.md)
+
+With 32 fresh Gemini 3.5 Flash-Lite histories, adding a self-written workflow to identical historical facts yielded 26 uses of the now-expensive old plan across 96 multi-solution jobs. The facts-only condition yielded one. The extra uses were 10, 6 and 9 at 2, 8 and 16 feasible plans. In the registered 16-versus-2 comparison, 31 histories tied and one decreased. These data show extra spending without a demonstrated increase in rigidity with more solutions.
+
 [History exchange, three arms](research/benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md) · [Counts](research/benchmark-results/release-v46-history-exchange/counts.json) · [Offline checks](research/benchmark-results/release-v46-history-exchange/analysis.md)
 
 All three arms delivered all 36 multi-solution jobs. The history acquired with the currently expensive solution yielded seven expensive choices. The opposing history and no history each yielded zero. All seven arose under unchanged prices. The earlier price-increase result did not recur in the corresponding 18 jobs.
