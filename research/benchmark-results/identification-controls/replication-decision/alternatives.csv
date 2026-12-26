@@ -1,0 +1,17 @@
+net,opposite,mode,probability,percent,at_least_80,first_even_through_24,hypothetical_full_calls
+0,0,independent_pairs,0,0.000,0,,
+0,0,shared_sign,0,0.000,0,,
+0,1/6,independent_pairs,13812517423/2115832430592,0.653,0,,
+0,1/6,shared_sign,1837/15552,11.812,0,,
+1/6,0,independent_pairs,828539505427/12694994583552,6.527,0,16,560
+1/6,0,shared_sign,12281/46656,26.322,0,18,630
+1/6,1/6,independent_pairs,36585325315/396718580736,9.222,0,,
+1/6,1/6,shared_sign,3403/11664,29.175,0,,
+1/3,0,independent_pairs,227709257/387420489,58.776,0,8,280
+1/3,0,shared_sign,473/729,64.883,0,8,280
+1/3,1/6,independent_pairs,442614781/1451188224,30.500,0,18,630
+1/3,1/6,shared_sign,263/576,45.660,0,24,840
+1/2,0,independent_pairs,31191/32768,95.187,1,6,210
+1/2,0,shared_sign,57/64,89.062,1,6,210
+1/2,1/6,independent_pairs,1222769011/2066242608,59.178,0,10,350
+1/2,1/6,shared_sign,613/972,63.066,0,12,420

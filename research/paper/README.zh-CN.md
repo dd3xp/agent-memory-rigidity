@@ -28,6 +28,8 @@
 
 ## 独立复现到了哪一步
 
+[本轮研究决定](../benchmark-results/identification-controls/replication-decision/README.zh-CN.md)为保留不完整记录，不追加同规模的改价实验。原设计检验是否更常选旧解，未对多付金额做同一检验。六份旧经验下，四组假设计算均未达到本次设定的支出条件。
+
 [新样本报告](../benchmark-results/release-v45-price-replication/REPORT.zh-CN.md) · [分档图](../benchmark-results/release-v45-price-replication/replication.pdf)
 
 六份新经验全部入选。批次达到预设发送上限，完成 175/192 次新决策。改价多解的 16 对有效观测都交付成功，给旧流程后选昂贵旧解 6 次，无历史 0 次。尚缺 2 对，无论结果怎么补，净差仍在 +4 到 +8 之间。检验是否达到原判据会受缺失项影响，保留为未完成研究。试点里唯一解条件下挽回交付的现象，在这次改价的 27 对完整观察里没有再出现。
@@ -42,7 +44,7 @@
 
 ## 离线核对
 
-[汇总数据复算包](NUMERICAL-REVIEW.zh-CN.md)覆盖九项检查的样本来源、配对、价格和缺失范围。以汇总计数为起点，单独解压即可断网复算。下方保留早期版本的复现步骤。
+按[复算说明](NUMERICAL-REVIEW.zh-CN.md)先核对文件。一个核心包加换边包可复算 13 行，另加第 10 轮的公开汇总可核对全部 14 行。另见[目录覆盖及统计限制](../benchmark-results/identification-controls/release-scope/README.zh-CN.md)。下方保留早期版本的复现步骤。
 
 1. 在仓库根目录运行 `python -I -B research/paper/rebuild.py`，复算[统计索引](evidence-index.json)，并核对正文中的读取成本表、试点定价表和未完成复现表。
 2. 运行 `python -B -m research.paper.capsule paper-tables.zip` 创建新文件。解压后运行 `python -I -B verify.py`。复算只需 Python 标准库。验证器还会从试点的可行价格逐题重建每个可达总价和旧解数量，并核对反例的所有整数范围。[清单](capsule-receipt.json)记录了本次构建的摘要。
