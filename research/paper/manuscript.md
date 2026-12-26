@@ -2,11 +2,11 @@
 
 *Measuring behavioral rigidity with paired decisions and executable task graphs*
 
-Working manuscript · Evidence through the third-contract experiment · 26 December 2026
+Working manuscript · Evidence through the paired ledger experiment · 26 December 2026
 
 ## Abstract
 
-A successful agent may read unnecessary files, and two agents with the same success rate may solve different tasks. Both ambiguities matter when deciding whether to keep a saved workflow after an environment changes. We evaluate an agent on the same new input with and without a procedure it previously wrote. When feasible, we also substitute a competing history that predicts a distinct error. Executing the selected actions identifies which past solution a failed submission reproduces. In one controlled release experiment, all 12 losses among 64 exposures to obsolete workflows reproduced the assigned writer's product. A follow-up designed to separate two explanations yielded the same 14 successes in 16 trials in two arms, with two losses and two rescues. Only one loss matched the supplied history. In a separate read-cost intervention, the relationship between additional work and route availability varied with the price of the first action. These findings support a way to identify specific behavioral failures. They leave the existence of a general threshold for harmful reuse open.
+A successful agent may read unnecessary files, and two agents with the same success rate may solve different tasks. Both ambiguities matter when deciding whether to keep a saved workflow after an environment changes. We evaluate an agent on the same new input with and without a procedure it previously wrote. When feasible, we also substitute a competing history that predicts a distinct error. Executing the selected actions identifies which past solution a failed submission reproduces. In one controlled release experiment, all 12 losses among 64 exposures to obsolete workflows reproduced the assigned writer's product. A follow-up designed to separate two explanations yielded the same 14 successes in 16 trials in two arms, with two losses and two rescues. Only one loss matched the supplied history. In a separate read-cost intervention, the relationship between additional work and route availability varied with the price of the first action. In a six-history ledger experiment, a stable four-solution task showed different rates of old-plan selection despite perfect delivery. Neither arm repeated the exact invalid plan on any changed target. These findings support a way to identify specific behavioral failures. They leave the existence of a general threshold for harmful reuse open.
 
 ## 1. Motivation
 
@@ -97,6 +97,27 @@ W(y)-N(x)=
 $$
 
 The first term holds behavior fixed and changes scoring. The second holds scoring fixed and changes behavior. The sum averages the two possible orders of substitution. We subtract the no-note arm from the note arm within a ledger, then subtract the fixed-count ledger from its growing partner. These are descriptive contrasts. Permuting the records may also affect computational difficulty. This identity cannot isolate an independent causal effect of the number of solutions.
+
+### 4.1 Observed choices under changing tolerance
+
+All six [ledger histories](../benchmark-results/release-v43-nested-rollup/REPORT.zh-CN.md) qualified after two successful older jobs each. In each of 96 new scenes Gemini 3.5 Flash-Lite produced one submission per arm. The reference saw the current job alone. After removing the saved procedure, both requests in each pair matched. We observed no exact returns to the invalid old plan in **either** arm of the 48 changed pairs. With no discordant pairs, the registered statistic is zero and its exact two-sided p-value is 1. No equivalence conclusion follows from this result.
+
+| Target | Workflow deliveries | No-note deliveries | Different plans within pair | Workflow-only losses |
+| --- | ---: | ---: | ---: | ---: |
+| Stable | 45/48 | 48/48 | 16/48 | 3 |
+| Changed | 47/48 | 48/48 | 6/48 | 1 |
+
+The reference ceiling eliminates all opportunities to rescue delivery in this sample. Three losses were concentrated in one history and ledger, which produced the same incorrect plan on three separate occasions. That plan differed from the previously successful one. Removing this history leaves a delivery difference of −1/40 on stable jobs and 0/40 on changed jobs.
+
+![Valid alternatives and paired choices across all six histories](../benchmark-results/release-v43-nested-rollup/figures/choices.png)
+
+*Figure 1. Each point counts choices of a valid alternative among six histories. The paired tiles below cover all 192 held-out submissions, including the ledger with a constant number of solutions. The comparisons by width are descriptive.*
+
+With four accepted plans and an unchanged target, the workflow arm chose the old solution five times in six. The no-note arm chose it once in six. All twelve submissions succeeded. With the changed target at the same width, five of six workflow choices and six of six reference choices used a valid alternative to the nearest repair. All twelve again succeeded. All plans perform seven operations, so a preference among them supplies no evidence of excess environment work.
+
+For the changed target at the widest tolerance, the workflow-minus-reference contrast on the growing ledger, less the same contrast on the fixed ledger, changed by zero deliveries relative to the narrow condition. Acceptance credit contributed −0.5 deliveries and changed choice contributed +0.5 across the six blocks. This cancellation is an accounting result, with no claim that the acceptance intervention alone caused a change in strategy.
+
+An [independent enumerator](../../rigidity_benchmark/rollup43_validate.py) checked 13,824 candidate plans across the 12 older jobs and 96 new scenes, along with 144 paired substitutions. Two fresh offline checkouts reproduced [all eight analysis and figure files](../benchmark-results/release-v43-nested-rollup/reproduction.json) byte for byte. Numeric actions and attempt counts are public. The original texts and complete responses remain private. Consequently, public readers can reconstruct the estimates but must rely on the reported input checks for note assignment.
 
 ## 5. Scope and limitations
 

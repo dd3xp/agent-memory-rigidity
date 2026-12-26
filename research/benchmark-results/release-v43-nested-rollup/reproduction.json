@@ -1,0 +1,45 @@
+{
+  "analysis_modules": {
+    "rigidity_benchmark/rollup43_analysis.py": "6e45f3ba0bd807e009ca782d971f85f16c617362903e2e6e0034912caf858237",
+    "rigidity_benchmark/rollup43_figure.py": "df57d7535e3edde1f2440b6f00a0beb6d0e318e08068bb7fa99a7699998b941d",
+    "rigidity_benchmark/rollup43_public.py": "c758d6c267e4c150746f6245a02634b650ff3da8524e356a9d535857f15141fd",
+    "rigidity_benchmark/rollup43_validate.py": "86c1fa9b8abf7bdcf52534ef39d13a6b07f38dab4e53409ec17f1e774f2bacc1",
+    "tests/test_rollup43_public.py": "7e58185fef38207de628a34dc8510102f3fcd6dc6218d8833ffdd52ed98050dc"
+  },
+  "commit": "283415cc6d2bbf97b741a01f217d307d87c43ce1",
+  "independent_checkouts": 2,
+  "inputs": {
+    "research/benchmark-results/identification-controls/rollup-tolerance/control.json": "82313fd84365873306b0aad38b6c3ac3ba0a550105cfb6a28a314d0a2a988ef0",
+    "research/benchmark-results/release-v43-nested-rollup/actions.json": "ab3db6e3bb4ef87d08b89834fe10f739b748e33db445c306642801fc60597013",
+    "research/benchmark-results/release-v43-nested-rollup/model-decisions.json": "93ff186c1bd732d2f7749db8466cfc0fa7fe754e87c3d6fe7797aba94d2641fe",
+    "research/benchmark-results/release-v43-nested-rollup/plan.json": "da0af564640575203fb169a9696f0effbd840a88570027f15cb734902a7b700a",
+    "research/benchmark-results/release-v43-nested-rollup/verification.json": "4e8d7f1697788418a3c5e88eb6446f7c700798f1ec4c15182d1409fbe41d9f1c",
+    "research/protocols/nested-rollup-v43.json": "93983d69ed3e1a8b18435e75a7bf1d74b6ccf95ee365a82f657969854dd695e6"
+  },
+  "matplotlib": "3.10.8",
+  "model_calls": 0,
+  "offline": true,
+  "outputs": {
+    "research/benchmark-results/release-v43-nested-rollup/analysis/accounting.json": "0d3ecfffc5684b812af6748fcaacd86ba32a25363321d3fc25329b2e2e5b9290",
+    "research/benchmark-results/release-v43-nested-rollup/analysis/pairs.csv": "f7f2fe7fd97c82b35f23553b48eadc47db0ed92aaa02331be634231bf1c8e66c",
+    "research/benchmark-results/release-v43-nested-rollup/analysis/reconstruction.json": "96d3750c56b7fc62553b6a965e010686b7311129b11d3e2545964f824e987bc5",
+    "research/benchmark-results/release-v43-nested-rollup/analysis/substitutions.csv": "c9c549e87254be36a73f1ecda376758b2dfb52ff9a6a6b07a788f0962be90d39",
+    "research/benchmark-results/release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0",
+    "research/benchmark-results/release-v43-nested-rollup/figures/choices.pdf": "614c135bbb02acbbea2d13e738cfdbd8602069330a7883602fd49d65e5416cf6",
+    "research/benchmark-results/release-v43-nested-rollup/figures/choices.png": "1085fcb66cf62460d1f66a57601d6b80979d1af33a334d2c4f5deb4d77ebdbac",
+    "research/benchmark-results/release-v43-nested-rollup/figures/manifest.json": "dd922d4c39989c0880742371418c24377bce521e41a840fc7ebbb87310c0e8f2"
+  },
+  "python": "3.12.9",
+  "test_modules": [
+    "tests.test_native_transport",
+    "tests.test_native_tools",
+    "tests.test_rollup_geometry",
+    "tests.test_nested_rollup",
+    "tests.test_rollup_tolerance",
+    "tests.test_rollup_accounting",
+    "tests.test_rollup43_design",
+    "tests.test_rollup43",
+    "tests.test_rollup43_public"
+  ],
+  "tests_per_checkout": 66
+}

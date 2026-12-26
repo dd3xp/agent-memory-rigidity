@@ -12,11 +12,17 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Working manuscript](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+### When the old solution still works
+
+[Paired ledger experiment](research/benchmark-results/release-v43-nested-rollup/README.md) · [All 96 pairs](research/benchmark-results/release-v43-nested-rollup/analysis/pairs.csv) · [Figure](research/benchmark-results/release-v43-nested-rollup/figures/choices.pdf)
+
+On a stable task with four valid plans, five of six decisions with a saved workflow and one of six without it selected the old plan. All twelve succeeded. After the target changed, neither arm repeated the now-invalid solution in any of 48 pairs. The one changed-task loss was a different error. Every submitted plan cost seven operations. This separates a preference for a familiar plan from demonstrated harm.
+
 ### When the same total hides two losses and two rescues
 
 [On the same new files](research/benchmark-results/release-v42-third-contract/REPORT.zh-CN.md), Gemini 3.5 Flash-Lite delivered 14 of 16 changed jobs both without a workflow and with a workflow learned from two sides using the same operation. [The paired actions](research/benchmark-results/release-v42-third-contract/analysis/decisions.csv) show two losses and two rescues. Only one loss reproduced the supplied author's old product. A workflow from a different-operation history delivered 16 of 16. Only one of two author groups qualified. The registered contrast between the two histories was inconclusive (two-sided exact p = 0.50). Stable submissions were correct in both arms for all 16 jobs. The number of valid routes stayed fixed across the four menu widths.
 
-The next [offline ledger control](research/benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md) pairs six sets of records. Both ledgers relax the same tolerance. One gains a new valid solution at each level while the other retains just one. The nearest one-edit repair stays the same throughout.
+The [offline ledger control](research/benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md) pairs six sets of records. Both ledgers relax the same tolerance. One gains a new valid solution at each level while the other retains just one. The nearest one-edit repair stays the same throughout.
 
 ### Can an obsolete workflow spoil a correct submission?
 
