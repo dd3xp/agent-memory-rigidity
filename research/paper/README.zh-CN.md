@@ -18,6 +18,7 @@
 | [旧流程改价](../benchmark-results/release-v44-priced-rollup/REPORT.zh-CN.md) | 都完成且步数相同时，旧流程是否让人付出可避免的成本 | 六份历史重复使用，不能把三个宽度当独立复现 |
 | [同题替换两份旧流程](../benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md) | 交付和操作数相同，换一份旧经验会不会多花钱 | 7 次额外贵解都在报价未变时出现。涨价分层没有复现前两轮的差异。 |
 | [同一份经验跨档匹配](../benchmark-results/identification-controls/price-ladders/README.zh-CN.md) | 分档总数能否说明有多少份经验出过问题 | 第 44 轮 8 次贵解集中于 3 份经验。第 45 轮从 3 解到 4 解时 3 份变贵、1 份变便宜。 |
+| [固定容差，独立放开三种方案](../benchmark-results/identification-controls/menu-switches/README.zh-CN.md) | 能否只增加一种替代方案，同时保持原可行解和价格 | 离线枚举已通过。位置对照适用于两档，没有模型行为结果。 |
 
 ## 独立复现到了哪一步
 
