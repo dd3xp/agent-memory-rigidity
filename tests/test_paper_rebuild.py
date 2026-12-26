@@ -1,6 +1,6 @@
 from unittest import TestCase
 
-from research.paper.rebuild import difference, group, read_table, swaps
+from research.paper.rebuild import difference, group, read_table, swaps, tariff_counts, tariff_table
 
 
 class PaperEstimates(TestCase):
@@ -30,3 +30,35 @@ class PaperEstimates(TestCase):
         data["low_upfront"]["2"]["joint"] -= 1
         with self.assertRaises(ValueError):
             read_table(analysis)
+
+
+class TariffMargins(TestCase):
+    def setUp(self):
+        import csv
+        from research.paper.rebuild import PRICED, ROOT
+
+        with (ROOT/PRICED/"outcomes.csv").open(encoding="utf-8") as stream:
+            self.rows = list(csv.DictReader(stream))
+
+    def test_conditional_test_and_delivery_denominator(self):
+        result = tariff_counts(self.rows)
+        self.assertEqual(result["test"]["exact_tail"], "1/128")
+        self.assertEqual(result["test"]["scenes"], 18)
+        self.assertEqual(result["test"]["nonzero"], 8)
+        self.assertEqual(result["joint_price"]["total"], 96)
+        self.assertEqual(result["boxes"]["stable_multiple"]["both_deliver"], 17)
+        self.assertEqual(len(tariff_table({"prices": result}).splitlines()), 4)
+
+    def test_reject_repeated_or_missing_cells(self):
+        for rows in (self.rows[:-1], self.rows+[self.rows[0]]):
+            with self.assertRaises(ValueError):
+                tariff_counts(rows)
+
+    def test_impossible_margin_or_tariff(self):
+        for i, field, value in ((0, "joint_excess_difference", "2"), (1, "note_best", "13"),
+                                (2, "off_only_delivers", "1"), (3, "neither_old", "8"),
+                                (3, "joint_excess_difference", "95"), (3, "note_best", "11")):
+            trial = [r.copy() for r in self.rows]
+            trial[i][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                tariff_counts(trial)

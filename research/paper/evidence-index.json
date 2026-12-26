@@ -12,7 +12,8 @@
     "release-v42-third-contract/analysis/scores.json": "66aca5173c8fff822633c753e0ee0c569165d8532afde2ec80d47a3d0792fb27",
     "release-v43-nested-rollup/analysis/pairs.csv": "f7f2fe7fd97c82b35f23553b48eadc47db0ed92aaa02331be634231bf1c8e66c",
     "release-v43-nested-rollup/analysis/substitutions.csv": "c9c549e87254be36a73f1ecda376758b2dfb52ff9a6a6b07a788f0962be90d39",
-    "release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0"
+    "release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0",
+    "release-v44-priced-rollup/outcomes.csv": "f33eaed1f28c6742458112ceea3db8cac98832b31e6bd0a7009dddd193a6608f"
   },
   "model_calls": 0,
   "results": {
@@ -109,6 +110,75 @@
       "decisions": 1456,
       "opposite": 6,
       "studies": 8
+    },
+    "prices": {
+      "boxes": {
+        "reversed_multiple": {
+          "both_deliver": 18,
+          "both_old": 0,
+          "joint_excess_difference": 96,
+          "neither_old": 10,
+          "note_best": 10,
+          "note_only_delivers": 0,
+          "note_only_old": 8,
+          "off_best": 18,
+          "off_only_delivers": 0,
+          "off_only_old": 0,
+          "pairs": 18
+        },
+        "reversed_single": {
+          "both_deliver": 27,
+          "both_old": 27,
+          "joint_excess_difference": 0,
+          "neither_old": 0,
+          "note_best": 30,
+          "note_only_delivers": 3,
+          "note_only_old": 3,
+          "off_best": 27,
+          "off_only_delivers": 0,
+          "off_only_old": 0,
+          "pairs": 30
+        },
+        "stable_multiple": {
+          "both_deliver": 17,
+          "both_old": 16,
+          "joint_excess_difference": -2,
+          "neither_old": 0,
+          "note_best": 18,
+          "note_only_delivers": 1,
+          "note_only_old": 2,
+          "off_best": 16,
+          "off_only_delivers": 0,
+          "off_only_old": 0,
+          "pairs": 18
+        },
+        "stable_single": {
+          "both_deliver": 29,
+          "both_old": 29,
+          "joint_excess_difference": 0,
+          "neither_old": 0,
+          "note_best": 30,
+          "note_only_delivers": 1,
+          "note_only_old": 1,
+          "off_best": 29,
+          "off_only_delivers": 0,
+          "off_only_old": 0,
+          "pairs": 30
+        }
+      },
+      "joint_price": {
+        "mean": 5.333333333333333,
+        "n": 18,
+        "total": 96
+      },
+      "level": "aggregate outcomes only",
+      "test": {
+        "exact_tail": "1/128",
+        "net": 8,
+        "nonzero": 8,
+        "p": 0.0078125,
+        "scenes": 18
+      }
     },
     "read_cost": {
       "conditional": {

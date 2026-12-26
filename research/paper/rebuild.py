@@ -51,7 +51,7 @@ def group(rows, key, arm):
     return list(paired.values())
 
 
-def swaps(scores, original):
+def swaps(scores, original=None):
     """Keep zero scores and the magnitudes of both one- and two-point swaps."""
     weights = {0: 1}
     for score in scores:
@@ -63,8 +63,9 @@ def swaps(scores, original):
     value = sum(scores)
     tail = sum(n for k, n in weights.items() if abs(k) >= abs(value))
     probability = Fraction(tail, 2**len(scores))
-    require(original["two_sided_p"] == float(probability) and original["net"] == value,
-            "Registered test inconsistent with rows")
+    if original is not None:
+        require(original["two_sided_p"] == float(probability) and original["net"] == value,
+                "Registered test inconsistent with rows")
     return dict(scenes=len(scores), nonzero=sum(s != 0 for s in scores), net=value,
                 exact_tail=str(probability), p=float(probability))
 
@@ -216,6 +217,62 @@ def plans(db, priced):
     return result
 
 
+def tariff_counts(rows):
+    """Only scientific margins. No account, model-call or participant records are needed."""
+    expected = {(s, k) for s in ("stable", "reversed") for k in ("single", "multiple")}
+    views = {}
+    for row in rows:
+        key = row["schedule"], row["options"]
+        require(key in expected and key not in views, "Invalid condition")
+        x = {k: int(v) for k, v in row.items() if k not in ("schedule", "options")}
+        n = x["pairs"]
+        require(n == (30 if key[1] == "single" else 18), "Unexpected paired denominator")
+        gap = x["joint_excess_difference"]
+        require(all(0 <= value <= n for k, value in x.items() if k != "joint_excess_difference"),
+                "Out-of-range count")
+        joint = x["both_deliver"]
+        deliveries = [joint+x[a+"_only_delivers"] for a in ("note", "off")]
+        old = [x["both_old"]+x[a+"_only_old"] for a in ("note", "off")]
+        best = [x[a+"_best"] for a in ("note", "off")]
+        require(sum(deliveries)-joint <= n and x["both_old"] <= joint, "Invalid delivery margins")
+        require(sum(old)-x["both_old"]+x["neither_old"] == n, "Old-choice margins")
+        require(all(max(o, b) <= d for o, b, d in zip(old, best, deliveries)), "Unpaid solution")
+        if key[1] == "single":
+            require(old == best == deliveries and gap == 0 and x["both_old"] == joint,
+                    "A mandatory plan cannot have avoidable cost")
+        elif key[0] == "stable":
+            require(old == best, "The old solution is cheapest at stable prices")
+        else:
+            require(all(o+b <= d for o, b, d in zip(old, best, deliveries)),
+                    "The old solution cannot be cheapest here")
+            if joint == n and sum(old)+sum(best) == 2*n:
+                require(gap == 12*(old[0]-old[1]), "Old plan premium lost")
+        require(abs(gap) <= 12*joint, "Out-of-range joint tariff")
+        views[key] = x
+    require(set(views) == expected, "Missing price comparison")
+    main = views["reversed", "multiple"]
+    pos, neg = main["note_only_old"], main["off_only_old"]
+    scores = [1]*pos+[-1]*neg+[0]*(main["pairs"]-pos-neg)
+    joint = main["both_deliver"]
+    gap = main["joint_excess_difference"]
+    return dict(level="aggregate outcomes only", test=swaps(scores),
+                joint_price=dict(n=joint, total=gap, mean=gap/joint if joint else None),
+                boxes={s+"_"+k: v for (s, k), v in views.items()})
+
+
+def tariff_table(analysis):
+    matrix = []
+    for schedule in ("stable", "reversed"):
+        for kind in ("single", "multiple"):
+            x = analysis["prices"]["boxes"][schedule+"_"+kind]
+            joint = x["both_deliver"]
+            fields = [schedule.capitalize(), kind, str(x["pairs"])]
+            fields += [f'{joint+x[a+"_only_delivers"]} / {x[a+"_best"]}' for a in ("note", "off")]
+            fields.extend((str(joint), str(x["joint_excess_difference"])))
+            matrix.append("| "+" | ".join(fields)+" |")
+    return "\n".join(matrix)
+
+
 def read_table(analysis):
     block = analysis["read_cost"]["joint_changed_bytes"]
     matrix = []
@@ -231,7 +288,7 @@ def reconstruct(root=ROOT, include_priced=True):
     results = dict(read_cost=reads(db), competing=competing(db, False), bound=competing(db, True),
                    third=third(db), masked_fields=trace(db), tolerance=plans(db, False))
     if include_priced:
-        results["prices"] = plans(db, True)
+        results["prices"] = tariff_counts(db.read(PRICED, "outcomes.csv"))
     return dict(results=results, inputs=db.used, model_calls=0)
 
 
@@ -246,6 +303,8 @@ def main():
     record = reconstruct(include_priced=priced)
     article = Path(__file__).with_name("manuscript.md").read_text(encoding="utf-8")
     require(article.count(read_table(record["results"])) == 1, "Manuscript read table differs from raw episodes")
+    if priced:
+        require(article.count(tariff_table(record["results"])) == 1, "Manuscript price table differs from counts")
     if args.output:
         with args.output.open("x", encoding="utf-8", newline="\n") as stream:
             json.dump(record, stream, indent=2, sort_keys=True)

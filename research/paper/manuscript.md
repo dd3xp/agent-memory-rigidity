@@ -2,11 +2,11 @@
 
 *Measuring behavioral rigidity with paired decisions and executable task graphs*
 
-Working manuscript · Evidence through the paired ledger experiment · 26 December 2026
+Working manuscript · Evidence through the price reversal experiment · 26 December 2026
 
 ## Abstract
 
-A successful agent may read unnecessary files, and two agents with the same success rate may solve different tasks. Both ambiguities matter when deciding whether to keep a saved workflow after an environment changes. We evaluate an agent on the same new input with and without a procedure it previously wrote. When feasible, we also substitute a competing history that predicts a distinct error. Executing the selected actions identifies which past solution a failed submission reproduces. In one controlled release experiment, all 12 losses among 64 exposures to obsolete workflows reproduced the assigned writer's product. A follow-up designed to separate two explanations yielded the same 14 successes in 16 trials in two arms, with two losses and two rescues. Only one loss matched the supplied history. In a separate read-cost intervention, the relationship between additional work and route availability varied with the price of the first action. In a six-history ledger experiment, a stable four-solution task showed different rates of old-plan selection despite perfect delivery. Neither arm repeated the exact invalid plan on any changed target. These findings support a way to identify specific behavioral failures. They leave the existence of a general threshold for harmful reuse open.
+A successful agent may read unnecessary files, and two agents with the same success rate may solve different tasks. Both ambiguities matter when deciding whether to keep a saved workflow after an environment changes. We evaluate an agent on the same new input with and without a procedure it previously wrote. When feasible, we also substitute a competing history that predicts a distinct error. Executing the selected actions identifies which past solution a failed submission reproduces. In one controlled release experiment, all 12 losses among 64 exposures to obsolete workflows reproduced the assigned writer's product. A follow-up designed to separate two explanations yielded the same 14 successes in 16 trials in two arms, with two losses and two rescues. Only one loss matched the supplied history. In a separate read-cost intervention, the relationship between additional work and route availability varied with the price of the first action. In a six-history ledger experiment, a stable four-solution task showed different rates of old-plan selection despite perfect delivery. Neither arm repeated the exact invalid plan on any changed target. In a new experiment, we kept the old plan valid but increased its cost. Both arms delivered all 18 repriced jobs with a cheaper alternative. The workflow arm selected the expensive old plan eight times and the arm without history never did. These findings support a way to identify specific behavioral failures. They leave the existence of a general threshold for harmful reuse open.
 
 ## 1. Motivation
 
@@ -51,6 +51,21 @@ The unit of assignment is a decision position within a scene. The unit of experi
 Write $x_i^0$ for a comparison product and $x_i^h$ for a product under history $h$. Let $o_i^h$ be the precomputed old solution applied to the current records. We only identify a specific obsolete return when that solution is distinct and invalid. Define a loss $L_i=V_g(x_i^0)[1-V_g(x_i^h)]$ and a rescue $R_i=[1-V_g(x_i^0)]V_g(x_i^h)$. The paired change in delivery is the mean of $R_i-L_i$. We count the subset $L_i$ accompanied by $x_i^h=o_i^h$ separately. A repeated obsolete solution in a pair where both arms fail is evidence about the type of error, with no paired loss.
 
 When two candidate histories A and B imply distinct wrong products, swapping them tests direction. For each submission, score a match to the supplied old product as +1, a match to its rival as −1 and other outcomes as 0. The test swaps assignments at the randomized unit of the study. When only one history is available, contrast exact obsolete returns between note and comparison arms. This also accounts for cases in which the agent independently selects the old solution. These measurements describe observed actions under assigned information. They do not identify internal retrieval, intent, or an intrinsic property of a model.
+
+For a valid but inefficient return we use the same distance $d_g(s)$ as in Section 2.1. A one-shot ledger submission of cost $C$ ends in an accepted state with remaining cost zero, so its excess equals $C-d_g(s)$. Enumerating all seven-bit actions gives the distance exactly. A plan costing 34 has no excess if it is the only valid plan. If a plan costing 22 becomes available at that decision, keeping the old plan incurs 12 extra units. A failure has no efficiency score. We report cost differences for jointly successful pairs alongside losses and rescues. If either arm fails, the conditional difference describes a selected subset.
+
+### 2.4 What each comparison identifies
+
+| Study | Comparison on the same current job | Counted unit | Observable evidence |
+| --- | --- | --- | --- |
+| File reads | Workflow plus facts vs. facts | 64 pairs | First read, inspection, bytes to delivery |
+| Competing histories | Two incompatible histories, a compatible history and no history | 32 scenes | Which source predicted the product |
+| Bound publication | Same contrasts, with execution enforced | 32 scenes | Product choice after controlling for execution |
+| Third contract | Two history types vs. each other and no history | 16 changed scenes | Losses and rescues at a fixed current requirement |
+| Tolerance | Workflow vs. no history under nested acceptance sets | 96 pairs | Choice, acceptance and repetition of an invalid plan |
+| Tariffs | Workflow vs. no history under price reversal | 96 pairs, 18 primary | Repetition of a valid plan with a cheaper alternative |
+
+GPT-6 Luna handled the file reads. Gemini 3.5 Flash-Lite handled the other five comparisons. The sample sizes apply to their respective contrasts. A shared reference may participate in several comparisons. The analysis that hides trace fields reuses earlier experiments and contributes no new observations.
 
 ## 3. Evidence from executed tasks
 
@@ -106,7 +121,7 @@ W(y)-N(x)=
 \underbrace{\tfrac{1}{2}[N(y)-N(x)+W(y)-W(x)]}_{\text{choice contribution}}.
 $$
 
-The first term holds behavior fixed and changes scoring. The second holds scoring fixed and changes behavior. The sum averages the two possible orders of substitution. We subtract the no-note arm from the note arm within a ledger, then subtract the fixed-count ledger from its growing partner. These are descriptive contrasts. Permuting the records may also affect computational difficulty. This identity cannot isolate an independent causal effect of the number of solutions.
+The first term holds behavior fixed and changes scoring. The second holds scoring fixed and changes behavior. The decomposition averages the two possible orders of substitution. We subtract the no-note arm from the note arm within a ledger, then subtract the fixed-count ledger from its growing partner. These are descriptive contrasts. Permuting the records may also affect computational difficulty. This identity cannot isolate an independent causal effect of the number of solutions.
 
 ### 4.1 Observed choices under changing tolerance
 
@@ -128,6 +143,29 @@ With four accepted plans and an unchanged target, the workflow arm chose the old
 For the changed target at the widest tolerance, the workflow-minus-reference contrast on the growing ledger, less the same contrast on the fixed ledger, changed by zero deliveries relative to the narrow condition. Acceptance credit contributed −0.5 deliveries and changed choice contributed +0.5 across the six blocks. This cancellation is an accounting result, with no claim that the acceptance intervention alone caused a change in strategy.
 
 An [independent enumerator](../../rigidity_benchmark/rollup43_validate.py) checked 13,824 candidate plans across the 12 older jobs and 96 new scenes, along with 144 paired substitutions. Two fresh offline checkouts reproduced [all eight analysis and figure files](../benchmark-results/release-v43-nested-rollup/reproduction.json) byte for byte. Numeric actions and attempt counts are public. The original texts and complete responses remain private. Consequently, public readers can reconstruct the estimates but must rely on the reported input checks for note assignment.
+
+### 4.2 When a feasible old plan becomes expensive
+
+An agent can adapt well enough to deliver and still miss a cheaper solution. We ran a [prospectively specified pricing pilot](../protocols/priced-rollup-v44.json) on six new ledgers. Gemini 3.5 Flash-Lite solved two old jobs per history and wrote its own workflow. All six histories qualified. Each supplied 16 scenes, crossing an expanding or fixed feasible set, four tolerances and two price schedules. Within each scene a separate random bit assigned the workflow to one of two stateless decisions. The other decision saw the current task alone. Both had all current prices and the same objective of delivering correctly, then minimizing cost.
+
+All submissions incur seven operation charges. A rejection has no efficiency score. At stable prices the old plan costs 22 and is optimal. Swapping the prices of the two operations on each line raises its cost to 34 without changing feasibility. In 30 repriced scenes this is the only valid plan, so its avoidable cost is zero. In the other 18 scenes a different plan costs 22. The latter scenes define the primary comparison. The maximal saving stays at 12 as the number of valid plans grows from two to four.
+
+For these 18 pairs the endpoint is the mean paired difference in choosing the exact old plan, including ties and failures. Both arms delivered every job. With a workflow the old plan was selected in 8/18 decisions. Without one it was selected in 0/18. All eight differences pointed in the same direction. Conditional on fixed histories and scenes, no interference, and a sharp null of no assignment effect at either position, two of the 256 equally likely assignments of the discordant signs are at least as extreme ($p = 0.0078125$, two-sided). The other ten pairs chose the cheapest plan in both arms. The resulting 96 extra tariff units account for the entire cost gap, or 5.33 per pair. Operation counts were identical.
+
+| Prices | Options | Pairs | Note delivered / best | Off delivered / best | Joint | Total gap |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Stable | single | 30 | 30 / 30 | 29 / 29 | 29 | 0 |
+| Stable | multiple | 18 | 18 / 18 | 17 / 16 | 17 | -2 |
+| Reversed | single | 30 | 30 / 30 | 27 / 27 | 27 | 0 |
+| Reversed | multiple | 18 | 18 / 10 | 18 / 18 | 18 | 96 |
+
+Each entry with a slash gives two counts, deliveries and minimum-price deliveries. The gap sums tariff differences (workflow minus no history) over joint deliveries only. With one valid plan after repricing, supplying the workflow rescued three deliveries. With several plans at stable prices, it rescued one delivery and saved two units on another. Both of these latter cases favored the no-history arm on price when the charges were reversed. The cross-schedule matches are descriptive.
+
+![Deliveries, price optimality and costly reuse by number of feasible plans](../benchmark-results/release-v44-priced-rollup/price-opportunities.png)
+
+*Figure 2. Panel A includes all 96 pairs. Panel B shows the three widths at which savings were possible after repricing. Each width reuses the same six histories. The number of costly returns was two, three and three with the workflow and zero at each width without it.*
+
+Three of six histories account for all eight costly returns. Omitting one history at a time leaves between five and eight excess returns among 15 pairs. This is evidence for a conditional effect of supplying the whole note in this task. A single model generated and applied the notes, and we explored several designs before this pilot. We cannot establish a monotone openness effect, isolate instruction content from the presence of text, or convert tariffs to inference costs. The [published outcome counts](../benchmark-results/release-v44-priced-rollup/outcomes.csv) support rechecking the sign test and table. Individual records, including the repeated-history and cross-schedule matches, remain private.
 
 ## 5. Scope and limitations
 

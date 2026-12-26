@@ -12,6 +12,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Working manuscript](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+### A successful submission can still be expensive
+
+[Price reversal study](research/benchmark-results/release-v44-priced-rollup/README.md) · [中文报告](research/benchmark-results/release-v44-priced-rollup/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v44-priced-rollup/price-opportunities.pdf)
+
+The same old solution cost 34 units under revised prices. When there was no alternative, a saved workflow rescued three of 30 deliveries. When another plan cost 22, both arms delivered all 18 jobs. The workflow arm chose the expensive old plan eight times and the no-history arm never did. The same six histories recur across widths. This pilot identifies a cost of reuse without establishing a general openness threshold.
+
 ### When the old solution still works
 
 [Paired ledger experiment](research/benchmark-results/release-v43-nested-rollup/README.md) · [All 96 pairs](research/benchmark-results/release-v43-nested-rollup/analysis/pairs.csv) · [Figure](research/benchmark-results/release-v43-nested-rollup/figures/choices.pdf)

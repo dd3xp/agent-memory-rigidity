@@ -7,7 +7,7 @@ from pathlib import Path, PurePosixPath
 import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
-from .rebuild import ROOT, read_table, reconstruct, require
+from .rebuild import ROOT, read_table, reconstruct, require, tariff_table
 
 
 HERE = Path(__file__).resolve().parent
@@ -18,11 +18,12 @@ Extract this bundle and run the following from the extracted directory with Pyth
     python -I -B verify.py
 
 The check needs only Python's standard library. It verifies the included files against their
-manifest, reconstructs the per-study counts and conditional tests, then compares the read-cost
-table to the manuscript excerpt. A mismatch stops execution.
+manifest, reconstructs the per-study counts and conditional tests, then compares the read-cost and price
+tables to the manuscript excerpts. A mismatch stops execution.
 
 The input files contain deidentified intermediate observations and summaries. The tests use
-published actions, scores or episode records. The masked-field analysis uses published sets
+published actions, scores or episode records. The price experiment uses four aggregate rows. Those rows allow a repeat of the sign test
+and arithmetic but no reconstruction of individual submissions. The masked-field analysis uses published sets
 of compatible scores. The archive does not contain the authors' original notes, model responses,
 credentials or request bodies. It cannot verify delivery of those private notes, regenerate
 model decisions or independently validate the raw source of each published observation.
@@ -77,6 +78,13 @@ def files():
                "research/paper/manuscript.md": ("# Read-cost table excerpt\n\n| Changed environment | 1 | 2 | 4 | 8 |\n"
                                                "| --- | ---: | ---: | ---: | ---: |\n"+table+"\n").encode(),
                "README.md": DOCUMENT.encode(), "verify.py": CHECK.encode()}
+    if "prices" in contents["results"]:
+        tariffs = tariff_table(contents["results"])
+        require(article.count(tariffs) == 1, "Missing price table")
+        payload["research/paper/manuscript.md"] += (
+            "\n# Price table excerpt\n\n"
+            "| Prices | Options | Pairs | Note delivered / best | Off delivered / best | Joint | Total gap |\n"
+            "| --- | --- | ---: | ---: | ---: | ---: | ---: |\n" + tariffs + "\n").encode()
     for name, digest in expected["inputs"].items():
         p = (ROOT/safe_path(name)).resolve(strict=True)
         require(p.is_relative_to(ROOT.resolve()), "Unrelated data")
