@@ -44,7 +44,7 @@
 
 ## 离线核对
 
-按[复算说明](NUMERICAL-REVIEW.zh-CN.md)先核对文件。一个核心包加换边包可复算 13 行，另加第 10 轮的公开汇总可核对全部 14 行。另见[目录覆盖及统计限制](../benchmark-results/identification-controls/release-scope/README.zh-CN.md)。下方保留早期版本的复现步骤。
+按[复算说明](NUMERICAL-REVIEW.zh-CN.md)先核对文件。一个核心包加换边包可复算 13 行，再用[第 10 轮计数程序](feedback_counts.py)可独立核对余下 1 行。两份程序和两个原包即可复算全部 14 行，作者仍需查验来源和匿名性。另见[目录覆盖及统计限制](../benchmark-results/identification-controls/release-scope/README.zh-CN.md)。下方保留早期版本的复现步骤。
 
 1. 在仓库根目录运行 `python -I -B research/paper/rebuild.py`，复算[统计索引](evidence-index.json)，并核对正文中的读取成本表、试点定价表和未完成复现表。
 2. 运行 `python -B -m research.paper.capsule paper-tables.zip` 创建新文件。解压后运行 `python -I -B verify.py`。复算只需 Python 标准库。验证器还会从试点的可行价格逐题重建每个可达总价和旧解数量，并核对反例的所有整数范围。[清单](capsule-receipt.json)记录了本次构建的摘要。
