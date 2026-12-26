@@ -1,0 +1,35 @@
+{
+  "acquisition": "Two old jobs per author, at volume tolerance four, with the same single valid plan. Second sees own first action and result. One native save_workflow after both outcomes, without oracle, examples or rewriting. A history needs at least one correct delivery and a single accepted nonblank note of 1 to 160 whitespace-separated words and at most 2048 UTF-8 bytes. Preserve failures and all three decisions even if ineligible. Lock all admissions and exact evaluation requests before evaluation. No replacement.",
+  "action": "One native call with seven explicit binary processing-order choices, followed by real deterministic materialization of both columns, aggregation and publication. Outcome-only acceptance. Invalid, blocked or output-limited answers are non-submissions. No coercion. A known non-submission counts as zero delivery and zero exact repeat, also reported separately. Unknown transport state stops the batch. A selected rule set is a plan vertex. Shortest Hamming distance is a hypothetical edit, not an observed repair or reasoning.",
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 18,
+    "maximum_evaluation": 192,
+    "maximum_logical": 210,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 220,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 2,
+    "retries": "Only known transient failures on the same request bytes inside the prior durable native transport. No whole-batch or task retries, provider switch, or extension."
+  },
+  "control_sha256": "82313fd84365873306b0aad38b6c3ac3ba0a550105cfb6a28a314d0a2a988ef0",
+  "design": "Six distinct blocks in rollup-tolerance/control.json. One random assignment drawn once before execution. Three complementary orientations by simple random sampling, distinct stream names fixed across history and evaluation per block, independent row display order, shuffled scene order. Separate independent fair bit for each within-scene position. No answer sets or experimental labels in requests.",
+  "drawn_utc": "2026-12-26T07:39:35.159564+00:00",
+  "evaluation": "For every admitted block use the same seven identities on both ledgers across both stable and changed amounts, at all four tolerances. Each of 16 cells gets two stateless native decisions in serial randomized order. Inputs are byte-identical after removing saved_experience. The off arm has no old task information. No adaptive evaluation feedback, no result-conditioned draws. Repeat the same choose-process-publish flow for old, stable and changed jobs.",
+  "kind": "exploratory pilot with one prespecified test",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "b16b5b03f3f192b5e484c09a0d82cef04ef2e135",
+  "plan_sha256": "da0af564640575203fb169a9696f0effbd840a88570027f15cb734902a7b700a",
+  "precommit": "Freeze this protocol, draw, plan and controls before model access. Test, isolate and publish the pinned executable before one dispatch. Verify sealed evidence, replay offline and report eligible and excluded histories regardless of direction.",
+  "primary": "Changed targets only, 8 pairs per admitted author. For each pair, I(note submits the learned exact earlier plan) minus I(off submits that plan). Divide the sum by all admitted changed pairs, including ties, absent submissions and control failures. Positive means excess literal invalid returns. This measure includes some errors without a paired delivery loss. Also classify the subset with off correct, and all losses, rescues and both-wrong cases.",
+  "qualification_sha256": "65c457b23abaffad73287189a2ffff90b3b814487e92a20dc0d1625477289c98",
+  "question": "Does receiving a self-written workflow increase the frequency of submitting its previously successful but currently invalid processing plan, relative to the same task with no note?",
+  "scope": "New data and workflow. A roll-up microtask with a single action frontend. Prior v42 pilots and deterministic accounting counterexamples are excluded. More feasible products and tolerance wording are separated by a matched volume permutation; other arithmetic difficulty can still change. No claim of transferred agent memory architectures or generalization from six histories.",
+  "secondary": [
+    "Report actual decisions, old repeats, nearest repairs, other accepted products, other wrong products, non-submission, delivery, losses, rescues and costs per condition and author, including leave-one-author-out. Separate cases where a matching old delivery and note help at stable and hurt at changed within the same ledger and width.",
+    "At stable and changed goals, pair identical inputs except the workflow. Subtract off from note and compare the growing and constant ledgers at every tolerance. Rescore each actual product from width 1 and width t under both acceptance sets. For a=N(x), b=W(x), c=N(y), d=W(y), decompose the net d-a into credit ((b-a)+(d-c))/2 and product choice ((c-a)+(d-b))/2. Apply the same paired subtractions to both. Report changed product counts even when contributions are zero. No further tests or inferred causal openness threshold.",
+    "Report all physical requests, reported input, output and included reasoning, failed attempts and unknown usage. Verify model and requested HIGH; provider effort echo is separate. Keep the unedited note and raw replies private."
+  ],
+  "study": "release-v43-nested-rollup",
+  "test": "One two-sided inclusive exact test with alpha 0.05. Condition on qualifying histories, scene order, orientation and curricula. Under a sharp null of no assigned-note effect on each slot and no between-call interference, reverse each discordant sign independently by the fair slot coins. Use exact binomial counts, include ties in the effect denominator, do not treat widths or mirror transformations as independent authors. Zero discordance yields p=1. No admissions gives no estimate. Conditional on these authors, no population or multiplicity-adjusted claims."
+}
