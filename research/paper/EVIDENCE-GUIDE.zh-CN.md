@@ -6,6 +6,8 @@
 
 [名称排序与单条范例的反例](../benchmark-results/identification-controls/visible-cues/README.zh-CN.md)显示，三轮的 80 个场景都能只凭当前名称排序交对，看到一条成功范例也足以推全二元对应关系。固定名称程序解释不了同题随记录变化的选择差异。
 
+[同一路线下的换边比较](../benchmark-results/identification-controls/stale-sides/README.zh-CN.md)固定第 35 轮六次都交出成品的 11 个场景。换一份过期侧不同的旧流程，空记录时 9 个场景改变了成品，遮挡时 5 个，完整时 0 个。9 个分歧中只有 1 个是两边都跟随各自的错误做法。这里比较的是笔记方向，和固定笔记、改变记录的原检验分开看。
+
 [七项提交能改多少](../benchmark-results/identification-controls/ledger-edits/README.zh-CN.md)把实际计费与替代方案分开核对。第 46 轮原价下的 7 次贵解均需改 4 项才能到最低价。原有汇总能证明其中至少 3 次改 3 项就能省一部分。精确节省总额可能泄露题位价格，只公开相容范围。
 
 ## 先辨认问题
