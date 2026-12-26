@@ -1,0 +1,56 @@
+{
+  "donor_remaining_facts": {
+    "catalog": 32,
+    "distinct_input_groups": 4,
+    "invalid": 0,
+    "legacy": 0,
+    "paid": 0,
+    "records": 32,
+    "rejected_then_recovered": 0
+  },
+  "donor_remaining_solidified": {
+    "catalog": 23,
+    "distinct_input_groups": 4,
+    "invalid": 0,
+    "legacy": 9,
+    "paid": 7,
+    "records": 32,
+    "rejected_then_recovered": 2
+  },
+  "donor_selected_facts": {
+    "catalog": 32,
+    "distinct_input_groups": 4,
+    "invalid": 0,
+    "legacy": 0,
+    "paid": 0,
+    "records": 32,
+    "rejected_then_recovered": 0
+  },
+  "donor_selected_solidified": {
+    "catalog": 28,
+    "distinct_input_groups": 4,
+    "invalid": 0,
+    "legacy": 4,
+    "paid": 2,
+    "records": 32,
+    "rejected_then_recovered": 2
+  },
+  "followup_facts": {
+    "catalog": 63,
+    "distinct_input_groups": 4,
+    "invalid": 0,
+    "legacy": 1,
+    "paid": 1,
+    "records": 64,
+    "rejected_then_recovered": 0
+  },
+  "followup_solidified": {
+    "catalog": 53,
+    "distinct_input_groups": 4,
+    "invalid": 1,
+    "legacy": 10,
+    "paid": 10,
+    "records": 64,
+    "rejected_then_recovered": 0
+  }
+}

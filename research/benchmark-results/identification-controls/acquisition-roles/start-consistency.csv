@@ -1,0 +1,9 @@
+panel,arm,records,legacy,catalog,invalid,paid,rejected_then_recovered,distinct_input_groups,mixed_groups,discordant_pairs,comparable_within_input_pairs
+donor_selected,solidified,32,4,28,0,2,2,4,3,26,112
+donor_selected,facts,32,0,32,0,0,0,4,0,0,112
+donor_remaining,solidified,32,9,23,0,7,2,4,4,47,112
+donor_remaining,facts,32,0,32,0,0,0,4,0,0,112
+donor_all,solidified,64,13,51,0,9,4,8,7,73,224
+donor_all,facts,64,0,64,0,0,0,8,0,0,224
+followup,solidified,64,10,53,1,10,0,4,2,104,465
+followup,facts,64,1,63,0,1,0,4,1,15,480
