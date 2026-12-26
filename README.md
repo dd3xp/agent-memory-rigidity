@@ -14,6 +14,8 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 ### More alternatives and reuse of the former solution
 
+[Can repeated choices be attributed to a workflow?](research/benchmark-results/identification-controls/workflow-rectangles/README.zh-CN.md) · [Matched task construction](research/benchmark-results/identification-controls/workflow-rectangles/design.json)
+
 [Wider openness comparison](research/benchmark-results/release-v47-openness/REPORT.zh-CN.md) · [Eight paired conditions](research/benchmark-results/release-v47-openness/comparisons.csv) · [Registered contrast](research/protocols/openness-v47.json) · [Solution distances](research/benchmark-results/release-v47-openness/landscape.zh-CN.md)
 
 With 32 fresh Gemini 3.5 Flash-Lite histories, adding a self-written workflow to identical historical facts yielded 26 uses of the now-expensive old plan across 96 multi-solution jobs. The facts-only condition yielded one. The extra uses were 10, 6 and 9 at 2, 8 and 16 feasible plans. In the registered 16-versus-2 comparison, 31 histories tied and one decreased. These data show extra spending without a demonstrated increase in rigidity with more solutions.
