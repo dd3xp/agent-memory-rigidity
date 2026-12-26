@@ -62,3 +62,26 @@ class TariffMargins(TestCase):
             trial[i][field] = value
             with self.subTest(field=field), self.assertRaises(ValueError):
                 tariff_counts(trial)
+
+
+class TextInputs(TestCase):
+    def test_only_checkout_endings_are_normalized(self):
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+
+        from research.paper.rebuild import Records
+
+        with TemporaryDirectory() as td:
+            root = Path(td)
+            inputs = Records(root)
+            file = root/"test.csv"
+            file.write_bytes(b"value\r\n22\r\n")
+            self.assertEqual(inputs.read(".", "test.csv"), [{"value": "22"}])
+            expected = inputs.used.copy()
+            self.assertEqual(file.read_bytes(), b"value\r\n22\r\n")
+            file.write_bytes(b"value\n22\n")
+            inputs.read(".", "test.csv")
+            self.assertEqual(expected, inputs.used)
+            file.write_bytes(b"value\n34\n")
+            inputs.read(".", "test.csv")
+            self.assertNotEqual(expected, inputs.used)

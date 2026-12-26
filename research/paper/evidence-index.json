@@ -1,7 +1,7 @@
 {
   "inputs": {
     "identification-controls/order-fields/evidence.json": "3419038068aa3f695e27903c3d47aa1bbcd7b6304332c20a8bdb0370750b1b03",
-    "release-v2-commitment-cost-20261209/paired-outcomes.csv": "146e048abb3ffd8965504bf9e0397213f37bcb4c3a481b056b7ea4ab51958b92",
+    "release-v2-commitment-cost-20261209/paired-outcomes.csv": "c8699a1f93f4ee02fd2fbac5dcf4a3c12a320d0357e218372bd545694736c151",
     "release-v2-commitment-cost-20261209/result.json": "52a567f06a39c6a127fcf1d2fcd8c4ff0e2ef7906643fe069216e24331cc806f",
     "release-v28-competing/analysis/decisions.csv": "96f756099fe39f0be00bdd9215c2a468bfe3b0c6e40f2a0f2dd296fc8eadf9b5",
     "release-v28-competing/analysis/scores.json": "9cccd62b1a462d50899c2f492368bc3249dce02d69917558d59e8b84b63c2418",

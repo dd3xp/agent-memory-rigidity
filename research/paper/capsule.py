@@ -7,7 +7,7 @@ from pathlib import Path, PurePosixPath
 import re
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
-from .rebuild import ROOT, read_table, reconstruct, require, tariff_table
+from .rebuild import ROOT, paper_text, read_table, reconstruct, require, tariff_table
 
 
 HERE = Path(__file__).resolve().parent
@@ -20,6 +20,9 @@ Extract this bundle and run the following from the extracted directory with Pyth
 The check needs only Python's standard library. It verifies the included files against their
 manifest, reconstructs the per-study counts and conditional tests, then compares the read-cost and price
 tables to the manuscript excerpts. A mismatch stops execution.
+
+The builder uses LF for text, including when a local checkout converts line breaks to CRLF.
+Verification of the extracted files is byte-exact.
 
 The input files contain deidentified intermediate observations and summaries. The tests use
 published actions, scores or episode records. The price experiment uses four aggregate rows. Those rows allow a repeat of the sign test
@@ -73,8 +76,8 @@ def files():
     table = read_table(contents["results"])
     article = (HERE/"manuscript.md").read_text(encoding="utf-8")
     require(article.count(table) == 1, "Excerpt is missing from the working paper")
-    payload = {"research/paper/rebuild.py": (HERE/"rebuild.py").read_bytes(),
-               "research/paper/evidence-index.json": index.read_bytes(),
+    payload = {"research/paper/rebuild.py": paper_text(HERE/"rebuild.py"),
+               "research/paper/evidence-index.json": paper_text(index),
                "research/paper/manuscript.md": ("# Read-cost table excerpt\n\n| Changed environment | 1 | 2 | 4 | 8 |\n"
                                                "| --- | ---: | ---: | ---: | ---: |\n"+table+"\n").encode(),
                "README.md": DOCUMENT.encode(), "verify.py": CHECK.encode()}
@@ -88,7 +91,7 @@ def files():
     for name, digest in expected["inputs"].items():
         p = (ROOT/safe_path(name)).resolve(strict=True)
         require(p.is_relative_to(ROOT.resolve()), "Unrelated data")
-        data = p.read_bytes()
+        data = paper_text(p)
         require(hashlib.sha256(data).hexdigest() == digest, "Source changed")
         payload["research/benchmark-results/"+name] = data
     pins = {k: hashlib.sha256(v).hexdigest() for k, v in payload.items()}

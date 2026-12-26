@@ -8,7 +8,7 @@
     "third",
     "tolerance"
   ],
-  "bytes": 45160,
+  "bytes": 45311,
   "entry_point": "python -I -B verify.py",
   "members": 20,
   "model_calls": 0,
@@ -16,6 +16,7 @@
   "public_inputs": 14,
   "python": "3.12.9",
   "scope": "Recompute statistics from published intermediate observations. Includes two manuscript table excerpts. The priced ledger uses only group counts. No private writer text, model response bodies or provider requests.",
-  "sha256": "6cc651e58fe3c33d0d7adbb995e1599877ab610f3dc86b82720d3c581da7dd74",
-  "tests": 9
+  "sha256": "082ce2ae21e13c1934667319c82ca7385a3e39f2029e12e8b77f5643453deea5",
+  "tests": 10,
+  "text_encoding": "UTF-8, CRLF normalized to LF for the paper supplement only"
 }

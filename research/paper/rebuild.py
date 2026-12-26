@@ -19,6 +19,11 @@ PRICED = "release-v44-priced-rollup"
 MASKS = "identification-controls/order-fields"
 
 
+def paper_text(path):
+    """Use Git LF spelling across worktrees. Never change the study files."""
+    return path.read_bytes().replace(b"\r\n", b"\n")
+
+
 class Records:
     def __init__(self, root):
         self.root = root
@@ -26,7 +31,7 @@ class Records:
 
     def read(self, study, name):
         key = study+"/"+name
-        data = (self.root/key).read_bytes()
+        data = paper_text(self.root/key)
         self.used[key] = hashlib.sha256(data).hexdigest()
         if name.endswith(".csv"):
             return list(csv.DictReader(io.StringIO(data.decode("utf-8"))))
