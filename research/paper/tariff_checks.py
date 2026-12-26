@@ -3,7 +3,12 @@
 from itertools import product
 
 from .evidence_units import DATA, require
-from .unit_sources import EXCHANGE, PRICES, STOPPED, rows
+from .aggregate_review import rows
+from . import price_ladders as paths
+
+PRICES = paths.ROOT / paths.PILOT
+STOPPED = paths.ROOT / paths.STOPPED
+EXCHANGE = paths.ROOT / paths.EXCHANGE
 
 ROOT = DATA.parent / "tariff-roles"
 SOURCES = ("v44", "v45", "v46_from22", "v46_from34")

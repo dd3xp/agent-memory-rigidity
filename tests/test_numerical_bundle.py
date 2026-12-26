@@ -51,10 +51,27 @@ class Review(unittest.TestCase):
         for example in (b"session_id", b"example@invalid", b"0" * 32, b"history_id"):
             self.assertIsNotNone(FORBIDDEN.search(example))
 
+    def test_tariff_extension(self):
+        expected = members(tariffs=True)
+        self.assertEqual(len(expected), len(members()) + 9)
+        for path, data in members().items():
+            if path not in ("HOWTO.txt", "SHA256SUMS"):
+                self.assertEqual(data, expected[path])
+        for path, data in expected.items():
+            self.assertNotIn(Path(path).name, ("decisions.csv", "pairs.csv", "result.json", "plan.json"))
+            for key in RENAME:
+                self.assertNotIn(key, path)
+                self.assertNotIn(key.encode(), data)
+        self.assertEqual(build(tariffs=True), build(tariffs=True))
+        self.run_standalone(True)
+
     def test_standalone_and_corruption(self):
+        self.run_standalone(False)
+
+    def run_standalone(self, tariffs):
         with tempfile.TemporaryDirectory() as d:
             folder = Path(d)
-            with zipfile.ZipFile(io.BytesIO(build())) as z:
+            with zipfile.ZipFile(io.BytesIO(build(tariffs))) as z:
                 z.extractall(folder)
             def run():
                 # Keep the child isolated even if the caller imports from a working repository.
@@ -68,6 +85,8 @@ class Review(unittest.TestCase):
             child = run()
             self.assertEqual(child.returncode, 0, child.stderr[-300:])
             self.assertIn(b"Verified members and passed tests", child.stdout)
+            if tariffs:
+                self.assertIn(b"passed tests 45 30", child.stdout)
             (folder / "extra.txt").write_bytes(b"unexpected")
             self.assertIn(b"Unexpected extraction contents", run().stderr)
             (folder / "HOWTO.txt").write_bytes(b"changed")

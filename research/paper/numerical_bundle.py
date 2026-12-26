@@ -110,10 +110,34 @@ FORBIDDEN = re.compile(
 )
 
 
-def inputs():
+TARIFF_FILES = ("roles.csv", "persistence.csv", "charges.csv", "bounds.csv",
+                "contrasts.csv", "marginal-limits.csv")
+TARIFF_HELP = """
+Additional paired pricing checks
+Run python -I -B verify.py as above. The extra tests compare role totals,
+joint deliveries, distinct blank charges and feasible overlap counts.
+Under tariff-roles, marginal-limits.csv is computed from the earlier
+single-price tables, with the two solution menus identified by their
+price ranks. It lists compatible pairs of counts under those margins.
+Read the rows for one source as alternatives, never as observations.
+Only multi-solution tasks enter those ranges. The interrupted series
+keeps the missing decisions. A zero count with no opportunity cannot
+measure a probability of memory helping.
+
+The other five role tables are supplied aggregate results. They include
+cross-tariff matches. Their consistency can be checked, but the private
+links cannot be recovered or independently verified from this kit.
+"""
+
+
+def inputs(tariffs=False):
     modules = [PAPER / (name + ".py") for name in MODULES]
     tests = [Path("tests") / ("test_" + name + ".py") for name in TESTS]
     data = [folder / name for folder, names in TABLES.items() for name in names]
+    if tariffs:
+        modules.extend([PAPER / "tariff_checks.py", PAPER / "tariff_support.py"])
+        tests.append(Path("tests/test_tariff_support.py"))
+        data.extend(CHECKS / "tariff-roles" / name for name in TARIFF_FILES)
     return modules + tests + data
 
 
@@ -123,9 +147,10 @@ def neutral(text):
     return text
 
 
-def members():
-    result = {"HOWTO.txt": INSTRUCTIONS.encode(), "verify.py": ENTRY.encode()}
-    for relative in inputs():
+def members(tariffs=False):
+    help_text = INSTRUCTIONS + (TARIFF_HELP if tariffs else "")
+    result = {"HOWTO.txt": help_text.encode(), "verify.py": ENTRY.encode()}
+    for relative in inputs(tariffs):
         file = BASE / relative
         require(file.resolve().is_relative_to(BASE) and not file.is_symlink(), "Unexpected input")
         name = neutral(relative.as_posix())
@@ -143,10 +168,10 @@ def members():
     return result
 
 
-def build():
+def build(tariffs=False):
     out = io.BytesIO()
     with zipfile.ZipFile(out, "w") as archive:
-        for name, raw in sorted(members().items()):
+        for name, raw in sorted(members(tariffs).items()):
             info = zipfile.ZipInfo(name)
             info.create_system = 3
             info.external_attr = 0o100644 << 16
@@ -157,8 +182,9 @@ def build():
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, help="Create a new zip without overwriting any file.")
+    parser.add_argument("--tariffs", action="store_true", help="Include paired price diagnostics.")
     args = parser.parse_args()
-    raw = build()
+    raw = build(args.tariffs)
     if args.out:
         require(args.out.suffix == ".zip", "Use a zip file")
         with args.out.open("xb") as file:

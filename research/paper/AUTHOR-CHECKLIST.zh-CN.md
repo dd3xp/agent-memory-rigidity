@@ -37,6 +37,8 @@
 
 再核对[同题反转与跨题反转](../benchmark-results/identification-controls/tariff-roles/README.zh-CN.md)。第 45 轮未完成，须同时展示缺失范围与完整配对。不要把无获益机会写成有机会但未获益。第 46 轮两组共用无流程决定，价格对调时固定写作者身份。
 
+[配对扩展复算包](NUMERICAL-REVIEW.zh-CN.md)将可由单独价格总数推出的范围和需要私有连接的观察分别列出。第 44 轮的两例同题反转不能仅从完成率、旧解总数或两组价格推出。送审前须核查可识别性和 AI 辅助范围。
+
 [九组研究的样本复用与检验单位](../benchmark-results/identification-controls/evidence-units/README.zh-CN.md)单独复算。第 40 和 41 轮共用 8 份历史。请核对为什么各有 12 次旧解错误，却只有 1 个匹配位置在两轮都满足无流程能交付。分开读场景随机分配检验和跨历史推广边界。用 `python -B -m research.paper.unit_sources` 检查公开输入，用 `python -B -m research.paper.evidence_units` 检查匿名计数。
 
 ## AI 辅助与检查记录
