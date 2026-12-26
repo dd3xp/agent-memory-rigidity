@@ -1,0 +1,5 @@
+study,unit,units,eligible,can_help,can_hurt,rescue,old_loss,sign_flip,strict,both,rescue_in_eligible,loss_in_eligible,min_both,max_both,matched_rescues,stale_rescues,matched_losses,stale_losses,directional_losses
+repair,history,8,8,8,8,5,2,2,1,1,5,2,0,2,9,10,2,6,2
+repair,history_width,32,8,27,10,9,2,1,1,1,1,2,0,1,9,10,2,6,2
+bound,history,8,0,0,8,0,3,0,0,0,0,0,,,0,0,0,12,12
+bound,history_width,32,0,0,32,0,9,0,0,0,0,0,,,0,0,0,12,12
