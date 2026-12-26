@@ -8,6 +8,8 @@
 
 [同一路线下的换边比较](../benchmark-results/identification-controls/stale-sides/README.zh-CN.md)固定第 35 轮六次都交出成品的 11 个场景。换一份过期侧不同的旧流程，空记录时 9 个场景改变了成品，遮挡时 5 个，完整时 0 个。9 个分歧中只有 1 个是两边都跟随各自的错误做法。这里比较的是笔记方向，和固定笔记、改变记录的原检验分开看。
 
+[少一条经验还能确定答案吗](../benchmark-results/identification-controls/fragment-necessity/README.zh-CN.md)用合成任务检查信息是否足够。若知道旧建议只错一侧，看到旧建议后查一张卡就能推出另一侧。四种变化等频并隐藏分组时，单张卡的最佳猜测率为 1/2。这里的上限只描述指定任务设计，不计入真实模型表现。
+
 [七项提交能改多少](../benchmark-results/identification-controls/ledger-edits/README.zh-CN.md)把实际计费与替代方案分开核对。第 46 轮原价下的 7 次贵解均需改 4 项才能到最低价。原有汇总能证明其中至少 3 次改 3 项就能省一部分。精确节省总额可能泄露题位价格，只公开相容范围。
 
 ## 先辨认问题
