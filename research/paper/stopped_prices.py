@@ -4,9 +4,10 @@ Input contains one aggregate row per price, ledger and width, plus a matrix of
 choice categories on the registered comparison. It carries no assignment identities.
 """
 from collections import Counter
+from fractions import Fraction
 from itertools import product
 
-from .partial_pairs import bounds, tabulate
+from .partial_pairs import bounds, discordances, tabulate, tail
 from .rebuild import require
 
 
@@ -56,6 +57,13 @@ def validate(row, authors):
     return schedule+("_multiple" if multiple else "_single"), x
 
 
+def attainable_decisions(grid):
+    """Report whether compatible *complete* tables could meet the frozen rule."""
+    possible = discordances(grid)
+    verdicts = {a > b and tail(a, b) <= Fraction(1, 20) for a, b in possible}
+    return dict(some_tables_pass=True in verdicts, all_tables_pass=False not in verdicts)
+
+
 def primary(matrix, row):
     labels = set(CATEGORIES)
     require(set(matrix) == labels and all(set(v) == labels for v in matrix.values()),
@@ -99,7 +107,8 @@ def primary(matrix, row):
     limits = bounds(grid, row["planned"])
     charges = invoice_limits(row["planned"], row["gap"], matrix[missing][missing],
                              *((row[a+"_alone_delivered"], row[a+"_alone_excess"]) for a in ARMS))
-    return dict(choice_grid=grid, old_limits=limits, old_vs_cheaper=harm, cheaper_vs_old=help_,
+    return dict(choice_grid=grid, old_limits=limits, hypothetical_rule=attainable_decisions(grid),
+                old_vs_cheaper=harm, cheaper_vs_old=help_,
                 other_cost_difference=rest, summed_joint_cost_limits=charges)
 
 

@@ -36,6 +36,10 @@ the two ledgers at four widths, the matched outcome categories and the old-choic
 credentials or request bodies. It cannot verify delivery of those private notes, regenerate
 model decisions or independently validate the raw source of each published observation.
 
+An interrupted study is reported under its own key. Its completion bounds preserve the original
+denominator. Hypothetical tails concern tables with filled cells and cannot stand in for a test
+on the observed data. No missing answer is converted to a failed submission.
+
 Different comparisons have different references. Read each result under its own key in
 research/paper/evidence-index.json. Do not pool their numerators or their p-values.
 """
@@ -81,7 +85,8 @@ def files():
     index = HERE/"evidence-index.json"
     contents = json.loads(index.read_bytes())
     expected = reconstruct(include_priced="prices" in contents["results"],
-                           include_replication="replication" in contents["results"])
+                           include_replication="replication" in contents["results"],
+                           include_interrupted="interrupted" in contents["results"])
     require(contents == expected, "Index changed")
     table = read_table(contents["results"])
     article = (HERE/"manuscript.md").read_text(encoding="utf-8")
@@ -115,6 +120,17 @@ def files():
             "\n# Independent replication\n\n"
             "| Study | Pairs | Note only | Off only | Tied | Exact p | Joint | Gap |\n"
             "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |\n"+replication+"\n").encode()
+    if "interrupted" in contents["results"]:
+        from .stopped_prices import manuscript_table
+
+        stopped = manuscript_table(contents["results"]["interrupted"])
+        require(article.count(stopped) == 1, "Missing interrupted comparison")
+        for name in ("partial_pairs.py", "stopped_prices.py"):
+            payload["research/paper/"+name] = paper_text(HERE/name)
+        payload["research/paper/manuscript.md"] += (
+            "\n# Fixed-cap stop, incomplete follow-up\n\n"
+            "| Prices | Options | Paired | Note deliveries | Off deliveries | Joint | Gap |\n"
+            "| --- | --- | ---: | ---: | ---: | ---: | ---: |\n"+stopped+"\n").encode()
     for name, digest in expected["inputs"].items():
         p = (ROOT/safe_path(name)).resolve(strict=True)
         require(p.is_relative_to(ROOT.resolve()), "Unrelated data")

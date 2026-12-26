@@ -2,7 +2,11 @@ from copy import deepcopy
 from itertools import product
 from unittest import TestCase
 
-from research.paper.stopped_prices import CATEGORIES, FIELDS, invoice_limits, manuscript_table, summarize
+from research.paper.rebuild import reconstruct
+from research.paper.partial_pairs import tabulate
+from research.paper.stopped_prices import (
+    CATEGORIES, FIELDS, attainable_decisions, invoice_limits, manuscript_table, summarize,
+)
 
 
 def synthetic():
@@ -23,6 +27,20 @@ def synthetic():
 
 
 class FixedStop(TestCase):
+    def test_compatibility_checks_direction_and_threshold_on_the_same_table(self):
+        def verdict(a, b, missing):
+            return attainable_decisions(tabulate([("old", "other")]*a + [("other", "old")]*b
+                                                  + [("unobserved", "unobserved")]*missing))
+
+        self.assertEqual(verdict(6, 0, 1), dict(some_tables_pass=True, all_tables_pass=False))
+        self.assertEqual(verdict(10, 0, 1), dict(some_tables_pass=True, all_tables_pass=True))
+        self.assertEqual(verdict(0, 10, 1), dict(some_tables_pass=False, all_tables_pass=False))
+        self.assertEqual(verdict(2, 0, 3), dict(some_tables_pass=False, all_tables_pass=False))
+
+    def test_same_draw_cannot_be_counted_once_full_and_once_partial(self):
+        with self.assertRaisesRegex(ValueError, "one status"):
+            reconstruct(include_replication=True, include_interrupted=True)
+
     def test_invoice_limits_match_every_extreme_of_missing_choices(self):
         for a, b in product([0, 4, 12], repeat=2):
             possible = []

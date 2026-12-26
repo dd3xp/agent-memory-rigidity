@@ -391,7 +391,8 @@ def read_table(analysis):
     return "\n".join(matrix)
 
 
-def reconstruct(root=ROOT, include_priced=True, include_replication=False):
+def reconstruct(root=ROOT, include_priced=True, include_replication=False, include_interrupted=False):
+    require(not (include_interrupted and include_replication), "Use exactly one status for the same draw")
     db = Records(root)
     results = dict(read_cost=reads(db), competing=competing(db, False), bound=competing(db, True),
                    third=third(db), masked_fields=trace(db), tolerance=plans(db, False))
@@ -401,6 +402,13 @@ def reconstruct(root=ROOT, include_priced=True, include_replication=False):
         require(include_priced, "Report pilot and replication separately")
         results["replication"] = replication_counts(*(db.read(REPLICATION, name+".csv") for name in
                                                       ("outcomes", "profile", "joint-choices", "opportunities")))
+    if include_interrupted:
+        from research.paper.stopped_prices import summarize
+
+        require(include_priced, "Keep the original pilot visible")
+        stopped = summarize(db.read(REPLICATION, "stopped-groups.json"))
+        require(stopped["observed"] < 192, "Complete study given the wrong status")
+        results["interrupted"] = stopped
     return dict(results=results, inputs=db.used, model_calls=0)
 
 
@@ -409,18 +417,25 @@ def main():
     parser.add_argument("--output", type=Path)
     parser.add_argument("--priced", action="store_true", help="Include the sealed price study in a new index")
     parser.add_argument("--replication", action="store_true", help="Include the sealed replication")
+    parser.add_argument("--interrupted", action="store_true", help="Include the capped study as incomplete")
     args = parser.parse_args()
     reference_path = Path(__file__).with_name("evidence-index.json")
     reference = None if args.output else json.loads(reference_path.read_bytes())
     priced = args.priced if args.output else "prices" in reference["results"]
     replicate = args.replication if args.output else "replication" in reference["results"]
-    record = reconstruct(include_priced=priced, include_replication=replicate)
+    stopped = args.interrupted if args.output else "interrupted" in reference["results"]
+    record = reconstruct(include_priced=priced, include_replication=replicate, include_interrupted=stopped)
     article = Path(__file__).with_name("manuscript.md").read_text(encoding="utf-8")
     require(article.count(read_table(record["results"])) == 1, "Manuscript read table differs from raw episodes")
     if priced:
         require(article.count(tariff_table(record["results"])) == 1, "Manuscript price table differs from counts")
     if replicate:
         require(article.count(replication_table(record["results"])) == 1, "Replication table differs")
+    if stopped:
+        from research.paper.stopped_prices import manuscript_table
+
+        require(article.count(manuscript_table(record["results"]["interrupted"])) == 1,
+                "Interrupted comparison table differs")
     if args.output:
         with args.output.open("x", encoding="utf-8", newline="\n") as stream:
             json.dump(record, stream, indent=2, sort_keys=True)
@@ -431,4 +446,7 @@ def main():
 
 
 if __name__ == "__main__":
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
     main()
