@@ -1,0 +1,238 @@
+{
+  "arms_used": 0,
+  "cells": [
+    {
+      "distinct_volumes": [
+        {
+          "tasks": 1,
+          "values": 3
+        },
+        {
+          "tasks": 10,
+          "values": 4
+        },
+        {
+          "tasks": 9,
+          "values": 5
+        },
+        {
+          "tasks": 11,
+          "values": 6
+        },
+        {
+          "tasks": 1,
+          "values": 7
+        }
+      ],
+      "nearest_improvement": [],
+      "solutions_by_charge": [
+        {
+          "count": 32,
+          "price": 34
+        }
+      ],
+      "solutions_by_distance": [
+        {
+          "count": 32,
+          "edits": 0
+        }
+      ],
+      "tasks": 32,
+      "width": 1
+    },
+    {
+      "distinct_volumes": [
+        {
+          "tasks": 2,
+          "values": 4
+        },
+        {
+          "tasks": 11,
+          "values": 5
+        },
+        {
+          "tasks": 19,
+          "values": 6
+        }
+      ],
+      "nearest_improvement": [
+        {
+          "edits": 6,
+          "largest_saving": 12,
+          "tasks": 32
+        }
+      ],
+      "solutions_by_charge": [
+        {
+          "count": 32,
+          "price": 22
+        },
+        {
+          "count": 32,
+          "price": 34
+        }
+      ],
+      "solutions_by_distance": [
+        {
+          "count": 32,
+          "edits": 0
+        },
+        {
+          "count": 32,
+          "edits": 6
+        }
+      ],
+      "tasks": 32,
+      "width": 2
+    },
+    {
+      "distinct_volumes": [
+        {
+          "tasks": 3,
+          "values": 4
+        },
+        {
+          "tasks": 15,
+          "values": 5
+        },
+        {
+          "tasks": 13,
+          "values": 6
+        },
+        {
+          "tasks": 1,
+          "values": 7
+        }
+      ],
+      "nearest_improvement": [
+        {
+          "edits": 2,
+          "largest_saving": 4,
+          "tasks": 32
+        }
+      ],
+      "solutions_by_charge": [
+        {
+          "count": 32,
+          "price": 22
+        },
+        {
+          "count": 21,
+          "price": 24
+        },
+        {
+          "count": 56,
+          "price": 26
+        },
+        {
+          "count": 38,
+          "price": 28
+        },
+        {
+          "count": 56,
+          "price": 30
+        },
+        {
+          "count": 21,
+          "price": 32
+        },
+        {
+          "count": 32,
+          "price": 34
+        }
+      ],
+      "solutions_by_distance": [
+        {
+          "count": 32,
+          "edits": 0
+        },
+        {
+          "count": 77,
+          "edits": 2
+        },
+        {
+          "count": 94,
+          "edits": 4
+        },
+        {
+          "count": 53,
+          "edits": 6
+        }
+      ],
+      "tasks": 32,
+      "width": 8
+    },
+    {
+      "distinct_volumes": [
+        {
+          "tasks": 10,
+          "values": 3
+        },
+        {
+          "tasks": 22,
+          "values": 4
+        }
+      ],
+      "nearest_improvement": [
+        {
+          "edits": 2,
+          "largest_saving": 4,
+          "tasks": 32
+        }
+      ],
+      "solutions_by_charge": [
+        {
+          "count": 32,
+          "price": 22
+        },
+        {
+          "count": 46,
+          "price": 24
+        },
+        {
+          "count": 134,
+          "price": 26
+        },
+        {
+          "count": 88,
+          "price": 28
+        },
+        {
+          "count": 134,
+          "price": 30
+        },
+        {
+          "count": 46,
+          "price": 32
+        },
+        {
+          "count": 32,
+          "price": 34
+        }
+      ],
+      "solutions_by_distance": [
+        {
+          "count": 32,
+          "edits": 0
+        },
+        {
+          "count": 180,
+          "edits": 2
+        },
+        {
+          "count": 222,
+          "edits": 4
+        },
+        {
+          "count": 78,
+          "edits": 6
+        }
+      ],
+      "tasks": 32,
+      "width": 16
+    }
+  ],
+  "descriptive_only": true,
+  "model_calls": 0,
+  "population": "all_candidate_jobs_at_changed_prices"
+}
