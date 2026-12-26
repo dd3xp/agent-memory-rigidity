@@ -4,6 +4,43 @@
 
 只需 Python 3.11 或更新版本的标准库。复算不会请求模型、读取凭据或写入原实验目录。
 
+## 选哪些文件
+
+[指标表](../benchmark-results/identification-controls/opposed-workflows/endpoints.csv)的 14 行来自 13 轮研究。第 35 轮有主、次两行。各行的比较单位、方向和权重各有定义，不能合成总分。
+
+| 目标 | 最少输入 | 可复算的行 |
+| --- | --- | --- |
+| 先核对主表 | 基础包或扩展包，任选一个 | 9 行，含第 2 轮描述值和第 45 轮中断结果 |
+| 再核对换边与纠错 | 上一行加[换边包](../benchmark-results/identification-controls/stale-sides/README.zh-CN.md) | 再加第 34、35、36 轮的 4 行 |
+| 核对全表 | 上一行加[第 10 轮公开汇总](../benchmark-results/release-v10-repair/analysis/summary.json) | 14 行 |
+| 单独检查费用改动的范围 | [费用包](../benchmark-results/identification-controls/ledger-edits/README.zh-CN.md) | 只检查价格和路线条件，不增加指标 |
+
+从可信的独立副本取得 [review_files.py](review_files.py)。它先核对所有输入的长度和 SHA-256，再从内存读数，不解压或执行包内代码。扩展包和基础包有 34 个文件逐字节相同，说明与清单分别维护。两个包一起给也只计一份。第 10 轮汇总在四个包之外，完整仓库与原始汇总均需单独评估身份暴露风险，勿直接附入盲审材料。
+
+在仓库根目录按后文方法生成基础包或扩展包。另两个包可用以下命令写到新路径。已有相同版本时直接使用。
+
+```sh
+python -B -m research.paper.side_bundle --out side-review.zip
+python -B -m research.paper.ledger_bundle --out ledger-review.zip
+```
+
+以下两条命令分别复算 13 行和 14 行。第二条同时检查费用包版本，可以省略 `--ledger` 及其路径。
+
+```sh
+python -I -B research/paper/review_files.py --basic numerical-review.zip --side side-review.zip
+python -I -B research/paper/review_files.py --tariff numerical-tariff-review.zip --side side-review.zip --ledger ledger-review.zip --feedback research/benchmark-results/release-v10-repair/analysis/summary.json
+```
+
+随后将每个核对过的 ZIP 解压至各自的空目录，审阅代码后分别执行 `python -I -B verify.py`。四个包的受检表格被修改或移除时都会报错。换边包和费用包的内部检查会放过额外文件，故须先核对整包。换边包有 8 项测试，费用包检查三张表的算术。费用包传给跨包程序时只查整包字节。
+
+## 为什么有些行能从汇总还原
+
+- 第 36 轮中，两侧都交付且答案不同的每对至少有一个错误。恰有 2 对分歧和 2 个同方向的单侧错误，其他错误为零。故每对分歧各消耗一个错误。仅 1 对的无笔记对照成功，按原规则计入方向，得到 −1/64。第 34 轮为 0。若错误数超出分歧数、方向混杂或有双侧错误，程序会拒绝据此推断。
+- 第 35 轮按 `records.csv` 的原始位置计算，主项 13/32，次项 5/32，双侧概率各为 1/4096 和 1/16。分歧场景不单独作分母。
+- 第 10 轮对 16 份合格旧经验等权。先在每份经验内平均，再求总体平均，得到 1/32。直接按 28 次机会平均会得到 1/28。仅当各组净差绝对值之和等于非零配对数时，才可从汇总恢复非零权重并核对双侧概率。
+
+独立读数用于交叉检查[仓库复算](claim_review.py)。原始输入是否相同、答案怎样形成以及执行次序仍要对照留存记录。复算通过无法证明模型内部如何使用记忆。
+
 ## 给复核者
 
 把 `numerical-review.zip` 解压到空目录。先检查 `HOWTO.txt`、`verify.py` 和待运行文件。在该目录执行
@@ -40,7 +77,7 @@ python -B -m research.paper.numerical_bundle --out numerical-review.zip
 
 ## 带配对检查的扩展包
 
-运行下列命令另存扩展版。基础版内容保持不变。
+运行下列命令另存扩展版，可保留原基础包。
 
 ```sh
 python -B -m research.paper.numerical_bundle --tariffs --out numerical-tariff-review.zip

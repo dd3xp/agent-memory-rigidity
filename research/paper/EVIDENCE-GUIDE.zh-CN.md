@@ -59,7 +59,7 @@
 ## 复核范围
 
 1. 在仓库根目录运行 `python -B -m research.paper.claim_review`。程序只读公开文件，核对原数值包的来源表、首步记录、17 份任务安排及新增五张表。指标表记录每个方案的文件名与 SHA-256。第 10 轮[机会核对](feedback_opportunities.py)与第 35 轮[命令和路径核对](record_routes.py)使用公开的任务与动作记录。
-2. [匿名数值包](NUMERICAL-REVIEW.zh-CN.md)可核对其中的聚合数值与计算。它的内容和哈希没有改变，未把这次新增的四项对照放进去。若用完整仓库复算，要另行处理作者身份和公开链接。
+2. [复算范围](NUMERICAL-REVIEW.zh-CN.md)列明所需材料。[跨包核对](review_files.py)用基础包或扩展包加换边包复算 13 行，另给第 10 轮公开汇总可复算全部 14 行。四份原包保持原样。使用仓库资料还须独立处理作者身份与公开链接。
 3. 确切的输入字节、原始自写流程是否投递、模型服务回执及跨批内容去重依赖私有档案。公开投影不足以独立重建这些事实。轨迹显示执行了什么，不揭示内部思维。第 35 轮完整记录里有答案匹配的历史实例，须保留直接查例这一解释。
 
 [第 42 轮](../benchmark-results/release-v42-third-contract/REPORT.zh-CN.md) · [第 43 轮](../benchmark-results/release-v43-nested-rollup/REPORT.zh-CN.md) · [定价试点](../benchmark-results/release-v44-priced-rollup/REPORT.zh-CN.md) · [限额停止](../benchmark-results/release-v45-price-replication/REPORT.zh-CN.md) · [历史交换](../benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md)
