@@ -1,0 +1,115 @@
+{
+  "altered_prices_per_pair": 8,
+  "centered_board": {
+    "equal_totals": 195,
+    "margin_classes": 194,
+    "matched_twins": 1,
+    "same_histogram_as_source": 1
+  },
+  "comparisons_to_source": 18432,
+  "equivalent_boards": 144,
+  "expected_range": [
+    1,
+    7
+  ],
+  "first_example_by_stream": {
+    "minus": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        7,
+        5
+      ]
+    ],
+    "plus": [
+      [
+        5,
+        7
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "source": [
+      [
+        3,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        4,
+        4
+      ],
+      [
+        5,
+        3
+      ]
+    ]
+  },
+  "model_calls": 0,
+  "offline_only": true,
+  "rows_per_pair": 4,
+  "schedule_source": "release-v46-history-exchange",
+  "source_job_counts": {
+    "held_out": 48,
+    "old": 24
+  }
+}
