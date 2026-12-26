@@ -16,6 +16,14 @@ A second difficulty arises when only one processing rule changes. The agent can 
 
 We ask three questions. Which losses are consistent with repeating a particular obsolete solution? At what point did extra work become avoidable? Does admitting additional solutions change what the agent chooses, or merely change which choices receive credit? We separate these questions because their answers require different observations.
 
+### 1.1 Related work
+
+The human Einstellung literature motivates a narrow question about prior success. In a chess study, players who had found a familiar solution kept looking at features relevant to it while seeking an improvement ([Bilalić et al., 2008](https://doi.org/10.1016/j.cognition.2008.05.005)). In an agent we observe actions and their consequences. An action matching a past solution cannot establish where the model focused its attention.
+
+[Agent Workflow Memory](https://arxiv.org/abs/2409.07429v1) extracts routines from earlier web trajectories. [AFTER](https://arxiv.org/abs/2606.23127v1) evaluates transfer across workplace tasks, roles and models. [PATH-Bench](https://arxiv.org/abs/2608.01149v2) measures how histories of helpful or interfering experiences change performance on repeated probes. [Wang et al.](https://arxiv.org/abs/2610.27406v1) investigate how errors in abstractions propagate through later executions and new abstractions. We freeze a writer's text before the new decisions, so the exposure is auditable and cannot evolve between evaluation slots.
+
+Three studies are particularly close. [Cao](https://arxiv.org/abs/2609.09774v1) specifies diagnostic errors for incompatible shopping procedures and finds none of the predicted signatures in the formal comparisons. [Xu et al.](https://arxiv.org/abs/2611.20922v1) observe agents repeating outdated calls after a tool changes. [Akgül et al.](https://arxiv.org/abs/2611.22525v1) measure reductions in execution savings even when success holds steady. These results make it important to ask what extra evidence a task can supply. Our competing histories predict different errors on an identical target. A second control prices the same feasible solution under two schedules, allowing us to distinguish an expensive mandatory choice from an avoidable expense. The two controls target different ambiguities in attributing behavior to past experience.
+
 ## 2. Measurement design
 
 ### 2.1 Task states, actions and products
