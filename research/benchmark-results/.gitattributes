@@ -1,0 +1,3 @@
+# Match the two early v2 schedules to their byte-level receipt hashes on Windows.
+release-v2-remaining-cost-20261212/remaining-plan.json text eol=lf
+release-v2-replication-20261209/replication-plan.json text eol=lf
