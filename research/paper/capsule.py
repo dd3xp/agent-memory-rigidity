@@ -1,0 +1,109 @@
+"""Build a compact, deterministic supplement from the public tables cited by the paper."""
+from argparse import ArgumentParser
+import hashlib
+import io
+import json
+from pathlib import Path, PurePosixPath
+import re
+from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
+
+from .rebuild import ROOT, read_table, reconstruct, require
+
+
+HERE = Path(__file__).resolve().parent
+DOCUMENT = """# Reproducing the outcome tables
+
+Extract this bundle and run the following from the extracted directory with Python 3.11 or newer.
+
+    python -I -B verify.py
+
+The check needs only Python's standard library. It verifies the included files against their
+manifest, reconstructs the per-study counts and conditional tests, then compares the read-cost
+table to the manuscript excerpt. A mismatch stops execution.
+
+The input files contain deidentified intermediate observations and summaries. The tests use
+published actions, scores or episode records. The masked-field analysis uses published sets
+of compatible scores. The archive does not contain the authors' original notes, model responses,
+credentials or request bodies. It cannot verify delivery of those private notes, regenerate
+model decisions or independently validate the raw source of each published observation.
+
+Different comparisons have different references. Read each result under its own key in
+research/paper/evidence-index.json. Do not pool their numerators or their p-values.
+"""
+
+CHECK = '''"""Run offline in the extracted supplement."""
+import hashlib
+import json
+from pathlib import Path
+import runpy
+import sys
+
+root = Path(__file__).resolve().parent
+manifest = json.loads((root/"files.json").read_bytes())
+for name, expected in manifest.items():
+    file = (root/name).resolve()
+    if not file.is_relative_to(root) or hashlib.sha256(file.read_bytes()).hexdigest() != expected:
+        raise ValueError("Incorrect file " + name)
+
+def offline(event, args):
+    if event.startswith("socket."):
+        raise RuntimeError("No network required")
+
+sys.addaudithook(offline)
+sys.argv = ["rebuild.py"]
+runpy.run_path(str(root/"research/paper/rebuild.py"), run_name="__main__")
+'''
+
+
+def safe_path(name):
+    entry = PurePosixPath(name)
+    if (entry.is_absolute() or ".." in entry.parts or entry.as_posix() != name
+            or not re.fullmatch(r"[a-zA-Z0-9_./-]+", name)
+            or entry.suffix not in (".csv", ".json") or entry.parts[0].startswith(".")):
+        raise ValueError("Expected an intermediate public result")
+    return entry
+
+
+def files():
+    index = HERE/"evidence-index.json"
+    contents = json.loads(index.read_bytes())
+    expected = reconstruct(include_priced="prices" in contents["results"])
+    require(contents == expected, "Index changed")
+    table = read_table(contents["results"])
+    article = (HERE/"manuscript.md").read_text(encoding="utf-8")
+    require(article.count(table) == 1, "Excerpt is missing from the working paper")
+    payload = {"research/paper/rebuild.py": (HERE/"rebuild.py").read_bytes(),
+               "research/paper/evidence-index.json": index.read_bytes(),
+               "research/paper/manuscript.md": ("# Read-cost table excerpt\n\n| Changed environment | 1 | 2 | 4 | 8 |\n"
+                                               "| --- | ---: | ---: | ---: | ---: |\n"+table+"\n").encode(),
+               "README.md": DOCUMENT.encode(), "verify.py": CHECK.encode()}
+    for name, digest in expected["inputs"].items():
+        p = (ROOT/safe_path(name)).resolve(strict=True)
+        require(p.is_relative_to(ROOT.resolve()), "Unrelated data")
+        data = p.read_bytes()
+        require(hashlib.sha256(data).hexdigest() == digest, "Source changed")
+        payload["research/benchmark-results/"+name] = data
+    pins = {k: hashlib.sha256(v).hexdigest() for k, v in payload.items()}
+    payload["files.json"] = (json.dumps(pins, indent=2, sort_keys=True)+"\n").encode()
+    return payload
+
+
+def bundle():
+    buffer = io.BytesIO()
+    with ZipFile(buffer, "w") as archive:
+        for key, value in sorted(files().items()):
+            info = ZipInfo(key, date_time=(1980, 1, 1, 0, 0, 0))
+            info.create_system = 3
+            info.external_attr = 0o100644 << 16
+            archive.writestr(info, value, compress_type=ZIP_DEFLATED, compresslevel=9)
+    return buffer.getvalue()
+
+
+if __name__ == "__main__":
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    archive_path = parser.parse_args().output
+    data = bundle()
+    with archive_path.open("xb") as stream:
+        stream.write(data)
+    print("SHA256", hashlib.sha256(data).hexdigest())
