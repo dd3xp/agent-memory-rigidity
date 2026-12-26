@@ -2,11 +2,11 @@
 
 *Measuring behavioral rigidity with paired decisions and executable task graphs*
 
-Working manuscript · Evidence through the price reversal experiment · 26 December 2026
+Working manuscript · Price reversal pilot and incomplete replication · 26 December 2026
 
 ## Abstract
 
-A successful agent may read unnecessary files, and two agents with the same success rate may solve different tasks. Both ambiguities matter when deciding whether to keep a saved workflow after an environment changes. We evaluate an agent on the same new input with and without a procedure it previously wrote. When feasible, we also substitute a competing history that predicts a distinct error. Executing the selected actions identifies which past solution a failed submission reproduces. In one controlled release experiment, all 12 losses among 64 exposures to obsolete workflows reproduced the assigned writer's product. A follow-up designed to separate two explanations yielded the same 14 successes in 16 trials in two arms, with two losses and two rescues. Only one loss matched the supplied history. In a separate read-cost intervention, the relationship between additional work and route availability varied with the price of the first action. In a six-history ledger experiment, a stable four-solution task showed different rates of old-plan selection despite perfect delivery. Neither arm repeated the exact invalid plan on any changed target. In a new experiment, we kept the old plan valid but increased its cost. Both arms delivered all 18 repriced jobs with a cheaper alternative. The workflow arm selected the expensive old plan eight times and the arm without history never did. These findings support a way to identify specific behavioral failures. They leave the existence of a general threshold for harmful reuse open.
+A saved workflow can change how an agent completes a task without changing whether it succeeds. We use an executable graph of task states to identify when a cheaper route remained available. We also assign competing histories that predict distinct errors on the same input. Across 64 exposures to obsolete procedures in a controlled publication task, all 12 paired losses reproduced the assigned writer's obsolete product. In a follow-up with equal success rates, two losses offset two rescues and only one loss repeated the supplied solution. In a pricing pilot, both arms delivered all 18 repriced jobs with cheaper alternatives. Agents given their own workflows chose the expensive old plan eight times, compared with zero without history. The two groups executed the same number of operations. A fresh study stopped at a fixed request cap. The 16 observed pairs show six extra old choices, and the two missing pairs cannot reverse the direction. The registered test decision remains unresolved. These contrasts distinguish a specific behavioral cost from a general claim that memory hinders adaptation.
 
 ## 1. Motivation
 
@@ -28,7 +28,7 @@ Three studies are particularly close. [Cao](https://arxiv.org/abs/2609.09774v1) 
 
 ### 2.1 Task states, actions and products
 
-An environment defines a directed graph with state $s$, feasible action $a$, transition $T(s,a)$ and observed edge cost $c(s,a)$. State records the acquired artifacts, staged computation and publication status where applicable. Each submission has a materialized product $x$. The current acceptance function $V_g(x)$ checks that product against goal $g$. A failed or missing submission receives zero delivery credit. We retain its failure category.
+An environment defines a directed graph with state $s$, feasible action $a$, transition $T(s,a)$ and observed edge cost $c(s,a)$. State records the acquired artifacts, staged computation and publication status where applicable. Each submission has a materialized product $x$. The current acceptance function $V_g(x)$ checks that product against goal $g$. A returned decision with no valid submission earns zero delivery credit. A decision with no observed result stays missing.
 
 A path records the actions taken. A processing plan specifies the operations applied to the input. The product is the resulting artifact. Two paths may read different files yet produce the same product. Different plans can also cost the same. We count openings in the space specified by each intervention, such as eligible workspaces or accepted processing plans. We do not pool their numeric levels across tasks.
 
@@ -64,8 +64,9 @@ For a valid but inefficient return we use the same distance $d_g(s)$ as in Secti
 | Third contract | Two history types vs. each other and no history | 16 changed scenes | Losses and rescues at a fixed current requirement |
 | Tolerance | Workflow vs. no history under nested acceptance sets | 96 pairs | Choice, acceptance and repetition of an invalid plan |
 | Tariffs | Workflow vs. no history under price reversal | 96 pairs, 18 primary | Repetition of a valid plan with a cheaper alternative |
+| Replication | Same intervention with six fresh histories | 96 planned, 87 paired | Compatible effects under incomplete observation |
 
-GPT-6 Luna handled the file reads. Gemini 3.5 Flash-Lite handled the other five comparisons. The sample sizes apply to their respective contrasts. A shared reference may participate in several comparisons. The analysis that hides trace fields reuses earlier experiments and contributes no new observations.
+GPT-6 Luna handled the file reads. Gemini 3.5 Flash-Lite handled the remaining comparisons. The sample sizes apply to their respective contrasts. A shared reference may participate in several comparisons. The analysis that hides trace fields reuses earlier experiments and contributes no new observations.
 
 ## 3. Evidence from executed tasks
 
@@ -169,7 +170,7 @@ Three of six histories account for all eight costly returns. Omitting one histor
 
 ### 4.3 What does a total cost identify?
 
-Suppose a reviewer knows the 18 repriced problems and prices, both delivery records, and the number of operations, but cannot see the plans, optimality indicators or individual charges. How many of the extra 96 units can the reviewer attribute to the old plan? For each arm, start with the state $(0,0)$ and add one job at a time. For each valid plan on that job, advance the cumulative fee and increment the second coordinate if the plan is the old one. Keeping one representative for each reachable pair is sufficient because future jobs have no shared budget. By induction every retained state has a feasible witness and every feasible assignment reaches a retained state.
+Suppose a reviewer knows the 18 repriced problems and prices, both delivery records, and the number of operations, but cannot see the plans, optimality indicators or individual charges. Given the 96-unit difference, how many more times did the workflow arm choose the old plan? For each arm, start with the state $(0,0)$ and add one job at a time. For each valid plan on that job, advance the cumulative fee and increment the second coordinate if the plan is the old one. Keeping one representative for each reachable pair is sufficient because future jobs have no shared budget. By induction every retained state has a feasible witness and every feasible assignment reaches a retained state.
 
 With delivery and steps alone, the signed excess count of old returns can be any integer from -18 to 18. Adding the cost difference of 96 narrows the [exact set](../benchmark-results/identification-controls/price-visibility/sets.json) to 0 through 16. Giving both totals, 492 and 396, narrows it to 0 through 8. For example, prices of 22 on six jobs, 24 on one, 26 on two, 30 on two and 32 on seven are feasible and sum to 492 with **no** old returns. This is a mathematical alternative to the observed workflow choices. In both cases the reference can always pay 22.
 
@@ -181,6 +182,33 @@ A finer record resolves the ambiguity. In this design only the old valid plan co
 
 One additional aggregate can suffice. The observed workflow arm made ten cheapest deliveries. The eight remaining jobs together cost 272, exactly eight times the maximum of 34. Thus all eight used the old plan. Here, keeping the optimal count along with totals is as informative about the number of costly returns as keeping every charge. It cannot recover which jobs they occurred on.
 
+### 4.4 Independent replication under a fixed request cap
+
+A [separate registration](../protocols/price-replication-v45.json) fixed six fresh numerical blocks, allocations and a maximum of 220 sends including retries. All 12 acquisition tasks succeeded and all six workflows qualified. Transient service failures consumed the retry allowance. The study stopped after 175 of 192 evaluation decisions, leaving 87 full pairs and one observed side. We retained the original denominator and added a missing-data analysis after registration, before inspecting outcomes.
+
+| Prices | Options | Paired | Note deliveries | Off deliveries | Joint | Gap |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Stable | single | 26/30 | 26/26 | 26/27 | 25 | 0 |
+| Stable | multiple | 18/18 | 18/18 | 18/18 | 18 | 2 |
+| Reversed | single | 27/30 | 27/27 | 27/27 | 27 | 0 |
+| Reversed | multiple | 16/18 | 16/16 | 16/16 | 16 | 78 |
+
+Paired gives observed pairs over planned pairs. Delivery denominators count observed decisions. Among 16 observed repriced pairs with a cheaper plan, both arms delivered every job in seven operations. With the workflow, six decisions repeated the old plan at 34, one chose another plan at 28, and nine paid 22. Without history all 16 paid 22. Repeating the old choice accounts for 72 of the 78 extra units. The three rescues at reversed single-plan prices in the pilot did not recur in 27 observed pairs.
+
+![Observed costly choices and ranges over possible missing outcomes](../benchmark-results/release-v45-price-replication/replication.png)
+
+*Figure 4. Filled circles denote the costly old plan, hollow circles other observed decisions, and crosses missing decisions. Marks show counts within each row, without matching writers by column. Bars give extrema over completions of the original sample. They carry no sampling probabilities.*
+
+Both sides were missing in two primary pairs. Each could add between −1 and +1 old returns and between −12 and +12 tariff units. The net stays positive at 4 to 8 out of 18 and the summed gap stays between 54 and 102. The rule required a positive net and a two-sided exact tail of at most 0.05. The compatible complete tables give tails from 1/128 to 37/128. These describe hypothetical outcomes. The incomplete study supports a direction but cannot establish confirmation.
+
+Four histories contributed the six costly repetitions. At two, three and four feasible plans the respective net counts over six planned pairs are 1, 0 to 2 and 3 to 5. The widest cell stands out in this draw. In the pilot the counts were 2, 3 and 3. With only six writers in each study, the shape of the relationship remains uncertain.
+
 ## 5. Scope and limitations
 
-The measurement evaluates a particular writer, executor, memory intervention, task and feedback interface. The same model may behave differently under a different retrieval system. The bound decision task limits action opportunities by construction. Arbitrary tasks may admit no unique stale solution, in which case direction can remain unidentified. Conditional exact tests quantify assignment uncertainty for a fixed set of histories. Independent samples of new writers, executors and tasks are needed for broader claims. Our current results do not establish a universal openness threshold or show that upgrading an executor necessarily makes existing procedures harmful.
+An old plan can remain feasible and still cause a measurable loss. In that case, evaluating an agent requires the cost of an alternative at the time of choice. A different error on a changed task calls for different evidence. Comparing the product to predictions under two incompatible histories can reveal whether the error follows the assigned history. A method that observes only delivery cannot make either distinction.
+
+Our estimates concern particular writers, executors, histories and task interfaces. In the pricing studies one model both wrote and applied the workflows. A comparison with no history combines the content of the workflow with the effect of adding text. A direction test could instead assign two histories that recommend opposite actions on the same new invoice, with a third arm seeing the invoice alone. The contrast would distinguish following the supplied history from a pre-existing preference for one salient plan.
+
+The graph specifies which costs the evaluator can calculate. A bound submission limits action opportunities by construction. Arbitrary tasks may admit no unique stale solution, and an agent might not know which cheaper path the evaluator can see. The comparisons quantify behavior under assigned exposure. They do not establish that a memory system retrieved a particular belief or that upgrading a model makes old procedures harmful.
+
+The studies are an exploratory sequence with several outcome definitions and admission filters. The conditional tests concern fixed histories. Repeated widths share the same writers. We need independent writers, tasks and executors to establish generality. A universal threshold at which openness turns helpful memory into harmful behavior remains an open question.

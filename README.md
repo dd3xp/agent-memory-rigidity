@@ -18,6 +18,10 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 The same old solution cost 34 units under revised prices. When there was no alternative, a saved workflow rescued three of 30 deliveries. When another plan cost 22, both arms delivered all 18 jobs. The workflow arm chose the expensive old plan eight times and the no-history arm never did. The same six histories recur across widths. This pilot identifies a cost of reuse without establishing a general openness threshold.
 
+[Independent follow-up](research/benchmark-results/release-v45-price-replication/README.md) · [中文报告](research/benchmark-results/release-v45-price-replication/REPORT.zh-CN.md) · [Missing-outcome bounds](research/benchmark-results/release-v45-price-replication/replication.pdf)
+
+The follow-up stopped at its fixed request cap. In the 16 observed primary pairs, both arms delivered all jobs. Supplying a workflow produced six costly old choices versus zero without history. Even the least favorable outcomes on the two missing pairs would leave four extra old choices across the 18 planned pairs. Missing outcomes can change the registered test decision. We keep this incomplete study separate from the pilot.
+
 ### When the old solution still works
 
 [Paired ledger experiment](research/benchmark-results/release-v43-nested-rollup/README.md) · [All 96 pairs](research/benchmark-results/release-v43-nested-rollup/analysis/pairs.csv) · [Figure](research/benchmark-results/release-v43-nested-rollup/figures/choices.pdf)

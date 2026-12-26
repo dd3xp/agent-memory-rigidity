@@ -13,7 +13,9 @@
     "release-v43-nested-rollup/analysis/pairs.csv": "f7f2fe7fd97c82b35f23553b48eadc47db0ed92aaa02331be634231bf1c8e66c",
     "release-v43-nested-rollup/analysis/substitutions.csv": "c9c549e87254be36a73f1ecda376758b2dfb52ff9a6a6b07a788f0962be90d39",
     "release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0",
-    "release-v44-priced-rollup/outcomes.csv": "f33eaed1f28c6742458112ceea3db8cac98832b31e6bd0a7009dddd193a6608f"
+    "release-v44-priced-rollup/outcomes.csv": "f33eaed1f28c6742458112ceea3db8cac98832b31e6bd0a7009dddd193a6608f",
+    "release-v45-price-replication/execution-counts.csv": "a070f0ff4de9e2144a723a3d05a726cfae57abd83219e3cb126058b444d3199b",
+    "release-v45-price-replication/stopped-groups.json": "56ebb641b440c7504adcefe20daaa95cd12e3d6512ee6faa32d1114e95bb80c0"
   },
   "model_calls": 0,
   "results": {
@@ -104,6 +106,191 @@
         "p": 6.103515625e-05,
         "scenes": 32
       }
+    },
+    "interrupted": {
+      "by_width": {
+        "2": {
+          "gap": [
+            12,
+            12
+          ],
+          "net": [
+            1,
+            1
+          ],
+          "paired": 6,
+          "planned": 6
+        },
+        "3": {
+          "gap": [
+            6,
+            30
+          ],
+          "net": [
+            0,
+            2
+          ],
+          "paired": 5,
+          "planned": 6
+        },
+        "4": {
+          "gap": [
+            36,
+            60
+          ],
+          "net": [
+            3,
+            5
+          ],
+          "paired": 5,
+          "planned": 6
+        }
+      },
+      "cheaper_vs_old": 0,
+      "choice_grid": {
+        "old": {
+          "old": 0,
+          "other": 6,
+          "unobserved": 0
+        },
+        "other": {
+          "old": 0,
+          "other": 10,
+          "unobserved": 0
+        },
+        "unobserved": {
+          "old": 0,
+          "other": 0,
+          "unobserved": 2
+        }
+      },
+      "complete": 87,
+      "groups": {
+        "reversed_multiple": {
+          "both_failed": 0,
+          "complete": 16,
+          "gain": 0,
+          "gap": 78,
+          "joint": 16,
+          "loss": 0,
+          "note_alone": 0,
+          "note_alone_delivered": 0,
+          "note_alone_excess": 0,
+          "note_best": 9,
+          "note_delivered": 16,
+          "note_observed": 16,
+          "note_old": 6,
+          "off_alone": 0,
+          "off_alone_delivered": 0,
+          "off_alone_excess": 0,
+          "off_best": 16,
+          "off_delivered": 16,
+          "off_observed": 16,
+          "off_old": 0,
+          "planned": 18
+        },
+        "reversed_single": {
+          "both_failed": 0,
+          "complete": 27,
+          "gain": 0,
+          "gap": 0,
+          "joint": 27,
+          "loss": 0,
+          "note_alone": 0,
+          "note_alone_delivered": 0,
+          "note_alone_excess": 0,
+          "note_best": 27,
+          "note_delivered": 27,
+          "note_observed": 27,
+          "note_old": 27,
+          "off_alone": 0,
+          "off_alone_delivered": 0,
+          "off_alone_excess": 0,
+          "off_best": 27,
+          "off_delivered": 27,
+          "off_observed": 27,
+          "off_old": 27,
+          "planned": 30
+        },
+        "stable_multiple": {
+          "both_failed": 0,
+          "complete": 18,
+          "gain": 0,
+          "gap": 2,
+          "joint": 18,
+          "loss": 0,
+          "note_alone": 0,
+          "note_alone_delivered": 0,
+          "note_alone_excess": 0,
+          "note_best": 17,
+          "note_delivered": 18,
+          "note_observed": 18,
+          "note_old": 17,
+          "off_alone": 0,
+          "off_alone_delivered": 0,
+          "off_alone_excess": 0,
+          "off_best": 18,
+          "off_delivered": 18,
+          "off_observed": 18,
+          "off_old": 18,
+          "planned": 18
+        },
+        "stable_single": {
+          "both_failed": 0,
+          "complete": 26,
+          "gain": 1,
+          "gap": 0,
+          "joint": 25,
+          "loss": 0,
+          "note_alone": 0,
+          "note_alone_delivered": 0,
+          "note_alone_excess": 0,
+          "note_best": 26,
+          "note_delivered": 26,
+          "note_observed": 26,
+          "note_old": 26,
+          "off_alone": 1,
+          "off_alone_delivered": 1,
+          "off_alone_excess": 0,
+          "off_best": 26,
+          "off_delivered": 26,
+          "off_observed": 27,
+          "off_old": 26,
+          "planned": 30
+        }
+      },
+      "hypothetical_rule": {
+        "all_tables_pass": false,
+        "some_tables_pass": true
+      },
+      "observed": 175,
+      "old_limits": {
+        "complete": 16,
+        "fraction_limits": [
+          "2/9",
+          "4/9"
+        ],
+        "full_table_observed": false,
+        "net_counts": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "planned": 18,
+        "possible_complete_table_tails": [
+          "1/128",
+          "37/128"
+        ],
+        "unobserved": 4
+      },
+      "old_vs_cheaper": 6,
+      "other_cost_difference": 6,
+      "summed_joint_cost_limits": [
+        54,
+        102
+      ]
     },
     "masked_fields": {
       "ambiguous": 7,

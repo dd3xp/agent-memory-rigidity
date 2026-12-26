@@ -5,7 +5,7 @@ from unittest import TestCase
 from research.paper.rebuild import reconstruct
 from research.paper.partial_pairs import tabulate
 from research.paper.stopped_prices import (
-    CATEGORIES, FIELDS, attainable_decisions, invoice_limits, manuscript_table, summarize,
+    CATEGORIES, FIELDS, attainable_decisions, by_width, invoice_limits, manuscript_table, summarize,
 )
 
 
@@ -73,6 +73,9 @@ class FixedStop(TestCase):
         self.assertEqual(partial["old_limits"]["unobserved"], 4)
         self.assertEqual(partial["summed_joint_cost_limits"], [48, 96])
         self.assertEqual(partial["complete"], 93)
+        blocked = by_width(data)
+        self.assertEqual(blocked["4"], dict(planned=6, paired=3, net=[0, 4], gap=[0, 48]))
+        self.assertEqual(blocked["2"], dict(planned=6, paired=6, net=[2, 2], gap=[24, 24]))
         for key, value in (("note_alone_excess", 10), ("note_best", 3), ("gap", 0)):
             bad = deepcopy(data)
             bad["profile"][-1][key] = value

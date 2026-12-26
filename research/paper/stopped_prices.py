@@ -129,6 +129,68 @@ def summarize(data):
                 **primary(data["joint_choices"], groups["reversed_multiple"]))
 
 
+def by_width(data):
+    """Marginal completion limits on the primary contrast at each prespecified width."""
+    limits = {}
+    for r in data["profile"]:
+        if (r["schedule"], r["ledger"]) != ("reversed", "growing") or r["width"] == 1:
+            continue
+        n = r["planned"]
+        unknown = n-r["complete"]-r["note_alone"]-r["off_alone"]
+        delta = r["note_old"]-r["off_old"]
+        limits[str(r["width"])] = dict(
+            planned=n, paired=r["complete"],
+            net=[delta-(n-r["off_observed"]), delta+(n-r["note_observed"])],
+            gap=invoice_limits(n, r["gap"], unknown,
+                               *((r[a+"_alone_delivered"], r[a+"_alone_excess"]) for a in ARMS)),
+        )
+    require(set(limits) == {"2", "3", "4"}, "Expected the same three open widths")
+    return limits
+
+
+def check_invoices(data, invoices):
+    """Reconcile the public operation ledger with observed choices and joint charges."""
+    labels = set(GROUP) | {"arm"}
+    numbers = {"n", "planned", "delivered", "absent", "rejected", "operations", "price",
+               "rejected_price", "optimal", "old", "costly_old", "other_excess", "delivered_excess"}
+    rows = {(x["schedule"], x["ledger"], str(x["width"])): x for x in data["profile"]}
+    seen, paired = set(), Counter()
+    for bill in invoices:
+        require(set(bill) == numbers | labels, "Unexpected invoice fields")
+        require(all(isinstance(bill[k], str) and bill[k].isascii() and bill[k].isdecimal()
+                    for k in numbers), "Invalid charge or count")
+        arm = bill["arm"]
+        key = tuple(bill[k] for k in GROUP)
+        require(arm in ARMS and key in rows and (key, arm) not in seen, "Wrong invoice group")
+        seen.add((key, arm))
+        row = rows[key]
+        record = {k: int(bill[k]) for k in numbers}
+        n, ok, rejected, absent, fee, extra, old, best = (
+            record[k] for k in ("n", "delivered", "rejected", "absent", "rejected_price",
+                                "delivered_excess", "old", "optimal"))
+        require(record["planned"] == row["planned"] and n == ok+rejected+absent and
+                (n, ok, old, best) == tuple(row[arm+"_"+k] for k in ("observed", "delivered", "old", "best")),
+                "Invoice and arm counts disagree")
+        require(record["operations"] == 7*(ok+rejected) and (fee > 0) == bool(rejected),
+                "Rejected actions must incur the posted charges")
+        changed = row["schedule"] == "reversed"
+        multiple = row["ledger"] == "growing" and row["width"] > 1
+        floor = 34 if changed and not multiple else 22
+        costly = old if changed and multiple else 0
+        middle = ok-best-costly
+        require(record["price"] == floor*ok+fee+extra and record["costly_old"] == costly
+                and record["other_excess"] == middle and extra % 2 == 0
+                and 2*middle <= extra-12*costly <= 10*middle,
+                "Posted charges or excess changed")
+        single = row[arm+"_alone_excess"]
+        require(single <= extra <= single+12*(ok-row[arm+"_alone_delivered"]), "Wrong singleton excess")
+        paired[key] += (extra-single)*(1 if arm == "note" else -1)
+    require(len(seen) == 32, "Missing invoice")
+    for key, row in rows.items():
+        require(-12*row["loss"] <= paired[key]-row["gap"] <= 12*row["gain"],
+                "Joint costs and unmatched deliveries cannot explain invoice totals")
+
+
 def manuscript_table(result):
     rows = []
     for name in ("stable_single", "stable_multiple", "reversed_single", "reversed_multiple"):

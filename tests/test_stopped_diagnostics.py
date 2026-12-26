@@ -1,6 +1,7 @@
 from unittest import TestCase
 
 from research.paper.stopped_diagnostics import project
+from research.paper.stopped_prices import check_invoices
 from tests.test_stopped_prices import synthetic
 
 
@@ -23,6 +24,18 @@ def study():
 
 
 class StoppedDiagnostics(TestCase):
+    def test_public_invoices_cannot_hide_missing_decisions_or_change_charges(self):
+        data, rows = study()
+        regular = [{k: str(v) for k, v in bill.items()} for bill in project(rows, data)["grouped"]]
+        check_invoices(data, regular)
+        check_invoices(data, regular[::-1])
+        for patch in (dict(price="0"), dict(absent="1"), dict(rejected_price="1"),
+                      dict(arm="off"), dict(operations="35"), dict(slot="1")):
+            with self.subTest(patch=patch), self.assertRaises(ValueError):
+                check_invoices(data, [dict(regular[0], **patch)]+regular[1:])
+        with self.assertRaises(ValueError):
+            check_invoices(data, regular[1:])
+
     def test_one_side_can_be_in_invoice_but_out_of_schedule_contrast(self):
         data, rows = study()
         rows[-1]["note"] = None

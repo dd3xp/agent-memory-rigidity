@@ -403,12 +403,14 @@ def reconstruct(root=ROOT, include_priced=True, include_replication=False, inclu
         results["replication"] = replication_counts(*(db.read(REPLICATION, name+".csv") for name in
                                                       ("outcomes", "profile", "joint-choices", "opportunities")))
     if include_interrupted:
-        from research.paper.stopped_prices import summarize
+        from research.paper.stopped_prices import by_width, check_invoices, summarize
 
         require(include_priced, "Keep the original pilot visible")
-        stopped = summarize(db.read(REPLICATION, "stopped-groups.json"))
+        groups = db.read(REPLICATION, "stopped-groups.json")
+        stopped = summarize(groups)
+        check_invoices(groups, db.read(REPLICATION, "execution-counts.csv"))
         require(stopped["observed"] < 192, "Complete study given the wrong status")
-        results["interrupted"] = stopped
+        results["interrupted"] = dict(stopped, by_width=by_width(groups))
     return dict(results=results, inputs=db.used, model_calls=0)
 
 

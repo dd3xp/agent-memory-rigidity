@@ -1,6 +1,6 @@
 # 论文进度与证据边界
 
-[英文工作稿](manuscript.md) · [相关工作核对](related-work.md) · [文献库](references.bib) · [当前预登记](../protocols/priced-rollup-v44.json) · [解空间对照](../benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md)
+[英文工作稿](manuscript.md) · [相关工作核对](related-work.md) · [文献库](references.bib) · [定价试点](../protocols/priced-rollup-v44.json) · [独立复现预登记](../protocols/price-replication-v45.json) · [解空间对照](../benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md)
 
 ## 主问题
 
@@ -17,6 +17,12 @@
 | [隐藏轨迹中的处理顺序](../benchmark-results/identification-controls/order-fields/README.zh-CN.md) | 哪些结论在少记一个字段后仍可恢复 | 属于事后重建，不能合并为一个效应量 |
 | [旧流程改价](../benchmark-results/release-v44-priced-rollup/REPORT.zh-CN.md) | 都完成且步数相同时，旧流程是否让人付出可避免的成本 | 六份历史重复使用，不能把三个宽度当独立复现 |
 
+## 独立复现到了哪一步
+
+[新样本报告](../benchmark-results/release-v45-price-replication/REPORT.zh-CN.md) · [分档图](../benchmark-results/release-v45-price-replication/replication.pdf)
+
+六份新经验全部入选。批次达到预设发送上限，完成 175/192 次新决策。改价多解的 16 对有效观测都交付成功，给旧流程后选昂贵旧解 6 次，无历史 0 次。尚缺 2 对，无论结果怎么补，净差仍在 +4 到 +8 之间。检验是否达到原判据会受缺失项影响，保留为未完成研究。试点里唯一解条件下挽回交付的现象，在这次改价的 27 对完整观察里没有再出现。
+
 ## 记录粒度为什么重要
 
 [遮掉单题价格的离线检验](../benchmark-results/identification-controls/price-visibility/README.zh-CN.md)给出一个反例。即使知道两组总价分别为 492 和 396，也能构造出一次昂贵旧解都没选的合法账单。给定每题的实际价格和成功状态，本题中 34 的价格唯一标记旧解。这说明保存哪些字段要看任务结构。
@@ -27,9 +33,9 @@
 
 ## 离线核对
 
-1. 在仓库根目录运行 `python -I -B research/paper/rebuild.py`，复算[统计索引](evidence-index.json)，并核对正文中的读取成本表和定价表。
+1. 在仓库根目录运行 `python -I -B research/paper/rebuild.py`，复算[统计索引](evidence-index.json)，并核对正文中的读取成本表、试点定价表和未完成复现表。
 2. 运行 `python -B -m research.paper.capsule paper-tables.zip` 创建新文件。解压后运行 `python -I -B verify.py`。复算只需 Python 标准库。验证器还会从试点的可行价格逐题重建每个可达总价和旧解数量，并核对反例的所有整数范围。[清单](capsule-receipt.json)记录了本次构建的摘要。
-3. 数据粒度随实验而变。定价部分只含四行汇总，足以检查主检验和分母。包里没有逐次定价决策、私有经验和原始回复，无法独立复核文字投递、单份历史和逐项交叉结果。
+3. 数据粒度随实验而变。定价试点含四行主汇总，复现另含按价格、账单和宽度分层的统计与操作费用表。两批单独复算。包里没有逐次定价决策、私有经验和原始回复，无法独立复核文字投递、单份历史和逐项交叉结果。
 
 ## 阅读版
 
@@ -37,8 +43,8 @@
 
 ## 下一步
 
-1. [独立复现](../protocols/price-replication-v45.json)使用六个新样本块。预先锁定新旧任务、入选、分配、停止规则和主检验。单独报告，不能把两批分母合并。
-2. [相反方向的两种旧经验](../benchmark-results/identification-controls/price-exchange/README.zh-CN.md)已通过数值验算。备选实验在相同新账单上交换两份经验，检验模型是否跟随经验的具体方向。它改变了实验设计，应与直接复现分开报告。
-3. 把不同任务的处理组、参照组和统计单位列入总表。首批 8 篇文献已核对，仍需核查正文引用、匿名版式、图表篇幅、复现材料和全文论证。只有验证覆盖到的范围才写进结论。
+1. 先审查[两份旧经验指向不同方案](../benchmark-results/identification-controls/price-exchange/README.zh-CN.md)的可识别性。固定同一道新题，比较偏向 A 的历史、偏向 B 的历史和空白条件。若选择随着历史方向翻转，才更有理由把它归到特定经验。否则还要考虑多读一段文字、某个解本身更显眼等解释。
+2. 完成论断与证据逐句核对，明确不同对照和重复使用写作者的限制。将 8 篇已核查文献与主张对齐，补齐适用范围和反例。
+3. 检查匿名模板、篇幅、附录及从全新检出生成的复现材料，安排独立通读。
 
-研究状态为英文工作稿与复算样包。版本号标识设计迭代，不能当作独立重复次数。
+目前有可通读的英文工作稿。版本号体现开发顺序，不能当作独立重复次数。
