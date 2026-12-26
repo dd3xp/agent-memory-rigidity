@@ -1,0 +1,95 @@
+{
+  "added": [
+    {
+      "assigned": 28,
+      "authorship": 85,
+      "controls": 28,
+      "evaluation": 348,
+      "masked_unique": 28,
+      "model": "gemini-3.5-flash-lite",
+      "source": 10,
+      "unpaired": 292,
+      "used": 16,
+      "version": 10,
+      "written": 16
+    },
+    {
+      "assigned": 96,
+      "authorship": 48,
+      "controls": 32,
+      "evaluation": 128,
+      "masked_unique": 32,
+      "model": "gemini-3.5-flash-lite",
+      "source": 34,
+      "unpaired": 0,
+      "used": 16,
+      "version": 34,
+      "written": 16
+    },
+    {
+      "assigned": 144,
+      "authorship": 0,
+      "controls": 48,
+      "evaluation": 192,
+      "masked_unique": 48,
+      "model": "gemini-3.5-flash-lite",
+      "source": 34,
+      "unpaired": 0,
+      "used": 16,
+      "version": 35,
+      "written": 0
+    },
+    {
+      "assigned": 96,
+      "authorship": 0,
+      "controls": 32,
+      "evaluation": 128,
+      "masked_unique": 32,
+      "model": "gemini-3.5-flash-lite",
+      "source": 34,
+      "unpaired": 0,
+      "used": 16,
+      "version": 36,
+      "written": 0
+    },
+    {
+      "assigned": 256,
+      "authorship": 96,
+      "controls": 256,
+      "evaluation": 512,
+      "masked_unique": 256,
+      "model": "gemini-3.5-flash-lite",
+      "source": 47,
+      "unpaired": 0,
+      "used": 32,
+      "version": 47,
+      "written": 32
+    }
+  ],
+  "all_distinct": 126,
+  "index_distinct": 94,
+  "native_masked_cross": 0,
+  "shared": [
+    [
+      34,
+      35,
+      16
+    ],
+    [
+      34,
+      36,
+      16
+    ],
+    [
+      35,
+      36,
+      16
+    ],
+    [
+      40,
+      41,
+      8
+    ]
+  ],
+  "unique_receipts": 3231
+}

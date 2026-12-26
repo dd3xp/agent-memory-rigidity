@@ -14,6 +14,8 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 ### More alternatives and reuse of the former solution
 
+[Do different readers switch on the same tasks?](research/benchmark-results/identification-controls/model-transfer/README.zh-CN.md) | [Source and reader roles](research/benchmark-results/identification-controls/model-transfer/histories.csv)
+
 [Can repeated choices be attributed to a workflow?](research/benchmark-results/identification-controls/workflow-rectangles/README.zh-CN.md) · [Matched task construction](research/benchmark-results/identification-controls/workflow-rectangles/design.json)
 
 [Wider openness comparison](research/benchmark-results/release-v47-openness/REPORT.zh-CN.md) · [Eight paired conditions](research/benchmark-results/release-v47-openness/comparisons.csv) · [Registered contrast](research/protocols/openness-v47.json) · [Solution distances](research/benchmark-results/release-v47-openness/landscape.zh-CN.md)

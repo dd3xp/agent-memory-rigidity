@@ -1,0 +1,5 @@
+scope,layouts,origin_facts,origin_procedure,origin_plus,origin_minus,transfer_facts,transfer_procedure,transfer_plus,transfer_minus,both_plus,both_minus,opposite,both_unchanged,shared_histories,origin_work_delta,transfer_work_delta
+all,48,10,19,13,4,10,19,13,4,4,0,4,22,4,,
+informed,39,8,15,9,2,9,16,11,4,3,0,3,19,3,,
+delivered,29,7,10,6,3,6,11,8,3,2,0,3,14,2,19712,-768
+both,25,6,7,3,2,6,9,6,3,1,0,2,14,1,18176,-3072

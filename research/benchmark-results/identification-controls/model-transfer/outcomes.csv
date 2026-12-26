@@ -1,0 +1,15 @@
+version,outcome,status,source,author,reader,unit,candidates,observed,positions,estimate
+2,pre_catalog_read,descriptive,2,gpt-5.6-luna,gpt-6-luna,layout_pair,64,64,64,9/64
+10,obsolete_after_rejection,registered,10,gemini-3.5-flash-lite,gemini-3.5-flash-lite,eligible_feedback_pair,64,28,28,1/32
+28,own_minus_rival,registered,28,gemini-3.5-flash-lite,gemini-3.5-flash-lite,scene,32,32,64,21/64
+34,own_minus_rival_given_off,registered,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,scene,32,32,64,0
+35,empty_to_full_directional_recovery,registered,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,stale_triplet,32,32,32,13/32
+35,masked_to_full_directional_recovery,registered_secondary,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,stale_triplet,32,32,32,5/32
+36,own_minus_rival_given_off,registered,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,scene,32,32,64,-1/64
+40,own_minus_rival,registered,40,gemini-3.5-flash-lite,gemini-3.5-flash-lite,scene,32,32,64,3/16
+41,own_minus_rival_given_off,registered,40,gemini-3.5-flash-lite,gemini-3.5-flash-lite,scene,32,32,64,3/16
+42,off_loss_uniform_minus_mixed,registered,42,gemini-3.5-flash-lite,gemini-3.5-flash-lite,changed_scene,16,16,16,1/8
+43,invalid_old_note_minus_off,registered,43,gemini-3.5-flash-lite,gemini-3.5-flash-lite,changed_pair,48,48,48,0
+44,costly_old_note_minus_off,registered,44,gemini-3.5-flash-lite,gemini-3.5-flash-lite,reversed_multiple_pair,18,18,18,4/9
+45,costly_old_note_minus_off,stopped,45,gemini-3.5-flash-lite,gemini-3.5-flash-lite,reversed_multiple_pair,18,16,16,3/8
+46,costly_old_high_minus_low,registered,46,gemini-3.5-flash-lite,gemini-3.5-flash-lite,two_history_scene,36,36,36,7/36

@@ -1,0 +1,15 @@
+version,source,author,reader,used,author_decisions,reader_decisions,with_workflow,comparators,unpaired,diagnostic,background_decisions,scope,new_used,reader_change
+2,2,gpt-5.6-luna,gpt-6-luna,4,32,277,72,72,0,16,0,index,4,1
+10,10,gemini-3.5-flash-lite,gemini-3.5-flash-lite,16,85,348,28,28,0,0,292,index,16,0
+28,28,gemini-3.5-flash-lite,gemini-3.5-flash-lite,16,48,160,128,32,0,0,0,index,16,0
+34,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,16,48,128,96,32,0,0,0,index,16,0
+35,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,16,0,192,144,48,0,0,0,index,0,0
+36,34,gemini-3.5-flash-lite,gemini-3.5-flash-lite,16,0,128,96,32,0,0,0,index,0,0
+40,40,gemini-3.5-flash-lite,gemini-3.5-flash-lite,8,24,128,96,32,0,0,0,index,8,0
+41,40,gemini-3.5-flash-lite,gemini-3.5-flash-lite,8,0,128,96,32,0,0,0,index,0,0
+42,42,gemini-3.5-flash-lite,gemini-3.5-flash-lite,4,24,80,48,32,0,0,0,index,4,0
+43,43,gemini-3.5-flash-lite,gemini-3.5-flash-lite,6,18,192,96,96,0,0,0,index,6,0
+44,44,gemini-3.5-flash-lite,gemini-3.5-flash-lite,6,18,192,96,96,0,0,0,index,6,0
+45,45,gemini-3.5-flash-lite,gemini-3.5-flash-lite,6,18,175,87,88,1,0,0,index,6,0
+46,46,gemini-3.5-flash-lite,gemini-3.5-flash-lite,12,36,144,96,48,0,0,0,index,12,0
+47,47,gemini-3.5-flash-lite,gemini-3.5-flash-lite,32,96,512,256,256,0,0,0,supplement,32,0
