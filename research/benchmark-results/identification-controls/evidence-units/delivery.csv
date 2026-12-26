@@ -1,0 +1,3 @@
+study,comparisons,unique_off,unique_off_success,both,losses,rescues,neither,old_losses,old_when_off_failed,deliveries,gain,net_pp
+repair,64,32,5,4,6,10,44,2,10,14,4,6.25
+bound,64,32,32,52,12,0,0,12,0,52,-12,-18.75

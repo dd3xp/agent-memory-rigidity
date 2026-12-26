@@ -31,6 +31,8 @@
 | [参考文献](author-data/references.csv) | 各条目的版本链接和核查位置。初始状态均为待作者核查。请在个人副本记录独立核查。 |
 | [输入清单](author-data/sources.json) | 16 项公开输入与导出文件校验值，以及遮挡处理顺序的离线诊断。原始笔记、服务回复和私有审计记录不在其中。 |
 
+[九组研究的样本复用与检验单位](../benchmark-results/identification-controls/evidence-units/README.zh-CN.md)单独复算。第 40 和 41 轮共用 8 份历史。请核对为什么各有 12 次旧解错误，却只有 1 个匹配位置在两轮都满足无流程能交付。分开读场景随机分配检验和跨历史推广边界。用 `python -B -m research.paper.unit_sources` 检查公开输入，用 `python -B -m research.paper.evidence_units` 检查匿名计数。
+
 ## AI 辅助与检查记录
 
 | 环节 | 工具与实际作用 | 自动检查 | 作者仍需复核 |

@@ -19,6 +19,7 @@
 | [同题替换两份旧流程](../benchmark-results/release-v46-history-exchange/REPORT.zh-CN.md) | 交付和操作数相同，换一份旧经验会不会多花钱 | 7 次额外贵解都在报价未变时出现。涨价分层没有复现前两轮的差异。 |
 | [同一份经验跨档匹配](../benchmark-results/identification-controls/price-ladders/README.zh-CN.md) | 分档总数能否说明有多少份经验出过问题 | 第 44 轮 8 次贵解集中于 3 份经验。第 45 轮从 3 解到 4 解时 3 份变贵、1 份变便宜。 |
 | [固定容差，独立放开三种方案](../benchmark-results/identification-controls/menu-switches/README.zh-CN.md) | 能否只增加一种替代方案，同时保持原可行解和价格 | 离线枚举已通过。位置对照适用于两档，没有模型行为结果。 |
+| [源历史和测试记录去重](../benchmark-results/identification-controls/evidence-units/README.zh-CN.md) | 交出同样多的旧成品，交付后果是否相同 | 共用 8 份旧流程的两轮各有 12/64 次交出旧成品。相对无流程净成功分别为 +4/64、−12/64。 |
 
 ## 独立复现到了哪一步
 

@@ -1,0 +1,64 @@
+{
+  "block_uses": 37,
+  "distinct_blocks": 35,
+  "distinct_histories": 62,
+  "evaluation_records": 1343,
+  "history_uses": 70,
+  "matched_overlap": {
+    "history": {
+      "max_overlap": 10,
+      "min_overlap": 5,
+      "n": 64,
+      "observed": 6,
+      "uniform_mass": {
+        "10": "3/1792",
+        "5": "75/896",
+        "6": "295/896",
+        "7": "675/1792",
+        "8": "45/256",
+        "9": "59/1792"
+      },
+      "uniform_mean": "27/4"
+    },
+    "history_target": {
+      "max_overlap": 7,
+      "min_overlap": 5,
+      "n": 64,
+      "observed": 6,
+      "uniform_mass": {
+        "5": "1/8",
+        "6": "1/2",
+        "7": "3/8"
+      },
+      "uniform_mean": "25/4"
+    },
+    "jointly_eligible": {
+      "bound_hits": 3,
+      "losses_in_both": 1,
+      "opportunities": 10,
+      "repair_hits": 2
+    },
+    "unrestricted": {
+      "max_overlap": 12,
+      "min_overlap": 0,
+      "n": 64,
+      "observed": 6,
+      "uniform_mass": {
+        "0": "14741386205/234586764504",
+        "1": "719092010/3258149507",
+        "10": "2431/91228186196",
+        "11": "13/68421139647",
+        "12": "1/3284214703056",
+        "2": "6215009515/19548897042",
+        "3": "7226755250/29323345563",
+        "4": "2956399875/26065196056",
+        "5": "105116440/3258149507",
+        "6": "55985930/9774448521",
+        "7": "2042040/3258149507",
+        "8": "2127125/52130392112",
+        "9": "303875/205263418941"
+      },
+      "uniform_mean": "9/4"
+    }
+  }
+}
