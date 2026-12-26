@@ -10,6 +10,8 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+[Working manuscript](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
+
 ### When the same total hides two losses and two rescues
 
 [On the same new files](research/benchmark-results/release-v42-third-contract/REPORT.zh-CN.md), Gemini 3.5 Flash-Lite delivered 14 of 16 changed jobs both without a workflow and with a workflow learned from two sides using the same operation. [The paired actions](research/benchmark-results/release-v42-third-contract/analysis/decisions.csv) show two losses and two rescues. Only one loss reproduced the supplied author's old product. A workflow from a different-operation history delivered 16 of 16. Only one of two author groups qualified. The registered contrast between the two histories was inconclusive (two-sided exact p = 0.50). Stable submissions were correct in both arms for all 16 jobs. The number of valid routes stayed fixed across the four menu widths.

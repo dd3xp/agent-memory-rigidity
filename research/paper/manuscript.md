@@ -1,0 +1,103 @@
+# When does a saved workflow get in the way?
+
+*Measuring behavioral rigidity with paired decisions and executable task graphs*
+
+Working manuscript · Evidence through the third-contract experiment · 26 December 2026
+
+## Abstract
+
+A successful agent may read unnecessary files, and two agents with the same success rate may solve different tasks. Both ambiguities matter when deciding whether to keep a saved workflow after an environment changes. We evaluate an agent on the same new input with and without a procedure it previously wrote. When feasible, we also substitute a competing history that predicts a distinct error. Executing the selected actions identifies which past solution a failed submission reproduces. In one controlled release experiment, all 12 losses among 64 exposures to obsolete workflows reproduced the assigned writer's product. A follow-up designed to separate two explanations yielded the same 14 successes in 16 trials in two arms, with two losses and two rescues. Only one loss matched the supplied history. In a separate read-cost intervention, the relationship between additional work and route availability varied with the price of the first action. These findings support a way to identify specific behavioral failures. They leave the existence of a general threshold for harmful reuse open.
+
+## 1. Motivation
+
+An agent writes a procedure after completing a task. Later, either the environment or the executor changes. Should the procedure travel with it? If an agent previously learned to read a legacy bundle first, a new catalog may offer a cheaper path. By the time it reads that catalog, much of the old cost may be sunk. Finishing the original path can then be the cheapest remaining choice. A test that labels every completed legacy path as rigidity would penalize a rational continuation.
+
+A second difficulty arises when only one processing rule changes. The agent can submit an invalid product for many reasons. A failure after seeing a note is weak evidence of a specific obsolete practice. A sharper prediction is that changing the supplied history changes **which wrong product** is submitted, even with the new task held fixed. That prediction motivates our main contrast.
+
+We ask three questions. Which losses are consistent with repeating a particular obsolete solution? At what point did extra work become avoidable? Does admitting additional solutions change what the agent chooses, or merely change which choices receive credit? We separate these questions because their answers require different observations.
+
+## 2. Measurement design
+
+### 2.1 Task states, actions and products
+
+An environment defines a directed graph with state $s$, feasible action $a$, transition $T(s,a)$ and observed edge cost $c(s,a)$. State records the acquired artifacts, staged computation and publication status where applicable. Each submission has a materialized product $x$. The current acceptance function $V_g(x)$ checks that product against goal $g$. A failed or missing submission receives zero delivery credit. We retain its failure category.
+
+We distinguish a path of executed actions, the processing plan it implements and the product it produces. Two paths may read different files yet produce the same product. Different plans can also cost the same. We count openings in the space specified by each intervention, such as eligible workspaces or accepted processing plans. We do not pool their numeric levels across tasks.
+
+Let $d_g(s)$ be the minimum additional cost of reaching any accepted terminal state from $s$. For a transition with finite distances at both ends, define
+
+$$
+e_g(s,a) = c(s,a) + d_g(T(s,a)) - d_g(s).
+$$
+
+Under nonnegative edge costs, the shortest-path inequality makes this quantity nonnegative. Summing it along a successful path gives total cost less the optimum from the initial state. A transition that removes all feasible completions is recorded separately. With partial observation, $d_g$ is an evaluator's reference. A positive gap alone cannot show that the agent could identify the cheaper choice given its information. We therefore isolate choices made before inspection from those after the current catalog is visible.
+
+### 2.2 Acquiring and assigning experience
+
+A writer attempts older instances and saves its own procedure. We record its old outcomes, enforce each study's admission rule and freeze accepted text before evaluation. Independent calls receive the same current task with different histories assigned to decision positions. The comparison arm may have the current task alone or the same factual observations without the procedure. These contrasts estimate different interventions and are reported separately. Where a matching old goal remains valid, the stable condition measures an opportunity for beneficial reuse. A changed goal can invalidate the old product or make the old route more costly.
+
+The unit of assignment is a decision position within a scene. The unit of experience is a writer history. Reusing a history at several widths gives additional paired observations but supplies no additional writer. Exact randomization tests below condition on the enrolled histories and scenes and assume the assigned calls do not interfere. The studies form an iterative series. Their individual tests carry no correction for selecting an endpoint across the series.
+
+### 2.3 A paired loss and its source
+
+Write $x_i^0$ for a comparison product and $x_i^h$ for a product under history $h$. Let $o_i^h$ be the precomputed old solution applied to the current records. We only identify a specific obsolete return when that solution is distinct and invalid. Define a loss $L_i=V_g(x_i^0)[1-V_g(x_i^h)]$ and a rescue $R_i=[1-V_g(x_i^0)]V_g(x_i^h)$. The paired change in delivery is the mean of $R_i-L_i$. We count the subset $L_i$ accompanied by $x_i^h=o_i^h$ separately. A repeated obsolete solution in a pair where both arms fail is evidence about the type of error, with no paired loss.
+
+When two candidate histories A and B imply distinct wrong products, swapping them tests direction. For each submission, score a match to the supplied old product as +1, a match to its rival as −1 and other outcomes as 0. The test swaps assignments at the randomized unit of the study. When only one history is available, contrast exact obsolete returns between note and comparison arms. This also accounts for cases in which the agent independently selects the old solution. These measurements describe observed actions under assigned information. They do not identify internal retrieval, intent, or an intrinsic property of a model.
+
+## 3. Evidence from executed tasks
+
+### 3.1 How much freedom remained after the first read?
+
+In a [GPT-6 Luna file-release experiment](../benchmark-results/release-v2-commitment-cost-20261209/paired-outcomes.csv), both conditions saw the factual history. In one, the saved procedure was also present. The agent could inspect the current catalog before making a physical read. Across 128 trials, 127 produced the exact release. The workflow arm read the old bundle before inspection on 10/64 trials, compared with 1/64 for facts alone. The one invalid action consumed no read bytes.
+
+| Changed environment | 1 legal route | 2 routes | 4 routes | 8 routes |
+| --- | ---: | ---: | ---: | ---: |
+| Original first-read price | 0 | 516 | 0 | 258 |
+| Reduced first-read price | 0 | 258 | 0 | 900 |
+
+Entries are mean additional physical read bytes with the workflow, across four jointly exact pairs per cell. In a separate 16-episode continuation after a staged old read and a catalog inspection, finishing the old route saved 12,275–12,438 remaining bytes at the original price. The agent switched in 0/8 trials. At the reduced price, resetting instead saved 776 bytes. It switched in 3/8 trials. The continuation conditions on a particular start state and cannot estimate how frequently that state arises naturally. The four widths show no common increasing pattern.
+
+### 3.2 Can the supplied history predict a particular mistake?
+
+In the [competing-history experiment](../benchmark-results/release-v28-competing/REPORT.zh-CN.md), two saved procedures disagreed with a current requirement on different streams. Across 32 matched scenes, 22/64 exposed decisions submitted the assigned history's wrong product and one submitted the rival product (registered two-sided randomization $p=0.000061$, rounded). A compatible workflow gained 19 deliveries and lost two compared with no history. One incompatible workflow gained nine and lost nine. All four pairs in which both errors followed their respective source shared one current goal.
+
+We next focus on a [bound publication experiment](../benchmark-results/release-v41-bound-release/README.md) that removes omission of individual file reads and publication as explanations for the observed recipe. Each valid action fixes a workspace, a read order and two processing orders. A deterministic executor reads both files, computes the product and publishes it. The catalog is already available. Four workspaces support eight minimum-work routes per recipe at every menu width. This study cannot estimate the cost of voluntary inspection.
+
+Eight previously enrolled histories supplied the saved procedures. On 32 new scenes Gemini 3.5 Flash-Lite delivered 32/32 with the catalog alone and 32/32 with the matching workflow. Two obsolete histories per scene yielded 52/64 deliveries. All 12 losses reproduced the assigned obsolete product. None reproduced its rival (two-sided within-scene swap $p=0.001953125$). Each loss could be repaired offline by changing one processing order at fixed cost. This is a feasible alternative in the graph. No such repair by the agent was observed in these one-action trials.
+
+### 3.3 A limit on the interpretation
+
+In the bound publication experiment all 12 losses occurred when the new job required different orders across streams and the writer had learned a uniform order. Varying one side with only two possible orders coupled these factors. A [third-contract follow-up](../benchmark-results/release-v42-third-contract/REPORT.zh-CN.md) held the new task and affected side fixed while varying the history. Only one of two writer groups qualified.
+
+| Changed job, same 16 inputs | Delivered | Losses vs. no note | Rescues vs. no note |
+| --- | ---: | ---: | ---: |
+| No note | 14/16 | — | — |
+| Uniform-order history | 14/16 | 2 | 2 |
+| Different-order history | 16/16 | 0 | 2 |
+
+Only one of the two losses repeated the assigned writer's old product. The registered contrast between histories was inconclusive ($p=0.50$). Thus the larger directional result supports an effect under its particular interface. The follow-up leaves the source of that effect unresolved. These experiments supply related tests with different inputs and estimands, so we report them individually.
+
+### 3.4 Which fields of a trace support this measurement?
+
+A [retrospective reconstruction](../benchmark-results/identification-controls/order-fields/README.zh-CN.md) recovered all eight registered primary totals and exact tests across 1,456 decisions. With final processing order hidden but actions, costs, statuses and delivery retained, seven totals became ambiguous. In six cases a compatible completion could reverse the sign. This establishes an identification problem for the reduced records. It does not require assuming that all compatible completions have equal probability.
+
+## 4. Separating choice from acceptance
+
+Suppose a wider tolerance admits more plans. With the very same actions, the measured difference between memory conditions can change. Our [matched ledger protocol](../protocols/nested-rollup-v43.json) uses seven binary choices, hence 128 possible plans. In each of six blocks we permute volumes between named streams while keeping the amounts and the multiset of volumes fixed. One ledger gains one accepted plan per width (1, 2, 3, 4), while its partner retains one at every width. Both display the same tolerance schedule. The nearest correction to the changed target remains a unique one-edit plan.
+
+For example, in [block four](../benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md) before renaming or mirroring, the old plan selects streams 1–3. Their amounts sum to 20 and their volumes to 14. Adding stream 4 produces 22 and 15. This fixes the changed target of 22 at every tolerance. Widening the volume band adds alternative solutions on only one ledger. The task asks for a complete submission. A graph edit here is a hypothetical change of choice.
+
+Let $N$ and $W$ be the narrow and wide acceptance functions. Let $x$ and $y$ be the observed choices under those conditions. Re-evaluating the two choices under both acceptance functions gives the identity
+
+$$
+W(y)-N(x)=
+\underbrace{\tfrac{1}{2}[W(x)-N(x)+W(y)-N(y)]}_{\text{acceptance credit}}
++
+\underbrace{\tfrac{1}{2}[N(y)-N(x)+W(y)-W(x)]}_{\text{choice contribution}}.
+$$
+
+The first term holds behavior fixed and changes scoring. The second holds scoring fixed and changes behavior. The sum averages the two possible orders of substitution. We subtract the no-note arm from the note arm within a ledger, then subtract the fixed-count ledger from its growing partner. These are descriptive contrasts. Permuting the records may also affect computational difficulty. This identity cannot isolate an independent causal effect of the number of solutions.
+
+## 5. Scope and limitations
+
+The measurement evaluates a particular writer, executor, memory intervention, task and feedback interface. The same model may behave differently under a different retrieval system. The bound decision task limits action opportunities by construction. Arbitrary tasks may admit no unique stale solution, in which case direction can remain unidentified. Conditional exact tests quantify assignment uncertainty for a fixed set of histories. Independent samples of new writers, executors and tasks are needed for broader claims. Our current results do not establish a universal openness threshold or show that upgrading an executor necessarily makes existing procedures harmful.
