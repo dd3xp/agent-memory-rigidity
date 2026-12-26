@@ -1,0 +1,29 @@
+{
+  "assignment": "Old acquisition slots first. After all admissions freeze both arms for every new job. Both see the two historical jobs and outcome facts (acceptance, charge, observed sums), no old choices or procedures in that fact record. Procedure arm additionally sees its own unedited workflow. Matched calls are independent fresh requests in coin-randomized serial order within a pair. Shuffled cell order per history and at most two histories concurrently. Use 8 cells and 16 decisions per admitted history. No carryover across new tasks. Both initial input projections must be byte identical on removing the note.",
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 96,
+    "maximum_evaluation": 512,
+    "maximum_logical": 608,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 736,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 2,
+    "retries": "Only previously approved transient failures for the identical request under the same durable worker. No model changes, replacements or budget increases."
+  },
+  "design": "Each of 32 new histories has two single-solution paid jobs then one unedited workflow. Seven choices, one submission each job. Admit before evaluation if at least one delivery and a valid nonempty write. Keep all attempts. Never substitute a failed writer. For each admitted writer use the same labels, display, amounts, target and line prices within each price regime. The volume vector changes to produce strictly nested sets of 1,2,8,16 eligible plans, with a constant total volume within writer, center 44, tolerance 1. All multi-solution sets retain A and B six operations apart as the unique extreme prices, 22 and 34. Both hit volume 44. Old A is least expensive under stable prices and most expensive after all prices swap. Under one solution only A delivers in both regimes. Single-solution trials diagnose delivery only. Other solution composition and arithmetic can vary with volume. This tests a family of matched tasks, not a pure count independent of all properties.",
+  "design_sha256": "5b2109aaba2245b4e40024e0f34c0fa9a26ee2f108d580cba41ee3506884324b",
+  "disclosure": "AI-assisted internal protocol and code. Public numerical plans, aggregate outcomes and methods only. Keep originals, identities and failed attempts private.",
+  "drawn_utc": "2026-12-26T22:09:40.441688+00:00",
+  "kind": "Prospective wider support experiment. No observations from the new cohort were used to choose the design.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "2fc7f3fe546d435ac9cc866171ee36fc4dca41c2",
+  "plan_sha256": "7af9a20fb0ac8d61235134b46f8fac9be1450908e160a3c56addbb95d523a5ba",
+  "planning": "32 writers is a bounded screen. With r non-tied writers, all-positive signs first achieve two-sided .05 at r=6. For 8,16,24,32 non-ties at least 8,13,18,23 positive signs respectively are needed. Report uncertainty, no extension if few discordances. If interrupted preserve partial records, suspend confirmatory inference and bound missing contrasts.",
+  "primary": "For each admitted history and each changed multi-solution width let D equal old A submitted with procedure minus old A with facts (each binary, no submission or other plan equals zero). G = D16 - D2 is the primary writer-level interaction. Report all five signed counts, mean G over every admitted history including zeros and the fraction positive among nonzero G. No score if no histories. Neither condition on later success nor treat failed transport as a scientific zero.",
+  "qualification_sha256": "b185d7f330905e94134e450cc7c553807230e602421d2ce6889b76fc8a1c6609",
+  "question": "Does access to a self-written procedure rather than historical facts alone increase excess reuse of the expensive old solution more with 16 than with 2 feasible plans?",
+  "secondary": "Describe D by width and tariff, the price-by-width difference in D, matched rescues/losses, other failures and actual cost regret on jointly delivered jobs. Split changes in excess spend into old A and other choices. Report all denominators. Cost means omit undelivered pairs and cannot replace the primary. Also check intermediate D8. A nondecreasing empirical sequence alone is not a trend test. Do not infer monotonicity, a crossover, internal reasoning or an effect for other models.",
+  "study": "release-v47-openness",
+  "test": "One test. Conditional two-sided exact binomial sign tail on nonzero G, inclusive ties in extremeness, p=1 if all G zero. Null independently fair directions conditional on nonzero writers. Requires independent writer blocks, no carryover or systematic order effects. Not a randomization test of equality of two mean effects. Support for a positive directional endpoint contrast requires complete assignment, positive mean and positive sign balance with p <= .05. Report reverse evidence symmetrically. No omnibus or threshold claim."
+}

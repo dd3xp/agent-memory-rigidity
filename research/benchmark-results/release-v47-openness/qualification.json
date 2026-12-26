@@ -1,0 +1,21 @@
+{
+  "amount_sets": 96,
+  "candidate_histories": 32,
+  "center": 44,
+  "enumerated": 40960,
+  "held_out": 256,
+  "jobs": 320,
+  "model_calls": 0,
+  "multiple_solutions": 192,
+  "old_distance": 6,
+  "plans_per_job": 128,
+  "price_gap": 12,
+  "single_solution": 64,
+  "tolerance": 1,
+  "widths": [
+    1,
+    2,
+    8,
+    16
+  ]
+}
