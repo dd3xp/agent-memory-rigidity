@@ -1,0 +1,13 @@
+{
+  "control_sha256": "8c6c0200d6803e47ac18fa92a2a7c44a411a54b73e4e79810594afd252df89a4",
+  "enumerated": 36864,
+  "held_out": 48,
+  "histories": 12,
+  "model_calls": 0,
+  "multiple_solutions": 36,
+  "old_distance": 4,
+  "plans_per_problem": 128,
+  "programs": 288,
+  "single_solution": 12,
+  "unique_amount_sets": 18
+}

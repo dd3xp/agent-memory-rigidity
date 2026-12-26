@@ -1,0 +1,1472 @@
+{
+  "attempt_cap": 220,
+  "control_sha256": "8c6c0200d6803e47ac18fa92a2a7c44a411a54b73e4e79810594afd252df89a4",
+  "draw": {
+    "coins": "101011010010000110101010000000010011011000010111",
+    "seed": "22696e4bad12ac00167e6f670a6a2612877dd24a2afb9e9043ac374ee1ba0f4d"
+  },
+  "max_body_bytes": 32768,
+  "model": "gemini-3.5-flash-lite",
+  "parent": "ca22e38dea6c29facbfd6ed1d082b323de630246",
+  "schedule": [
+    {
+      "cheap_before": "a",
+      "mirrored": true,
+      "names": "FBAGECD",
+      "owner": 5,
+      "sequence": [
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 5,
+          "slot": "formal-0037",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 5,
+          "slot": "formal-0038",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 5,
+          "slot": "formal-0039",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 11,
+          "slot": "formal-0055",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 11,
+          "slot": "formal-0056",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 11,
+          "slot": "formal-0057",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 17,
+          "slot": "formal-0073",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 17,
+          "slot": "formal-0074",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 17,
+          "slot": "formal-0075",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 23,
+          "slot": "formal-0091",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 23,
+          "slot": "formal-0092",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 23,
+          "slot": "formal-0093",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 29,
+          "slot": "formal-0109",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 29,
+          "slot": "formal-0110",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 29,
+          "slot": "formal-0111",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 35,
+          "slot": "formal-0127",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 35,
+          "slot": "formal-0128",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 35,
+          "slot": "formal-0129",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 41,
+          "slot": "formal-0145",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 41,
+          "slot": "formal-0146",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 41,
+          "slot": "formal-0147",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 47,
+          "slot": "formal-0163",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 47,
+          "slot": "formal-0164",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 47,
+          "slot": "formal-0165",
+          "width": 4
+        }
+      ],
+      "view": "BFCEAGD",
+      "writers": [
+        {
+          "arm": "b",
+          "slots": [
+            "formal-0001",
+            "formal-0002",
+            "formal-0003"
+          ]
+        },
+        {
+          "arm": "a",
+          "slots": [
+            "formal-0004",
+            "formal-0005",
+            "formal-0006"
+          ]
+        }
+      ]
+    },
+    {
+      "cheap_before": "b",
+      "mirrored": true,
+      "names": "DGACBFE",
+      "owner": 3,
+      "sequence": [
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 3,
+          "slot": "formal-0040",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 3,
+          "slot": "formal-0041",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 3,
+          "slot": "formal-0042",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 9,
+          "slot": "formal-0058",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 9,
+          "slot": "formal-0059",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 9,
+          "slot": "formal-0060",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 15,
+          "slot": "formal-0076",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 15,
+          "slot": "formal-0077",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 15,
+          "slot": "formal-0078",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 21,
+          "slot": "formal-0094",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 21,
+          "slot": "formal-0095",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 21,
+          "slot": "formal-0096",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 27,
+          "slot": "formal-0112",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 27,
+          "slot": "formal-0113",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 27,
+          "slot": "formal-0114",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 33,
+          "slot": "formal-0130",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 33,
+          "slot": "formal-0131",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 33,
+          "slot": "formal-0132",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 39,
+          "slot": "formal-0148",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 39,
+          "slot": "formal-0149",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 39,
+          "slot": "formal-0150",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 45,
+          "slot": "formal-0166",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 45,
+          "slot": "formal-0167",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 45,
+          "slot": "formal-0168",
+          "width": 2
+        }
+      ],
+      "view": "FBDAEGC",
+      "writers": [
+        {
+          "arm": "b",
+          "slots": [
+            "formal-0007",
+            "formal-0008",
+            "formal-0009"
+          ]
+        },
+        {
+          "arm": "a",
+          "slots": [
+            "formal-0010",
+            "formal-0011",
+            "formal-0012"
+          ]
+        }
+      ]
+    },
+    {
+      "cheap_before": "a",
+      "mirrored": false,
+      "names": "CEFDGAB",
+      "owner": 1,
+      "sequence": [
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 1,
+          "slot": "formal-0043",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 1,
+          "slot": "formal-0044",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 1,
+          "slot": "formal-0045",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 7,
+          "slot": "formal-0061",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 7,
+          "slot": "formal-0062",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 7,
+          "slot": "formal-0063",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 13,
+          "slot": "formal-0079",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 13,
+          "slot": "formal-0080",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 13,
+          "slot": "formal-0081",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 19,
+          "slot": "formal-0097",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 19,
+          "slot": "formal-0098",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 19,
+          "slot": "formal-0099",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 25,
+          "slot": "formal-0115",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 25,
+          "slot": "formal-0116",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 25,
+          "slot": "formal-0117",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 31,
+          "slot": "formal-0133",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 31,
+          "slot": "formal-0134",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 31,
+          "slot": "formal-0135",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 37,
+          "slot": "formal-0151",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 37,
+          "slot": "formal-0152",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 37,
+          "slot": "formal-0153",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 43,
+          "slot": "formal-0169",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 43,
+          "slot": "formal-0170",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 43,
+          "slot": "formal-0171",
+          "width": 2
+        }
+      ],
+      "view": "FBGEADC",
+      "writers": [
+        {
+          "arm": "a",
+          "slots": [
+            "formal-0013",
+            "formal-0014",
+            "formal-0015"
+          ]
+        },
+        {
+          "arm": "b",
+          "slots": [
+            "formal-0016",
+            "formal-0017",
+            "formal-0018"
+          ]
+        }
+      ]
+    },
+    {
+      "cheap_before": "b",
+      "mirrored": true,
+      "names": "CGFBEDA",
+      "owner": 2,
+      "sequence": [
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 2,
+          "slot": "formal-0046",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 2,
+          "slot": "formal-0047",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 2,
+          "slot": "formal-0048",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 8,
+          "slot": "formal-0064",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 8,
+          "slot": "formal-0065",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 8,
+          "slot": "formal-0066",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 14,
+          "slot": "formal-0082",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 14,
+          "slot": "formal-0083",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 14,
+          "slot": "formal-0084",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 20,
+          "slot": "formal-0100",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 20,
+          "slot": "formal-0101",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 20,
+          "slot": "formal-0102",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 26,
+          "slot": "formal-0118",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 26,
+          "slot": "formal-0119",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 26,
+          "slot": "formal-0120",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 32,
+          "slot": "formal-0136",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 32,
+          "slot": "formal-0137",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 32,
+          "slot": "formal-0138",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 38,
+          "slot": "formal-0154",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 38,
+          "slot": "formal-0155",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 38,
+          "slot": "formal-0156",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 44,
+          "slot": "formal-0172",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 44,
+          "slot": "formal-0173",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 44,
+          "slot": "formal-0174",
+          "width": 3
+        }
+      ],
+      "view": "DGFCAEB",
+      "writers": [
+        {
+          "arm": "b",
+          "slots": [
+            "formal-0019",
+            "formal-0020",
+            "formal-0021"
+          ]
+        },
+        {
+          "arm": "a",
+          "slots": [
+            "formal-0022",
+            "formal-0023",
+            "formal-0024"
+          ]
+        }
+      ]
+    },
+    {
+      "cheap_before": "b",
+      "mirrored": false,
+      "names": "DGFCBEA",
+      "owner": 4,
+      "sequence": [
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 4,
+          "slot": "formal-0049",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 4,
+          "slot": "formal-0050",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 4,
+          "slot": "formal-0051",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 10,
+          "slot": "formal-0067",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 10,
+          "slot": "formal-0068",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 10,
+          "slot": "formal-0069",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 16,
+          "slot": "formal-0085",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 16,
+          "slot": "formal-0086",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 16,
+          "slot": "formal-0087",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 22,
+          "slot": "formal-0103",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 22,
+          "slot": "formal-0104",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 22,
+          "slot": "formal-0105",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 28,
+          "slot": "formal-0121",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 28,
+          "slot": "formal-0122",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 28,
+          "slot": "formal-0123",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 34,
+          "slot": "formal-0139",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 34,
+          "slot": "formal-0140",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 34,
+          "slot": "formal-0141",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 40,
+          "slot": "formal-0157",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 40,
+          "slot": "formal-0158",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 40,
+          "slot": "formal-0159",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 46,
+          "slot": "formal-0175",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 46,
+          "slot": "formal-0176",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 46,
+          "slot": "formal-0177",
+          "width": 1
+        }
+      ],
+      "view": "AEDFCBG",
+      "writers": [
+        {
+          "arm": "a",
+          "slots": [
+            "formal-0025",
+            "formal-0026",
+            "formal-0027"
+          ]
+        },
+        {
+          "arm": "b",
+          "slots": [
+            "formal-0028",
+            "formal-0029",
+            "formal-0030"
+          ]
+        }
+      ]
+    },
+    {
+      "cheap_before": "a",
+      "mirrored": false,
+      "names": "FDBGCAE",
+      "owner": 6,
+      "sequence": [
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 6,
+          "slot": "formal-0052",
+          "width": 3
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 6,
+          "slot": "formal-0053",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 6,
+          "slot": "formal-0054",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 12,
+          "slot": "formal-0070",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 12,
+          "slot": "formal-0071",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 12,
+          "slot": "formal-0072",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 18,
+          "slot": "formal-0088",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 18,
+          "slot": "formal-0089",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 18,
+          "slot": "formal-0090",
+          "width": 1
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 24,
+          "slot": "formal-0106",
+          "width": 4
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 24,
+          "slot": "formal-0107",
+          "width": 4
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 24,
+          "slot": "formal-0108",
+          "width": 4
+        },
+        {
+          "arm": "a",
+          "changed": false,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 30,
+          "slot": "formal-0124",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": false,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 30,
+          "slot": "formal-0125",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": false,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 30,
+          "slot": "formal-0126",
+          "width": 2
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 36,
+          "slot": "formal-0142",
+          "width": 3
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 36,
+          "slot": "formal-0143",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 36,
+          "slot": "formal-0144",
+          "width": 3
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 42,
+          "slot": "formal-0160",
+          "width": 1
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 42,
+          "slot": "formal-0161",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 42,
+          "slot": "formal-0162",
+          "width": 1
+        },
+        {
+          "arm": "b",
+          "changed": true,
+          "ledger": "growing",
+          "position": 1,
+          "scene": 48,
+          "slot": "formal-0178",
+          "width": 2
+        },
+        {
+          "arm": "a",
+          "changed": true,
+          "ledger": "growing",
+          "position": 2,
+          "scene": 48,
+          "slot": "formal-0179",
+          "width": 2
+        },
+        {
+          "arm": "off",
+          "changed": true,
+          "ledger": "growing",
+          "position": 3,
+          "scene": 48,
+          "slot": "formal-0180",
+          "width": 2
+        }
+      ],
+      "view": "EAFDGCB",
+      "writers": [
+        {
+          "arm": "a",
+          "slots": [
+            "formal-0031",
+            "formal-0032",
+            "formal-0033"
+          ]
+        },
+        {
+          "arm": "b",
+          "slots": [
+            "formal-0034",
+            "formal-0035",
+            "formal-0036"
+          ]
+        }
+      ]
+    }
+  ],
+  "study": "release-v46-history-exchange"
+}
