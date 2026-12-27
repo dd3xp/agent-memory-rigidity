@@ -1,0 +1,133 @@
+{
+  "changed": {
+    "completions": [
+      {
+        "cheaper": -2,
+        "difference": 0,
+        "facts": 10,
+        "methods": 0,
+        "procedure": 10
+      },
+      {
+        "cheaper": -1,
+        "difference": -1,
+        "facts": 11,
+        "methods": -1,
+        "procedure": 10
+      },
+      {
+        "cheaper": -3,
+        "difference": 1,
+        "facts": 10,
+        "methods": 1,
+        "procedure": 11
+      },
+      {
+        "cheaper": -2,
+        "difference": 0,
+        "facts": 11,
+        "methods": 0,
+        "procedure": 11
+      },
+      {
+        "cheaper": -1,
+        "difference": -1,
+        "facts": 11,
+        "methods": 1,
+        "procedure": 10
+      },
+      {
+        "cheaper": 0,
+        "difference": -2,
+        "facts": 12,
+        "methods": 0,
+        "procedure": 10
+      },
+      {
+        "cheaper": -2,
+        "difference": 0,
+        "facts": 11,
+        "methods": 2,
+        "procedure": 11
+      },
+      {
+        "cheaper": -1,
+        "difference": -1,
+        "facts": 12,
+        "methods": 1,
+        "procedure": 11
+      }
+    ],
+    "contrast_denominator": 6,
+    "missing_by_arm": {
+      "facts": 2,
+      "procedure": 1
+    },
+    "total_denominator": 12
+  },
+  "changed_minus_stable": [
+    -5,
+    -4,
+    -3,
+    -2
+  ],
+  "geometry": {
+    "matched_targets": [
+      {
+        "alternative_targets": 10,
+        "intermediate_right": 6,
+        "orders": 4
+      },
+      {
+        "alternative_targets": 12,
+        "intermediate_right": 8,
+        "orders": 8
+      }
+    ],
+    "movements": [
+      {
+        "changed": false,
+        "left_to_right": 1,
+        "orders": 4,
+        "right_to_left": 1
+      },
+      {
+        "changed": false,
+        "left_to_right": 0,
+        "orders": 8,
+        "right_to_left": 2
+      },
+      {
+        "changed": true,
+        "left_to_right": 1,
+        "orders": 8,
+        "right_to_left": 1
+      },
+      {
+        "changed": true,
+        "left_to_right": 0,
+        "orders": 4,
+        "right_to_left": 2
+      }
+    ]
+  },
+  "model_calls": 0,
+  "post_hoc": true,
+  "stable": {
+    "completions": [
+      {
+        "cheaper": 1,
+        "difference": 3,
+        "facts": 9,
+        "methods": 1,
+        "procedure": 12
+      }
+    ],
+    "contrast_denominator": 6,
+    "missing_by_arm": {
+      "facts": 0,
+      "procedure": 0
+    },
+    "total_denominator": 12
+  }
+}
