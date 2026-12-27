@@ -26,6 +26,10 @@ Six of the nine completed practice histories met the original enrollment criteri
 
 ### Does a larger set of solutions offer more ways to revise one?
 
+[What can be fixed in two versus three edits?](research/benchmark-results/identification-controls/volume-information/recovery.zh-CN.md) · [Exact probabilities](research/benchmark-results/identification-controls/volume-information/recovery.json)
+
+Starting at the repriced old plan and drawing one improving edit uniformly, then optimizing, the chance of reaching the lowest price falls from 1/2 to 1/14 across the four widths with two edits. With three edits it rises from 1/2 to 13/14. These are offline properties of the edit graph and the specified policy. The single-submission study observes no intermediate edits.
+
 [Matching all signed volume errors](research/benchmark-results/identification-controls/volume-information/matched-errors.zh-CN.md) gives another pair of 28-solution tasks. The 145 amount-correct plans have identical joint histograms of cost, both anchor distances and signed volume error. One exchange component of size 24 splits into components of sizes 10 and 14. Individual row volumes differ between these tasks. This offline comparison is separate from the transfer panel.
 
 [Enumerated edit graphs](research/benchmark-results/identification-controls/volume-information/revisions.zh-CN.md) · [Numerical checks](research/benchmark-results/identification-controls/volume-information/revisions.json) · [Interrupted four-width study](research/benchmark-results/release-v49b-distant/OUTCOME.zh-CN.md)

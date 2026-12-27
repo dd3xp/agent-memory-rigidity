@@ -1,0 +1,898 @@
+{
+  "charge": "terminal plan only",
+  "edit_radius": 4,
+  "fixed_row_values": [
+    {
+      "changed_old_excess": 12,
+      "feasible": 28,
+      "first_choices": 8,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "15/2",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 1,
+            "2": 1,
+            "8": 6
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "15/2",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "9/2",
+            "optimal": "1/8"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 6,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "9/4",
+            "optimal": "1/8"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "23/10",
+            "optimal": "59/160"
+          },
+          "first_moves_by_best_excess": {
+            "0": 7,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "1/2",
+            "optimal": "7/8"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "83/160",
+            "optimal": "237/320"
+          },
+          "first_moves_by_best_excess": {
+            "0": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 42
+    },
+    {
+      "changed_old_excess": 12,
+      "feasible": 28,
+      "first_choices": 8,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "15/2",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 1,
+            "2": 1,
+            "8": 6
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "15/2",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "241/56",
+            "optimal": "1/8"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 6,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "9/4",
+            "optimal": "1/8"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "683/336",
+            "optimal": "37/84"
+          },
+          "first_moves_by_best_excess": {
+            "0": 7,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "1/2",
+            "optimal": "7/8"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "307/672",
+            "optimal": "1037/1344"
+          },
+          "first_moves_by_best_excess": {
+            "0": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 26
+    }
+  ],
+  "ladder": [
+    {
+      "changed_old_excess": 12,
+      "feasible": 4,
+      "first_choices": 2,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "6",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 1,
+            "2": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "6",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "10": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "10": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "10": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "10": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "10": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "5",
+            "optimal": "1/2"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 0
+    },
+    {
+      "changed_old_excess": 12,
+      "feasible": 20,
+      "first_choices": 6,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "22/3",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 1,
+            "2": 1,
+            "8": 4
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "22/3",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "89/21",
+            "optimal": "1/6"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 4,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "7/3",
+            "optimal": "1/6"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "134/63",
+            "optimal": "53/126"
+          },
+          "first_moves_by_best_excess": {
+            "0": 5,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "2/3",
+            "optimal": "5/6"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "61/126",
+            "optimal": "191/252"
+          },
+          "first_moves_by_best_excess": {
+            "0": 6
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 6
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 6
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 20
+    },
+    {
+      "changed_old_excess": 12,
+      "feasible": 36,
+      "first_choices": 10,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "38/5",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 1,
+            "2": 1,
+            "8": 8
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "38/5",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "23/5",
+            "optimal": "1/10"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 8,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "11/5",
+            "optimal": "1/10"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "58/25",
+            "optimal": "9/25"
+          },
+          "first_moves_by_best_excess": {
+            "0": 9,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "2/5",
+            "optimal": "9/10"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "13/25",
+            "optimal": "37/50"
+          },
+          "first_moves_by_best_excess": {
+            "0": 10
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 10
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 10
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 56
+    },
+    {
+      "changed_old_excess": 12,
+      "feasible": 52,
+      "first_choices": 14,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "54/7",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 1,
+            "2": 1,
+            "8": 12
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "54/7",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "435/91",
+            "optimal": "1/14"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 12,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "15/7",
+            "optimal": "1/14"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "1114/455",
+            "optimal": "293/910"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "2/7",
+            "optimal": "13/14"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "71/130",
+            "optimal": "189/260"
+          },
+          "first_moves_by_best_excess": {
+            "0": 14
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 14
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 14
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 108
+    }
+  ],
+  "matched_signed_errors": [
+    {
+      "changed_old_excess": 12,
+      "feasible": 28,
+      "first_choices": 13,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "114/13",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 8,
+            "2": 1,
+            "8": 4
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "114/13",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "17135/3276",
+            "optimal": "1/13"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 4,
+            "4": 7,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "42/13",
+            "optimal": "1/13"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "717641/245700",
+            "optimal": "163249/655200"
+          },
+          "first_moves_by_best_excess": {
+            "0": 12,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "4/13",
+            "optimal": "12/13"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "1185517/1404000",
+            "optimal": "19181507/29484000"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "330067/4536000",
+            "optimal": "8741933/9072000"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 41
+    },
+    {
+      "changed_old_excess": 12,
+      "feasible": 28,
+      "first_choices": 13,
+      "horizons": [
+        {
+          "best_excess": 2,
+          "edits_allowed": 1,
+          "every_edit_uniform": {
+            "mean_excess": "114/13",
+            "optimal": "0"
+          },
+          "first_moves_by_best_excess": {
+            "10": 8,
+            "2": 1,
+            "8": 4
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "114/13",
+            "optimal": "0"
+          },
+          "greedy_guaranteed": false
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 2,
+          "every_edit_uniform": {
+            "mean_excess": "1201/234",
+            "optimal": "1/13"
+          },
+          "first_moves_by_best_excess": {
+            "0": 1,
+            "2": 4,
+            "4": 7,
+            "6": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "42/13",
+            "optimal": "1/13"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 3,
+          "every_edit_uniform": {
+            "mean_excess": "21499/7560",
+            "optimal": "34051/131040"
+          },
+          "first_moves_by_best_excess": {
+            "0": 12,
+            "4": 1
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "4/13",
+            "optimal": "12/13"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 4,
+          "every_edit_uniform": {
+            "mean_excess": "323147/393120",
+            "optimal": "519283/786240"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 5,
+          "every_edit_uniform": {
+            "mean_excess": "1873/26208",
+            "optimal": "50543/52416"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        },
+        {
+          "best_excess": 0,
+          "edits_allowed": 6,
+          "every_edit_uniform": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "first_moves_by_best_excess": {
+            "0": 13
+          },
+          "first_uniform_then_best": {
+            "mean_excess": "0",
+            "optimal": "1"
+          },
+          "greedy_guaranteed": true
+        }
+      ],
+      "stable_old_excess": 0,
+      "three_edits_exact_paths": 34
+    }
+  ],
+  "model_calls": 0,
+  "observed_actions": false,
+  "roster_layouts": 96,
+  "rule": "strict improvement among feasible plans, stop if no cheaper neighbor",
+  "source": "public numerical tasks only"
+}
