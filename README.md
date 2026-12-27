@@ -18,6 +18,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback and produced distinct workflows. Which workflow appeared mattered for repeated reuse of the expensive old plan on paired jobs (registered one-sided exact p = 1/36). Only four of 20 job pairs could inform that test. Dropping one history group brought the statistic from five to zero. The excess old-plan choice rate over facts alone was 7.5 percentage points at both eight and sixteen solutions.
 
+### Does a larger set of solutions offer more ways to revise one?
+
+[Enumerated edit graphs](research/benchmark-results/identification-controls/volume-information/revisions.zh-CN.md) · [Numerical checks](research/benchmark-results/identification-controls/volume-information/revisions.json) · [Interrupted four-width study](research/benchmark-results/release-v49b-distant/OUTCOME.zh-CN.md)
+
+Two tasks have 28 feasible solutions each, identical prices per candidate and the same nearest alternatives to the old and new optima. Exchanging two volumes changes the number of strictly cheaper three-step paths from the old to the new optimum from 42 to 26 when each revision changes at most four rows. Allowing six changes gives 229 paths in both. These are hypothetical revisions. Neither of the two interrupted model batches reached the held-out decisions.
+
 ### More alternatives and reuse of the former solution
 
 [Do different readers switch on the same tasks?](research/benchmark-results/identification-controls/model-transfer/README.zh-CN.md) | [Source and reader roles](research/benchmark-results/identification-controls/model-transfer/histories.csv)

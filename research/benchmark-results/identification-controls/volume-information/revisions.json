@@ -1,0 +1,617 @@
+{
+  "controls": [
+    {
+      "costs": {
+        "62": 1,
+        "64": 1,
+        "66": 6,
+        "68": 12,
+        "70": 6,
+        "72": 1,
+        "74": 1
+      },
+      "decreasing": {
+        "2": {
+          "can_reach_minimum_including_minimum": 2,
+          "changes_from_old": 1,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "can_reach_minimum_including_minimum": 28,
+          "changes_from_old": 8,
+          "from_first_exchange": [
+            0,
+            0,
+            18,
+            18,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            1,
+            42,
+            144,
+            126,
+            0
+          ]
+        },
+        "6": {
+          "can_reach_minimum_including_minimum": 28,
+          "changes_from_old": 27,
+          "from_first_exchange": [
+            1,
+            25,
+            204,
+            612,
+            432,
+            0
+          ],
+          "from_old": [
+            1,
+            26,
+            229,
+            816,
+            1044,
+            432
+          ]
+        }
+      },
+      "feasible": 28,
+      "two_row_exchange": {
+        "edges": 62,
+        "sizes": [
+          2,
+          2,
+          12,
+          12
+        ]
+      }
+    },
+    {
+      "costs": {
+        "62": 1,
+        "64": 1,
+        "66": 6,
+        "68": 12,
+        "70": 6,
+        "72": 1,
+        "74": 1
+      },
+      "decreasing": {
+        "2": {
+          "can_reach_minimum_including_minimum": 2,
+          "changes_from_old": 1,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "can_reach_minimum_including_minimum": 28,
+          "changes_from_old": 8,
+          "from_first_exchange": [
+            0,
+            0,
+            10,
+            10,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            1,
+            26,
+            56,
+            46,
+            0
+          ]
+        },
+        "6": {
+          "can_reach_minimum_including_minimum": 28,
+          "changes_from_old": 27,
+          "from_first_exchange": [
+            1,
+            25,
+            204,
+            612,
+            432,
+            0
+          ],
+          "from_old": [
+            1,
+            26,
+            229,
+            816,
+            1044,
+            432
+          ]
+        }
+      },
+      "feasible": 28,
+      "two_row_exchange": {
+        "edges": 46,
+        "sizes": [
+          2,
+          2,
+          4,
+          4,
+          8,
+          8
+        ]
+      }
+    }
+  ],
+  "ladder": [
+    {
+      "costs": {
+        "62": 1,
+        "64": 1,
+        "72": 1,
+        "74": 1
+      },
+      "decreasing": {
+        "2": {
+          "can_reach_minimum_including_minimum": 2,
+          "changes_from_old": 1,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "can_reach_minimum_including_minimum": 3,
+          "changes_from_old": 2,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "6": {
+          "can_reach_minimum_including_minimum": 4,
+          "changes_from_old": 3,
+          "from_first_exchange": [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            1,
+            2,
+            1,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "feasible": 4,
+      "two_row_exchange": {
+        "edges": 2,
+        "sizes": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "costs": {
+        "62": 1,
+        "64": 1,
+        "66": 4,
+        "68": 8,
+        "70": 4,
+        "72": 1,
+        "74": 1
+      },
+      "decreasing": {
+        "2": {
+          "can_reach_minimum_including_minimum": 2,
+          "changes_from_old": 1,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "can_reach_minimum_including_minimum": 20,
+          "changes_from_old": 6,
+          "from_first_exchange": [
+            0,
+            0,
+            8,
+            8,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            1,
+            20,
+            48,
+            40,
+            0
+          ]
+        },
+        "6": {
+          "can_reach_minimum_including_minimum": 20,
+          "changes_from_old": 19,
+          "from_first_exchange": [
+            1,
+            17,
+            96,
+            208,
+            128,
+            0
+          ],
+          "from_old": [
+            1,
+            18,
+            113,
+            304,
+            336,
+            128
+          ]
+        }
+      },
+      "feasible": 20,
+      "two_row_exchange": {
+        "edges": 34,
+        "sizes": [
+          2,
+          2,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "costs": {
+        "62": 1,
+        "64": 1,
+        "66": 8,
+        "68": 16,
+        "70": 8,
+        "72": 1,
+        "74": 1
+      },
+      "decreasing": {
+        "2": {
+          "can_reach_minimum_including_minimum": 2,
+          "changes_from_old": 1,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "can_reach_minimum_including_minimum": 36,
+          "changes_from_old": 10,
+          "from_first_exchange": [
+            0,
+            0,
+            24,
+            24,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            1,
+            56,
+            192,
+            168,
+            0
+          ]
+        },
+        "6": {
+          "can_reach_minimum_including_minimum": 36,
+          "changes_from_old": 35,
+          "from_first_exchange": [
+            1,
+            33,
+            352,
+            1344,
+            1024,
+            0
+          ],
+          "from_old": [
+            1,
+            34,
+            385,
+            1696,
+            2368,
+            1024
+          ]
+        }
+      },
+      "feasible": 36,
+      "two_row_exchange": {
+        "edges": 82,
+        "sizes": [
+          2,
+          2,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "costs": {
+        "62": 1,
+        "64": 1,
+        "66": 12,
+        "68": 24,
+        "70": 12,
+        "72": 1,
+        "74": 1
+      },
+      "decreasing": {
+        "2": {
+          "can_reach_minimum_including_minimum": 2,
+          "changes_from_old": 1,
+          "from_first_exchange": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "4": {
+          "can_reach_minimum_including_minimum": 52,
+          "changes_from_old": 14,
+          "from_first_exchange": [
+            0,
+            0,
+            48,
+            48,
+            0,
+            0
+          ],
+          "from_old": [
+            0,
+            1,
+            108,
+            480,
+            432,
+            0
+          ]
+        },
+        "6": {
+          "can_reach_minimum_including_minimum": 52,
+          "changes_from_old": 51,
+          "from_first_exchange": [
+            1,
+            49,
+            768,
+            4176,
+            3456,
+            0
+          ],
+          "from_old": [
+            1,
+            50,
+            817,
+            4944,
+            7632,
+            3456
+          ]
+        }
+      },
+      "feasible": 52,
+      "two_row_exchange": {
+        "edges": 146,
+        "sizes": [
+          2,
+          2,
+          24,
+          24
+        ]
+      }
+    }
+  ],
+  "layouts_checked": 4,
+  "matched": {
+    "amount_matches": 145,
+    "exclusive_each": 8,
+    "residual_histogram_total_variation_numerator": 30,
+    "shared": 20
+  },
+  "model_calls": 0,
+  "observed_behavior": false,
+  "original_roster": 24,
+  "partitions": [
+    {
+      "components": [
+        2,
+        2
+      ],
+      "partitions": 2,
+      "width": 4
+    },
+    {
+      "components": [
+        2,
+        2,
+        8,
+        8
+      ],
+      "partitions": 18,
+      "width": 20
+    },
+    {
+      "components": [
+        2,
+        2,
+        8,
+        12
+      ],
+      "partitions": 24,
+      "width": 24
+    },
+    {
+      "components": [
+        2,
+        2,
+        4,
+        4,
+        8,
+        8
+      ],
+      "partitions": 72,
+      "width": 28
+    },
+    {
+      "components": [
+        2,
+        2,
+        12,
+        12
+      ],
+      "partitions": 8,
+      "width": 28
+    },
+    {
+      "components": [
+        2,
+        2,
+        4,
+        8,
+        16
+      ],
+      "partitions": 72,
+      "width": 32
+    },
+    {
+      "components": [
+        2,
+        2,
+        16,
+        16
+      ],
+      "partitions": 18,
+      "width": 36
+    },
+    {
+      "components": [
+        2,
+        2,
+        4,
+        8,
+        24
+      ],
+      "partitions": 24,
+      "width": 40
+    },
+    {
+      "components": [
+        2,
+        2,
+        16,
+        24
+      ],
+      "partitions": 12,
+      "width": 44
+    },
+    {
+      "components": [
+        2,
+        2,
+        24,
+        24
+      ],
+      "partitions": 2,
+      "width": 52
+    }
+  ],
+  "roster_variants_including_unassigned": 768,
+  "unserved_control_variants": 384
+}
