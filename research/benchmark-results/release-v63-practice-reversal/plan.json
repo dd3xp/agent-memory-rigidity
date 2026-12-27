@@ -1,0 +1,1258 @@
+{
+  "attempt_cap": 224,
+  "max_body_bytes": 32768,
+  "model": "gemini-3.5-flash-lite",
+  "parent": "f603247e54dfe1617eac6031e91e35f0e56b1ad5",
+  "schedule": [
+    {
+      "block": 0,
+      "flip": false,
+      "names": [
+        "O",
+        "J",
+        "G",
+        "U",
+        "Y",
+        "M",
+        "I",
+        "N"
+      ],
+      "owner": 1,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0001",
+          "visits": [
+            "formal-0001",
+            "formal-0002"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0003",
+          "visits": [
+            "formal-0003",
+            "formal-0004"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0006",
+          "visits": [
+            "formal-0006",
+            "formal-0007"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0008",
+          "visits": [
+            "formal-0008",
+            "formal-0009"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0010",
+          "visits": [
+            "formal-0010",
+            "formal-0011"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0012",
+          "visits": [
+            "formal-0012",
+            "formal-0013"
+          ]
+        }
+      ],
+      "write": "formal-0005"
+    },
+    {
+      "block": 0,
+      "flip": false,
+      "names": [
+        "O",
+        "J",
+        "G",
+        "U",
+        "Y",
+        "M",
+        "I",
+        "N"
+      ],
+      "owner": 2,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0014",
+          "visits": [
+            "formal-0014",
+            "formal-0015"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0016",
+          "visits": [
+            "formal-0016",
+            "formal-0017"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0019",
+          "visits": [
+            "formal-0019",
+            "formal-0020"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0021",
+          "visits": [
+            "formal-0021",
+            "formal-0022"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0023",
+          "visits": [
+            "formal-0023",
+            "formal-0024"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0025",
+          "visits": [
+            "formal-0025",
+            "formal-0026"
+          ]
+        }
+      ],
+      "write": "formal-0018"
+    },
+    {
+      "block": 1,
+      "flip": false,
+      "names": [
+        "F",
+        "O",
+        "C",
+        "H",
+        "V",
+        "Y",
+        "A",
+        "J"
+      ],
+      "owner": 3,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0027",
+          "visits": [
+            "formal-0027",
+            "formal-0028"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0029",
+          "visits": [
+            "formal-0029",
+            "formal-0030"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0032",
+          "visits": [
+            "formal-0032",
+            "formal-0033"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0034",
+          "visits": [
+            "formal-0034",
+            "formal-0035"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0036",
+          "visits": [
+            "formal-0036",
+            "formal-0037"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0038",
+          "visits": [
+            "formal-0038",
+            "formal-0039"
+          ]
+        }
+      ],
+      "write": "formal-0031"
+    },
+    {
+      "block": 1,
+      "flip": false,
+      "names": [
+        "F",
+        "O",
+        "C",
+        "H",
+        "V",
+        "Y",
+        "A",
+        "J"
+      ],
+      "owner": 4,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0040",
+          "visits": [
+            "formal-0040",
+            "formal-0041"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0042",
+          "visits": [
+            "formal-0042",
+            "formal-0043"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0045",
+          "visits": [
+            "formal-0045",
+            "formal-0046"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0047",
+          "visits": [
+            "formal-0047",
+            "formal-0048"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0049",
+          "visits": [
+            "formal-0049",
+            "formal-0050"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0051",
+          "visits": [
+            "formal-0051",
+            "formal-0052"
+          ]
+        }
+      ],
+      "write": "formal-0044"
+    },
+    {
+      "block": 2,
+      "flip": false,
+      "names": [
+        "V",
+        "D",
+        "M",
+        "U",
+        "O",
+        "J",
+        "S",
+        "G"
+      ],
+      "owner": 5,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0053",
+          "visits": [
+            "formal-0053",
+            "formal-0054"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0055",
+          "visits": [
+            "formal-0055",
+            "formal-0056"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0058",
+          "visits": [
+            "formal-0058",
+            "formal-0059"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0060",
+          "visits": [
+            "formal-0060",
+            "formal-0061"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0062",
+          "visits": [
+            "formal-0062",
+            "formal-0063"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0064",
+          "visits": [
+            "formal-0064",
+            "formal-0065"
+          ]
+        }
+      ],
+      "write": "formal-0057"
+    },
+    {
+      "block": 2,
+      "flip": false,
+      "names": [
+        "V",
+        "D",
+        "M",
+        "U",
+        "O",
+        "J",
+        "S",
+        "G"
+      ],
+      "owner": 6,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0066",
+          "visits": [
+            "formal-0066",
+            "formal-0067"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0068",
+          "visits": [
+            "formal-0068",
+            "formal-0069"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0071",
+          "visits": [
+            "formal-0071",
+            "formal-0072"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0073",
+          "visits": [
+            "formal-0073",
+            "formal-0074"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0075",
+          "visits": [
+            "formal-0075",
+            "formal-0076"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0077",
+          "visits": [
+            "formal-0077",
+            "formal-0078"
+          ]
+        }
+      ],
+      "write": "formal-0070"
+    },
+    {
+      "block": 3,
+      "flip": false,
+      "names": [
+        "Q",
+        "L",
+        "Y",
+        "E",
+        "I",
+        "Z",
+        "G",
+        "V"
+      ],
+      "owner": 7,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0079",
+          "visits": [
+            "formal-0079",
+            "formal-0080"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0081",
+          "visits": [
+            "formal-0081",
+            "formal-0082"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0084",
+          "visits": [
+            "formal-0084",
+            "formal-0085"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0086",
+          "visits": [
+            "formal-0086",
+            "formal-0087"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0088",
+          "visits": [
+            "formal-0088",
+            "formal-0089"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0090",
+          "visits": [
+            "formal-0090",
+            "formal-0091"
+          ]
+        }
+      ],
+      "write": "formal-0083"
+    },
+    {
+      "block": 3,
+      "flip": false,
+      "names": [
+        "Q",
+        "L",
+        "Y",
+        "E",
+        "I",
+        "Z",
+        "G",
+        "V"
+      ],
+      "owner": 8,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0092",
+          "visits": [
+            "formal-0092",
+            "formal-0093"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0094",
+          "visits": [
+            "formal-0094",
+            "formal-0095"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0097",
+          "visits": [
+            "formal-0097",
+            "formal-0098"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0099",
+          "visits": [
+            "formal-0099",
+            "formal-0100"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0101",
+          "visits": [
+            "formal-0101",
+            "formal-0102"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0103",
+          "visits": [
+            "formal-0103",
+            "formal-0104"
+          ]
+        }
+      ],
+      "write": "formal-0096"
+    },
+    {
+      "block": 4,
+      "flip": true,
+      "names": [
+        "X",
+        "M",
+        "P",
+        "V",
+        "Z",
+        "E",
+        "S",
+        "T"
+      ],
+      "owner": 9,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0105",
+          "visits": [
+            "formal-0105",
+            "formal-0106"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0107",
+          "visits": [
+            "formal-0107",
+            "formal-0108"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0110",
+          "visits": [
+            "formal-0110",
+            "formal-0111"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0112",
+          "visits": [
+            "formal-0112",
+            "formal-0113"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0114",
+          "visits": [
+            "formal-0114",
+            "formal-0115"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0116",
+          "visits": [
+            "formal-0116",
+            "formal-0117"
+          ]
+        }
+      ],
+      "write": "formal-0109"
+    },
+    {
+      "block": 4,
+      "flip": true,
+      "names": [
+        "X",
+        "M",
+        "P",
+        "V",
+        "Z",
+        "E",
+        "S",
+        "T"
+      ],
+      "owner": 10,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0118",
+          "visits": [
+            "formal-0118",
+            "formal-0119"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0120",
+          "visits": [
+            "formal-0120",
+            "formal-0121"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0123",
+          "visits": [
+            "formal-0123",
+            "formal-0124"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0125",
+          "visits": [
+            "formal-0125",
+            "formal-0126"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0127",
+          "visits": [
+            "formal-0127",
+            "formal-0128"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0129",
+          "visits": [
+            "formal-0129",
+            "formal-0130"
+          ]
+        }
+      ],
+      "write": "formal-0122"
+    },
+    {
+      "block": 5,
+      "flip": true,
+      "names": [
+        "J",
+        "P",
+        "E",
+        "W",
+        "B",
+        "Y",
+        "Q",
+        "A"
+      ],
+      "owner": 11,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0131",
+          "visits": [
+            "formal-0131",
+            "formal-0132"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0133",
+          "visits": [
+            "formal-0133",
+            "formal-0134"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0136",
+          "visits": [
+            "formal-0136",
+            "formal-0137"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0138",
+          "visits": [
+            "formal-0138",
+            "formal-0139"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0140",
+          "visits": [
+            "formal-0140",
+            "formal-0141"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0142",
+          "visits": [
+            "formal-0142",
+            "formal-0143"
+          ]
+        }
+      ],
+      "write": "formal-0135"
+    },
+    {
+      "block": 5,
+      "flip": true,
+      "names": [
+        "J",
+        "P",
+        "E",
+        "W",
+        "B",
+        "Y",
+        "Q",
+        "A"
+      ],
+      "owner": 12,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0144",
+          "visits": [
+            "formal-0144",
+            "formal-0145"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0146",
+          "visits": [
+            "formal-0146",
+            "formal-0147"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0149",
+          "visits": [
+            "formal-0149",
+            "formal-0150"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0151",
+          "visits": [
+            "formal-0151",
+            "formal-0152"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0153",
+          "visits": [
+            "formal-0153",
+            "formal-0154"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0155",
+          "visits": [
+            "formal-0155",
+            "formal-0156"
+          ]
+        }
+      ],
+      "write": "formal-0148"
+    },
+    {
+      "block": 6,
+      "flip": true,
+      "names": [
+        "A",
+        "R",
+        "K",
+        "C",
+        "I",
+        "N",
+        "D",
+        "Q"
+      ],
+      "owner": 13,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0157",
+          "visits": [
+            "formal-0157",
+            "formal-0158"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0159",
+          "visits": [
+            "formal-0159",
+            "formal-0160"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0162",
+          "visits": [
+            "formal-0162",
+            "formal-0163"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0164",
+          "visits": [
+            "formal-0164",
+            "formal-0165"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0166",
+          "visits": [
+            "formal-0166",
+            "formal-0167"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0168",
+          "visits": [
+            "formal-0168",
+            "formal-0169"
+          ]
+        }
+      ],
+      "write": "formal-0161"
+    },
+    {
+      "block": 6,
+      "flip": true,
+      "names": [
+        "A",
+        "R",
+        "K",
+        "C",
+        "I",
+        "N",
+        "D",
+        "Q"
+      ],
+      "owner": 14,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0170",
+          "visits": [
+            "formal-0170",
+            "formal-0171"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0172",
+          "visits": [
+            "formal-0172",
+            "formal-0173"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0175",
+          "visits": [
+            "formal-0175",
+            "formal-0176"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0177",
+          "visits": [
+            "formal-0177",
+            "formal-0178"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0179",
+          "visits": [
+            "formal-0179",
+            "formal-0180"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0181",
+          "visits": [
+            "formal-0181",
+            "formal-0182"
+          ]
+        }
+      ],
+      "write": "formal-0174"
+    },
+    {
+      "block": 7,
+      "flip": true,
+      "names": [
+        "D",
+        "Y",
+        "L",
+        "E",
+        "Z",
+        "C",
+        "R",
+        "O"
+      ],
+      "owner": 15,
+      "position": 0,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0183",
+          "visits": [
+            "formal-0183",
+            "formal-0184"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0185",
+          "visits": [
+            "formal-0185",
+            "formal-0186"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0188",
+          "visits": [
+            "formal-0188",
+            "formal-0189"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0190",
+          "visits": [
+            "formal-0190",
+            "formal-0191"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0192",
+          "visits": [
+            "formal-0192",
+            "formal-0193"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0194",
+          "visits": [
+            "formal-0194",
+            "formal-0195"
+          ]
+        }
+      ],
+      "write": "formal-0187"
+    },
+    {
+      "block": 7,
+      "flip": true,
+      "names": [
+        "D",
+        "Y",
+        "L",
+        "E",
+        "Z",
+        "C",
+        "R",
+        "O"
+      ],
+      "owner": 16,
+      "position": 1,
+      "practice": [
+        {
+          "rate": 46,
+          "slot": "formal-0196",
+          "visits": [
+            "formal-0196",
+            "formal-0197"
+          ]
+        },
+        {
+          "rate": 42,
+          "slot": "formal-0198",
+          "visits": [
+            "formal-0198",
+            "formal-0199"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0201",
+          "visits": [
+            "formal-0201",
+            "formal-0202"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 0,
+          "slot": "formal-0203",
+          "visits": [
+            "formal-0203",
+            "formal-0204"
+          ]
+        },
+        {
+          "index": 0,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0205",
+          "visits": [
+            "formal-0205",
+            "formal-0206"
+          ]
+        },
+        {
+          "index": 1,
+          "rate": 22,
+          "scene": 1,
+          "slot": "formal-0207",
+          "visits": [
+            "formal-0207",
+            "formal-0208"
+          ]
+        }
+      ],
+      "write": "formal-0200"
+    }
+  ],
+  "seed": "b0c363cbe9c5d0320b5de32114e60b48e8df63e91e136e7acca44bf94604802b",
+  "study": "release-v63-practice-reversal"
+}

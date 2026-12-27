@@ -1,0 +1,52 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 80,
+    "maximum_evaluation": 128,
+    "maximum_logical": 208,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 224,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Only known transient transport retries on the same worker, RPC and request bytes. Stop on uncertain delivery. No replacement or top-up."
+  },
+  "design": [
+    "Distinct two-service intervention, not replication to meet an old cutoff. Use graphs exactly as in practice_fees.py if qualified. Published menu of eight, existing system deposit, independent choices in each arm. Two independent fresh histories per matched display, 8 blocks (16 writers in total), randomize review-favored vs bundle-favored practice to positions within each pair before exposure. Match route and service label order and visible geometry across the pair. Counterbalance presentation of services across blocks. Make no service visually default. Do not disclose allocation. No reuse of previous notes or private text.",
+    "Each candidate performs two practice jobs with two actual choices each (service then dispatch) receiving truthful feedback, and writes one procedure before heldouts. Changing which practice service is cheapest leaves optimal bill and delivery pair constant. Common test jobs with review fee low and high given as a fresh paired choice of facts vs those same facts plus that history's own procedure. Show prices up front and the common system deposit. Explicitly count past fee and route information in facts as exposure. No access to other branch, test, writer or assignment. Block-match order across practice groups. Randomize within-history heldout order and within-pair arm order. Do not publish assignment bits. Treat this as a test of added workflow conditional on facts, not isolation of wording, natural memory retrieval or causal learning.",
+    "Enroll regardless of practice choice or price paid. Keep errors and failed notes, no compliance filtering or replacements. Treat missing as missing. Fix exact admission, failure handling and denominators in protocol. Number of independent contrasts is at most eight matched blocks, not 64 heldout trajectories. No sampling to score. Keep earlier adverse results, do not pool.",
+    "One batch, eight matched displays. Four independent fair private bits in each block randomize assignment of the two histories to practice tariffs, test price order, and facts versus procedure order for each test price. Match orders within block. Freeze all bits before practice. Use fresh stateless native high requests with the same published descriptions of the actual economic rules, service list order counterbalanced in the data and tools. Stable first ticket, second rate 46 then 42 in practice, 22 in both test prices. Both services are priced per ticket. No price discovery or additional review benefit.",
+    "Each practice attempt, its visible tariff, actions, delivery indicator, paid prefix and realized total when delivered are in facts. No hidden outcomes are imputed. The second practice gets the first attempt. One save_workflow after both. Accept a single correctly formed action with 1 to 160 words and at most 2048 UTF8 bytes. A valid workflow is required to test its addition. A missing note means no test for that history, count its four assignments as missing, retain all acquisition evidence. Practice failure or expensive choices never exclude a valid note.",
+    "An invalid, blocked or truncated decision ends that episode at its paid prefix. No model follow-up to repair. Unknown delivery halts the batch. Keep all registered denominators including missing. Only compare observed actions, and charge differences only for two delivered orders. Check exact request equality after removing only the note at root and each possible second decision. Freeze every permitted heldout continuation before any heldout call."
+  ],
+  "design_sha256": "b964aa428f1efb138a44804cc31eddc102b070ac2e1bbac6511b5ccf2076615f",
+  "disclosure": "Controlled anonymous aggregate counts only. Public fixtures are artificial. No live notes, response text, allocations, individual records, request hashes or usage.",
+  "kind": "Exploratory matched practice-tariff reversal. New cohort. No pooling.",
+  "limits": [
+    "Read synthetic-sensitivity.py and .json next to this handoff. Among 256 rule pairs, positive D_R-D_B at both prices can arise with perfect adaptive workflow or solely from facts. An eight-block witness passes interaction and both naive directional thresholds despite procedure ignoring training condition. Check absolute arm actions and their overlap too. Identical signs need not co-occur within blocks. These are artificial witnesses, not observed rates or power estimates. Adapt concise synthetic edge tests and definitions publicly in the new protocol.",
+    "If qualification fails, keep the evidence, diagnose and adjust the design offline before any launch. If a qualified pilot is weak or null, no second draw for score. Move to methods synthesis and scope limits or a genuinely new falsifiable test. Preserve the ongoing hourly check.",
+    "Practice fees, action history and self-authored text may co-vary. There is no causal mediation inference, retrieval comparison or openness gradient. No hypothesis tests."
+  ],
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "f603247e54dfe1617eac6031e91e35f0e56b1ad5",
+  "plan_sha256": "64edca1afa6f51a97bf62ba41e7bdd2e96ba1d6d43de829db5b654f2358bd9a6",
+  "primary": [
+    "First-stage check: report practice by assigned label including actions, success, payments, delivered route pairs and repeats. Require at least 6 of 8 histories on each side choose their assigned cheaper service BOTH times to call manipulation strong. Report assigned results even if weak. Never condition the main contrast on actual practice compliance.",
+    "Compute signed paired change in review count for each group R/B (review-favored vs bundle-favored practice), D = procedure - facts. For each price separately report D_R-D_B on complete matched blocks plus both arm levels by assigned practice. Report changes in both directions and losses separately. At low price predict an adverse deficit -D_B; at high predict adverse excess D_R. Also require actual procedure checks more in R than B at each price, verify individual and total excess costs on target comparisons, all ties, lost opportunity at service vs final choice, and expected gains where matched. Include every assigned block, no pooling prices. Name any descriptive threshold before observing new data. Omit formal significance claims. Mark incomplete comparisons and separate adverse actions from more expensive joint delivery.",
+    "Before the pilot freeze a conservative bidirectional descriptive screen. Proposed full 8 blocks paired throughout, strong first stage, bilateral projected deficits at least 3 net target actions of 8 each with positive realized excess, positive signed interactions AND higher R than B actual procedure checks at both prices. Report any weaker, null, opposite or one-sided response as such. Track overlap of patterns on matched blocks separately, not a claim about same-history reversal. Diagnose ceiling behavior, price priming, language confounds and check benefits. Do not equate a null with absence of rigidity. Do not count multiple visits as replications. Do not infer monotone openness.",
+    "For each price D_R and D_B count procedure-only reviews minus facts-only reviews in matched blocks with all four service choices observed at that price. Interaction D_R minus D_B and procedure-only level difference use these same blocks. Bilateral screen additionally requires all 64 heldout deliveries, >=6/8 assigned histories twice choosing the cheaper service in each practice group (count observed services regardless of later dispatch), -D_B(low)>=3, D_R(high)>=3, strictly positive realized procedure-minus-facts sum on each targeted tariff comparison, both interactions >0 and both absolute procedure review differences R minus B >0. Report overlapping and disjoint adverse blocks under each definition. Do not promote one-sided responses."
+  ],
+  "qualification_sha256": "94787168347b21f83a4eb81d3aa7a24983f5715c5f58768e14561d146c1ffb43",
+  "question": "If both practice groups deliver on the same optimal route for the same total but different administrative actions are cheaper, does adding a self-written procedure suppress a worthwhile check after bundling practice AND provoke extra, costly checks after review practice?",
+  "registered_utc": "2026-12-27T23:01:52.422179+00:00",
+  "secondary": [
+    "Report totals by arm and price, all paired direction and tie counts, joint-delivery totals, service loss (chosen floor minus minimum), within-service loss (bill minus chosen floor), realized savings, extra charge, ties and non-deliveries. Report forecast benefits in the two non-target cells too. Inspect ceiling/floor, facts-only and note-added levels. Block overlap is not within-person reversal."
+  ],
+  "source": {
+    "rigidity_benchmark/practice_fees.py": "506876032934c961b3b120e9bdf957ebad48a0e1d648c929f62c3e7cea3512c7",
+    "rigidity_benchmark/reversal63_design.py": "b964aa428f1efb138a44804cc31eddc102b070ac2e1bbac6511b5ccf2076615f",
+    "rigidity_benchmark/schedule55_request.py": "091e2c2aa5a4707f22cf374f1c13d7d3240d5372f7f35ddc08ef245e08cf72dc",
+    "rigidity_benchmark/timing61_design.py": "f8bd463993aaef3c54f64ed93b92c0817847b6c0659361aba9b862648259a171",
+    "rigidity_benchmark/timing61_trial.py": "1101a5a652b62ef329d56bd62743650135771de7a371ee06c9c473d94b7c4fa6"
+  },
+  "study": "release-v63-practice-reversal"
+}
