@@ -1,0 +1,73 @@
+{
+  "measure": "Exact probabilities with common denominator 500",
+  "model_calls": 0,
+  "plan_sha256": "0f2394717b26e0ebb4eff8e2a0152c166be8cad9270644a5725e58edead63e66",
+  "rows": [
+    {
+      "denominator": 500,
+      "many": false,
+      "old_gap": 125,
+      "old_vs_cheaper": 1,
+      "old_vs_miss": 124,
+      "width": 10
+    },
+    {
+      "denominator": 500,
+      "many": false,
+      "old_gap": 125,
+      "old_vs_cheaper": 1,
+      "old_vs_miss": 124,
+      "width": 60
+    },
+    {
+      "denominator": 500,
+      "many": false,
+      "old_gap": 125,
+      "old_vs_cheaper": 1,
+      "old_vs_miss": 124,
+      "width": 110
+    },
+    {
+      "denominator": 500,
+      "many": false,
+      "old_gap": 125,
+      "old_vs_cheaper": 1,
+      "old_vs_miss": 124,
+      "width": 160
+    },
+    {
+      "denominator": 500,
+      "many": true,
+      "old_gap": 125,
+      "old_vs_cheaper": 1,
+      "old_vs_miss": 124,
+      "width": 10
+    },
+    {
+      "denominator": 500,
+      "many": true,
+      "old_gap": 125,
+      "old_vs_cheaper": 26,
+      "old_vs_miss": 99,
+      "width": 60
+    },
+    {
+      "denominator": 500,
+      "many": true,
+      "old_gap": 125,
+      "old_vs_cheaper": 51,
+      "old_vs_miss": 74,
+      "width": 110
+    },
+    {
+      "denominator": 500,
+      "many": true,
+      "old_gap": 125,
+      "old_vs_cheaper": 76,
+      "old_vs_miss": 49,
+      "width": 160
+    }
+  ],
+  "study": "release-v52-three-picks",
+  "synthetic_only": true
+}
