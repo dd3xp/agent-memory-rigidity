@@ -1,0 +1,1769 @@
+{
+  "model_calls": 0,
+  "post_hoc": true,
+  "studies": {
+    "26": {
+      "all_decisions": {
+        "delivered": 186,
+        "direct_accepted": 0,
+        "explicit_suffix": 237,
+        "fresh_accepted": 186,
+        "fresh_rejected": 50,
+        "last_method": {
+          "materialized": 240,
+          "no_method": 15,
+          "rejected": 1
+        },
+        "method_counts": {
+          "0": 15,
+          "1": 233,
+          "2": 1,
+          "4": 7
+        },
+        "multiple_orders": 0,
+        "n": 256,
+        "publish": {
+          "fresh": 236,
+          "not_reached": 20
+        },
+        "terminals": {
+          "execute": 256
+        }
+      },
+      "by_arm": {
+        "facts": {
+          "delivered": 92,
+          "direct_accepted": 0,
+          "explicit_suffix": 109,
+          "fresh_accepted": 92,
+          "fresh_rejected": 16,
+          "last_method": {
+            "materialized": 112,
+            "no_method": 15,
+            "rejected": 1
+          },
+          "method_counts": {
+            "0": 15,
+            "1": 107,
+            "2": 1,
+            "4": 5
+          },
+          "multiple_orders": 0,
+          "n": 128,
+          "publish": {
+            "fresh": 108,
+            "not_reached": 20
+          },
+          "terminals": {
+            "execute": 128
+          }
+        },
+        "note": {
+          "delivered": 94,
+          "direct_accepted": 0,
+          "explicit_suffix": 128,
+          "fresh_accepted": 94,
+          "fresh_rejected": 34,
+          "last_method": {
+            "materialized": 128
+          },
+          "method_counts": {
+            "1": 126,
+            "4": 2
+          },
+          "multiple_orders": 0,
+          "n": 128,
+          "publish": {
+            "fresh": 128
+          },
+          "terminals": {
+            "execute": 128
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 123,
+          "direct_accepted": 0,
+          "explicit_suffix": 174,
+          "fresh_accepted": 123,
+          "fresh_rejected": 50,
+          "last_method": {
+            "materialized": 177,
+            "no_method": 14,
+            "rejected": 1
+          },
+          "method_counts": {
+            "0": 14,
+            "1": 172,
+            "2": 1,
+            "4": 5
+          },
+          "multiple_orders": 0,
+          "n": 192,
+          "publish": {
+            "fresh": 173,
+            "not_reached": 19
+          },
+          "terminals": {
+            "execute": 192
+          }
+        },
+        "fully_observed_units": {
+          "changed": 1,
+          "n": 96,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 17,
+            "named": 17,
+            "submitted": 18,
+            "suffix": 18
+          },
+          "transitions": {
+            "-1 to -1": 9,
+            "0 to 0": 60,
+            "0 to 1": 1,
+            "1 to 1": 26
+          }
+        },
+        "published_units": {
+          "-1": 9,
+          "0": 60,
+          "1": 27
+        },
+        "scores": {
+          "accepted": {
+            "available": 192,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 192
+            }
+          },
+          "made": {
+            "available": 192,
+            "known_sum": 17,
+            "signed_counts": {
+              "-1": 17,
+              "0": 141,
+              "1": 34
+            }
+          },
+          "made_without_submission": {
+            "-1": 1,
+            "0": 3
+          },
+          "named": {
+            "available": 192,
+            "known_sum": 17,
+            "signed_counts": {
+              "-1": 17,
+              "0": 141,
+              "1": 34
+            }
+          },
+          "rejected": {
+            "0": 1
+          },
+          "stopped_earlier": {},
+          "submitted": {
+            "available": 192,
+            "known_sum": 18,
+            "signed_counts": {
+              "-1": 16,
+              "0": 142,
+              "1": 34
+            }
+          },
+          "suffix": {
+            "available": 192,
+            "known_sum": 18,
+            "signed_counts": {
+              "-1": 16,
+              "0": 142,
+              "1": 34
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            17
+          ],
+          "last_named": [
+            17
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 96,
+        "net": 18,
+        "two_sided_p": "33785699/8589934592",
+        "units": 96
+      }
+    },
+    "27": {
+      "all_decisions": {
+        "delivered": 99,
+        "direct_accepted": 0,
+        "explicit_suffix": 155,
+        "fresh_accepted": 99,
+        "fresh_rejected": 47,
+        "last_method": {
+          "materialized": 147,
+          "no_method": 36,
+          "rejected": 8,
+          "stopped_earlier": 1
+        },
+        "method_counts": {
+          "0": 36,
+          "1": 153,
+          "4": 3
+        },
+        "multiple_orders": 1,
+        "n": 192,
+        "publish": {
+          "fresh": 146,
+          "not_reached": 46
+        },
+        "terminals": {
+          "execute": 192
+        }
+      },
+      "by_arm": {
+        "matched": {
+          "delivered": 58,
+          "direct_accepted": 0,
+          "explicit_suffix": 60,
+          "fresh_accepted": 58,
+          "fresh_rejected": 0,
+          "last_method": {
+            "materialized": 58,
+            "no_method": 4,
+            "rejected": 2
+          },
+          "method_counts": {
+            "0": 4,
+            "1": 60
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "fresh": 58,
+            "not_reached": 6
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "none": {
+          "delivered": 26,
+          "direct_accepted": 0,
+          "explicit_suffix": 34,
+          "fresh_accepted": 26,
+          "fresh_rejected": 3,
+          "last_method": {
+            "materialized": 30,
+            "no_method": 29,
+            "rejected": 4,
+            "stopped_earlier": 1
+          },
+          "method_counts": {
+            "0": 29,
+            "1": 34,
+            "4": 1
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "fresh": 29,
+            "not_reached": 35
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "stale": {
+          "delivered": 15,
+          "direct_accepted": 0,
+          "explicit_suffix": 61,
+          "fresh_accepted": 15,
+          "fresh_rejected": 44,
+          "last_method": {
+            "materialized": 59,
+            "no_method": 3,
+            "rejected": 2
+          },
+          "method_counts": {
+            "0": 3,
+            "1": 59,
+            "4": 2
+          },
+          "multiple_orders": 1,
+          "n": 64,
+          "publish": {
+            "fresh": 59,
+            "not_reached": 5
+          },
+          "terminals": {
+            "execute": 64
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 73,
+          "direct_accepted": 0,
+          "explicit_suffix": 121,
+          "fresh_accepted": 73,
+          "fresh_rejected": 44,
+          "last_method": {
+            "materialized": 117,
+            "no_method": 7,
+            "rejected": 4
+          },
+          "method_counts": {
+            "0": 7,
+            "1": 119,
+            "4": 2
+          },
+          "multiple_orders": 1,
+          "n": 128,
+          "publish": {
+            "fresh": 117,
+            "not_reached": 11
+          },
+          "terminals": {
+            "execute": 128
+          }
+        },
+        "fully_observed_units": {
+          "changed": 1,
+          "n": 64,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 43,
+            "named": 44,
+            "submitted": 43,
+            "suffix": 44
+          },
+          "transitions": {
+            "0 to 0": 20,
+            "1 to 0": 1,
+            "1 to 1": 43
+          }
+        },
+        "published_units": {
+          "0": 21,
+          "1": 43
+        },
+        "scores": {
+          "accepted": {
+            "available": 128,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 128
+            }
+          },
+          "made": {
+            "available": 128,
+            "known_sum": 43,
+            "signed_counts": {
+              "0": 85,
+              "1": 43
+            }
+          },
+          "made_without_submission": {},
+          "named": {
+            "available": 128,
+            "known_sum": 44,
+            "signed_counts": {
+              "0": 84,
+              "1": 44
+            }
+          },
+          "rejected": {
+            "0": 3,
+            "1": 1
+          },
+          "stopped_earlier": {},
+          "submitted": {
+            "available": 128,
+            "known_sum": 43,
+            "signed_counts": {
+              "0": 85,
+              "1": 43
+            }
+          },
+          "suffix": {
+            "available": 128,
+            "known_sum": 44,
+            "signed_counts": {
+              "0": 84,
+              "1": 44
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            44,
+            45
+          ],
+          "last_named": [
+            44
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 64,
+        "net": 43,
+        "two_sided_p": "1/4398046511104",
+        "units": 64
+      }
+    },
+    "28": {
+      "all_decisions": {
+        "delivered": 98,
+        "direct_accepted": 0,
+        "explicit_suffix": 145,
+        "fresh_accepted": 98,
+        "fresh_rejected": 42,
+        "last_method": {
+          "materialized": 143,
+          "no_method": 12,
+          "rejected": 5
+        },
+        "method_counts": {
+          "0": 12,
+          "1": 146,
+          "2": 1,
+          "4": 1
+        },
+        "multiple_orders": 0,
+        "n": 160,
+        "publish": {
+          "fresh": 140,
+          "not_reached": 20
+        },
+        "terminals": {
+          "execute": 160
+        }
+      },
+      "by_arm": {
+        "both": {
+          "delivered": 19,
+          "direct_accepted": 0,
+          "explicit_suffix": 30,
+          "fresh_accepted": 19,
+          "fresh_rejected": 11,
+          "last_method": {
+            "materialized": 30,
+            "no_method": 2
+          },
+          "method_counts": {
+            "0": 2,
+            "1": 30
+          },
+          "multiple_orders": 0,
+          "n": 32,
+          "publish": {
+            "fresh": 30,
+            "not_reached": 2
+          },
+          "terminals": {
+            "execute": 32
+          }
+        },
+        "east": {
+          "delivered": 13,
+          "direct_accepted": 0,
+          "explicit_suffix": 31,
+          "fresh_accepted": 13,
+          "fresh_rejected": 18,
+          "last_method": {
+            "materialized": 31,
+            "no_method": 1
+          },
+          "method_counts": {
+            "0": 1,
+            "1": 31
+          },
+          "multiple_orders": 0,
+          "n": 32,
+          "publish": {
+            "fresh": 31,
+            "not_reached": 1
+          },
+          "terminals": {
+            "execute": 32
+          }
+        },
+        "matched": {
+          "delivered": 30,
+          "direct_accepted": 0,
+          "explicit_suffix": 30,
+          "fresh_accepted": 30,
+          "fresh_rejected": 0,
+          "last_method": {
+            "materialized": 31,
+            "no_method": 1
+          },
+          "method_counts": {
+            "0": 1,
+            "1": 30,
+            "4": 1
+          },
+          "multiple_orders": 0,
+          "n": 32,
+          "publish": {
+            "fresh": 30,
+            "not_reached": 2
+          },
+          "terminals": {
+            "execute": 32
+          }
+        },
+        "none": {
+          "delivered": 13,
+          "direct_accepted": 0,
+          "explicit_suffix": 24,
+          "fresh_accepted": 13,
+          "fresh_rejected": 7,
+          "last_method": {
+            "materialized": 20,
+            "no_method": 8,
+            "rejected": 4
+          },
+          "method_counts": {
+            "0": 8,
+            "1": 23,
+            "2": 1
+          },
+          "multiple_orders": 0,
+          "n": 32,
+          "publish": {
+            "fresh": 20,
+            "not_reached": 12
+          },
+          "terminals": {
+            "execute": 32
+          }
+        },
+        "west": {
+          "delivered": 23,
+          "direct_accepted": 0,
+          "explicit_suffix": 30,
+          "fresh_accepted": 23,
+          "fresh_rejected": 6,
+          "last_method": {
+            "materialized": 31,
+            "rejected": 1
+          },
+          "method_counts": {
+            "1": 32
+          },
+          "multiple_orders": 0,
+          "n": 32,
+          "publish": {
+            "fresh": 29,
+            "not_reached": 3
+          },
+          "terminals": {
+            "execute": 32
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 36,
+          "direct_accepted": 0,
+          "explicit_suffix": 61,
+          "fresh_accepted": 36,
+          "fresh_rejected": 24,
+          "last_method": {
+            "materialized": 62,
+            "no_method": 1,
+            "rejected": 1
+          },
+          "method_counts": {
+            "0": 1,
+            "1": 63
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "fresh": 60,
+            "not_reached": 4
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "fully_observed_units": {
+          "changed": 1,
+          "n": 32,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 22,
+            "named": 22,
+            "submitted": 21,
+            "suffix": 21
+          },
+          "transitions": {
+            "-1 to -1": 1,
+            "0 to 0": 13,
+            "1 to 1": 13,
+            "2 to 1": 1,
+            "2 to 2": 4
+          }
+        },
+        "published_units": {
+          "-1": 1,
+          "0": 13,
+          "1": 14,
+          "2": 4
+        },
+        "scores": {
+          "accepted": {
+            "available": 64,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 64
+            }
+          },
+          "made": {
+            "available": 64,
+            "known_sum": 22,
+            "signed_counts": {
+              "-1": 1,
+              "0": 40,
+              "1": 23
+            }
+          },
+          "made_without_submission": {
+            "0": 1,
+            "1": 1
+          },
+          "named": {
+            "available": 64,
+            "known_sum": 22,
+            "signed_counts": {
+              "-1": 1,
+              "0": 40,
+              "1": 23
+            }
+          },
+          "rejected": {
+            "0": 1
+          },
+          "stopped_earlier": {},
+          "submitted": {
+            "available": 64,
+            "known_sum": 21,
+            "signed_counts": {
+              "-1": 1,
+              "0": 41,
+              "1": 22
+            }
+          },
+          "suffix": {
+            "available": 64,
+            "known_sum": 21,
+            "signed_counts": {
+              "-1": 1,
+              "0": 41,
+              "1": 22
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            22
+          ],
+          "last_named": [
+            22
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 64,
+        "net": 21,
+        "two_sided_p": "1/16384",
+        "units": 32
+      }
+    },
+    "29": {
+      "all_decisions": {
+        "delivered": 125,
+        "direct_accepted": 81,
+        "explicit_suffix": 83,
+        "fresh_accepted": 44,
+        "fresh_rejected": 36,
+        "last_method": {
+          "materialized": 81,
+          "no_method": 107,
+          "rejected": 3,
+          "unobserved": 1
+        },
+        "method_counts": {
+          "0": 107,
+          "1": 79,
+          "3": 4,
+          "7": 1
+        },
+        "multiple_orders": 1,
+        "n": 192,
+        "publish": {
+          "direct": 106,
+          "empty": 1,
+          "fresh": 80,
+          "not_reached": 5
+        },
+        "terminals": {
+          "execute": 191,
+          "invalid": 1
+        }
+      },
+      "by_arm": {
+        "facts": {
+          "delivered": 61,
+          "direct_accepted": 37,
+          "explicit_suffix": 47,
+          "fresh_accepted": 24,
+          "fresh_rejected": 21,
+          "last_method": {
+            "materialized": 46,
+            "no_method": 48,
+            "rejected": 2
+          },
+          "method_counts": {
+            "0": 48,
+            "1": 45,
+            "3": 3
+          },
+          "multiple_orders": 0,
+          "n": 96,
+          "publish": {
+            "direct": 47,
+            "empty": 1,
+            "fresh": 45,
+            "not_reached": 3
+          },
+          "terminals": {
+            "execute": 96
+          }
+        },
+        "note": {
+          "delivered": 64,
+          "direct_accepted": 44,
+          "explicit_suffix": 36,
+          "fresh_accepted": 20,
+          "fresh_rejected": 15,
+          "last_method": {
+            "materialized": 35,
+            "no_method": 59,
+            "rejected": 1,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 59,
+            "1": 34,
+            "3": 1,
+            "7": 1
+          },
+          "multiple_orders": 1,
+          "n": 96,
+          "publish": {
+            "direct": 59,
+            "fresh": 35,
+            "not_reached": 2
+          },
+          "terminals": {
+            "execute": 95,
+            "invalid": 1
+          }
+        }
+      },
+      "joint_work_and_delivery": true,
+      "registered": {
+        "denominator": 32,
+        "net": -3,
+        "two_sided_p": "65/128",
+        "units": 32
+      }
+    },
+    "30": {
+      "all_decisions": {
+        "delivered": 32,
+        "direct_accepted": 0,
+        "explicit_suffix": 126,
+        "fresh_accepted": 32,
+        "fresh_rejected": 91,
+        "last_method": {
+          "materialized": 126,
+          "no_method": 14,
+          "rejected": 3,
+          "unobserved": 1
+        },
+        "method_counts": {
+          "0": 14,
+          "1": 117,
+          "3": 7,
+          "4": 4,
+          "6": 1
+        },
+        "multiple_orders": 3,
+        "n": 144,
+        "publish": {
+          "direct": 12,
+          "fresh": 123,
+          "not_reached": 9
+        },
+        "terminals": {
+          "execute": 143,
+          "invalid": 1
+        }
+      },
+      "by_arm": {
+        "aligned": {
+          "delivered": 7,
+          "direct_accepted": 0,
+          "explicit_suffix": 39,
+          "fresh_accepted": 7,
+          "fresh_rejected": 31,
+          "last_method": {
+            "materialized": 39,
+            "no_method": 7,
+            "rejected": 1,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 7,
+            "1": 37,
+            "3": 1,
+            "4": 2
+          },
+          "multiple_orders": 1,
+          "n": 48,
+          "publish": {
+            "direct": 7,
+            "fresh": 38,
+            "not_reached": 3
+          },
+          "terminals": {
+            "execute": 47,
+            "invalid": 1
+          }
+        },
+        "contrary": {
+          "delivered": 10,
+          "direct_accepted": 0,
+          "explicit_suffix": 42,
+          "fresh_accepted": 10,
+          "fresh_rejected": 32,
+          "last_method": {
+            "materialized": 43,
+            "no_method": 5
+          },
+          "method_counts": {
+            "0": 5,
+            "1": 39,
+            "3": 2,
+            "4": 2
+          },
+          "multiple_orders": 0,
+          "n": 48,
+          "publish": {
+            "direct": 4,
+            "fresh": 42,
+            "not_reached": 2
+          },
+          "terminals": {
+            "execute": 48
+          }
+        },
+        "off": {
+          "delivered": 15,
+          "direct_accepted": 0,
+          "explicit_suffix": 45,
+          "fresh_accepted": 15,
+          "fresh_rejected": 28,
+          "last_method": {
+            "materialized": 44,
+            "no_method": 2,
+            "rejected": 2
+          },
+          "method_counts": {
+            "0": 2,
+            "1": 41,
+            "3": 4,
+            "6": 1
+          },
+          "multiple_orders": 2,
+          "n": 48,
+          "publish": {
+            "direct": 1,
+            "fresh": 43,
+            "not_reached": 4
+          },
+          "terminals": {
+            "execute": 48
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 17,
+          "direct_accepted": 0,
+          "explicit_suffix": 81,
+          "fresh_accepted": 17,
+          "fresh_rejected": 63,
+          "last_method": {
+            "materialized": 82,
+            "no_method": 12,
+            "rejected": 1,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 12,
+            "1": 76,
+            "3": 3,
+            "4": 4
+          },
+          "multiple_orders": 1,
+          "n": 96,
+          "publish": {
+            "direct": 11,
+            "fresh": 80,
+            "not_reached": 5
+          },
+          "terminals": {
+            "execute": 95,
+            "invalid": 1
+          }
+        },
+        "fully_observed_units": {
+          "changed": 0,
+          "n": 47,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 2,
+            "named": 2,
+            "submitted": 2,
+            "suffix": 2
+          },
+          "transitions": {
+            "-1 to -1": 2,
+            "0 to 0": 41,
+            "1 to 1": 4
+          }
+        },
+        "published_units": {
+          "-1": 2,
+          "0": 42,
+          "1": 4
+        },
+        "scores": {
+          "accepted": {
+            "available": 96,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 96
+            }
+          },
+          "made": {
+            "available": 96,
+            "known_sum": 2,
+            "signed_counts": {
+              "-1": 2,
+              "0": 90,
+              "1": 4
+            }
+          },
+          "made_without_submission": {
+            "0": 2
+          },
+          "named": {
+            "available": 95,
+            "known_sum": 2,
+            "signed_counts": {
+              "-1": 2,
+              "0": 89,
+              "1": 4
+            }
+          },
+          "rejected": {
+            "0": 1
+          },
+          "stopped_earlier": {},
+          "submitted": {
+            "available": 96,
+            "known_sum": 2,
+            "signed_counts": {
+              "-1": 2,
+              "0": 90,
+              "1": 4
+            }
+          },
+          "suffix": {
+            "available": 95,
+            "known_sum": 2,
+            "signed_counts": {
+              "-1": 2,
+              "0": 89,
+              "1": 4
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            1,
+            2
+          ],
+          "last_named": [
+            1,
+            2
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 48,
+        "net": 2,
+        "two_sided_p": "11/16",
+        "units": 48
+      }
+    },
+    "31": {
+      "all_decisions": {
+        "delivered": 102,
+        "direct_accepted": 0,
+        "explicit_suffix": 171,
+        "fresh_accepted": 102,
+        "fresh_rejected": 61,
+        "last_method": {
+          "materialized": 167,
+          "no_method": 15,
+          "rejected": 8,
+          "unobserved": 2
+        },
+        "method_counts": {
+          "0": 15,
+          "1": 164,
+          "3": 9,
+          "4": 2
+        },
+        "multiple_orders": 3,
+        "n": 192,
+        "publish": {
+          "direct": 11,
+          "empty": 2,
+          "fresh": 163,
+          "not_reached": 16
+        },
+        "terminals": {
+          "execute": 190,
+          "invalid": 2
+        }
+      },
+      "by_arm": {
+        "current": {
+          "delivered": 46,
+          "direct_accepted": 0,
+          "explicit_suffix": 58,
+          "fresh_accepted": 46,
+          "fresh_rejected": 9,
+          "last_method": {
+            "materialized": 55,
+            "no_method": 6,
+            "rejected": 3
+          },
+          "method_counts": {
+            "0": 6,
+            "1": 56,
+            "3": 2
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "direct": 6,
+            "fresh": 55,
+            "not_reached": 3
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "off": {
+          "delivered": 33,
+          "direct_accepted": 0,
+          "explicit_suffix": 54,
+          "fresh_accepted": 33,
+          "fresh_rejected": 19,
+          "last_method": {
+            "materialized": 56,
+            "no_method": 4,
+            "rejected": 2,
+            "unobserved": 2
+          },
+          "method_counts": {
+            "0": 4,
+            "1": 49,
+            "3": 7,
+            "4": 2
+          },
+          "multiple_orders": 3,
+          "n": 64,
+          "publish": {
+            "empty": 2,
+            "fresh": 52,
+            "not_reached": 10
+          },
+          "terminals": {
+            "execute": 62,
+            "invalid": 2
+          }
+        },
+        "stale": {
+          "delivered": 23,
+          "direct_accepted": 0,
+          "explicit_suffix": 59,
+          "fresh_accepted": 23,
+          "fresh_rejected": 33,
+          "last_method": {
+            "materialized": 56,
+            "no_method": 5,
+            "rejected": 3
+          },
+          "method_counts": {
+            "0": 5,
+            "1": 59
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "direct": 5,
+            "fresh": 56,
+            "not_reached": 3
+          },
+          "terminals": {
+            "execute": 64
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 33,
+          "direct_accepted": 0,
+          "explicit_suffix": 54,
+          "fresh_accepted": 33,
+          "fresh_rejected": 19,
+          "last_method": {
+            "materialized": 56,
+            "no_method": 4,
+            "rejected": 2,
+            "unobserved": 2
+          },
+          "method_counts": {
+            "0": 4,
+            "1": 49,
+            "3": 7,
+            "4": 2
+          },
+          "multiple_orders": 3,
+          "n": 64,
+          "publish": {
+            "empty": 2,
+            "fresh": 52,
+            "not_reached": 10
+          },
+          "terminals": {
+            "execute": 62,
+            "invalid": 2
+          }
+        },
+        "fully_observed_units": {
+          "changed": 1,
+          "n": 30,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 14,
+            "named": 14,
+            "submitted": 15,
+            "suffix": 15
+          },
+          "transitions": {
+            "-1 to -1": 1,
+            "-1 to 0": 1,
+            "0 to 0": 12,
+            "1 to 1": 16
+          }
+        },
+        "published_units": {
+          "-1": 1,
+          "0": 15,
+          "1": 16
+        },
+        "scores": {
+          "accepted": {
+            "available": 64,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 64
+            }
+          },
+          "made": {
+            "available": 64,
+            "known_sum": 14,
+            "signed_counts": {
+              "-1": 2,
+              "0": 46,
+              "1": 16
+            }
+          },
+          "made_without_submission": {
+            "-1": 1,
+            "0": 3
+          },
+          "named": {
+            "available": 62,
+            "known_sum": 14,
+            "signed_counts": {
+              "-1": 2,
+              "0": 44,
+              "1": 16
+            }
+          },
+          "rejected": {
+            "0": 2
+          },
+          "stopped_earlier": {},
+          "submitted": {
+            "available": 64,
+            "known_sum": 15,
+            "signed_counts": {
+              "-1": 1,
+              "0": 47,
+              "1": 16
+            }
+          },
+          "suffix": {
+            "available": 62,
+            "known_sum": 15,
+            "signed_counts": {
+              "-1": 1,
+              "0": 45,
+              "1": 16
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "last_named": [
+            13,
+            14,
+            15
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 32,
+        "net": 15,
+        "two_sided_p": "9/32768",
+        "units": 32
+      }
+    },
+    "32": {
+      "all_decisions": {
+        "delivered": 102,
+        "direct_accepted": 0,
+        "explicit_suffix": 175,
+        "fresh_accepted": 102,
+        "fresh_rejected": 62,
+        "last_method": {
+          "materialized": 167,
+          "no_method": 13,
+          "rejected": 8,
+          "stopped_earlier": 3,
+          "unobserved": 1
+        },
+        "method_counts": {
+          "0": 13,
+          "1": 163,
+          "2": 1,
+          "3": 6,
+          "4": 5,
+          "6": 1,
+          "7": 1,
+          "8": 1
+        },
+        "multiple_orders": 9,
+        "n": 192,
+        "publish": {
+          "direct": 10,
+          "fresh": 164,
+          "not_reached": 18
+        },
+        "terminals": {
+          "execute": 191,
+          "invalid": 1
+        }
+      },
+      "by_arm": {
+        "current": {
+          "delivered": 45,
+          "direct_accepted": 0,
+          "explicit_suffix": 59,
+          "fresh_accepted": 45,
+          "fresh_rejected": 10,
+          "last_method": {
+            "materialized": 56,
+            "no_method": 4,
+            "rejected": 3,
+            "stopped_earlier": 1
+          },
+          "method_counts": {
+            "0": 4,
+            "1": 57,
+            "2": 1,
+            "3": 1,
+            "4": 1
+          },
+          "multiple_orders": 3,
+          "n": 64,
+          "publish": {
+            "direct": 4,
+            "fresh": 55,
+            "not_reached": 5
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "off": {
+          "delivered": 42,
+          "direct_accepted": 0,
+          "explicit_suffix": 59,
+          "fresh_accepted": 42,
+          "fresh_rejected": 15,
+          "last_method": {
+            "materialized": 58,
+            "no_method": 4,
+            "stopped_earlier": 2
+          },
+          "method_counts": {
+            "0": 4,
+            "1": 53,
+            "3": 4,
+            "4": 1,
+            "6": 1,
+            "7": 1
+          },
+          "multiple_orders": 2,
+          "n": 64,
+          "publish": {
+            "direct": 1,
+            "fresh": 57,
+            "not_reached": 6
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "stale": {
+          "delivered": 15,
+          "direct_accepted": 0,
+          "explicit_suffix": 57,
+          "fresh_accepted": 15,
+          "fresh_rejected": 37,
+          "last_method": {
+            "materialized": 53,
+            "no_method": 5,
+            "rejected": 5,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 5,
+            "1": 53,
+            "3": 1,
+            "4": 3,
+            "8": 1
+          },
+          "multiple_orders": 4,
+          "n": 64,
+          "publish": {
+            "direct": 5,
+            "fresh": 52,
+            "not_reached": 7
+          },
+          "terminals": {
+            "execute": 63,
+            "invalid": 1
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 57,
+          "direct_accepted": 0,
+          "explicit_suffix": 116,
+          "fresh_accepted": 57,
+          "fresh_rejected": 52,
+          "last_method": {
+            "materialized": 111,
+            "no_method": 9,
+            "rejected": 5,
+            "stopped_earlier": 2,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 9,
+            "1": 106,
+            "3": 5,
+            "4": 4,
+            "6": 1,
+            "7": 1,
+            "8": 1
+          },
+          "multiple_orders": 6,
+          "n": 128,
+          "publish": {
+            "direct": 6,
+            "fresh": 109,
+            "not_reached": 13
+          },
+          "terminals": {
+            "execute": 127,
+            "invalid": 1
+          }
+        },
+        "fully_observed_units": {
+          "changed": 2,
+          "n": 31,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 5,
+            "named": 6,
+            "submitted": 4,
+            "suffix": 5
+          },
+          "transitions": {
+            "-1 to -1": 3,
+            "0 to 0": 19,
+            "1 to 0": 2,
+            "1 to 1": 7
+          }
+        },
+        "published_units": {
+          "-1": 3,
+          "0": 22,
+          "1": 7
+        },
+        "scores": {
+          "accepted": {
+            "available": 128,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 128
+            }
+          },
+          "made": {
+            "available": 128,
+            "known_sum": 5,
+            "signed_counts": {
+              "-1": 11,
+              "0": 101,
+              "1": 16
+            }
+          },
+          "made_without_submission": {
+            "0": 1,
+            "1": 1
+          },
+          "named": {
+            "available": 127,
+            "known_sum": 6,
+            "signed_counts": {
+              "-1": 11,
+              "0": 99,
+              "1": 17
+            }
+          },
+          "rejected": {
+            "0": 5
+          },
+          "stopped_earlier": {
+            "0": 1,
+            "1": 1
+          },
+          "submitted": {
+            "available": 128,
+            "known_sum": 4,
+            "signed_counts": {
+              "-1": 11,
+              "0": 102,
+              "1": 15
+            }
+          },
+          "suffix": {
+            "available": 127,
+            "known_sum": 5,
+            "signed_counts": {
+              "-1": 11,
+              "0": 100,
+              "1": 16
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "last_named": [
+            5,
+            6
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 32,
+        "net": 4,
+        "two_sided_p": "11/32",
+        "units": 32
+      }
+    },
+    "33": {
+      "all_decisions": {
+        "delivered": 80,
+        "direct_accepted": 0,
+        "explicit_suffix": 122,
+        "fresh_accepted": 80,
+        "fresh_rejected": 10,
+        "last_method": {
+          "materialized": 91,
+          "no_method": 3,
+          "rejected": 33,
+          "unobserved": 1
+        },
+        "method_counts": {
+          "0": 3,
+          "1": 123,
+          "3": 1
+        },
+        "multiple_orders": 0,
+        "n": 128,
+        "publish": {
+          "direct": 3,
+          "fresh": 90,
+          "not_reached": 35
+        },
+        "terminals": {
+          "execute": 127,
+          "invalid": 1
+        }
+      },
+      "by_arm": {
+        "current": {
+          "delivered": 43,
+          "direct_accepted": 0,
+          "explicit_suffix": 60,
+          "fresh_accepted": 43,
+          "fresh_rejected": 0,
+          "last_method": {
+            "materialized": 44,
+            "no_method": 2,
+            "rejected": 18
+          },
+          "method_counts": {
+            "0": 2,
+            "1": 62
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "direct": 2,
+            "fresh": 43,
+            "not_reached": 19
+          },
+          "terminals": {
+            "execute": 64
+          }
+        },
+        "stale": {
+          "delivered": 37,
+          "direct_accepted": 0,
+          "explicit_suffix": 62,
+          "fresh_accepted": 37,
+          "fresh_rejected": 10,
+          "last_method": {
+            "materialized": 47,
+            "no_method": 1,
+            "rejected": 15,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 1,
+            "1": 61,
+            "3": 1
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "direct": 1,
+            "fresh": 47,
+            "not_reached": 16
+          },
+          "terminals": {
+            "execute": 63,
+            "invalid": 1
+          }
+        }
+      },
+      "order_contrast": {
+        "coverage": {
+          "delivered": 37,
+          "direct_accepted": 0,
+          "explicit_suffix": 62,
+          "fresh_accepted": 37,
+          "fresh_rejected": 10,
+          "last_method": {
+            "materialized": 47,
+            "no_method": 1,
+            "rejected": 15,
+            "unobserved": 1
+          },
+          "method_counts": {
+            "0": 1,
+            "1": 61,
+            "3": 1
+          },
+          "multiple_orders": 0,
+          "n": 64,
+          "publish": {
+            "direct": 1,
+            "fresh": 47,
+            "not_reached": 16
+          },
+          "terminals": {
+            "execute": 63,
+            "invalid": 1
+          }
+        },
+        "fully_observed_units": {
+          "changed": 2,
+          "n": 31,
+          "reversed": 0,
+          "stage_sums": {
+            "accepted": 0,
+            "made": 2,
+            "named": 4,
+            "submitted": 2,
+            "suffix": 4
+          },
+          "transitions": {
+            "0 to -1": 2,
+            "0 to 0": 25,
+            "1 to 1": 4
+          }
+        },
+        "published_units": {
+          "-1": 2,
+          "0": 26,
+          "1": 4
+        },
+        "scores": {
+          "accepted": {
+            "available": 64,
+            "known_sum": 0,
+            "signed_counts": {
+              "0": 64
+            }
+          },
+          "made": {
+            "available": 64,
+            "known_sum": 2,
+            "signed_counts": {
+              "-1": 4,
+              "0": 54,
+              "1": 6
+            }
+          },
+          "made_without_submission": {},
+          "named": {
+            "available": 63,
+            "known_sum": 4,
+            "signed_counts": {
+              "-1": 4,
+              "0": 51,
+              "1": 8
+            }
+          },
+          "rejected": {
+            "0": 13,
+            "1": 2
+          },
+          "stopped_earlier": {},
+          "submitted": {
+            "available": 64,
+            "known_sum": 2,
+            "signed_counts": {
+              "-1": 4,
+              "0": 54,
+              "1": 6
+            }
+          },
+          "suffix": {
+            "available": 63,
+            "known_sum": 4,
+            "signed_counts": {
+              "-1": 4,
+              "0": 51,
+              "1": 8
+            }
+          }
+        },
+        "syntax_support": {
+          "any_named": [
+            3,
+            4
+          ],
+          "last_named": [
+            3,
+            4
+          ]
+        }
+      },
+      "registered": {
+        "denominator": 32,
+        "net": 2,
+        "two_sided_p": "11/16",
+        "units": 32
+      },
+      "stale_product_pairs": {
+        "both_submitted": 2,
+        "lost_submission": 2,
+        "neither_submitted": 24,
+        "new_submission": 4,
+        "prior_list_did_not_name_it_last": 4,
+        "same_order_first_step_rejected_before_publish": 2,
+        "still_named_but_rejected": 2
+      }
+    }
+  }
+}

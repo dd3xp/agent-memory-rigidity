@@ -12,6 +12,8 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Three labels and paired tests](research/benchmark-results/identification-controls/order-labels/README.zh-CN.md) Given the remaining graph and delivery status, a shared three-symbol code for the final order is sufficient and minimal across these eight comparisons. With the order hidden, even revealing each exact net leaves six paired tests ambiguous.
 
+[From a named order to an actual submission](research/benchmark-results/identification-controls/order-stages/README.zh-CN.md) Across seven order-specific comparisons, scoring the last written operation instead of the submitted product changes six totals in magnitude. None reverses direction. Two apparent removals of an obsolete product in v33 came from rejection before the first computation could run.
+
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
 ### Can two workflows from the same past produce different choices?
