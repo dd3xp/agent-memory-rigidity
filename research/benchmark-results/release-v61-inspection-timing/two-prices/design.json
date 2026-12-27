@@ -1,0 +1,25 @@
+{
+  "budget": {
+    "calls": 0,
+    "decisions": 0
+  },
+  "kind": "Descriptive supplement defined after dispatch and before reading any held-out behavior. No added decisions, no new test, no changes to screens or schedules.",
+  "mask": "Retain only the within-price action-pair matrices and the registered distribution of signed writer totals (including number incomplete). Forget which rows at different prices belong together. Enumerate every compatible pairing and the exact set of possible triples of counts: facts-only yes against no, procedure-only yes against no, both yes. Validate that the private aggregate belongs. This bound is sharp for this specified view only, not for all financial data. No reconstruction of writer identities.",
+  "parent": "2d4f6e29b60aa158ee702493cdebe998ebdd1c71",
+  "question": "After the identical old advance, how often do the same histories inspect at loss 4 AND waive at loss 10? With free starts, how often do they inspect twice? Distinguish correct first choices from cheapest final bills.",
+  "readout": [
+    "For each exposure, require the first available action to minimize remaining cost at both prices. Mark missing if either action is missing, even if the other failed. Otherwise mark yes or no. No pooling the two starts.",
+    "Separately require the full pair of jobs to attain both optimal bills. Report non-completion separately. An attained double optimum requires two optimal first choices.",
+    "Rows facts, columns procedure. Keep both directions, missing and incomplete counts. In each arm report how often both initial choices were optimal but at least one bill failed to attain its floor, including incomplete jobs separately."
+  ],
+  "safeguards": "Use only verified final reports. With fewer than two histories publish no observed panels. Do not infer unobserved actions, causal price response, independence, an openness effect, a new decision threshold or a replacement for the primary endpoint.",
+  "sources": {
+    "research/benchmark-results/release-v61-inspection-timing/plan.json": "504d55654af2fac4dd0c42f3a82e3d7b94f9056b7823f6cc82aae928448dc390",
+    "research/benchmark-results/release-v61-inspection-timing/price-audit/design.json": "32aa3d108d8aa86f8697013c1a327a5b95dee67fa7e78b768b134e71d8d2ef02",
+    "research/protocols/inspection-timing-v61.json": "71c7104627e8222063ac1cf5718d07ebe0823812a4dc111d0d5780babce394a4",
+    "rigidity_benchmark/timing61_bill.py": "99f5b4cd0eea7c1d4c84cbd75b92e2026d3b507789bb761ef59d7f34e52b863a",
+    "rigidity_benchmark/timing61_score.py": "2184f3c71cad588d1075dcf3be78901bf8ac9379886a238fea706e5039a9eb3c"
+  },
+  "study": "release-v61-inspection-timing",
+  "unit": "One admitted writer. Keep the two tickets together. Consider each start separately, with facts and procedure matched across both prices on the same history."
+}
