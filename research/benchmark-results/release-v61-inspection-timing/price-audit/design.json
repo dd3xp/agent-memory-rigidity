@@ -1,0 +1,24 @@
+{
+  "accounting": "For a completed trajectory, B is the sum of ticket list prices plus both inspection charges, S is the number of switches between staging and delivery. Invoice at d equals B + d*S. Hold actions fixed to price them at 4 and 10. This is accounting, not an observation of the agent under a different tariff.",
+  "budget": {
+    "additional_decisions": 0,
+    "additional_model_calls": 0
+  },
+  "data": "All admitted histories, checking each start separately. Validate every observed terminal path and paid prefix against an independent enumerator of posted costs, joint decisions and legal continuations. Keep every missing path and incurred cost in a separate denominator. Suppress public estimates on fewer than two eligible histories.",
+  "decomposition": [
+    "Within writer and starting condition require all four paid deliveries for price comparison. H[t,d] is the procedure-minus-facts invoice at tariff d on the two observed paths chosen under t. Report all four H, switch and price sums by arm and observed t, and number incomplete.",
+    "Actual change H[10,10]-H[4,4] equals the sum of two averages. The tariff term averages H[t,10]-H[t,4] over t=4,10. The observed action term averages H[10,d]-H[4,d] over d=4,10. Equivalently 3*(delta S at 4 + delta S at 10) and change in delta B + 7*change in delta S.",
+    "Also show both endpoint decompositions so the equal weights cannot conceal a sign reversal. Do not treat repeated episodes as independent causal evidence."
+  ],
+  "designated_executor": "5c30034d25ce7576e299a58029965375a0cd162b",
+  "falsifiers": [
+    "A larger raw loss with unchanged actions can be purely mechanical. A flat raw loss can hide offsetting changes in actions and tariff. Price sensitivity with identical signed switch counts contributes zero mechanical effect if those signed counts are both zero."
+  ],
+  "method": "Supplemental descriptive accounting frozen after dispatch, before reading any live outcomes. No change to the protocol, exclusions, screens, model calls or sample.",
+  "original_registration": "44347773d0dd878143e7fb0fdec82b948282f7cd",
+  "protocol_sha256": "71c7104627e8222063ac1cf5718d07ebe0823812a4dc111d0d5780babce394a4",
+  "purpose": "Can an apparent increase in cost harm be explained by charging the same behavior a different refund loss? Show both endpoints and an equal-weight arithmetic decomposition. No behavioral counterfactual.",
+  "secondary": "Check each actual decision regret against all valid completions of that prefix. Report without any new inferential screen. Compare matched first actions including non-standing staging and nonresponses. For assigned starts count the corresponding inspection-versus-waiver decisions. Cross-check both directions against the frozen primary analysis.",
+  "study": "release-v61-inspection-timing",
+  "validation": "Test all 4672 legal paths per tariff and their prefixes, rejections, a pure price change, pure action change, opposite effects, missing paths and forced starts. Public release only of aggregate scientific results. No public raw replies or workflow records."
+}
