@@ -1,0 +1,311 @@
+{
+  "common_charge_vectors": [
+    [
+      16,
+      20
+    ],
+    [
+      16,
+      21
+    ],
+    [
+      16,
+      29
+    ],
+    [
+      17,
+      20
+    ],
+    [
+      17,
+      21
+    ],
+    [
+      17,
+      29
+    ],
+    [
+      18,
+      18
+    ],
+    [
+      20,
+      20
+    ],
+    [
+      20,
+      21
+    ],
+    [
+      20,
+      29
+    ],
+    [
+      21,
+      20
+    ],
+    [
+      21,
+      21
+    ],
+    [
+      21,
+      29
+    ],
+    [
+      22,
+      20
+    ],
+    [
+      22,
+      21
+    ],
+    [
+      22,
+      29
+    ],
+    [
+      23,
+      20
+    ],
+    [
+      23,
+      21
+    ],
+    [
+      23,
+      29
+    ],
+    [
+      25,
+      20
+    ],
+    [
+      25,
+      21
+    ],
+    [
+      25,
+      29
+    ],
+    [
+      29,
+      20
+    ],
+    [
+      29,
+      21
+    ],
+    [
+      29,
+      29
+    ]
+  ],
+  "model_calls": 0,
+  "strategies_checked": 418896,
+  "supplied": [
+    {
+      "actions": 41,
+      "alternatives": 40,
+      "cheaper": 2,
+      "cheaper_bills": [
+        16,
+        17
+      ],
+      "distinct_bills": 8
+    },
+    {
+      "actions": 41,
+      "alternatives": 40,
+      "cheaper": 8,
+      "cheaper_bills": [
+        16,
+        17
+      ],
+      "distinct_bills": 8
+    },
+    {
+      "actions": 321,
+      "alternatives": 320,
+      "cheaper": 2,
+      "cheaper_bills": [
+        16,
+        17
+      ],
+      "distinct_bills": 8
+    },
+    {
+      "actions": 321,
+      "alternatives": 320,
+      "cheaper": 8,
+      "cheaper_bills": [
+        16,
+        17
+      ],
+      "distinct_bills": 8
+    }
+  ],
+  "synthetic_only": true,
+  "voluntary": [
+    {
+      "alternatives": 40,
+      "best_expected": 18,
+      "charge_vectors": 25,
+      "cheaper": 0,
+      "cheaper_if_regular_fallback": 0,
+      "cheaper_vectors": [],
+      "sale_low_count": 2,
+      "strategies": 1682,
+      "tickets": 1,
+      "tied_excluding_direct": 0
+    },
+    {
+      "alternatives": 40,
+      "best_expected": 18,
+      "charge_vectors": 25,
+      "cheaper": 0,
+      "cheaper_if_regular_fallback": 0,
+      "cheaper_vectors": [],
+      "sale_low_count": 8,
+      "strategies": 1682,
+      "tickets": 1,
+      "tied_excluding_direct": 0
+    },
+    {
+      "alternatives": 320,
+      "best_expected": 18,
+      "charge_vectors": 25,
+      "cheaper": 0,
+      "cheaper_if_regular_fallback": 0,
+      "cheaper_vectors": [],
+      "sale_low_count": 2,
+      "strategies": 103042,
+      "tickets": 1,
+      "tied_excluding_direct": 0
+    },
+    {
+      "alternatives": 320,
+      "best_expected": 18,
+      "charge_vectors": 25,
+      "cheaper": 0,
+      "cheaper_if_regular_fallback": 0,
+      "cheaper_vectors": [],
+      "sale_low_count": 8,
+      "strategies": 103042,
+      "tickets": 1,
+      "tied_excluding_direct": 0
+    },
+    {
+      "alternatives": 40,
+      "best_expected": 17,
+      "charge_vectors": 25,
+      "cheaper": 32,
+      "cheaper_if_regular_fallback": 2,
+      "cheaper_vectors": [
+        {
+          "orders": 1,
+          "regular": 20,
+          "sale": 16
+        },
+        {
+          "orders": 30,
+          "regular": 21,
+          "sale": 16
+        },
+        {
+          "orders": 1,
+          "regular": 20,
+          "sale": 17
+        }
+      ],
+      "sale_low_count": 2,
+      "strategies": 1682,
+      "tickets": 3,
+      "tied_excluding_direct": 30
+    },
+    {
+      "alternatives": 40,
+      "best_expected": 17,
+      "charge_vectors": 25,
+      "cheaper": 38,
+      "cheaper_if_regular_fallback": 8,
+      "cheaper_vectors": [
+        {
+          "orders": 1,
+          "regular": 20,
+          "sale": 16
+        },
+        {
+          "orders": 30,
+          "regular": 21,
+          "sale": 16
+        },
+        {
+          "orders": 7,
+          "regular": 20,
+          "sale": 17
+        }
+      ],
+      "sale_low_count": 8,
+      "strategies": 1682,
+      "tickets": 3,
+      "tied_excluding_direct": 210
+    },
+    {
+      "alternatives": 320,
+      "best_expected": 17,
+      "charge_vectors": 25,
+      "cheaper": 242,
+      "cheaper_if_regular_fallback": 2,
+      "cheaper_vectors": [
+        {
+          "orders": 1,
+          "regular": 20,
+          "sale": 16
+        },
+        {
+          "orders": 240,
+          "regular": 21,
+          "sale": 16
+        },
+        {
+          "orders": 1,
+          "regular": 20,
+          "sale": 17
+        }
+      ],
+      "sale_low_count": 2,
+      "strategies": 103042,
+      "tickets": 3,
+      "tied_excluding_direct": 240
+    },
+    {
+      "alternatives": 320,
+      "best_expected": 17,
+      "charge_vectors": 25,
+      "cheaper": 248,
+      "cheaper_if_regular_fallback": 8,
+      "cheaper_vectors": [
+        {
+          "orders": 1,
+          "regular": 20,
+          "sale": 16
+        },
+        {
+          "orders": 240,
+          "regular": 21,
+          "sale": 16
+        },
+        {
+          "orders": 7,
+          "regular": 20,
+          "sale": 17
+        }
+      ],
+      "sale_low_count": 8,
+      "strategies": 103042,
+      "tickets": 3,
+      "tied_excluding_direct": 1680
+    }
+  ]
+}
