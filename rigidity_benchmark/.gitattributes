@@ -1,0 +1,3 @@
+# v54 registered SHA-256 values cover the original LF source bytes.
+breadth54_design.py text eol=lf
+pick_cheaper_additions.py text eol=lf

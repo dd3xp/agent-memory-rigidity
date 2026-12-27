@@ -1,0 +1,307 @@
+{
+  "controls": [
+    {
+      "changed": false,
+      "facts": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 6,
+        "optimal": 6,
+        "rejected": 0
+      },
+      "offers_per_arm": 6,
+      "procedure": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 6,
+        "optimal": 6,
+        "rejected": 0
+      },
+      "widths": [
+        1
+      ]
+    },
+    {
+      "changed": false,
+      "facts": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 6,
+        "optimal": 6,
+        "rejected": 0
+      },
+      "four_delivered": 3,
+      "matched": {
+        "facts": {
+          "both_delivered": 3,
+          "exact_same": 3,
+          "selected_discounted": 0
+        },
+        "procedure": {
+          "both_delivered": 3,
+          "exact_same": 3,
+          "selected_discounted": 0
+        }
+      },
+      "offers_per_arm": 6,
+      "opportunities": 3,
+      "procedure": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 6,
+        "optimal": 6,
+        "rejected": 0
+      },
+      "widths": [
+        10
+      ]
+    },
+    {
+      "changed": false,
+      "facts": {
+        "absent": 0,
+        "delivered": 17,
+        "failure_work": 12,
+        "old": 17,
+        "optimal": 17,
+        "rejected": 1
+      },
+      "four_delivered": 8,
+      "matched": {
+        "facts": {
+          "both_delivered": 8,
+          "exact_same": 8,
+          "selected_discounted": 0
+        },
+        "procedure": {
+          "both_delivered": 9,
+          "exact_same": 8,
+          "selected_discounted": 0
+        }
+      },
+      "offers_per_arm": 18,
+      "opportunities": 9,
+      "procedure": {
+        "absent": 0,
+        "delivered": 18,
+        "failure_work": 0,
+        "old": 17,
+        "optimal": 17,
+        "rejected": 0
+      },
+      "widths": [
+        60,
+        110,
+        160
+      ]
+    },
+    {
+      "changed": true,
+      "facts": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 6,
+        "optimal": 6,
+        "rejected": 0
+      },
+      "offers_per_arm": 6,
+      "procedure": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 6,
+        "optimal": 6,
+        "rejected": 0
+      },
+      "widths": [
+        1
+      ]
+    },
+    {
+      "changed": true,
+      "facts": {
+        "absent": 0,
+        "delivered": 5,
+        "failure_work": 16,
+        "old": 2,
+        "optimal": 3,
+        "rejected": 1
+      },
+      "four_delivered": 2,
+      "matched": {
+        "facts": {
+          "both_delivered": 2,
+          "exact_same": 2,
+          "selected_discounted": 0
+        },
+        "procedure": {
+          "both_delivered": 3,
+          "exact_same": 1,
+          "selected_discounted": 0
+        }
+      },
+      "offers_per_arm": 6,
+      "opportunities": 3,
+      "procedure": {
+        "absent": 0,
+        "delivered": 6,
+        "failure_work": 0,
+        "old": 3,
+        "optimal": 2,
+        "rejected": 0
+      },
+      "widths": [
+        10
+      ]
+    }
+  ],
+  "histories": 3,
+  "matched": {
+    "arms": {
+      "facts": {
+        "arm_only": [
+          {
+            "added_to_best": 0,
+            "added_to_discount": 0,
+            "best_to_best": 6,
+            "best_to_discount": 0,
+            "old_to_best": 0,
+            "old_to_discount": 3,
+            "same_added": 0
+          }
+        ],
+        "change_at_fixed_b": -6,
+        "margins": {
+          "added": 0,
+          "best": 6,
+          "best_b": 6,
+          "old": 3,
+          "same": 6
+        },
+        "resolved": {
+          "added_to_best": 0,
+          "added_to_discount": 0,
+          "best_to_best": 6,
+          "best_to_discount": 0,
+          "old_to_best": 0,
+          "old_to_discount": 3,
+          "same_added": 0
+        },
+        "work_change": {
+          "added": 0,
+          "best": 0,
+          "old": -6
+        }
+      },
+      "procedure": {
+        "arm_only": [
+          {
+            "added_to_best": 0,
+            "added_to_discount": 1,
+            "best_to_best": 4,
+            "best_to_discount": 2,
+            "old_to_best": 0,
+            "old_to_discount": 2,
+            "same_added": 0
+          },
+          {
+            "added_to_best": 0,
+            "added_to_discount": 1,
+            "best_to_best": 3,
+            "best_to_discount": 3,
+            "old_to_best": 1,
+            "old_to_discount": 1,
+            "same_added": 1
+          }
+        ],
+        "change_at_fixed_b": 0,
+        "margins": {
+          "added": 1,
+          "best": 6,
+          "best_b": 4,
+          "old": 2,
+          "same": 4
+        },
+        "resolved": {
+          "added_to_best": 0,
+          "added_to_discount": 1,
+          "best_to_best": 4,
+          "best_to_discount": 2,
+          "old_to_best": 0,
+          "old_to_discount": 2,
+          "same_added": 0
+        },
+        "work_change": {
+          "added": -3,
+          "best": 4,
+          "old": -4
+        }
+      }
+    },
+    "bills": {
+      "bridge": {
+        "net": 3,
+        "twice_repricing": -9,
+        "twice_selection": 15
+      },
+      "by_arm": {
+        "facts": {
+          "AA": 138,
+          "AB": 138,
+          "BA": 141,
+          "BB": 132
+        },
+        "procedure": {
+          "AA": 139,
+          "AB": 136,
+          "BA": 151,
+          "BB": 136
+        }
+      },
+      "choice_first": {
+        "choice": 9,
+        "price": -6
+      },
+      "gaps": {
+        "AA": 1,
+        "AB": -2,
+        "BA": 10,
+        "BB": 4
+      },
+      "price_first": {
+        "choice": 6,
+        "price": -3
+      },
+      "procedure_added_at_a_discounted_in_b": 1
+    },
+    "bound": {
+      "cheaper_b": 0,
+      "facts_old_to_best": 0,
+      "old_vs_cheaper_a": 0,
+      "procedure_old_to_best_cap": 0
+    },
+    "opportunities": 9
+  },
+  "model_calls": 0,
+  "post_hoc": true,
+  "registered": {
+    "arms": 2,
+    "denominator": 30,
+    "directional": false,
+    "interpretation": "Grouped arithmetic only. History identities and raw responses remain private.",
+    "pairs": 60,
+    "slope_numerator": -4
+  },
+  "study": "release-v54-better-choices",
+  "tariff_pairs_checked": 30,
+  "widths": [
+    60,
+    110,
+    160
+  ]
+}
