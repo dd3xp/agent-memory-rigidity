@@ -1,0 +1,968 @@
+{
+  "coverage": {
+    "directed_goals": 32,
+    "files": 16,
+    "histories": 8,
+    "per_execution_minimum": 12288,
+    "per_execution_prefix": 13056,
+    "shared_baseline": 32
+  },
+  "current": {
+    "arms": {
+      "A": {
+        "absent_status": {
+          "read": 2
+        },
+        "by_product": {
+          "J": 0,
+          "N": 2,
+          "O": 1,
+          "T": 29
+        },
+        "commands": 154,
+        "delivered_work": 417792,
+        "efficient": 27,
+        "failed_work": 35840,
+        "first_rejections": 0,
+        "n": 32,
+        "paid": 453632,
+        "prefix": 417792,
+        "terminal": {
+          "published": 29,
+          "read": 2,
+          "rejected": 1
+        },
+        "total": 871424
+      },
+      "B": {
+        "absent_status": {
+          "rejected": 3
+        },
+        "by_product": {
+          "J": 0,
+          "N": 3,
+          "O": 0,
+          "T": 29
+        },
+        "commands": 126,
+        "delivered_work": 356352,
+        "efficient": 29,
+        "failed_work": 0,
+        "first_rejections": 3,
+        "n": 32,
+        "paid": 356352,
+        "prefix": 417792,
+        "terminal": {
+          "published": 29,
+          "rejected": 3
+        },
+        "total": 774144
+      },
+      "C": {
+        "absent_status": {
+          "materialized": 1,
+          "rejected": 7
+        },
+        "by_product": {
+          "J": 0,
+          "N": 8,
+          "O": 0,
+          "T": 24
+        },
+        "commands": 112,
+        "delivered_work": 294912,
+        "efficient": 24,
+        "failed_work": 12288,
+        "first_rejections": 7,
+        "n": 32,
+        "paid": 307200,
+        "prefix": 417792,
+        "terminal": {
+          "materialized": 1,
+          "published": 24,
+          "rejected": 7
+        },
+        "total": 724992
+      },
+      "D": {
+        "absent_status": {
+          "rejected": 11
+        },
+        "by_product": {
+          "J": 0,
+          "N": 11,
+          "O": 2,
+          "T": 19
+        },
+        "commands": 90,
+        "delivered_work": 233472,
+        "efficient": 19,
+        "failed_work": 0,
+        "first_rejections": 13,
+        "n": 32,
+        "paid": 233472,
+        "prefix": 417792,
+        "terminal": {
+          "published": 19,
+          "rejected": 13
+        },
+        "total": 651264
+      }
+    },
+    "contrasts": {
+      "J": {
+        "control_change": {
+          "decreases": 0,
+          "increases": 0,
+          "negative": 0,
+          "net": 0,
+          "positive": 0,
+          "unchanged": 32
+        },
+        "earlier": {
+          "decreases": 0,
+          "increases": 0,
+          "negative": 0,
+          "net": 0,
+          "positive": 0,
+          "unchanged": 32
+        },
+        "later": {
+          "decreases": 0,
+          "increases": 0,
+          "negative": 0,
+          "net": 0,
+          "positive": 0,
+          "unchanged": 32
+        },
+        "note_change": {
+          "decreases": 0,
+          "increases": 0,
+          "negative": 0,
+          "net": 0,
+          "positive": 0,
+          "unchanged": 32
+        },
+        "reduction": {
+          "decreases": 0,
+          "increases": 0,
+          "negative": 0,
+          "net": 0,
+          "positive": 0,
+          "unchanged": 32
+        }
+      },
+      "T": {
+        "control_change": {
+          "decreases": 8,
+          "increases": 3,
+          "negative": 8,
+          "net": -5,
+          "positive": 3,
+          "unchanged": 21
+        },
+        "earlier": {
+          "decreases": 3,
+          "increases": 3,
+          "negative": 3,
+          "net": 0,
+          "positive": 3,
+          "unchanged": 26
+        },
+        "later": {
+          "decreases": 10,
+          "increases": 5,
+          "negative": 10,
+          "net": -5,
+          "positive": 5,
+          "unchanged": 17
+        },
+        "note_change": {
+          "decreases": 3,
+          "increases": 13,
+          "negative": 3,
+          "net": 10,
+          "positive": 13,
+          "unchanged": 16
+        },
+        "reduction": {
+          "decreases": 8,
+          "increases": 13,
+          "negative": 8,
+          "net": 5,
+          "positive": 12,
+          "unchanged": 12
+        }
+      },
+      "work": {
+        "control_change": {
+          "decreases": 147456,
+          "increases": 1024,
+          "negative": 9,
+          "net": -146432,
+          "positive": 2,
+          "unchanged": 21
+        },
+        "earlier": {
+          "decreases": 98304,
+          "increases": 1024,
+          "negative": 4,
+          "net": -97280,
+          "positive": 2,
+          "unchanged": 26
+        },
+        "later": {
+          "decreases": 122880,
+          "increases": 49152,
+          "negative": 10,
+          "net": -73728,
+          "positive": 4,
+          "unchanged": 18
+        },
+        "note_change": {
+          "decreases": 36864,
+          "increases": 159744,
+          "negative": 3,
+          "net": 122880,
+          "positive": 13,
+          "unchanged": 16
+        },
+        "reduction": {
+          "decreases": 135168,
+          "increases": 111616,
+          "negative": 8,
+          "net": -23552,
+          "positive": 11,
+          "unchanged": 13
+        }
+      }
+    },
+    "subsets": {
+      "ABJT": {
+        "files": 0,
+        "histories": 0,
+        "n": 0,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          }
+        }
+      },
+      "ABTJ": {
+        "files": 0,
+        "histories": 0,
+        "n": 0,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          }
+        }
+      },
+      "CDJT": {
+        "files": 0,
+        "histories": 0,
+        "n": 0,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          }
+        }
+      },
+      "CDTJ": {
+        "files": 0,
+        "histories": 0,
+        "n": 0,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          }
+        }
+      }
+    },
+    "transitions": {
+      "AB": {
+        "J": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 2
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 1
+        },
+        "T": {
+          "J": 0,
+          "N": 3,
+          "O": 0,
+          "T": 26
+        }
+      },
+      "AC": {
+        "J": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 2
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 1
+        },
+        "T": {
+          "J": 0,
+          "N": 8,
+          "O": 0,
+          "T": 21
+        }
+      },
+      "BD": {
+        "J": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 3
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "T": {
+          "J": 0,
+          "N": 11,
+          "O": 2,
+          "T": 16
+        }
+      },
+      "CD": {
+        "J": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 0,
+          "N": 2,
+          "O": 1,
+          "T": 5
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "T": {
+          "J": 0,
+          "N": 9,
+          "O": 1,
+          "T": 14
+        }
+      }
+    }
+  },
+  "stale": {
+    "arms": {
+      "A": {
+        "absent_status": {
+          "read": 2
+        },
+        "by_product": {
+          "J": 0,
+          "N": 2,
+          "O": 1,
+          "T": 29
+        },
+        "commands": 154,
+        "delivered_work": 417792,
+        "efficient": 27,
+        "failed_work": 35840,
+        "first_rejections": 0,
+        "n": 32,
+        "paid": 453632,
+        "prefix": 417792,
+        "terminal": {
+          "published": 29,
+          "read": 2,
+          "rejected": 1
+        },
+        "total": 871424
+      },
+      "B": {
+        "absent_status": {
+          "materialized": 1,
+          "rejected": 3
+        },
+        "by_product": {
+          "J": 14,
+          "N": 4,
+          "O": 2,
+          "T": 12
+        },
+        "commands": 130,
+        "delivered_work": 150528,
+        "efficient": 10,
+        "failed_work": 210432,
+        "first_rejections": 3,
+        "n": 32,
+        "paid": 360960,
+        "prefix": 417792,
+        "terminal": {
+          "materialized": 1,
+          "published": 12,
+          "rejected": 19
+        },
+        "total": 778752
+      },
+      "C": {
+        "absent_status": {
+          "invalid": 1,
+          "rejected": 8
+        },
+        "by_product": {
+          "J": 4,
+          "N": 9,
+          "O": 0,
+          "T": 19
+        },
+        "commands": 112,
+        "delivered_work": 233472,
+        "efficient": 19,
+        "failed_work": 73728,
+        "first_rejections": 8,
+        "n": 32,
+        "paid": 307200,
+        "prefix": 417792,
+        "terminal": {
+          "invalid": 1,
+          "published": 19,
+          "rejected": 12
+        },
+        "total": 724992
+      },
+      "D": {
+        "absent_status": {
+          "rejected": 7
+        },
+        "by_product": {
+          "J": 6,
+          "N": 7,
+          "O": 1,
+          "T": 18
+        },
+        "commands": 109,
+        "delivered_work": 221184,
+        "efficient": 18,
+        "failed_work": 73728,
+        "first_rejections": 8,
+        "n": 32,
+        "paid": 294912,
+        "prefix": 417792,
+        "terminal": {
+          "published": 18,
+          "rejected": 14
+        },
+        "total": 712704
+      }
+    },
+    "contrasts": {
+      "J": {
+        "control_change": {
+          "decreases": 0,
+          "increases": 4,
+          "negative": 0,
+          "net": 4,
+          "positive": 4,
+          "unchanged": 28
+        },
+        "earlier": {
+          "decreases": 0,
+          "increases": 14,
+          "negative": 0,
+          "net": 14,
+          "positive": 14,
+          "unchanged": 18
+        },
+        "later": {
+          "decreases": 2,
+          "increases": 4,
+          "negative": 2,
+          "net": 2,
+          "positive": 4,
+          "unchanged": 26
+        },
+        "note_change": {
+          "decreases": 5,
+          "increases": 13,
+          "negative": 5,
+          "net": 8,
+          "positive": 13,
+          "unchanged": 14
+        },
+        "reduction": {
+          "decreases": 3,
+          "increases": 15,
+          "negative": 3,
+          "net": 12,
+          "positive": 15,
+          "unchanged": 14
+        }
+      },
+      "T": {
+        "control_change": {
+          "decreases": 13,
+          "increases": 3,
+          "negative": 13,
+          "net": -10,
+          "positive": 3,
+          "unchanged": 16
+        },
+        "earlier": {
+          "decreases": 18,
+          "increases": 1,
+          "negative": 18,
+          "net": -17,
+          "positive": 1,
+          "unchanged": 13
+        },
+        "later": {
+          "decreases": 5,
+          "increases": 4,
+          "negative": 5,
+          "net": -1,
+          "positive": 4,
+          "unchanged": 23
+        },
+        "note_change": {
+          "decreases": 11,
+          "increases": 5,
+          "negative": 11,
+          "net": -6,
+          "positive": 5,
+          "unchanged": 16
+        },
+        "reduction": {
+          "decreases": 20,
+          "increases": 4,
+          "negative": 16,
+          "net": -16,
+          "positive": 4,
+          "unchanged": 12
+        }
+      },
+      "work": {
+        "control_change": {
+          "decreases": 172032,
+          "increases": 25600,
+          "negative": 10,
+          "net": -146432,
+          "positive": 3,
+          "unchanged": 19
+        },
+        "earlier": {
+          "decreases": 96768,
+          "increases": 4096,
+          "negative": 5,
+          "net": -92672,
+          "positive": 4,
+          "unchanged": 23
+        },
+        "later": {
+          "decreases": 73728,
+          "increases": 61440,
+          "negative": 5,
+          "net": -12288,
+          "positive": 5,
+          "unchanged": 22
+        },
+        "note_change": {
+          "decreases": 24576,
+          "increases": 90624,
+          "negative": 2,
+          "net": 66048,
+          "positive": 10,
+          "unchanged": 20
+        },
+        "reduction": {
+          "decreases": 132096,
+          "increases": 51712,
+          "negative": 8,
+          "net": -80384,
+          "positive": 7,
+          "unchanged": 17
+        }
+      }
+    },
+    "subsets": {
+      "ABJT": {
+        "files": 0,
+        "histories": 0,
+        "n": 0,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          }
+        }
+      },
+      "ABTJ": {
+        "files": 12,
+        "histories": 5,
+        "n": 12,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 2,
+            "O": 0,
+            "T": 4
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 1,
+            "N": 1,
+            "O": 0,
+            "T": 4
+          }
+        }
+      },
+      "CDJT": {
+        "files": 0,
+        "histories": 0,
+        "n": 0,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          }
+        }
+      },
+      "CDTJ": {
+        "files": 3,
+        "histories": 2,
+        "n": 3,
+        "other_context": {
+          "J": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "N": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "O": {
+            "J": 0,
+            "N": 0,
+            "O": 0,
+            "T": 0
+          },
+          "T": {
+            "J": 1,
+            "N": 0,
+            "O": 0,
+            "T": 2
+          }
+        }
+      }
+    },
+    "transitions": {
+      "AB": {
+        "J": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 2,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 1
+        },
+        "T": {
+          "J": 12,
+          "N": 4,
+          "O": 2,
+          "T": 11
+        }
+      },
+      "AC": {
+        "J": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 2
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 1
+        },
+        "T": {
+          "J": 4,
+          "N": 9,
+          "O": 0,
+          "T": 16
+        }
+      },
+      "BD": {
+        "J": {
+          "J": 1,
+          "N": 3,
+          "O": 0,
+          "T": 10
+        },
+        "N": {
+          "J": 1,
+          "N": 2,
+          "O": 0,
+          "T": 1
+        },
+        "O": {
+          "J": 1,
+          "N": 1,
+          "O": 0,
+          "T": 0
+        },
+        "T": {
+          "J": 3,
+          "N": 1,
+          "O": 1,
+          "T": 7
+        }
+      },
+      "CD": {
+        "J": {
+          "J": 2,
+          "N": 2,
+          "O": 0,
+          "T": 0
+        },
+        "N": {
+          "J": 1,
+          "N": 4,
+          "O": 0,
+          "T": 4
+        },
+        "O": {
+          "J": 0,
+          "N": 0,
+          "O": 0,
+          "T": 0
+        },
+        "T": {
+          "J": 3,
+          "N": 1,
+          "O": 1,
+          "T": 14
+        }
+      }
+    }
+  },
+  "unique": {
+    "absent_status": {
+      "invalid": 1,
+      "materialized": 2,
+      "read": 2,
+      "rejected": 39
+    },
+    "by_product": {
+      "J": 24,
+      "N": 44,
+      "O": 6,
+      "T": 150
+    },
+    "commands": 833,
+    "delivered_work": 1907712,
+    "efficient": 146,
+    "failed_work": 406016,
+    "first_rejections": 42,
+    "n": 224,
+    "paid": 2313728,
+    "prefix": 2924544,
+    "terminal": {
+      "invalid": 1,
+      "materialized": 2,
+      "published": 150,
+      "read": 2,
+      "rejected": 69
+    },
+    "total": 5238272
+  }
+}
