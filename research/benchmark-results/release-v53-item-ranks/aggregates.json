@@ -1,0 +1,1016 @@
+{
+  "admissions": 3,
+  "changed": {
+    "by_width": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "changed": true,
+    "denominator": 12,
+    "floor": false,
+    "increasing": [
+      false,
+      false
+    ],
+    "numerator": 1,
+    "old_differences": [
+      0,
+      1
+    ],
+    "partition": {
+      "old_vs_cheaper": [
+        0,
+        1
+      ],
+      "old_vs_failure": [
+        0,
+        0
+      ]
+    },
+    "signs": {
+      "negative": 0,
+      "positive": 1,
+      "tied": 2
+    },
+    "slope_denominator": 30,
+    "slope_difference": -3,
+    "transitions": {
+      "facts": {
+        "kept": 0,
+        "left": 0,
+        "neither": 12,
+        "returned": 0
+      },
+      "procedure": {
+        "kept": 0,
+        "left": 0,
+        "neither": 11,
+        "returned": 1
+      }
+    }
+  },
+  "directional": false,
+  "displays": [
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 12,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 144,
+        "local_other": 0,
+        "lower": 0,
+        "old": 12,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 12,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "interior": false,
+      "joint": 12,
+      "joint_gap": 0,
+      "joint_ties": 12,
+      "n": 12,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 12,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 144,
+        "local_other": 0,
+        "lower": 0,
+        "old": 12,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 12,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      }
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 11,
+        "delivered_work": 132,
+        "excess": 0,
+        "failure_work": 12,
+        "joint_work": 132,
+        "local_other": 0,
+        "lower": 0,
+        "old": 11,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 11,
+        "rejected": 1,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "interior": true,
+      "joint": 11,
+      "joint_gap": 0,
+      "joint_ties": 11,
+      "n": 12,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 12,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 132,
+        "local_other": 0,
+        "lower": 0,
+        "old": 12,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 1,
+        "only": 1,
+        "optimal": 12,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      }
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 3,
+        "absent": 0,
+        "delivered": 12,
+        "delivered_work": 150,
+        "excess": 6,
+        "failure_work": 0,
+        "joint_work": 150,
+        "local_other": 0,
+        "lower": 4,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 9,
+        "rejected": 0,
+        "remote": 12,
+        "remote_optimal": 9
+      },
+      "interior": false,
+      "joint": 12,
+      "joint_gap": 14,
+      "joint_ties": 7,
+      "n": 12,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 2,
+        "absent": 0,
+        "delivered": 12,
+        "delivered_work": 164,
+        "excess": 20,
+        "failure_work": 0,
+        "joint_work": 164,
+        "local_other": 2,
+        "lower": 1,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 8,
+        "rejected": 0,
+        "remote": 10,
+        "remote_optimal": 8
+      }
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 2,
+        "absent": 0,
+        "delivered": 11,
+        "delivered_work": 136,
+        "excess": 4,
+        "failure_work": 12,
+        "joint_work": 136,
+        "local_other": 0,
+        "lower": 4,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 9,
+        "rejected": 1,
+        "remote": 11,
+        "remote_optimal": 9
+      },
+      "interior": true,
+      "joint": 11,
+      "joint_gap": 20,
+      "joint_ties": 5,
+      "n": 12,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 3,
+        "absent": 0,
+        "delivered": 12,
+        "delivered_work": 170,
+        "excess": 26,
+        "failure_work": 0,
+        "joint_work": 156,
+        "local_other": 1,
+        "lower": 2,
+        "old": 1,
+        "old_vs_cheaper": 1,
+        "old_vs_miss": 0,
+        "only": 1,
+        "optimal": 7,
+        "rejected": 0,
+        "remote": 10,
+        "remote_optimal": 7
+      }
+    }
+  ],
+  "pairs": 60,
+  "profiles": [
+    {
+      "changed": false,
+      "counts": {
+        "facts": {
+          "local_0": 0,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 12,
+          "miss": 0,
+          "remote": 0
+        },
+        "procedure": {
+          "local_0": 0,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 12,
+          "miss": 0,
+          "remote": 0
+        }
+      },
+      "interior": false,
+      "joint": 12,
+      "joint_excess": {
+        "facts": [
+          0,
+          0,
+          0
+        ],
+        "procedure": [
+          0,
+          0,
+          0
+        ]
+      },
+      "n": 12,
+      "paid_gap": 0,
+      "signed_parts": {
+        "local_items": 0,
+        "region": 0,
+        "remote_price": 0
+      }
+    },
+    {
+      "changed": false,
+      "counts": {
+        "facts": {
+          "local_0": 0,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 11,
+          "miss": 1,
+          "remote": 0
+        },
+        "procedure": {
+          "local_0": 0,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 12,
+          "miss": 0,
+          "remote": 0
+        }
+      },
+      "interior": true,
+      "joint": 11,
+      "joint_excess": {
+        "facts": [
+          0,
+          0,
+          0
+        ],
+        "procedure": [
+          0,
+          0,
+          0
+        ]
+      },
+      "n": 12,
+      "paid_gap": 0,
+      "signed_parts": {
+        "local_items": 0,
+        "region": 0,
+        "remote_price": 0
+      }
+    },
+    {
+      "changed": true,
+      "counts": {
+        "facts": {
+          "local_0": 0,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 0,
+          "miss": 0,
+          "remote": 12
+        },
+        "procedure": {
+          "local_0": 2,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 0,
+          "miss": 0,
+          "remote": 10
+        }
+      },
+      "interior": false,
+      "joint": 12,
+      "joint_excess": {
+        "facts": [
+          0,
+          0,
+          6
+        ],
+        "procedure": [
+          12,
+          0,
+          8
+        ]
+      },
+      "n": 12,
+      "paid_gap": 14,
+      "signed_parts": {
+        "local_items": 0,
+        "region": 12,
+        "remote_price": 2
+      }
+    },
+    {
+      "changed": true,
+      "counts": {
+        "facts": {
+          "local_0": 0,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 0,
+          "miss": 1,
+          "remote": 11
+        },
+        "procedure": {
+          "local_0": 1,
+          "local_1": 0,
+          "local_2": 0,
+          "local_3": 1,
+          "miss": 0,
+          "remote": 10
+        }
+      },
+      "interior": true,
+      "joint": 11,
+      "joint_excess": {
+        "facts": [
+          0,
+          0,
+          4
+        ],
+        "procedure": [
+          12,
+          6,
+          6
+        ]
+      },
+      "n": 12,
+      "paid_gap": 20,
+      "signed_parts": {
+        "local_items": 6,
+        "region": 12,
+        "remote_price": 2
+      }
+    }
+  ],
+  "slopes": [
+    {
+      "adjacent": [
+        0,
+        0,
+        0
+      ],
+      "changed": false,
+      "denominator": 30,
+      "interior": false,
+      "n": 3,
+      "negative": 0,
+      "numerator": 0,
+      "positive": 0,
+      "tied": 3,
+      "totals": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "adjacent": [
+        0,
+        0,
+        1
+      ],
+      "changed": false,
+      "denominator": 30,
+      "interior": true,
+      "n": 3,
+      "negative": 0,
+      "numerator": 3,
+      "positive": 1,
+      "tied": 2,
+      "totals": [
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "adjacent": [
+        0,
+        0,
+        0
+      ],
+      "changed": true,
+      "denominator": 30,
+      "interior": false,
+      "n": 3,
+      "negative": 0,
+      "numerator": 0,
+      "positive": 0,
+      "tied": 3,
+      "totals": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "adjacent": [
+        -1,
+        0,
+        0
+      ],
+      "changed": true,
+      "denominator": 30,
+      "interior": true,
+      "n": 3,
+      "negative": 1,
+      "numerator": -3,
+      "positive": 0,
+      "tied": 2,
+      "totals": [
+        1,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "stable": {
+    "by_width": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "changed": false,
+    "denominator": 12,
+    "floor": false,
+    "increasing": [
+      false,
+      true
+    ],
+    "numerator": 1,
+    "old_differences": [
+      0,
+      1
+    ],
+    "partition": {},
+    "signs": {
+      "negative": 0,
+      "positive": 1,
+      "tied": 2
+    },
+    "slope_denominator": 30,
+    "slope_difference": 3,
+    "transitions": {
+      "facts": {
+        "kept": 11,
+        "left": 1,
+        "neither": 0,
+        "returned": 0
+      },
+      "procedure": {
+        "kept": 12,
+        "left": 0,
+        "neither": 0,
+        "returned": 0
+      }
+    }
+  },
+  "widths": [
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 5,
+        "delivered_work": 60,
+        "excess": 0,
+        "failure_work": 22,
+        "joint_work": 60,
+        "local_other": 0,
+        "lower": 0,
+        "old": 5,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 5,
+        "rejected": 1,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 5,
+      "joint_gap": 0,
+      "joint_ties": 5,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 60,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 1,
+        "only": 1,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "width": 1
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 6,
+      "joint_gap": 0,
+      "joint_ties": 6,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "width": 10
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 6,
+      "joint_gap": 0,
+      "joint_ties": 6,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "width": 60
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 6,
+      "joint_gap": 0,
+      "joint_ties": 6,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "width": 110
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 5,
+        "delivered_work": 60,
+        "excess": 0,
+        "failure_work": 12,
+        "joint_work": 60,
+        "local_other": 0,
+        "lower": 0,
+        "old": 5,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 5,
+        "rejected": 1,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 5,
+      "joint_gap": 0,
+      "joint_ties": 5,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 60,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 1,
+        "only": 1,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "width": 160
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 144,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 6,
+      "joint_gap": 0,
+      "joint_ties": 6,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 144,
+        "local_other": 0,
+        "lower": 0,
+        "old": 6,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "width": 1
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 72,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 72,
+        "local_other": 0,
+        "lower": 3,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 6,
+        "remote_optimal": 6
+      },
+      "joint": 6,
+      "joint_gap": 24,
+      "joint_ties": 3,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 96,
+        "excess": 24,
+        "failure_work": 0,
+        "joint_work": 96,
+        "local_other": 2,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 1,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 3
+      },
+      "width": 10
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "delivered": 5,
+        "delivered_work": 60,
+        "excess": 0,
+        "failure_work": 12,
+        "joint_work": 60,
+        "local_other": 0,
+        "lower": 2,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 5,
+        "rejected": 1,
+        "remote": 5,
+        "remote_optimal": 5
+      },
+      "joint": 5,
+      "joint_gap": 8,
+      "joint_ties": 3,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 2,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 82,
+        "excess": 10,
+        "failure_work": 0,
+        "joint_work": 68,
+        "local_other": 1,
+        "lower": 0,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 1,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 5,
+        "remote_optimal": 3
+      },
+      "width": 60
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 1,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 74,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 74,
+        "local_other": 0,
+        "lower": 2,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 5,
+        "rejected": 0,
+        "remote": 6,
+        "remote_optimal": 5
+      },
+      "joint": 6,
+      "joint_gap": 6,
+      "joint_ties": 4,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 2,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 80,
+        "excess": 8,
+        "failure_work": 0,
+        "joint_work": 80,
+        "local_other": 0,
+        "lower": 0,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 4,
+        "rejected": 0,
+        "remote": 6,
+        "remote_optimal": 4
+      },
+      "width": 110
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 4,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 80,
+        "excess": 8,
+        "failure_work": 0,
+        "joint_work": 80,
+        "local_other": 0,
+        "lower": 1,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 6,
+        "remote_optimal": 2
+      },
+      "joint": 6,
+      "joint_gap": -4,
+      "joint_ties": 2,
+      "n": 6,
+      "neither": 0,
+      "procedure": {
+        "above_ten": 1,
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 76,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 76,
+        "local_other": 0,
+        "lower": 3,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_miss": 0,
+        "only": 0,
+        "optimal": 5,
+        "rejected": 0,
+        "remote": 6,
+        "remote_optimal": 5
+      },
+      "width": 160
+    }
+  ]
+}

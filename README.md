@@ -20,6 +20,10 @@ Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback
 
 ### Can a larger solution set reveal costly repetition?
 
+[Can the most expensive items make reuse too easy to avoid?](research/benchmark-results/release-v53-item-ranks/REPORT.zh-CN.md) · [Registered comparison](research/protocols/item-ranks-v53.json) · [Anonymous counts](research/benchmark-results/release-v53-item-ranks/aggregates.json)
+
+Three new Gemini 3.5 Flash-Lite histories faced two price displays that preserved the cost of every feasible combination. The only extra use of the expensive old choice occurred at ten solutions. One history had a positive display interaction and two tied, below the registered two-history criterion. The workflow arm delivered 24 of 24 repriced open orders versus 23 for facts alone. On joint deliveries its total cost gaps at 10, 60, 110 and 160 solutions were +24, +8, +6 and −4 units.
+
 [Three-component orders](research/benchmark-results/release-v52-three-picks/REPORT.zh-CN.md) · [Anonymous counts](research/benchmark-results/release-v52-three-picks/aggregates.json) · [Grouped checks](research/benchmark-results/release-v52-three-picks/check_tables.py)
 
 Three new histories faced the same selection task with 1, 10, 60, 110 or 160 valid combinations. After repricing, both arms abandoned the old combination on all 24 open orders. The workflow arm delivered two more orders. On the 22 joint deliveries, it spent 12 extra units in total, all of the net difference at ten solutions. Each arm used a solution beyond the original ten on 11/18 wider repriced orders. The pilot met its feasibility criteria. Old-choice reuse reached zero even at ten, leaving no observed gradient.
