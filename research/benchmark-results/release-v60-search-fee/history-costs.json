@@ -1,0 +1,29 @@
+{
+  "both_cheaper": 0,
+  "both_costlier": 2,
+  "both_tied": 1,
+  "cost_difference": {
+    "leave_one_out_max": 52,
+    "leave_one_out_min": 30,
+    "negative": 2,
+    "net": 42,
+    "positive": 5,
+    "zero": 1
+  },
+  "direct_difference": {
+    "leave_one_out_max": 6,
+    "leave_one_out_min": 3,
+    "negative": 2,
+    "net": 5,
+    "positive": 5,
+    "zero": 1
+  },
+  "fees": [
+    2,
+    10
+  ],
+  "histories": 8,
+  "one_differed": 5,
+  "opposed": 0,
+  "post_hoc": true
+}

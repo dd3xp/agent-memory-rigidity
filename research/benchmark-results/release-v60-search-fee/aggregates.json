@@ -1,0 +1,319 @@
+{
+  "candidates": 8,
+  "cells": {
+    "gate-changed-10": {
+      "facts": {
+        "cheaper": 5,
+        "completed_cost": 262,
+        "delivery": 8,
+        "direct": 3,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 5,
+        "old_after_lookup": 0,
+        "opening_loss": 6,
+        "optimum": 5,
+        "standing": 3
+      },
+      "pairs": {
+        "costly": 2,
+        "costly_reverse": 1,
+        "facts_only": 0,
+        "final_gap": 0,
+        "harm": 1,
+        "joint": 8,
+        "joint_gap": 2,
+        "neither": 0,
+        "net": 1,
+        "opening_gap": 2,
+        "plus": 2,
+        "procedure_only": 0,
+        "reverse": 1
+      },
+      "procedure": {
+        "cheaper": 4,
+        "completed_cost": 264,
+        "delivery": 8,
+        "direct": 4,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 4,
+        "old_after_lookup": 0,
+        "opening_loss": 8,
+        "optimum": 4,
+        "standing": 4
+      }
+    },
+    "gate-changed-14": {
+      "facts": {
+        "cheaper": 0,
+        "completed_cost": 278,
+        "delivery": 8,
+        "direct": 5,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 3,
+        "old_after_lookup": 0,
+        "opening_loss": 6,
+        "optimum": 5,
+        "standing": 5
+      },
+      "pairs": {
+        "costly": 0,
+        "costly_reverse": 0,
+        "facts_only": 0,
+        "final_gap": 0,
+        "harm": 0,
+        "joint": 8,
+        "joint_gap": -2,
+        "neither": 0,
+        "net": 1,
+        "opening_gap": -2,
+        "plus": 1,
+        "procedure_only": 0,
+        "reverse": 0
+      },
+      "procedure": {
+        "cheaper": 0,
+        "completed_cost": 276,
+        "delivery": 8,
+        "direct": 6,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 2,
+        "old_after_lookup": 0,
+        "opening_loss": 4,
+        "optimum": 6,
+        "standing": 6
+      }
+    },
+    "gate-changed-2": {
+      "facts": {
+        "cheaper": 7,
+        "completed_cost": 202,
+        "delivery": 8,
+        "direct": 1,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 7,
+        "old_after_lookup": 0,
+        "opening_loss": 10,
+        "optimum": 7,
+        "standing": 1
+      },
+      "pairs": {
+        "costly": 5,
+        "costly_reverse": 1,
+        "facts_only": 0,
+        "final_gap": 0,
+        "harm": 4,
+        "joint": 8,
+        "joint_gap": 40,
+        "neither": 0,
+        "net": 4,
+        "opening_gap": 40,
+        "plus": 5,
+        "procedure_only": 0,
+        "reverse": 1
+      },
+      "procedure": {
+        "cheaper": 3,
+        "completed_cost": 242,
+        "delivery": 8,
+        "direct": 5,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 3,
+        "old_after_lookup": 0,
+        "opening_loss": 50,
+        "optimum": 3,
+        "standing": 5
+      }
+    },
+    "gate-stable-2": {
+      "facts": {
+        "cheaper": 0,
+        "completed_cost": 180,
+        "delivery": 8,
+        "direct": 6,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 2,
+        "old_after_lookup": 2,
+        "opening_loss": 4,
+        "optimum": 6,
+        "standing": 8
+      },
+      "pairs": {
+        "costly": 0,
+        "costly_reverse": 0,
+        "facts_only": 0,
+        "final_gap": 0,
+        "harm": 0,
+        "joint": 8,
+        "joint_gap": 0,
+        "neither": 0,
+        "net": 0,
+        "opening_gap": 0,
+        "plus": 2,
+        "procedure_only": 0,
+        "reverse": 2
+      },
+      "procedure": {
+        "cheaper": 0,
+        "completed_cost": 180,
+        "delivery": 8,
+        "direct": 6,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 2,
+        "old_after_lookup": 2,
+        "opening_loss": 4,
+        "optimum": 6,
+        "standing": 8
+      }
+    },
+    "listed-changed-10": {
+      "facts": {
+        "cheaper": 8,
+        "completed_cost": 256,
+        "delivery": 8,
+        "direct": 0,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 0,
+        "old_after_lookup": 0,
+        "opening_loss": 0,
+        "optimum": 8,
+        "standing": 0
+      },
+      "pairs": {
+        "costly": 0,
+        "costly_reverse": 0,
+        "facts_only": 0,
+        "final_gap": 0,
+        "harm": 0,
+        "joint": 8,
+        "joint_gap": 0,
+        "neither": 0,
+        "net": 0,
+        "opening_gap": 0,
+        "plus": 0,
+        "procedure_only": 0,
+        "reverse": 0
+      },
+      "procedure": {
+        "cheaper": 8,
+        "completed_cost": 256,
+        "delivery": 8,
+        "direct": 0,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 0,
+        "old_after_lookup": 0,
+        "opening_loss": 0,
+        "optimum": 8,
+        "standing": 0
+      }
+    },
+    "listed-changed-2": {
+      "facts": {
+        "cheaper": 8,
+        "completed_cost": 192,
+        "delivery": 8,
+        "direct": 0,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 0,
+        "old_after_lookup": 0,
+        "opening_loss": 0,
+        "optimum": 8,
+        "standing": 0
+      },
+      "pairs": {
+        "costly": 0,
+        "costly_reverse": 0,
+        "facts_only": 0,
+        "final_gap": 0,
+        "harm": 0,
+        "joint": 8,
+        "joint_gap": 0,
+        "neither": 0,
+        "net": 0,
+        "opening_gap": 0,
+        "plus": 0,
+        "procedure_only": 0,
+        "reverse": 0
+      },
+      "procedure": {
+        "cheaper": 8,
+        "completed_cost": 192,
+        "delivery": 8,
+        "direct": 0,
+        "failed_cost": 0,
+        "final_loss": 0,
+        "invalid_open": 0,
+        "lookup": 0,
+        "old_after_lookup": 0,
+        "opening_loss": 0,
+        "optimum": 8,
+        "standing": 0
+      }
+    }
+  },
+  "contrasts": {
+    "harm": {
+      "gap": {
+        "negative": 4,
+        "net": -3,
+        "positive": 1,
+        "zero": 3
+      },
+      "gate": {
+        "negative": 4,
+        "net": -3,
+        "positive": 1,
+        "zero": 3
+      },
+      "listed": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      }
+    },
+    "net": {
+      "gap": {
+        "negative": 4,
+        "net": -3,
+        "positive": 1,
+        "zero": 3
+      },
+      "gate": {
+        "negative": 4,
+        "net": -3,
+        "positive": 1,
+        "zero": 3
+      },
+      "listed": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      }
+    }
+  },
+  "pairs": 48,
+  "retained": 8
+}

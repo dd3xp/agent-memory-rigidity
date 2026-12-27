@@ -18,6 +18,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+### Does a workflow discourage a search that would pay off?
+
+[Search fees on eight feasible plans](research/benchmark-results/release-v60-search-fee/REPORT.zh-CN.md) · [Prospective rules](research/protocols/search-fee-v60.json) · [Grouped results](research/benchmark-results/release-v60-search-fee/aggregates.json)
+
+Across eight new Gemini 3.5 Flash-Lite histories, the reader could accept an old quote of 34 or pay to inspect an alternative costing 22. At a fee of 2, facts alone led to seven inspections and adding the reader's own workflow led to three. At a fee of 10 the counts were five and four. All 19 inspections in these two conditions ended at the lowest price. The workflow arm spent 42 extra work units across the 16 pairs, 40 at the lower fee. The predicted increase in suppression at higher fees did not pass the registered screen. With the list visible and the same fee due on switching, both arms always chose the cheapest option. Inspection also grants permission to switch and adds a decision.
+
 ### Can two workflows from the same past produce different choices?
 
 [Crossed workflows and paired jobs](research/benchmark-results/release-v48-crossed-notes/REPORT.zh-CN.md) · [Registered test](research/protocols/crossed-notes-v48.json) · [Counts](research/benchmark-results/release-v48-crossed-notes/comparisons.csv) · [Independent check](research/benchmark-results/release-v48-crossed-notes/diagnostic.json)
