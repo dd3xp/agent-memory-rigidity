@@ -1,0 +1,625 @@
+{
+  "candidates": 1728,
+  "cells": [
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 1
+      },
+      "many": false,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1
+      },
+      "sum_cost": 12,
+      "tolerance": 0,
+      "width": 1
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 1
+      },
+      "many": true,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1
+      },
+      "sum_cost": 12,
+      "tolerance": 0,
+      "width": 1
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 144,
+      "tolerance": 3,
+      "width": 8
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 144,
+      "tolerance": 3,
+      "width": 8
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 31,
+        "22": 28,
+        "24": 1
+      },
+      "sum_cost": 1320,
+      "tolerance": 16,
+      "width": 64
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "18": 28,
+        "20": 3,
+        "24": 29
+      },
+      "sum_cost": 1320,
+      "tolerance": 16,
+      "width": 64
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 59,
+        "22": 56,
+        "24": 1
+      },
+      "sum_cost": 2496,
+      "tolerance": 36,
+      "width": 120
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "18": 56,
+        "20": 3,
+        "24": 57
+      },
+      "sum_cost": 2496,
+      "tolerance": 36,
+      "width": 120
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 87,
+        "22": 84,
+        "24": 1
+      },
+      "sum_cost": 3672,
+      "tolerance": 92,
+      "width": 176
+    },
+    {
+      "changed": false,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "18": 84,
+        "20": 3,
+        "24": 85
+      },
+      "sum_cost": 3672,
+      "tolerance": 92,
+      "width": 176
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 1
+      },
+      "many": false,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "24": 1
+      },
+      "sum_cost": 24,
+      "tolerance": 0,
+      "width": 1
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 1
+      },
+      "many": true,
+      "old_excess": 0,
+      "optimal_count": 1,
+      "price_counts": {
+        "24": 1
+      },
+      "sum_cost": 24,
+      "tolerance": 0,
+      "width": 1
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 12,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 144,
+      "tolerance": 3,
+      "width": 8
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 12,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "16": 3,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 144,
+      "tolerance": 3,
+      "width": 8
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 12,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "14": 28,
+        "16": 31,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 984,
+      "tolerance": 16,
+      "width": 64
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 0,
+            "nodes": 1
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          },
+          {
+            "edges": 53,
+            "nodes": 26
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 12,
+      "optimal_count": 29,
+      "price_counts": {
+        "12": 29,
+        "16": 3,
+        "18": 28,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 984,
+      "tolerance": 16,
+      "width": 64
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 12,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "14": 56,
+        "16": 59,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 1824,
+      "tolerance": 36,
+      "width": 120
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 1,
+            "nodes": 2
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          },
+          {
+            "edges": 212,
+            "nodes": 54
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 12,
+      "optimal_count": 57,
+      "price_counts": {
+        "12": 57,
+        "16": 3,
+        "18": 56,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 1824,
+      "tolerance": 36,
+      "width": 120
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": false,
+      "old_excess": 12,
+      "optimal_count": 1,
+      "price_counts": {
+        "12": 1,
+        "14": 84,
+        "16": 87,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 2664,
+      "tolerance": 92,
+      "width": 176
+    },
+    {
+      "changed": true,
+      "graph": {
+        "additional_components": [
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 10,
+            "nodes": 5
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          },
+          {
+            "edges": 390,
+            "nodes": 79
+          }
+        ],
+        "old_component_size": 8
+      },
+      "many": true,
+      "old_excess": 12,
+      "optimal_count": 85,
+      "price_counts": {
+        "12": 85,
+        "16": 3,
+        "18": 84,
+        "20": 3,
+        "24": 1
+      },
+      "sum_cost": 2664,
+      "tolerance": 92,
+      "width": 176
+    }
+  ],
+  "choices_per_group": 12,
+  "groups": 3,
+  "model_calls": 0,
+  "offline_only": true
+}
