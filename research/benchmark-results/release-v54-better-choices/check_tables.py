@@ -40,7 +40,8 @@ def check_cell(r, n):
         require(a["delivered_work"] == best*a["delivered"]+a["excess"])
         require(best*r["joint"] <= a["joint_work"] <= 22*r["joint"])
         require(best*a["only"] <= a["delivered_work"]-a["joint_work"] <= 22*a["only"])
-        require(13*a["rejected"] <= a["failure_work"] <= 26*a["rejected"])
+        minimum_rejected = 13 if changed else 12
+        require(minimum_rejected*a["rejected"] <= a["failure_work"] <= 26*a["rejected"])
         if w <= 10:
             require(a["above_ten"] == 0)
         if w == 1:

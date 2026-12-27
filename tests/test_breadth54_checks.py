@@ -85,3 +85,30 @@ class AggregateTests(TestCase):
         obj["billing"][1]["decomposition"]["twice_repricing"] += 1
         with self.assertRaises(ValueError):
             CHECK(obj)
+
+    def test_minimum_rejected_prices_on_all_frozen_menus(self):
+        import json
+
+        plan = json.loads((ROOT/"research"/"benchmark-results"/design.STUDY/"plan.json").read_bytes())
+        for g in plan["schedule"]:
+            for width, changed, split in design.CELLS:
+                spec = design.job(g, dict(width=width, changed=changed, split=split))
+                failures = [sum(x[2] for x in t) for t in product(*spec["options"].values())
+                            if abs(sum(x[1] for x in t)) > spec["max_abs_error"]]
+                self.assertEqual((min(failures), max(failures)), (13 if changed else 12, 26))
+
+    def test_stable_rejection_can_cost_twelve(self):
+        report = deepcopy(self.report)
+        for x in report["rows"]:
+            if not x["changed"] and x["arm"] == "facts":
+                job = design.job(self.plan["schedule"][x["owner"]-1], x)
+                opts = job["options"]
+                t = next(p for p in product(*opts.values()) if sum(i[2] for i in p) == 12
+                         and abs(sum(i[1] for i in p)) > job["max_abs_error"])
+                x["outcome"] = dict(status="submitted", accepted=False, error=sum(i[1] for i in t),
+                                    choices={k: i[0] for k, i in zip(opts, t, strict=True)}, cost=12)
+        out = tabulate(self.plan, report)
+        self.assertEqual(CHECK(out)["pairs"], 60)
+        next(r for r in out["cells"] if not r["changed"])["facts"]["failure_work"] -= 1
+        with self.assertRaises(ValueError):
+            CHECK(out)
