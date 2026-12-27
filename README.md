@@ -10,6 +10,8 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.
 
+[Three labels and paired tests](research/benchmark-results/identification-controls/order-labels/README.zh-CN.md) Given the remaining graph and delivery status, a shared three-symbol code for the final order is sufficient and minimal across these eight comparisons. With the order hidden, even revealing each exact net leaves six paired tests ambiguous.
+
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
 ### Can two workflows from the same past produce different choices?
