@@ -12,6 +12,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+### Can two workflows from the same past produce different choices?
+
+[Crossed workflows and paired jobs](research/benchmark-results/release-v48-crossed-notes/REPORT.zh-CN.md) · [Registered test](research/protocols/crossed-notes-v48.json) · [Counts](research/benchmark-results/release-v48-crossed-notes/comparisons.csv) · [Independent check](research/benchmark-results/release-v48-crossed-notes/diagnostic.json)
+
+Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback and produced distinct workflows. Which workflow appeared mattered for repeated reuse of the expensive old plan on paired jobs (registered one-sided exact p = 1/36). Only four of 20 job pairs could inform that test. Dropping one history group brought the statistic from five to zero. The excess old-plan choice rate over facts alone was 7.5 percentage points at both eight and sixteen solutions.
+
 ### More alternatives and reuse of the former solution
 
 [Do different readers switch on the same tasks?](research/benchmark-results/identification-controls/model-transfer/README.zh-CN.md) | [Source and reader roles](research/benchmark-results/identification-controls/model-transfer/histories.csv)

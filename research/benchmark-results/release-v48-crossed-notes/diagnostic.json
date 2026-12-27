@@ -1,0 +1,105 @@
+{
+  "distinct_width_contrasts": {
+    "repriced": {
+      "complete_block_work": {
+        "blocks": 9,
+        "denominator": 72,
+        "negative": 2,
+        "numerator": 4,
+        "omit_one_sum_range": [
+          -20,
+          16
+        ],
+        "positive": 2,
+        "tied": 5
+      },
+      "delivery": {
+        "blocks": 10,
+        "denominator": 80,
+        "negative": 1,
+        "numerator": -1,
+        "omit_one_sum_range": [
+          -1,
+          0
+        ],
+        "positive": 0,
+        "tied": 9
+      },
+      "old": {
+        "blocks": 10,
+        "denominator": 80,
+        "negative": 2,
+        "numerator": 0,
+        "omit_one_sum_range": [
+          -2,
+          1
+        ],
+        "positive": 1,
+        "tied": 7
+      },
+      "products": [
+        1,
+        4
+      ]
+    },
+    "stable": {
+      "complete_block_work": {
+        "blocks": 9,
+        "denominator": 72,
+        "negative": 0,
+        "numerator": 2,
+        "omit_one_sum_range": [
+          0,
+          2
+        ],
+        "positive": 1,
+        "tied": 8
+      },
+      "delivery": {
+        "blocks": 10,
+        "denominator": 80,
+        "negative": 0,
+        "numerator": 1,
+        "omit_one_sum_range": [
+          0,
+          1
+        ],
+        "positive": 1,
+        "tied": 9
+      },
+      "old": {
+        "blocks": 10,
+        "denominator": 80,
+        "negative": 1,
+        "numerator": 0,
+        "omit_one_sum_range": [
+          -1,
+          1
+        ],
+        "positive": 1,
+        "tied": 8
+      },
+      "products": [
+        0,
+        0
+      ]
+    }
+  },
+  "primary_support": {
+    "critical_statistic": 5,
+    "degenerate": 16,
+    "denominator": 13367494538843734067838845976576,
+    "max_statistic": 7,
+    "minimum_tail_denominator": 144,
+    "numerator": 371319292745659279662190166016,
+    "p": 0.027777777777777776,
+    "pairs": 20,
+    "scale_counts": [
+      3,
+      0,
+      1
+    ],
+    "signal": true,
+    "statistic": 5
+  }
+}

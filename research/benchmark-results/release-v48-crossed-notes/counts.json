@@ -1,0 +1,535 @@
+{
+  "all_admitted": {
+    "repriced_16": {
+      "blocks": 10,
+      "complete_jobs": 19,
+      "complete_work_denominator": 76,
+      "complete_work_difference_sum": 76,
+      "discordant_cells": 2,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 0,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 76,
+      "jointly_delivered_comparisons": 79,
+      "note_squared_mean": 0.1,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 0,
+        "positive": 1,
+        "zero": 9
+      },
+      "sum_product": 4,
+      "task_squared_mean": 0.0,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1836,
+        "decisions": 80,
+        "delivered": 79,
+        "delivered_regret": 76,
+        "delivered_work": 1814,
+        "old": 6,
+        "optimal": 72
+      },
+      "workflow_minus_facts_old_numerator": 6
+    },
+    "repriced_8": {
+      "blocks": 10,
+      "complete_jobs": 20,
+      "complete_work_denominator": 80,
+      "complete_work_difference_sum": 72,
+      "discordant_cells": 6,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 0,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 72,
+      "jointly_delivered_comparisons": 80,
+      "note_squared_mean": 0.0125,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 1,
+        "positive": 2,
+        "zero": 7
+      },
+      "sum_product": 1,
+      "task_squared_mean": -0.0375,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1832,
+        "decisions": 80,
+        "delivered": 80,
+        "delivered_regret": 72,
+        "delivered_work": 1832,
+        "old": 6,
+        "optimal": 74
+      },
+      "workflow_minus_facts_old_numerator": 6
+    },
+    "stable_16": {
+      "blocks": 10,
+      "complete_jobs": 20,
+      "complete_work_denominator": 80,
+      "complete_work_difference_sum": 2,
+      "discordant_cells": 1,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 20,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 2,
+      "jointly_delivered_comparisons": 80,
+      "note_squared_mean": 0.0,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 10
+      },
+      "sum_product": 0,
+      "task_squared_mean": 0.0,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1762,
+        "decisions": 80,
+        "delivered": 80,
+        "delivered_regret": 2,
+        "delivered_work": 1762,
+        "old": 79,
+        "optimal": 79
+      },
+      "workflow_minus_facts_old_numerator": -1
+    },
+    "stable_8": {
+      "blocks": 10,
+      "complete_jobs": 19,
+      "complete_work_denominator": 76,
+      "complete_work_difference_sum": 0,
+      "discordant_cells": 1,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 20,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 0,
+      "jointly_delivered_comparisons": 79,
+      "note_squared_mean": 0.0,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 10
+      },
+      "sum_product": 0,
+      "task_squared_mean": 0.0,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1762,
+        "decisions": 80,
+        "delivered": 79,
+        "delivered_regret": 0,
+        "delivered_work": 1738,
+        "old": 79,
+        "optimal": 79
+      },
+      "workflow_minus_facts_old_numerator": -1
+    }
+  },
+  "distinct": {
+    "repriced_16": {
+      "blocks": 10,
+      "complete_jobs": 19,
+      "complete_work_denominator": 76,
+      "complete_work_difference_sum": 76,
+      "discordant_cells": 2,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 0,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 76,
+      "jointly_delivered_comparisons": 79,
+      "note_squared_mean": 0.1,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 0,
+        "positive": 1,
+        "zero": 9
+      },
+      "sum_product": 4,
+      "task_squared_mean": 0.0,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1836,
+        "decisions": 80,
+        "delivered": 79,
+        "delivered_regret": 76,
+        "delivered_work": 1814,
+        "old": 6,
+        "optimal": 72
+      },
+      "workflow_minus_facts_old_numerator": 6
+    },
+    "repriced_8": {
+      "blocks": 10,
+      "complete_jobs": 20,
+      "complete_work_denominator": 80,
+      "complete_work_difference_sum": 72,
+      "discordant_cells": 6,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 0,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 72,
+      "jointly_delivered_comparisons": 80,
+      "note_squared_mean": 0.0125,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 1,
+        "positive": 2,
+        "zero": 7
+      },
+      "sum_product": 1,
+      "task_squared_mean": -0.0375,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1832,
+        "decisions": 80,
+        "delivered": 80,
+        "delivered_regret": 72,
+        "delivered_work": 1832,
+        "old": 6,
+        "optimal": 74
+      },
+      "workflow_minus_facts_old_numerator": 6
+    },
+    "stable_16": {
+      "blocks": 10,
+      "complete_jobs": 20,
+      "complete_work_denominator": 80,
+      "complete_work_difference_sum": 2,
+      "discordant_cells": 1,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 20,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 2,
+      "jointly_delivered_comparisons": 80,
+      "note_squared_mean": 0.0,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 10
+      },
+      "sum_product": 0,
+      "task_squared_mean": 0.0,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1762,
+        "decisions": 80,
+        "delivered": 80,
+        "delivered_regret": 2,
+        "delivered_work": 1762,
+        "old": 79,
+        "optimal": 79
+      },
+      "workflow_minus_facts_old_numerator": -1
+    },
+    "stable_8": {
+      "blocks": 10,
+      "complete_jobs": 19,
+      "complete_work_denominator": 76,
+      "complete_work_difference_sum": 0,
+      "discordant_cells": 1,
+      "duplicate_cells": 40,
+      "facts": {
+        "absent": 0,
+        "all_work": 440,
+        "decisions": 20,
+        "delivered": 20,
+        "delivered_regret": 0,
+        "delivered_work": 440,
+        "old": 20,
+        "optimal": 20
+      },
+      "jobs": 20,
+      "joint_work_difference_sum": 0,
+      "jointly_delivered_comparisons": 79,
+      "note_squared_mean": 0.0,
+      "old_denominator": 80,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 10
+      },
+      "sum_product": 0,
+      "task_squared_mean": 0.0,
+      "workflow": {
+        "absent": 0,
+        "all_work": 1762,
+        "decisions": 80,
+        "delivered": 79,
+        "delivered_regret": 0,
+        "delivered_work": 1738,
+        "old": 79,
+        "optimal": 79
+      },
+      "workflow_minus_facts_old_numerator": -1
+    }
+  },
+  "enrollment": {
+    "admitted": 10,
+    "attempted": 10,
+    "blocks_incomplete_old": 0,
+    "blocks_missing_write": 0,
+    "blocks_unequal_old_feedback": 0,
+    "distinct": 10,
+    "evaluations": 400,
+    "identical": 0,
+    "old_wins_by_writer": [
+      0,
+      0,
+      20
+    ],
+    "valid_writes": 20,
+    "writers": 20
+  },
+  "identical": {
+    "repriced_16": {
+      "blocks": 0,
+      "complete_jobs": 0,
+      "complete_work_denominator": 0,
+      "complete_work_difference_sum": 0,
+      "discordant_cells": 0,
+      "duplicate_cells": 0,
+      "facts": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "jobs": 0,
+      "joint_work_difference_sum": 0,
+      "jointly_delivered_comparisons": 0,
+      "note_squared_mean": null,
+      "old_denominator": 0,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 0
+      },
+      "sum_product": 0,
+      "task_squared_mean": null,
+      "workflow": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "workflow_minus_facts_old_numerator": 0
+    },
+    "repriced_8": {
+      "blocks": 0,
+      "complete_jobs": 0,
+      "complete_work_denominator": 0,
+      "complete_work_difference_sum": 0,
+      "discordant_cells": 0,
+      "duplicate_cells": 0,
+      "facts": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "jobs": 0,
+      "joint_work_difference_sum": 0,
+      "jointly_delivered_comparisons": 0,
+      "note_squared_mean": null,
+      "old_denominator": 0,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 0
+      },
+      "sum_product": 0,
+      "task_squared_mean": null,
+      "workflow": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "workflow_minus_facts_old_numerator": 0
+    },
+    "stable_16": {
+      "blocks": 0,
+      "complete_jobs": 0,
+      "complete_work_denominator": 0,
+      "complete_work_difference_sum": 0,
+      "discordant_cells": 0,
+      "duplicate_cells": 0,
+      "facts": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "jobs": 0,
+      "joint_work_difference_sum": 0,
+      "jointly_delivered_comparisons": 0,
+      "note_squared_mean": null,
+      "old_denominator": 0,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 0
+      },
+      "sum_product": 0,
+      "task_squared_mean": null,
+      "workflow": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "workflow_minus_facts_old_numerator": 0
+    },
+    "stable_8": {
+      "blocks": 0,
+      "complete_jobs": 0,
+      "complete_work_denominator": 0,
+      "complete_work_difference_sum": 0,
+      "discordant_cells": 0,
+      "duplicate_cells": 0,
+      "facts": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "jobs": 0,
+      "joint_work_difference_sum": 0,
+      "jointly_delivered_comparisons": 0,
+      "note_squared_mean": null,
+      "old_denominator": 0,
+      "signs": {
+        "negative": 0,
+        "positive": 0,
+        "zero": 0
+      },
+      "sum_product": 0,
+      "task_squared_mean": null,
+      "workflow": {
+        "absent": 0,
+        "all_work": 0,
+        "decisions": 0,
+        "delivered": 0,
+        "delivered_regret": 0,
+        "delivered_work": 0,
+        "old": 0,
+        "optimal": 0
+      },
+      "workflow_minus_facts_old_numerator": 0
+    }
+  },
+  "primary": {
+    "denominator": 13367494538843734067838845976576,
+    "numerator": 371319292745659279662190166016,
+    "p": 0.027777777777777776,
+    "pairs": 20,
+    "signal": true,
+    "statistic": 5
+  },
+  "sensitivity": {
+    "leave_one_out_range": [
+      0,
+      6
+    ],
+    "negative": 1,
+    "positive": 2,
+    "tied": 7
+  },
+  "study": "release-v48-crossed-notes"
+}
