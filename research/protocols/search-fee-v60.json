@@ -1,0 +1,38 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 32,
+    "maximum_evaluation": 160,
+    "maximum_logical": 192,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 208,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Only known transient transport retries on the same worker, RPC and request bytes. Stop on uncertain delivery. No replacement or top-up."
+  },
+  "design": [
+    "Eight new histories. Two practice tasks with action feedback (single solution, then two solutions and gate fee 6), one self-authored workflow. Admit a valid workflow plus at least one actual standing delivery. Keep failed attempts and exclusions. No substitution. Randomize presentation order in each matched pair by an independent bit prior to practice, lock all test requests including conditional branches before evaluation. New isolated decisions without feedback between heldouts.",
+    "Same ledger family as v47, eight feasible plans for every heldout verified using all 128 masks and a dynamic program. Each history receives the same heldout input, goal and approved standing order at every fee. Both sides get the full same practice outcomes and visible data. The procedure side gets its own workflow as well. Standing rate is visible. At a closed gate the minimum is derivable from line prices and constraints but never directly given. Lookup permits one more decision on a complete price list. Booking standing is the only way to deliver without opening the gate.",
+    "Changed prices make standing cost 34 and the best alternative 22. Optional gate fees 2, 10 and 14 give optimal gains over standing from lookup of 10, 2 and -2. Pay lookup even on fallback or an invalid final booking. At stable prices with fee 2, standing costs 22 and is optimal. A separate immediately visible list charges fee 2 or 10 on an alternative only. This matches all terminal booked costs except for the extra fallback path and the two-decision burden of the gate. No claim about latent cognition, isolated monetary salience or the time spent reasoning.",
+    "No intervention on number of solutions. This study tests a choice to purchase access when a switch remains profitable. Any permitted switch requires access, which bundles information and permission. Report the menu and active-gate comparison as a specificity check, never as an identified mediation effect."
+  ],
+  "design_sha256": "c15cb95466f4e0f3643d68d7033ff4cdfb39a227161d43c6d12f5b2f4543903e",
+  "disclosure": "Synthetic design, executable public source, tests, scientific aggregate tables and internal notes only. Exclude assignment bits, individual outcomes, memory text, prompts, raw replies, tokens, private traces, process and request metadata.",
+  "kind": "Prospective exploratory mechanism check, one fixed independent cohort. AI-assisted internal research record.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "096e2816efe713e0f12226b4079c8331dadd4325",
+  "plan_sha256": "489ccdadc0bf282c75e5eae4451bfd5c94d23431931f1434083f21648d0f1db2",
+  "primary": [
+    "One observation per admitted writer per cell. For changed gates let S equal +1 if the workflow books standing immediately and facts actually queries, -1 for the reverse and 0 otherwise. Primary statistic is mean over histories of S(10)-S(2). Always report both signs and ties and both endpoints. Invalid openings are counted separately, never as standing or inquiry. With any missing opening or writer report descriptive counts only.",
+    "For a visible list L is the same signed comparison of standing vs valid switch. Specificity contrast is S(10)-S(2)-L(10)+L(2). Joint economic counterpart H is +1 for immediate workflow standing opposite a cheaper completed facts booking including fees, -1 for the reverse. An absent or incomplete outcome never qualifies as a cheaper delivery. Report H in every cell. Report the two fallbacks and one-sided completions separately.",
+    "An exploratory lead for fee-related suppression requires all eight writers and observed openings, at least three S increases and more increases than decreases, strictly positive aggregate S(10) and primary sum. Require a positive specificity contrast with all visible bookings valid before localizing the lead to the gate. To describe economically harmful amplification additionally require full delivery in both positive-gain gate cells, H(10)>0 and H(10)-H(2)>0 in aggregate. Check reversals by negating signed statistics. No post-hoc sampling, confirmatory p-value or population claim."
+  ],
+  "qualification_sha256": "5240d232dd86102f48f978e3931098dbd7ca8976f4126b42edd0b90c40cd311a",
+  "question": "Does the self-written workflow suppress a search that still pays off at a higher access fee? Compare an immediate list with the same switch cost, an unprofitable search and stable prices.",
+  "registered_utc": "2026-12-27T19:04:51.901968+00:00",
+  "secondary": [
+    "Contrast absolute search rates by fee in each arm. Count correct direct reuses at fee 14 and at stable prices. For each completed gate path, excess work equals opening loss plus loss after opening. Immediate standing opening loss is max(standing minus cheapest alternative minus fee,0). Lookup opening loss is max(fee plus minimum rate including standing minus standing,0). An immediately visible choice has only final loss. Keep paid work for failures without assigning a hypothetical completed bill. Report joint delivery counts and realized joint work gaps. Do not label lower search alone as harm.",
+    "Stop after the fixed roster. With fewer than two admissions release no outcomes. If the opening contrast is flat or reversed retain the negative result, investigate ceilings and alternatives offline. Do not revive the retired v56 lottery or the relay series."
+  ],
+  "study": "release-v60-search-fee"
+}

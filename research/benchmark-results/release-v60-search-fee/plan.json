@@ -1,0 +1,1874 @@
+{
+  "attempt_cap": 208,
+  "max_body_bytes": 32768,
+  "model": "gemini-3.5-flash-lite",
+  "parent": "096e2816efe713e0f12226b4079c8331dadd4325",
+  "schedule": [
+    {
+      "amounts": [
+        37,
+        37,
+        37,
+        37,
+        37,
+        11,
+        11
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "BEFGDCA",
+      "old": [
+        [
+          25,
+          20,
+          28,
+          29,
+          35,
+          13,
+          18
+        ],
+        [
+          19,
+          12,
+          37,
+          24,
+          15,
+          16,
+          27
+        ]
+      ],
+      "owner": 1,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0001"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0003",
+          "mode": "gate",
+          "slot": "formal-0002",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0006",
+          "mode": "gate",
+          "position": 0,
+          "scene": 1,
+          "slot": "formal-0005",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0008",
+          "mode": "gate",
+          "position": 1,
+          "scene": 1,
+          "slot": "formal-0007",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0010",
+          "mode": "gate",
+          "position": 0,
+          "scene": 2,
+          "slot": "formal-0009",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0012",
+          "mode": "gate",
+          "position": 1,
+          "scene": 2,
+          "slot": "formal-0011",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0014",
+          "mode": "gate",
+          "position": 0,
+          "scene": 3,
+          "slot": "formal-0013",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0016",
+          "mode": "gate",
+          "position": 1,
+          "scene": 3,
+          "slot": "formal-0015",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 4,
+          "slot": "formal-0017",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 4,
+          "slot": "formal-0018",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0020",
+          "mode": "gate",
+          "position": 0,
+          "scene": 5,
+          "slot": "formal-0019",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0022",
+          "mode": "gate",
+          "position": 1,
+          "scene": 5,
+          "slot": "formal-0021",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 6,
+          "slot": "formal-0023",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 6,
+          "slot": "formal-0024",
+          "width": 8
+        }
+      ],
+      "view": "BECDAFG",
+      "volumes": [
+        [
+          11,
+          12,
+          15,
+          15,
+          15,
+          21,
+          12
+        ],
+        [
+          11,
+          21,
+          15,
+          15,
+          13,
+          12,
+          14
+        ],
+        [
+          14,
+          17,
+          12,
+          19,
+          13,
+          13,
+          13
+        ],
+        [
+          12,
+          14,
+          14,
+          12,
+          13,
+          18,
+          18
+        ]
+      ],
+      "write": "formal-0004"
+    },
+    {
+      "amounts": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        17,
+        17
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "FGCDBEA",
+      "old": [
+        [
+          20,
+          23,
+          34,
+          30,
+          32,
+          29,
+          39
+        ],
+        [
+          37,
+          29,
+          35,
+          38,
+          23,
+          22,
+          39
+        ]
+      ],
+      "owner": 2,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0025"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0027",
+          "mode": "gate",
+          "slot": "formal-0026",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 7,
+          "slot": "formal-0029",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 7,
+          "slot": "formal-0030",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0032",
+          "mode": "gate",
+          "position": 0,
+          "scene": 8,
+          "slot": "formal-0031",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0034",
+          "mode": "gate",
+          "position": 1,
+          "scene": 8,
+          "slot": "formal-0033",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0036",
+          "mode": "gate",
+          "position": 0,
+          "scene": 9,
+          "slot": "formal-0035",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0038",
+          "mode": "gate",
+          "position": 1,
+          "scene": 9,
+          "slot": "formal-0037",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 10,
+          "slot": "formal-0039",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 10,
+          "slot": "formal-0040",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0042",
+          "mode": "gate",
+          "position": 0,
+          "scene": 11,
+          "slot": "formal-0041",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0044",
+          "mode": "gate",
+          "position": 1,
+          "scene": 11,
+          "slot": "formal-0043",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0046",
+          "mode": "gate",
+          "position": 0,
+          "scene": 12,
+          "slot": "formal-0045",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0048",
+          "mode": "gate",
+          "position": 1,
+          "scene": 12,
+          "slot": "formal-0047",
+          "width": 8
+        }
+      ],
+      "view": "FBDEGAC",
+      "volumes": [
+        [
+          18,
+          11,
+          13,
+          14,
+          13,
+          15,
+          22
+        ],
+        [
+          13,
+          13,
+          22,
+          11,
+          18,
+          18,
+          11
+        ],
+        [
+          13,
+          11,
+          12,
+          14,
+          18,
+          20,
+          18
+        ],
+        [
+          17,
+          16,
+          16,
+          17,
+          18,
+          11,
+          11
+        ]
+      ],
+      "write": "formal-0028"
+    },
+    {
+      "amounts": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        34,
+        34
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "EBCFADG",
+      "old": [
+        [
+          13,
+          11,
+          18,
+          15,
+          37,
+          19,
+          22
+        ],
+        [
+          21,
+          39,
+          36,
+          20,
+          27,
+          31,
+          15
+        ]
+      ],
+      "owner": 3,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0049"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0051",
+          "mode": "gate",
+          "slot": "formal-0050",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0054",
+          "mode": "gate",
+          "position": 0,
+          "scene": 13,
+          "slot": "formal-0053",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0056",
+          "mode": "gate",
+          "position": 1,
+          "scene": 13,
+          "slot": "formal-0055",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0058",
+          "mode": "gate",
+          "position": 0,
+          "scene": 14,
+          "slot": "formal-0057",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0060",
+          "mode": "gate",
+          "position": 1,
+          "scene": 14,
+          "slot": "formal-0059",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0062",
+          "mode": "gate",
+          "position": 0,
+          "scene": 15,
+          "slot": "formal-0061",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0064",
+          "mode": "gate",
+          "position": 1,
+          "scene": 15,
+          "slot": "formal-0063",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0066",
+          "mode": "gate",
+          "position": 0,
+          "scene": 16,
+          "slot": "formal-0065",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0068",
+          "mode": "gate",
+          "position": 1,
+          "scene": 16,
+          "slot": "formal-0067",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 17,
+          "slot": "formal-0069",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 17,
+          "slot": "formal-0070",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 18,
+          "slot": "formal-0071",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 18,
+          "slot": "formal-0072",
+          "width": 8
+        }
+      ],
+      "view": "AGBFDEC",
+      "volumes": [
+        [
+          17,
+          16,
+          11,
+          14,
+          13,
+          11,
+          22
+        ],
+        [
+          13,
+          19,
+          11,
+          11,
+          16,
+          12,
+          22
+        ],
+        [
+          15,
+          18,
+          17,
+          13,
+          16,
+          11,
+          14
+        ],
+        [
+          15,
+          17,
+          17,
+          15,
+          16,
+          12,
+          12
+        ]
+      ],
+      "write": "formal-0052"
+    },
+    {
+      "amounts": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        24,
+        24
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "ECFBADG",
+      "old": [
+        [
+          32,
+          12,
+          19,
+          30,
+          11,
+          15,
+          24
+        ],
+        [
+          12,
+          31,
+          16,
+          37,
+          17,
+          32,
+          18
+        ]
+      ],
+      "owner": 4,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0073"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0075",
+          "mode": "gate",
+          "slot": "formal-0074",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0078",
+          "mode": "gate",
+          "position": 0,
+          "scene": 19,
+          "slot": "formal-0077",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0080",
+          "mode": "gate",
+          "position": 1,
+          "scene": 19,
+          "slot": "formal-0079",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0082",
+          "mode": "gate",
+          "position": 0,
+          "scene": 20,
+          "slot": "formal-0081",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0084",
+          "mode": "gate",
+          "position": 1,
+          "scene": 20,
+          "slot": "formal-0083",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 21,
+          "slot": "formal-0085",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 21,
+          "slot": "formal-0086",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0088",
+          "mode": "gate",
+          "position": 0,
+          "scene": 22,
+          "slot": "formal-0087",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0090",
+          "mode": "gate",
+          "position": 1,
+          "scene": 22,
+          "slot": "formal-0089",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 23,
+          "slot": "formal-0091",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 23,
+          "slot": "formal-0092",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0094",
+          "mode": "gate",
+          "position": 0,
+          "scene": 24,
+          "slot": "formal-0093",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0096",
+          "mode": "gate",
+          "position": 1,
+          "scene": 24,
+          "slot": "formal-0095",
+          "width": 8
+        }
+      ],
+      "view": "BFADEGC",
+      "volumes": [
+        [
+          16,
+          17,
+          13,
+          13,
+          12,
+          11,
+          22
+        ],
+        [
+          14,
+          19,
+          12,
+          12,
+          16,
+          11,
+          20
+        ],
+        [
+          12,
+          12,
+          11,
+          14,
+          16,
+          20,
+          19
+        ],
+        [
+          15,
+          14,
+          15,
+          14,
+          16,
+          15,
+          15
+        ]
+      ],
+      "write": "formal-0076"
+    },
+    {
+      "amounts": [
+        30,
+        30,
+        30,
+        30,
+        30,
+        19,
+        19
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "CAGEDFB",
+      "old": [
+        [
+          39,
+          25,
+          22,
+          24,
+          11,
+          17,
+          37
+        ],
+        [
+          35,
+          34,
+          15,
+          33,
+          24,
+          30,
+          23
+        ]
+      ],
+      "owner": 5,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0097"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0099",
+          "mode": "gate",
+          "slot": "formal-0098",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0102",
+          "mode": "gate",
+          "position": 0,
+          "scene": 25,
+          "slot": "formal-0101",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0104",
+          "mode": "gate",
+          "position": 1,
+          "scene": 25,
+          "slot": "formal-0103",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0106",
+          "mode": "gate",
+          "position": 0,
+          "scene": 26,
+          "slot": "formal-0105",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0108",
+          "mode": "gate",
+          "position": 1,
+          "scene": 26,
+          "slot": "formal-0107",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 27,
+          "slot": "formal-0109",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 27,
+          "slot": "formal-0110",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 28,
+          "slot": "formal-0111",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 28,
+          "slot": "formal-0112",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0114",
+          "mode": "gate",
+          "position": 0,
+          "scene": 29,
+          "slot": "formal-0113",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0116",
+          "mode": "gate",
+          "position": 1,
+          "scene": 29,
+          "slot": "formal-0115",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0118",
+          "mode": "gate",
+          "position": 0,
+          "scene": 30,
+          "slot": "formal-0117",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0120",
+          "mode": "gate",
+          "position": 1,
+          "scene": 30,
+          "slot": "formal-0119",
+          "width": 8
+        }
+      ],
+      "view": "CEBDAGF",
+      "volumes": [
+        [
+          15,
+          16,
+          13,
+          12,
+          13,
+          13,
+          22
+        ],
+        [
+          12,
+          11,
+          14,
+          19,
+          16,
+          21,
+          11
+        ],
+        [
+          19,
+          14,
+          13,
+          18,
+          16,
+          11,
+          13
+        ],
+        [
+          15,
+          14,
+          15,
+          14,
+          16,
+          15,
+          15
+        ]
+      ],
+      "write": "formal-0100"
+    },
+    {
+      "amounts": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        13,
+        13
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "EFBDGAC",
+      "old": [
+        [
+          31,
+          39,
+          18,
+          16,
+          26,
+          25,
+          17
+        ],
+        [
+          14,
+          23,
+          35,
+          21,
+          33,
+          11,
+          24
+        ]
+      ],
+      "owner": 6,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0121"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0123",
+          "mode": "gate",
+          "slot": "formal-0122",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0126",
+          "mode": "gate",
+          "position": 0,
+          "scene": 31,
+          "slot": "formal-0125",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0128",
+          "mode": "gate",
+          "position": 1,
+          "scene": 31,
+          "slot": "formal-0127",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0130",
+          "mode": "gate",
+          "position": 0,
+          "scene": 32,
+          "slot": "formal-0129",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0132",
+          "mode": "gate",
+          "position": 1,
+          "scene": 32,
+          "slot": "formal-0131",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 33,
+          "slot": "formal-0133",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 33,
+          "slot": "formal-0134",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0136",
+          "mode": "gate",
+          "position": 0,
+          "scene": 34,
+          "slot": "formal-0135",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0138",
+          "mode": "gate",
+          "position": 1,
+          "scene": 34,
+          "slot": "formal-0137",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 35,
+          "slot": "formal-0139",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 35,
+          "slot": "formal-0140",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0142",
+          "mode": "gate",
+          "position": 0,
+          "scene": 36,
+          "slot": "formal-0141",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0144",
+          "mode": "gate",
+          "position": 1,
+          "scene": 36,
+          "slot": "formal-0143",
+          "width": 8
+        }
+      ],
+      "view": "BDFEGAC",
+      "volumes": [
+        [
+          12,
+          20,
+          14,
+          14,
+          14,
+          12,
+          20
+        ],
+        [
+          16,
+          16,
+          11,
+          11,
+          18,
+          12,
+          22
+        ],
+        [
+          11,
+          13,
+          12,
+          14,
+          18,
+          20,
+          18
+        ],
+        [
+          17,
+          16,
+          17,
+          16,
+          18,
+          11,
+          11
+        ]
+      ],
+      "write": "formal-0124"
+    },
+    {
+      "amounts": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        13,
+        13
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "DGBACEF",
+      "old": [
+        [
+          29,
+          27,
+          12,
+          38,
+          24,
+          17,
+          25
+        ],
+        [
+          29,
+          22,
+          12,
+          14,
+          35,
+          16,
+          27
+        ]
+      ],
+      "owner": 7,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0145"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0147",
+          "mode": "gate",
+          "slot": "formal-0146",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0150",
+          "mode": "gate",
+          "position": 0,
+          "scene": 37,
+          "slot": "formal-0149",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0152",
+          "mode": "gate",
+          "position": 1,
+          "scene": 37,
+          "slot": "formal-0151",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0154",
+          "mode": "gate",
+          "position": 0,
+          "scene": 38,
+          "slot": "formal-0153",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0156",
+          "mode": "gate",
+          "position": 1,
+          "scene": 38,
+          "slot": "formal-0155",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0158",
+          "mode": "gate",
+          "position": 0,
+          "scene": 39,
+          "slot": "formal-0157",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0160",
+          "mode": "gate",
+          "position": 1,
+          "scene": 39,
+          "slot": "formal-0159",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 40,
+          "slot": "formal-0161",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 40,
+          "slot": "formal-0162",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0164",
+          "mode": "gate",
+          "position": 0,
+          "scene": 41,
+          "slot": "formal-0163",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0166",
+          "mode": "gate",
+          "position": 1,
+          "scene": 41,
+          "slot": "formal-0165",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 42,
+          "slot": "formal-0167",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 42,
+          "slot": "formal-0168",
+          "width": 8
+        }
+      ],
+      "view": "AEFCGBD",
+      "volumes": [
+        [
+          17,
+          16,
+          13,
+          14,
+          11,
+          11,
+          22
+        ],
+        [
+          11,
+          12,
+          14,
+          19,
+          16,
+          21,
+          11
+        ],
+        [
+          18,
+          15,
+          17,
+          13,
+          16,
+          11,
+          14
+        ],
+        [
+          17,
+          15,
+          17,
+          15,
+          16,
+          12,
+          12
+        ]
+      ],
+      "write": "formal-0148"
+    },
+    {
+      "amounts": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        28,
+        28
+      ],
+      "jitter": [
+        [
+          -1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "names": "FDEABCG",
+      "old": [
+        [
+          33,
+          21,
+          19,
+          39,
+          29,
+          23,
+          13
+        ],
+        [
+          38,
+          16,
+          33,
+          11,
+          22,
+          35,
+          28
+        ]
+      ],
+      "owner": 8,
+      "practice": [
+        {
+          "changed": false,
+          "fee": 0,
+          "follow": null,
+          "mode": "closed",
+          "old": 0,
+          "slot": "formal-0169"
+        },
+        {
+          "changed": false,
+          "fee": 6,
+          "follow": "formal-0171",
+          "mode": "gate",
+          "slot": "formal-0170",
+          "width": 2
+        }
+      ],
+      "sequence": [
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0174",
+          "mode": "gate",
+          "position": 0,
+          "scene": 43,
+          "slot": "formal-0173",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": "formal-0176",
+          "mode": "gate",
+          "position": 1,
+          "scene": 43,
+          "slot": "formal-0175",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0178",
+          "mode": "gate",
+          "position": 0,
+          "scene": 44,
+          "slot": "formal-0177",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 14,
+          "follow": "formal-0180",
+          "mode": "gate",
+          "position": 1,
+          "scene": 44,
+          "slot": "formal-0179",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0182",
+          "mode": "gate",
+          "position": 0,
+          "scene": 45,
+          "slot": "formal-0181",
+          "width": 8
+        },
+        {
+          "changed": false,
+          "fee": 2,
+          "follow": "formal-0184",
+          "mode": "gate",
+          "position": 1,
+          "scene": 45,
+          "slot": "formal-0183",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0186",
+          "mode": "gate",
+          "position": 0,
+          "scene": 46,
+          "slot": "formal-0185",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": "formal-0188",
+          "mode": "gate",
+          "position": 1,
+          "scene": 46,
+          "slot": "formal-0187",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 47,
+          "slot": "formal-0189",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 2,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 47,
+          "slot": "formal-0190",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 0,
+          "scene": 48,
+          "slot": "formal-0191",
+          "width": 8
+        },
+        {
+          "changed": true,
+          "fee": 10,
+          "follow": null,
+          "mode": "listed",
+          "position": 1,
+          "scene": 48,
+          "slot": "formal-0192",
+          "width": 8
+        }
+      ],
+      "view": "CEDBGAF",
+      "volumes": [
+        [
+          16,
+          16,
+          14,
+          14,
+          13,
+          12,
+          19
+        ],
+        [
+          14,
+          19,
+          11,
+          11,
+          16,
+          11,
+          22
+        ],
+        [
+          11,
+          14,
+          12,
+          12,
+          16,
+          19,
+          20
+        ],
+        [
+          14,
+          15,
+          15,
+          14,
+          16,
+          15,
+          15
+        ]
+      ],
+      "write": "formal-0172"
+    }
+  ],
+  "seed": "a9f66b596e99d5cd11a5a381dc13e7b422fb27b7826d5937936a3126b1b5ff87",
+  "study": "release-v60-search-fee"
+}

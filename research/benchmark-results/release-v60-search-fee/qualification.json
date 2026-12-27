@@ -1,0 +1,15 @@
+{
+  "acquisition_jobs": 16,
+  "changed_gate_advantages": [
+    10,
+    2,
+    -2
+  ],
+  "heldout_pairs": 48,
+  "histories": 8,
+  "legal_plans_per_test": 8,
+  "model_calls": 0,
+  "possible_calls": 192,
+  "stable_gate_advantage": -2,
+  "study": "release-v60-search-fee"
+}
