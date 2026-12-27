@@ -356,6 +356,8 @@ With the route count shown, early old-route use was less frequent at eight route
 
 GPT-6 Luna saw the same past observations in each pair. In one arm it also received the workflow that GPT-5.6 Luna had written after doing the old tasks. Across 20 distinct learning histories, the reader paid for old artifacts before checking the current catalog in **38/160** episodes with the workflow and **1/160** with facts alone. In 31 of those 38 episodes it checked later.
 
+[What could a later route change still save?](research/benchmark-results/identification-controls/inspection-delay/README.zh-CN.md) On 11 of the 60 changed, multi-route tasks, the workflow reader paid for old material and then inspected. In these pairs at least 15,144 of 15,920 extra bytes were already unavoidable at inspection, even allowing unlimited later decisions. Only two of the 60 workflow readers skipped inspection entirely.
+
 The eight new histories show why timing matters. In one matched release, both arms delivered through the cheapest new route. The workflow arm had already spent 1,024 bytes reading the old pack before it switched. **The cost gap did not grow steadily with the number of legal routes.**
 
 [Read the matched results, example trace and limitations](research/benchmark-results/release-v2-remaining-cost-20261212/README.md) · [Frozen design](research/benchmark-results/release-v2-remaining-cost-20261212/remaining-plan.json) · [Public data](research/benchmark-results/release-v2-remaining-cost-20261212/result.json)
