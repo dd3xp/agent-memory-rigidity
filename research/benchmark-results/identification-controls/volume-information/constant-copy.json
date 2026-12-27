@@ -1,0 +1,117 @@
+{
+  "empirical": false,
+  "lottery": "uniform accepted plans with a fixed override",
+  "model_calls": 0,
+  "override": "1/4",
+  "public_roster_layouts": 96,
+  "rows": [
+    {
+      "changed": {
+        "mixed_cost": "139/2",
+        "mixed_old": "7/16",
+        "mixed_optimal": "3/16",
+        "old_component": "9/4",
+        "old_gap": "3/16",
+        "price_gap": "3/2",
+        "residual": "-3/4",
+        "uniform_cost": "68",
+        "uniform_old": "1/4",
+        "uniform_optimal": "1/4"
+      },
+      "stable": {
+        "mixed_cost": "133/2",
+        "mixed_old": "7/16",
+        "mixed_optimal": "7/16",
+        "old_component": "0",
+        "old_gap": "3/16",
+        "price_gap": "-3/2",
+        "residual": "-3/2",
+        "uniform_cost": "68",
+        "uniform_old": "1/4",
+        "uniform_optimal": "1/4"
+      },
+      "width": 4
+    },
+    {
+      "changed": {
+        "mixed_cost": "139/2",
+        "mixed_old": "23/80",
+        "mixed_optimal": "3/80",
+        "old_component": "57/20",
+        "old_gap": "19/80",
+        "price_gap": "3/2",
+        "residual": "-27/20",
+        "uniform_cost": "68",
+        "uniform_old": "1/20",
+        "uniform_optimal": "1/20"
+      },
+      "stable": {
+        "mixed_cost": "133/2",
+        "mixed_old": "23/80",
+        "mixed_optimal": "23/80",
+        "old_component": "0",
+        "old_gap": "19/80",
+        "price_gap": "-3/2",
+        "residual": "-3/2",
+        "uniform_cost": "68",
+        "uniform_old": "1/20",
+        "uniform_optimal": "1/20"
+      },
+      "width": 20
+    },
+    {
+      "changed": {
+        "mixed_cost": "139/2",
+        "mixed_old": "13/48",
+        "mixed_optimal": "1/48",
+        "old_component": "35/12",
+        "old_gap": "35/144",
+        "price_gap": "3/2",
+        "residual": "-17/12",
+        "uniform_cost": "68",
+        "uniform_old": "1/36",
+        "uniform_optimal": "1/36"
+      },
+      "stable": {
+        "mixed_cost": "133/2",
+        "mixed_old": "13/48",
+        "mixed_optimal": "13/48",
+        "old_component": "0",
+        "old_gap": "35/144",
+        "price_gap": "-3/2",
+        "residual": "-3/2",
+        "uniform_cost": "68",
+        "uniform_old": "1/36",
+        "uniform_optimal": "1/36"
+      },
+      "width": 36
+    },
+    {
+      "changed": {
+        "mixed_cost": "139/2",
+        "mixed_old": "55/208",
+        "mixed_optimal": "3/208",
+        "old_component": "153/52",
+        "old_gap": "51/208",
+        "price_gap": "3/2",
+        "residual": "-75/52",
+        "uniform_cost": "68",
+        "uniform_old": "1/52",
+        "uniform_optimal": "1/52"
+      },
+      "stable": {
+        "mixed_cost": "133/2",
+        "mixed_old": "55/208",
+        "mixed_optimal": "55/208",
+        "old_component": "0",
+        "old_gap": "51/208",
+        "price_gap": "-3/2",
+        "residual": "-3/2",
+        "uniform_cost": "68",
+        "uniform_old": "1/52",
+        "uniform_optimal": "1/52"
+      },
+      "width": 52
+    }
+  ]
+}
