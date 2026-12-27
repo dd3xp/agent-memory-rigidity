@@ -1,0 +1,504 @@
+{
+  "bins": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "component_bins": [
+    -1,
+    0,
+    1
+  ],
+  "model_calls": 0,
+  "post_hoc": true,
+  "studies": {
+    "26": {
+      "all_outcomes": {
+        "direct": 0,
+        "empty": 0,
+        "fresh_ok": 186,
+        "fresh_rejected": 50,
+        "not_published": 20,
+        "unparsed": 0
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          9,
+          53,
+          0
+        ],
+        [
+          7,
+          27,
+          0
+        ]
+      ],
+      "decisions": 256,
+      "eligible": 96,
+      "histories": {
+        "listed": 8,
+        "qualified": 8,
+        "reused_from_32": 0,
+        "used": 8
+      },
+      "outside_primary": 64,
+      "planned": 96,
+      "primary": 192,
+      "primary_outcomes": {
+        "direct": 0,
+        "empty": 0,
+        "fresh_ok": 123,
+        "fresh_rejected": 50,
+        "not_published": 19,
+        "unparsed": 0
+      },
+      "result": {
+        "denominator": 96,
+        "net": 18,
+        "signed": [
+          0,
+          9,
+          60,
+          27,
+          0
+        ],
+        "two_sided_p": "33785699/8589934592"
+      }
+    },
+    "27": {
+      "all_outcomes": {
+        "direct": 0,
+        "empty": 0,
+        "fresh_ok": 99,
+        "fresh_rejected": 47,
+        "not_published": 46,
+        "unparsed": 0
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          21,
+          0
+        ],
+        [
+          0,
+          43,
+          0
+        ]
+      ],
+      "decisions": 192,
+      "eligible": 64,
+      "histories": {
+        "listed": 16,
+        "qualified": 16,
+        "reused_from_32": 0,
+        "used": 16
+      },
+      "outside_primary": 64,
+      "planned": 64,
+      "primary": 128,
+      "primary_outcomes": {
+        "direct": 0,
+        "empty": 0,
+        "fresh_ok": 73,
+        "fresh_rejected": 44,
+        "not_published": 11,
+        "unparsed": 0
+      },
+      "result": {
+        "denominator": 64,
+        "net": 43,
+        "signed": [
+          0,
+          0,
+          21,
+          43,
+          0
+        ],
+        "two_sided_p": "1/4398046511104"
+      }
+    },
+    "28": {
+      "all_outcomes": {
+        "direct": 0,
+        "empty": 0,
+        "fresh_ok": 98,
+        "fresh_rejected": 42,
+        "not_published": 20,
+        "unparsed": 0
+      },
+      "components": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          13,
+          2
+        ],
+        [
+          0,
+          12,
+          4
+        ]
+      ],
+      "decisions": 160,
+      "eligible": 32,
+      "histories": {
+        "listed": 16,
+        "qualified": 16,
+        "reused_from_32": 0,
+        "used": 16
+      },
+      "outside_primary": 96,
+      "planned": 32,
+      "primary": 64,
+      "primary_outcomes": {
+        "direct": 0,
+        "empty": 0,
+        "fresh_ok": 36,
+        "fresh_rejected": 24,
+        "not_published": 4,
+        "unparsed": 0
+      },
+      "result": {
+        "denominator": 64,
+        "invalid_split": {
+          "net": 21,
+          "signed": [
+            0,
+            1,
+            41,
+            22,
+            0
+          ],
+          "two_sided_p": "3/524288"
+        },
+        "net": 21,
+        "signed": [
+          0,
+          1,
+          13,
+          14,
+          4
+        ],
+        "two_sided_p": "1/16384"
+      }
+    },
+    "29": {
+      "all_outcomes": {
+        "direct": 106,
+        "empty": 1,
+        "fresh_ok": 44,
+        "fresh_rejected": 36,
+        "not_published": 4,
+        "unparsed": 1
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          6,
+          21,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "decisions": 192,
+      "eligible": 32,
+      "histories": {
+        "listed": 8,
+        "qualified": 8,
+        "reused_from_32": 0,
+        "used": 8
+      },
+      "outside_primary": 64,
+      "planned": 32,
+      "primary": 128,
+      "primary_outcomes": {
+        "direct": 71,
+        "empty": 1,
+        "fresh_ok": 25,
+        "fresh_rejected": 27,
+        "not_published": 3,
+        "unparsed": 1
+      },
+      "result": {
+        "denominator": 32,
+        "net": -3,
+        "signed": [
+          0,
+          6,
+          23,
+          3,
+          0
+        ],
+        "two_sided_p": "65/128"
+      }
+    },
+    "30": {
+      "all_outcomes": {
+        "direct": 12,
+        "empty": 0,
+        "fresh_ok": 32,
+        "fresh_rejected": 91,
+        "not_published": 8,
+        "unparsed": 1
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          42,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ]
+      ],
+      "decisions": 144,
+      "eligible": 48,
+      "histories": {
+        "listed": 8,
+        "qualified": 7,
+        "reused_from_32": 0,
+        "used": 6
+      },
+      "outside_primary": 48,
+      "planned": 64,
+      "primary": 96,
+      "primary_outcomes": {
+        "direct": 11,
+        "empty": 0,
+        "fresh_ok": 17,
+        "fresh_rejected": 63,
+        "not_published": 4,
+        "unparsed": 1
+      },
+      "result": {
+        "denominator": 48,
+        "net": 2,
+        "signed": [
+          0,
+          2,
+          42,
+          4,
+          0
+        ],
+        "two_sided_p": "11/16"
+      }
+    },
+    "31": {
+      "all_outcomes": {
+        "direct": 11,
+        "empty": 2,
+        "fresh_ok": 102,
+        "fresh_rejected": 61,
+        "not_published": 14,
+        "unparsed": 2
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          15,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ]
+      ],
+      "decisions": 192,
+      "eligible": 32,
+      "histories": {
+        "listed": 8,
+        "qualified": 8,
+        "reused_from_32": 0,
+        "used": 8
+      },
+      "outside_primary": 128,
+      "planned": 32,
+      "primary": 64,
+      "primary_outcomes": {
+        "direct": 0,
+        "empty": 2,
+        "fresh_ok": 33,
+        "fresh_rejected": 19,
+        "not_published": 8,
+        "unparsed": 2
+      },
+      "result": {
+        "denominator": 32,
+        "net": 15,
+        "signed": [
+          0,
+          1,
+          15,
+          16,
+          0
+        ],
+        "two_sided_p": "9/32768"
+      }
+    },
+    "32": {
+      "all_outcomes": {
+        "direct": 10,
+        "empty": 0,
+        "fresh_ok": 102,
+        "fresh_rejected": 62,
+        "not_published": 17,
+        "unparsed": 1
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          14,
+          1
+        ],
+        [
+          8,
+          6,
+          0
+        ]
+      ],
+      "decisions": 192,
+      "eligible": 32,
+      "histories": {
+        "listed": 8,
+        "qualified": 8,
+        "reused_from_32": 0,
+        "used": 8
+      },
+      "outside_primary": 64,
+      "planned": 32,
+      "primary": 128,
+      "primary_outcomes": {
+        "direct": 6,
+        "empty": 0,
+        "fresh_ok": 57,
+        "fresh_rejected": 52,
+        "not_published": 12,
+        "unparsed": 1
+      },
+      "result": {
+        "denominator": 32,
+        "invalid_split": {
+          "net": 4,
+          "signed": [
+            0,
+            11,
+            38,
+            15,
+            0
+          ],
+          "two_sided_p": "1168527/2097152"
+        },
+        "net": 4,
+        "signed": [
+          0,
+          3,
+          22,
+          7,
+          0
+        ],
+        "two_sided_p": "11/32"
+      }
+    },
+    "33": {
+      "all_outcomes": {
+        "direct": 3,
+        "empty": 0,
+        "fresh_ok": 80,
+        "fresh_rejected": 10,
+        "not_published": 34,
+        "unparsed": 1
+      },
+      "components": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          24,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ]
+      ],
+      "decisions": 128,
+      "eligible": 32,
+      "histories": {
+        "listed": 8,
+        "qualified": 8,
+        "reused_from_32": 8,
+        "used": 8
+      },
+      "outside_primary": 64,
+      "planned": 32,
+      "primary": 64,
+      "primary_outcomes": {
+        "direct": 1,
+        "empty": 0,
+        "fresh_ok": 37,
+        "fresh_rejected": 10,
+        "not_published": 15,
+        "unparsed": 1
+      },
+      "result": {
+        "denominator": 32,
+        "net": 2,
+        "signed": [
+          0,
+          2,
+          26,
+          4,
+          0
+        ],
+        "two_sided_p": "11/16"
+      }
+    }
+  }
+}

@@ -14,6 +14,8 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [From a named order to an actual submission](research/benchmark-results/identification-controls/order-stages/README.zh-CN.md) Across seven order-specific comparisons, scoring the last written operation instead of the submitted product changes six totals in magnitude. None reverses direction. Two apparent removals of an obsolete product in v33 came from rejection before the first computation could run.
 
+[Which decisions must stay paired?](research/benchmark-results/identification-controls/unit-counts/README.zh-CN.md) A two-file check recovers all eight original tests. In v28 four scenes contribute twice in the same direction. In v32 eight pairs of contrasts cancel. Splitting the units leaves the totals unchanged but distorts the two tail probabilities in opposite directions.
+
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
 ### Can two workflows from the same past produce different choices?
