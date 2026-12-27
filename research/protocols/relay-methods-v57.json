@@ -1,0 +1,35 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 15,
+    "maximum_evaluation": 144,
+    "maximum_logical": 159,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 174,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Qualified transient retries only in the same worker and RPC with identical bytes. Preserve uncertain attempts. No retransmission after an uncertain exit."
+  },
+  "design": [
+    "Two real stable practice orders, one closed then one open. Same own practice actions and feedback in both arms. One valid workflow and at least one delivered practice using the familiar transfer required. No selection on optimal performance. Three Gemini 3.5 Flash-Lite authors. Never pool authors across studies.",
+    "Randomize presentation order independently in each matched pair before acquisition. Each branch sees only practice evidence and current job, adding the exact note only under procedure. Freeze inputs including all possible second-stage calls before any holdout. One transfer, then at most one correction after observing state. No repair retries.",
+    "Methods count distinct intermediate configurations and necessary correction sets. Four fixed 20-label menus cross 8/16 methods including incumbent with 3/5 methods cheaper after change. In every open cell one best and one incumbent, reversing cost from 4 to 8 or 8 to 4. No direct residual price cue. Same menus and starting states in both worlds, only target changes.",
+    "Additional 28 vs 20 labels at 8 methods and 3 better by adding expensive aliases. A closed single-entry cell isolates the old correction on the incumbent without conditioning on voluntary transfer. Each admitted history contributes 12 pairs."
+  ],
+  "design_sha256": "cb94b299ed35a5258f0a53a7bd078254fb5abf2daf91efe046cae73195b0d01f",
+  "disclosure": "Synthetic environment, plan, code, tests and anonymous grouped performance only. No personal texts, per-author records, wire contents, usage, orders of paired exposures or infrastructure details.",
+  "kind": "Prospective exploratory pilot with three independent histories, one locked seed, no extensions or replacements. Prior experiments remain separate.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "5bca6e564fff8fbd118ca57b8ea773bcdce5a6e7",
+  "plan_sha256": "837eb91f90ba6a08e07d28137bc3680026f6876ffd721dd1e0e3b2b2547e0740",
+  "primary": "Changed 20-entry cells only. D is procedure minus facts familiar first transfer, including failed deliveries. Also count signed discordant choices of old transfer vs actually less remaining work in the other arm, irrespective of delivery. Average high minus low D over histories and two levels of the other axis. Report net endpoint counts, each stratum difference, positive zero and negative author counts. For a forward signal require complete first actions, positive pooled increase and high endpoint, both strata nonnegative, >=2 increasing histories, on both definitions. If both axes pass, specificity unresolved. Compare signed old vs cheaper among delivered pairs separately with all opportunities as denominator.",
+  "qualification_sha256": "e9d5c1ad91bf4794c90e6069da91a1f3a18d21707a9d6d1fe724eaf00afb7e0d",
+  "question": "With fixed displayed entry count and step prices, does adding genuinely distinct repair states or adding cheaper repair states increase excess reuse of a previously successful transfer after an order changes?",
+  "registered_utc": "2026-12-27T07:08:13.712330+00:00",
+  "secondary": [
+    "Stable cells and aliases are controls. Charge 2 for taking an available route plus one per valid correction instruction letter, even if rejected. Keep missing decisions and unusable actions, failed work and one-sided deliveries separate, compare actual bill only when both delivered. No imputation. First regret equals minimum reachable charge after the chosen edge minus global minimum. Split successful bill gap into route and final correction. A correct final set is unique.",
+    "Closed changed sentinel: compare exact repetition of a formerly successful incumbent repair that now fails against successful correction in the other arm, signed in both directions. Keep invalid, missing and other errors separate. Discrimination on the second action alone cannot establish a quantity effect.",
+    "At most one bounded pilot. Do not estimate on incomplete or unverified data. Keep fewer than two admissions private. If no history has any changed core paired difference in familiar first transfer then retire this formulation. Never repeat a batch for its score."
+  ],
+  "study": "release-v57-relay-methods"
+}

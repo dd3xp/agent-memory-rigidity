@@ -1,0 +1,12 @@
+{
+  "blind_min_mean_excess_on_open_pairs": 2,
+  "distinct_repair_states": 342,
+  "first_views": 36,
+  "heldout_pairs": 36,
+  "labeled_success_paths": 654,
+  "model_calls": 0,
+  "old_jobs": 6,
+  "open_goal_pairs_with_disjoint_optima": 15,
+  "possible_calls": 159,
+  "study": "release-v57-relay-methods"
+}
