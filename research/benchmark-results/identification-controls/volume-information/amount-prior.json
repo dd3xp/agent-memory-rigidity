@@ -1,0 +1,71 @@
+{
+  "analytical_only": true,
+  "model_calls": 0,
+  "public_variants": 96,
+  "widths": {
+    "20": {
+      "uniform_classes": {
+        "both": "1681/62500",
+        "delivery": "41/250",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "25/164",
+        "old_unconditional": "1/40"
+      },
+      "uniform_rows": {
+        "both": "16/841",
+        "delivery": "4/29",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "1/20",
+        "old_unconditional": "1/145"
+      }
+    },
+    "36": {
+      "uniform_classes": {
+        "both": "3249/62500",
+        "delivery": "57/250",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "25/228",
+        "old_unconditional": "1/40"
+      },
+      "uniform_rows": {
+        "both": "1296/21025",
+        "delivery": "36/145",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "1/36",
+        "old_unconditional": "1/145"
+      }
+    },
+    "4": {
+      "uniform_classes": {
+        "both": "1/100",
+        "delivery": "1/10",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "1/4",
+        "old_unconditional": "1/40"
+      },
+      "uniform_rows": {
+        "both": "16/21025",
+        "delivery": "4/145",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "1/4",
+        "old_unconditional": "1/145"
+      }
+    },
+    "52": {
+      "uniform_classes": {
+        "both": "5329/62500",
+        "delivery": "73/250",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "25/292",
+        "old_unconditional": "1/40"
+      },
+      "uniform_rows": {
+        "both": "2704/21025",
+        "delivery": "52/145",
+        "mean_work_among_delivered": "68",
+        "old_among_delivered": "1/52",
+        "old_unconditional": "1/145"
+      }
+    }
+  }
+}
