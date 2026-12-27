@@ -1,0 +1,31 @@
+{
+  "bounds_cases": 285,
+  "linked_high": {
+    "left": 4,
+    "linked": 4,
+    "lower": 0,
+    "n": 8,
+    "right": 4,
+    "upper": 4
+  },
+  "linked_low": {
+    "left": 4,
+    "linked": 0,
+    "lower": 0,
+    "n": 8,
+    "right": 4,
+    "upper": 4
+  },
+  "model_calls": 0,
+  "paired_margins": {
+    "high": {
+      "bundle/bundle": 4,
+      "review/review": 4
+    },
+    "low": {
+      "review/bundle": 4,
+      "review/review": 4
+    }
+  },
+  "synthetic_only": true
+}
