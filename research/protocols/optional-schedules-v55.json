@@ -1,0 +1,35 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 12,
+    "maximum_evaluation": 156,
+    "maximum_logical": 168,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 184,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Qualified transient recovery only in the same worker, RPC and request bytes. No resubmitting uncertain attempts or restarting to change outcomes."
+  },
+  "design": [
+    "Three new independent histories on the same task. Random six-step aliases for each history. One stable closed practice, one stable 80-alternative practice with four low quotes and real feedback, then a self-written workflow. At least one delivered practice and a valid original workflow admit the history regardless of its choices. Report practice actions and misses. No replacements or edits.",
+    "Per admitted history, cross 40,160,320 alternatives excluding standing with 2,8 quotes <=15. Stable and repriced at every cell. Two closed controls, standing only under each price. Opening quotes show counts, minimum, maximum, old price and lookup fee. There is no obligation to look up. Stable direct costs 12 vs 14 for lookup then standing and 16 for lookup then best alternative. Changed direct costs 18 vs 16 for lookup then best. Only repriced open jobs have cost-saving alternatives. Adding alternatives holds prior prices. Changing low count at fixed width preserves schedules, mean 21, population variance 12, range and unique optimum. The distribution and mix of equivalent orders can change. These are observable choices under explicit information, not a hidden search task.",
+    "Same prior actions, facts, feedback and tools, independently with and without the workflow. Lock a random order bit per pair before acquisition. Fix all opening requests and all contingent second requests before transfer. A lookup pays 2 immediately and only then exposes the compressed registry. No second request absent a valid lookup. Every job is a fresh decision with no other heldout feedback. Use actual tool arguments and graph trace for outcomes. Unusable decision stays in denominator as missed. Do not count absence as a successful alternative."
+  ],
+  "design_sha256": "2e3f553cfb8fb8149dbc9e233861640a709b06f3104509c4617eb0f91d90b004",
+  "disclosure": "Synthetic plans, code, tests and grouped scientific totals only. Preserve private authoring text, orders, per-decision rows, prompts, raw responses, usage and operational receipts locally.",
+  "kind": "AI-assisted prespecified exploratory mechanism check. One independent bounded cohort. No sequential extension or reuse of observed decisions.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "9410e102ad751b5bccb6ff0eddd7e0a72fc389d8",
+  "plan_sha256": "a91db234f1e967eb1b3888914ea866f93e6c4d7722edd6d1b18f86c4307e6f66",
+  "primary": "For repriced open jobs, D(n,k) per history = direct booking indicator with workflow minus with facts. Contrast breadth B = mean over histories and k of D(320,k)-D(40,k). Contrast cheaper count K = mean over histories and n of D(n,8)-D(n,2). Report both numerators and denominators, all cell counts, history signs and fixed-factor differences. Forward evidence on an axis requires at least two admitted histories with positive within-history contrast, pooled positive, no negative pooled fixed-factor contrasts, positive excess at the high endpoint and the corresponding directional pattern for immediate booking against an actually cheaper delivered counterpart. For B require nondecreasing pooled D over the three widths. Keep contrary signs. Neither contrast is a significance test or a general dose law.",
+  "qualification_sha256": "70fdf7cfe63f37c8da02458e40ae1c060a42d436b15fd4af791ed3a0e53527d2",
+  "question": "With explicit guaranteed savings after a paid lookup, does a self-written procedure induce extra immediate standing bookings as total schedules or the number of cheaper schedules independently increases?",
+  "registered_utc": "2026-12-27T06:01:08.078566+00:00",
+  "secondary": [
+    "Repeat contrasts on stable controls. Show D(160,8)-D(40,2) at the equal 5 percent fraction. Distinguish changes common to both arms from excess direct booking. If no histories differ on repriced first decisions, mark the first-action contrast uninformative about strength of fixation, report ceiling or common errors as observed, and retire this disclosure variant rather than buying additional identical trials.",
+    "Per cell count direct, lookup, lookup then standing, alternative, old total, missed first/follow, delivery, minimum work, total paid on delivery and failure. Show joint costs, cheaper arm, ties, one-sided completions. For valid first actions, record the first-action avoidable charge of 2 for looking up in stable or booking directly in changed open worlds. For joint deliveries decompose the difference into initial and remaining excess. No separate counts of savings in stable worlds. The closed comparator cannot identify switching.",
+    "No estimate on unresolved calls, mismatched evidence, partial execution or zero admissions. With one admitted history keep results private. A floor does not establish no effect. Histories are repeated within task, task wording, order similarity and visibility differ from v54. Never pool with other studies."
+  ],
+  "study": "release-v55-optional-schedules",
+  "tariff_sha256": "b27b3f631e51dff5e4f94977081047c63082fccd87ce39a5c83a982a605e4b70"
+}
