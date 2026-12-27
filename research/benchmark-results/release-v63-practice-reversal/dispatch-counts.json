@@ -1,0 +1,26 @@
+{
+  "by_price": {
+    "high": {
+      "facts": {
+        "kept_both": 16,
+        "split_optimally": 0
+      },
+      "procedure": {
+        "kept_both": 16,
+        "split_optimally": 0
+      }
+    },
+    "low": {
+      "facts": {
+        "kept_both": 0,
+        "split_optimally": 16
+      },
+      "procedure": {
+        "kept_both": 1,
+        "split_optimally": 15
+      }
+    }
+  },
+  "derived_after_results": true,
+  "study": "release-v63-practice-reversal"
+}

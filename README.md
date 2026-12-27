@@ -6,6 +6,10 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When does an old workflow affect a decision?
 
+[Practice reversal and paired bills](research/benchmark-results/release-v63-practice-reversal/REPORT.zh-CN.md) · [What the agent saw](research/benchmark-results/release-v63-practice-reversal/VISIBILITY.zh-CN.md) · [Figure](research/benchmark-results/release-v63-practice-reversal/outcomes.png)
+
+In v63 Gemini 3.5 Flash-Lite used opposite services in two practice groups with the same optimal route and bill. On new orders it chose the cheaper service in all 32 pairs, both with practice facts alone and with its own workflow added. The one excess bill came from the later dispatch. All 72 complete options in the low-price test cost exactly four more units than in v62 A4, preserving their ranking. Training histories, fee presentation and wording also changed across studies.
+
 [Which trajectory fields are necessary?](research/benchmark-results/identification-controls/order-fields/README.zh-CN.md) · [Figure](research/benchmark-results/identification-controls/order-fields/figures/order-fields.pdf) · [Exact sets and reproduction](research/benchmark-results/identification-controls/order-fields/reproduction.json)
 
 Reconstructing 1,456 decisions from v26–v33 gives all eight original primary totals and exact tests. Hiding just the final processing order while retaining steps, statuses, costs and delivery leaves seven totals ambiguous. In six cases even the sign can reverse. The efficient reuse endpoint in v29 remains identifiable. This post hoc analysis asks what a trace must record, with no pooled effect estimate.

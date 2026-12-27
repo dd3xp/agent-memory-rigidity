@@ -1,0 +1,209 @@
+{
+  "by_practice": {
+    "bundle": [
+      {
+        "k": 0,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 1,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 2,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 3,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 4,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 5,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 6,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 7,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 8,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      }
+    ],
+    "review": [
+      {
+        "k": 0,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 1,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 2,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 3,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 4,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 5,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 6,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 7,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      },
+      {
+        "k": 8,
+        "separate": [
+          0,
+          0
+        ],
+        "shared": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "descriptive_only": true,
+  "study": "release-v63-practice-reversal",
+  "unit": "service floor difference from facts in 16 jobs"
+}

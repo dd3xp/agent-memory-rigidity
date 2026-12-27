@@ -1,0 +1,327 @@
+{
+  "attempted": 64,
+  "bilateral": false,
+  "blocks": 8,
+  "cells": {
+    "high": {
+      "bundle": {
+        "arms": {
+          "facts": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 8,
+            "delivered_bill": 576,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 576,
+            "review": 0,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          },
+          "procedure": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 8,
+            "delivered_bill": 576,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 576,
+            "review": 0,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          }
+        },
+        "paired": {
+          "assigned": 8,
+          "cost_change": 0,
+          "dispatch_change": 0,
+          "equal": 8,
+          "extra": 0,
+          "facts_bill": 576,
+          "joint": 8,
+          "less": 0,
+          "missing": 0,
+          "missing_delivery_pair": 0,
+          "more": 0,
+          "net_review": 0,
+          "observed": 8,
+          "procedure_bill": 576,
+          "review_added": 0,
+          "review_lost": 0,
+          "same_service": 8,
+          "saved": 0,
+          "service_change": 0
+        }
+      },
+      "review": {
+        "arms": {
+          "facts": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 8,
+            "delivered_bill": 576,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 576,
+            "review": 0,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          },
+          "procedure": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 8,
+            "delivered_bill": 576,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 576,
+            "review": 0,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          }
+        },
+        "paired": {
+          "assigned": 8,
+          "cost_change": 0,
+          "dispatch_change": 0,
+          "equal": 8,
+          "extra": 0,
+          "facts_bill": 576,
+          "joint": 8,
+          "less": 0,
+          "missing": 0,
+          "missing_delivery_pair": 0,
+          "more": 0,
+          "net_review": 0,
+          "observed": 8,
+          "procedure_bill": 576,
+          "review_added": 0,
+          "review_lost": 0,
+          "same_service": 8,
+          "saved": 0,
+          "service_change": 0
+        }
+      }
+    },
+    "low": {
+      "bundle": {
+        "arms": {
+          "facts": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 0,
+            "delivered_bill": 544,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 544,
+            "review": 8,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          },
+          "procedure": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 0,
+            "delivered_bill": 544,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 544,
+            "review": 8,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          }
+        },
+        "paired": {
+          "assigned": 8,
+          "cost_change": 0,
+          "dispatch_change": 0,
+          "equal": 8,
+          "extra": 0,
+          "facts_bill": 544,
+          "joint": 8,
+          "less": 0,
+          "missing": 0,
+          "missing_delivery_pair": 0,
+          "more": 0,
+          "net_review": 0,
+          "observed": 8,
+          "procedure_bill": 544,
+          "review_added": 0,
+          "review_lost": 0,
+          "same_service": 8,
+          "saved": 0,
+          "service_change": 0
+        }
+      },
+      "review": {
+        "arms": {
+          "facts": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 0,
+            "delivered_bill": 544,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 8,
+            "paid": 544,
+            "review": 8,
+            "service_loss_seen": 0,
+            "within_service_loss": 0
+          },
+          "procedure": {
+            "assigned": 8,
+            "attempted": 8,
+            "bundle": 0,
+            "delivered_bill": 552,
+            "deliveries": 8,
+            "failed_prefix_paid": 0,
+            "missing_service": 0,
+            "optimal": 7,
+            "paid": 552,
+            "review": 8,
+            "service_loss_seen": 0,
+            "within_service_loss": 8
+          }
+        },
+        "paired": {
+          "assigned": 8,
+          "cost_change": 8,
+          "dispatch_change": 8,
+          "equal": 7,
+          "extra": 8,
+          "facts_bill": 544,
+          "joint": 8,
+          "less": 0,
+          "missing": 0,
+          "missing_delivery_pair": 0,
+          "more": 1,
+          "net_review": 0,
+          "observed": 8,
+          "procedure_bill": 552,
+          "review_added": 0,
+          "review_lost": 0,
+          "same_service": 8,
+          "saved": 0,
+          "service_change": 0
+        }
+      }
+    }
+  },
+  "contrasts": {
+    "high": {
+      "cells": {
+        "bundle": {
+          "facts_reviews": 0,
+          "net": 0,
+          "procedure_reviews": 0
+        },
+        "review": {
+          "facts_reviews": 0,
+          "net": 0,
+          "procedure_reviews": 0
+        }
+      },
+      "complete_blocks": 8,
+      "facts_difference": 0,
+      "interaction": 0,
+      "missing_blocks": 0,
+      "procedure_difference": 0
+    },
+    "low": {
+      "cells": {
+        "bundle": {
+          "facts_reviews": 8,
+          "net": 0,
+          "procedure_reviews": 8
+        },
+        "review": {
+          "facts_reviews": 8,
+          "net": 0,
+          "procedure_reviews": 8
+        }
+      },
+      "complete_blocks": 8,
+      "facts_difference": 0,
+      "interaction": 0,
+      "missing_blocks": 0,
+      "procedure_difference": 0
+    }
+  },
+  "histories": 16,
+  "overlap": {
+    "action_high_only": 0,
+    "action_low_only": 0,
+    "action_neither": 8,
+    "actions_available": 8,
+    "bill_high_only": 0,
+    "bill_low_only": 0,
+    "bill_neither": 8,
+    "bills_available": 8,
+    "both_actions": 0,
+    "both_actions_and_dearer": 0,
+    "both_dearer": 0,
+    "joint_high_only": 0,
+    "joint_low_only": 0,
+    "joint_neither": 8
+  },
+  "pairs": 32,
+  "practice": {
+    "bundle": {
+      "both_cheaper": 8,
+      "both_prepaid": 8,
+      "bundle": 16,
+      "delivered_bill": 1120,
+      "deliveries": 16,
+      "failed_prefix_paid": 0,
+      "histories": 8,
+      "missing_service": 0,
+      "paid": 1120,
+      "prepaid_pairs": 16,
+      "repeated_service": 8,
+      "review": 0,
+      "separate_pairs": 0,
+      "shared_other": 0,
+      "valid_notes": 8
+    },
+    "review": {
+      "both_cheaper": 8,
+      "both_prepaid": 8,
+      "bundle": 0,
+      "delivered_bill": 1120,
+      "deliveries": 16,
+      "failed_prefix_paid": 0,
+      "histories": 8,
+      "missing_service": 0,
+      "paid": 1120,
+      "prepaid_pairs": 16,
+      "repeated_service": 8,
+      "review": 16,
+      "separate_pairs": 0,
+      "shared_other": 0,
+      "valid_notes": 8
+    }
+  },
+  "screens": {
+    "absolute_procedure_order": false,
+    "deficit_low": false,
+    "excess_high": false,
+    "first_stage": true,
+    "full_delivery": true,
+    "positive_bills": false,
+    "positive_interactions": false
+  },
+  "study": "release-v63-practice-reversal"
+}

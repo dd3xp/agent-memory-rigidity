@@ -1,0 +1,55 @@
+{
+  "comparison": "v62 A4 vs v63 low",
+  "complete_bills_only": true,
+  "intermediate_1_is_synthetic": true,
+  "per_ticket_shared_fee": {
+    "0": {
+      "bundle": {
+        "deltas": {
+          "0": 8
+        },
+        "minimum": 68,
+        "paths": 8
+      },
+      "review": {
+        "deltas": {
+          "0": 64
+        },
+        "minimum": 64,
+        "paths": 64
+      }
+    },
+    "1": {
+      "bundle": {
+        "deltas": {
+          "2": 8
+        },
+        "minimum": 70,
+        "paths": 8
+      },
+      "review": {
+        "deltas": {
+          "2": 64
+        },
+        "minimum": 66,
+        "paths": 64
+      }
+    },
+    "2": {
+      "bundle": {
+        "deltas": {
+          "4": 8
+        },
+        "minimum": 72,
+        "paths": 8
+      },
+      "review": {
+        "deltas": {
+          "4": 64
+        },
+        "minimum": 68,
+        "paths": 64
+      }
+    }
+  }
+}

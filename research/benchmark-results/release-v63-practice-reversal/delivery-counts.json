@@ -1,0 +1,14 @@
+{
+  "admitted": 16,
+  "different_services": 0,
+  "dispatch_pairs": 32,
+  "histories": 16,
+  "matched_dispatch_inputs_after_removal": 32,
+  "missing_one_or_both_dispatch_calls": 0,
+  "missing_root_pairs": 0,
+  "planned_pairs": 32,
+  "root_pairs_identical_after_removal": 32,
+  "study": "release-v63-practice-reversal",
+  "workflow_field_absent": 64,
+  "workflow_field_exact": 64
+}

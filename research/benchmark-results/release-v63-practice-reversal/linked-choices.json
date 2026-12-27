@@ -1,0 +1,228 @@
+{
+  "by_practice": {
+    "bundle": {
+      "bills": {
+        "high": {
+          "avoidable_at_dispatch": 0,
+          "cheaper": 0,
+          "final_choice_loss": {
+            "facts": {
+              "nonoptimal": 0,
+              "units": 0
+            },
+            "procedure": {
+              "nonoptimal": 0,
+              "units": 0
+            }
+          },
+          "joint": 8,
+          "locked_in": 0,
+          "tie": 8
+        },
+        "low": {
+          "avoidable_at_dispatch": 0,
+          "cheaper": 0,
+          "final_choice_loss": {
+            "facts": {
+              "nonoptimal": 0,
+              "units": 0
+            },
+            "procedure": {
+              "nonoptimal": 0,
+              "units": 0
+            }
+          },
+          "joint": 8,
+          "locked_in": 0,
+          "tie": 8
+        }
+      },
+      "choices": {
+        "adaptive_to_assigned": {
+          "left": 8,
+          "linked": 0,
+          "lower": 0,
+          "n": 8,
+          "right": 0,
+          "upper": 0
+        },
+        "arms": {
+          "facts": {
+            "adaptive": 8,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0,
+            "missing": 0
+          },
+          "procedure": {
+            "adaptive": 8,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0,
+            "missing": 0
+          }
+        },
+        "assigned": 8,
+        "cheaper_then_dearer": {
+          "left": 0,
+          "linked": 0,
+          "lower": 0,
+          "n": 8,
+          "right": 0,
+          "upper": 0
+        },
+        "dearer_then_cheaper": 0,
+        "missing_bills": 0,
+        "missing_services": 0,
+        "observed_bills": 8,
+        "observed_services": 8,
+        "repeated_in_training": {
+          "actions": 0,
+          "billed": 0,
+          "conflict_dearer": 0,
+          "net_dearer": 0,
+          "sum_difference": 0
+        },
+        "transitions": {
+          "adaptive": {
+            "adaptive": 8,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          },
+          "both_assigned": {
+            "adaptive": 0,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          },
+          "both_other": {
+            "adaptive": 0,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          },
+          "inverted": {
+            "adaptive": 0,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          }
+        }
+      }
+    },
+    "review": {
+      "bills": {
+        "high": {
+          "avoidable_at_dispatch": 0,
+          "cheaper": 0,
+          "final_choice_loss": {
+            "facts": {
+              "nonoptimal": 0,
+              "units": 0
+            },
+            "procedure": {
+              "nonoptimal": 0,
+              "units": 0
+            }
+          },
+          "joint": 8,
+          "locked_in": 0,
+          "tie": 8
+        },
+        "low": {
+          "avoidable_at_dispatch": 1,
+          "cheaper": 0,
+          "final_choice_loss": {
+            "facts": {
+              "nonoptimal": 0,
+              "units": 0
+            },
+            "procedure": {
+              "nonoptimal": 1,
+              "units": 8
+            }
+          },
+          "joint": 8,
+          "locked_in": 0,
+          "tie": 7
+        }
+      },
+      "choices": {
+        "adaptive_to_assigned": {
+          "left": 8,
+          "linked": 0,
+          "lower": 0,
+          "n": 8,
+          "right": 0,
+          "upper": 0
+        },
+        "arms": {
+          "facts": {
+            "adaptive": 8,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0,
+            "missing": 0
+          },
+          "procedure": {
+            "adaptive": 8,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0,
+            "missing": 0
+          }
+        },
+        "assigned": 8,
+        "cheaper_then_dearer": {
+          "left": 0,
+          "linked": 0,
+          "lower": 0,
+          "n": 8,
+          "right": 0,
+          "upper": 0
+        },
+        "dearer_then_cheaper": 0,
+        "missing_bills": 0,
+        "missing_services": 0,
+        "observed_bills": 8,
+        "observed_services": 8,
+        "repeated_in_training": {
+          "actions": 0,
+          "billed": 0,
+          "conflict_dearer": 0,
+          "net_dearer": 0,
+          "sum_difference": 0
+        },
+        "transitions": {
+          "adaptive": {
+            "adaptive": 8,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          },
+          "both_assigned": {
+            "adaptive": 0,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          },
+          "both_other": {
+            "adaptive": 0,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          },
+          "inverted": {
+            "adaptive": 0,
+            "both_assigned": 0,
+            "both_other": 0,
+            "inverted": 0
+          }
+        }
+      }
+    }
+  },
+  "secondary": true,
+  "study": "release-v63-practice-reversal"
+}
