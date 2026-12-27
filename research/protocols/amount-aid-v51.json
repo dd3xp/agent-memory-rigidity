@@ -1,0 +1,34 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 9,
+    "maximum_evaluation": 96,
+    "maximum_logical": 105,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 120,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Only registered native transient conditions, identical bytes. Any unknown stops the batch. No resubmission, backfill, score-based selection or budget expansion."
+  },
+  "decision": "For further matched-cost work require at least two admissions, positive joint delivery change in at least two histories and positive overall, higher exact-amount success overall and at least half the repriced aided pairs jointly delivered. Descriptive feasibility gate only. Do not initiate additional draws to cross it.",
+  "design": [
+    "Three new independent acquisitions. No additional draws. Each tries two practice items then writes a workflow. At least one accepted and a valid note admits the complete history. Keep every attempt. No prior history, workflow or decision reused. Three distinct public layouts sampled from four. Central tariff only.",
+    "For each admitted history run four widths, two prices (stable and reversed), hint off and on, and two isolated submission conditions (same historical facts, with or without the self-written note). Identical tasks for the four exposures per width and price. No history updates. Give each aided pair only the two possible multisets of three nonzero amounts, derived without row names, volume, price or actions. Hold display order within history. No example selection, second chance, or eligible plan list.",
+    "Before practice draw one private independent order bit per memory pair. Lock the allocation. Acquire all histories before locking every evaluation request. Within author randomize the eight tasks, keep both aid conditions adjacent, two aided-first per price. One pass. Freeze the action interface, limits and model."
+  ],
+  "design_sha256": "5b5c756a191f9f8f0136716868e14a7037e21472f7ec24d414e1fd9ac23ca5a3",
+  "disclosure": "Publish methods, numerical tasks and anonymous scientific aggregates only. No individual orders, assignments, private text, usage or live audit logs.",
+  "kind": "Prospective small diagnostic. AI-assisted internal research record.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "4045d34a34f39229aef164bd22401e564ddbf9a6",
+  "plan_sha256": "ad4fe2bc826ef4bb2556e9c5e382c5ad0c78495ddcc2de7c6e888aaad754db4d",
+  "primary": "For each author count the eight tasks where both memory arms deliver under help minus that count without help. Report total matched gains, losses, ties and within-author signs including ties. Count tasks with no submission, invalid output, output limit or blocking as failures. No formal test. No admitted author or any unresolved calls means no estimate.",
+  "qualification_sha256": "39157538e5ec9cc2d181d43782a9eef2f42bb6012b4aded3b3d530f275e65576",
+  "question": "Does an exact amount-class hint improve paired delivery enough for matched price comparisons across 4, 20, 36 and 52 acceptable solutions?",
+  "registered_utc": "2026-12-27T03:01:53.663274+00:00",
+  "secondary": [
+    "Show non-submission, wrong number, other wrong amount, volume failure, core and added deliveries, optimum, old reuse and submitted work on failures. Contrast stable and changed prices within aid levels. Price gap procedure minus facts only where both delivered; separately show the common intersection across aids. Report changed-price old vs cheaper delivered alternative separately from old vs failed alternative, in both directions.",
+    "D(width) = old-choice indicator with note minus without. Show means, adjacent differences, slope (-3,-1,1,3)/10 per history, each sign and zero counts by condition. No directional inference. Shifts in the joint set, arithmetic completion or old reuse alone do not show rigidity. Disclose cue order and length confounds. No pooling or post hoc eligibility."
+  ],
+  "study": "release-v51-amount-aid"
+}

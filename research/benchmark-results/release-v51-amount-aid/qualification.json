@@ -1,0 +1,20 @@
+{
+  "all_order_plans": 131072,
+  "amount_only_row_sets": 145,
+  "arbitrary_triples": 680,
+  "hint_options": 2,
+  "histories": 3,
+  "jobs": 30,
+  "layouts": 3,
+  "model_calls": 0,
+  "practice": 6,
+  "streams": 17,
+  "unique_targets": 24,
+  "widths": [
+    4,
+    20,
+    36,
+    52
+  ],
+  "work_gap": 12
+}

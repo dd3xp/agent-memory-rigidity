@@ -1,0 +1,1801 @@
+{
+  "attempt_cap": 120,
+  "max_body_bytes": 32768,
+  "model": "gemini-3.5-flash-lite",
+  "parent": "4045d34a34f39229aef164bd22401e564ddbf9a6",
+  "schedule": [
+    {
+      "acquisition": [
+        "formal-0001",
+        "formal-0002",
+        "formal-0003"
+      ],
+      "amount_shift": 43,
+      "layout": [
+        false,
+        true
+      ],
+      "names": "JKBDHELMANGPCIFQO",
+      "old": [
+        {
+          "center": 327,
+          "streams": [
+            {
+              "amount": 59,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "H",
+              "volume": 167
+            },
+            {
+              "amount": 75,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "Q",
+              "volume": 144
+            },
+            {
+              "amount": 82,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "O",
+              "volume": 65
+            },
+            {
+              "amount": 49,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "N",
+              "volume": 151
+            },
+            {
+              "amount": 58,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "F",
+              "volume": 86
+            },
+            {
+              "amount": 81,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "C",
+              "volume": 200
+            },
+            {
+              "amount": 66,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "A",
+              "volume": 205
+            },
+            {
+              "amount": 60,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "D",
+              "volume": 77
+            },
+            {
+              "amount": 77,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "M",
+              "volume": 42
+            },
+            {
+              "amount": 55,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "E",
+              "volume": 211
+            },
+            {
+              "amount": 80,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "K",
+              "volume": 43
+            },
+            {
+              "amount": 79,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "B",
+              "volume": 126
+            },
+            {
+              "amount": 70,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "I",
+              "volume": 114
+            },
+            {
+              "amount": 61,
+              "prices": {
+                "filter_then_replay": 6,
+                "replay_then_filter": 2
+              },
+              "stream": "L",
+              "volume": 113
+            },
+            {
+              "amount": 52,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "G",
+              "volume": 147
+            },
+            {
+              "amount": 83,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "P",
+              "volume": 169
+            },
+            {
+              "amount": 53,
+              "prices": {
+                "filter_then_replay": 2,
+                "replay_then_filter": 6
+              },
+              "stream": "J",
+              "volume": 57
+            }
+          ],
+          "target": 188,
+          "tolerance": 17
+        },
+        {
+          "center": 327,
+          "streams": [
+            {
+              "amount": 82,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "H",
+              "volume": 186
+            },
+            {
+              "amount": 67,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "Q",
+              "volume": 126
+            },
+            {
+              "amount": 58,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "O",
+              "volume": 75
+            },
+            {
+              "amount": 76,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "N",
+              "volume": 59
+            },
+            {
+              "amount": 69,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "F",
+              "volume": 47
+            },
+            {
+              "amount": 60,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "C",
+              "volume": 156
+            },
+            {
+              "amount": 81,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "A",
+              "volume": 171
+            },
+            {
+              "amount": 66,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "D",
+              "volume": 27
+            },
+            {
+              "amount": 77,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "M",
+              "volume": 90
+            },
+            {
+              "amount": 59,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "E",
+              "volume": 50
+            },
+            {
+              "amount": 80,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "K",
+              "volume": 182
+            },
+            {
+              "amount": 64,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "B",
+              "volume": 166
+            },
+            {
+              "amount": 51,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "I",
+              "volume": 178
+            },
+            {
+              "amount": 75,
+              "prices": {
+                "filter_then_replay": 6,
+                "replay_then_filter": 2
+              },
+              "stream": "L",
+              "volume": 128
+            },
+            {
+              "amount": 78,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "G",
+              "volume": 55
+            },
+            {
+              "amount": 73,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "P",
+              "volume": 151
+            },
+            {
+              "amount": 49,
+              "prices": {
+                "filter_then_replay": 2,
+                "replay_then_filter": 6
+              },
+              "stream": "J",
+              "volume": 100
+            }
+          ],
+          "target": 188,
+          "tolerance": 17
+        }
+      ],
+      "order": "HQONFCADMEKBILGPJ",
+      "owner": 1,
+      "reverse": false,
+      "sequence": [
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 1,
+          "slot": "formal-0010",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 1,
+          "slot": "formal-0011",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 2,
+          "slot": "formal-0012",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 2,
+          "slot": "formal-0013",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 3,
+          "slot": "formal-0014",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 3,
+          "slot": "formal-0015",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 4,
+          "slot": "formal-0016",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 4,
+          "slot": "formal-0017",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 5,
+          "slot": "formal-0018",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 5,
+          "slot": "formal-0019",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 6,
+          "slot": "formal-0020",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 6,
+          "slot": "formal-0021",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 7,
+          "slot": "formal-0022",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 7,
+          "slot": "formal-0023",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 8,
+          "slot": "formal-0024",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 8,
+          "slot": "formal-0025",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 9,
+          "slot": "formal-0026",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 9,
+          "slot": "formal-0027",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 10,
+          "slot": "formal-0028",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 10,
+          "slot": "formal-0029",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 11,
+          "slot": "formal-0030",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 11,
+          "slot": "formal-0031",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 12,
+          "slot": "formal-0032",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 12,
+          "slot": "formal-0033",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 13,
+          "slot": "formal-0034",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 13,
+          "slot": "formal-0035",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 14,
+          "slot": "formal-0036",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 14,
+          "slot": "formal-0037",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 15,
+          "slot": "formal-0038",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 15,
+          "slot": "formal-0039",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 16,
+          "slot": "formal-0040",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 16,
+          "slot": "formal-0041",
+          "width": 20
+        }
+      ],
+      "volume_shift": -1
+    },
+    {
+      "acquisition": [
+        "formal-0004",
+        "formal-0005",
+        "formal-0006"
+      ],
+      "amount_shift": 42,
+      "layout": [
+        false,
+        false
+      ],
+      "names": "LMIKHGCEBAFDJNQPO",
+      "old": [
+        {
+          "center": 330,
+          "streams": [
+            {
+              "amount": 77,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "O",
+              "volume": 194
+            },
+            {
+              "amount": 58,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "D",
+              "volume": 206
+            },
+            {
+              "amount": 64,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "P",
+              "volume": 193
+            },
+            {
+              "amount": 83,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "H",
+              "volume": 89
+            },
+            {
+              "amount": 60,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "G",
+              "volume": 157
+            },
+            {
+              "amount": 57,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "K",
+              "volume": 201
+            },
+            {
+              "amount": 50,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "A",
+              "volume": 154
+            },
+            {
+              "amount": 71,
+              "prices": {
+                "filter_then_replay": 6,
+                "replay_then_filter": 2
+              },
+              "stream": "C",
+              "volume": 118
+            },
+            {
+              "amount": 63,
+              "prices": {
+                "filter_then_replay": 2,
+                "replay_then_filter": 6
+              },
+              "stream": "L",
+              "volume": 102
+            },
+            {
+              "amount": 56,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "F",
+              "volume": 218
+            },
+            {
+              "amount": 75,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "Q",
+              "volume": 133
+            },
+            {
+              "amount": 62,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "M",
+              "volume": 61
+            },
+            {
+              "amount": 79,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "N",
+              "volume": 146
+            },
+            {
+              "amount": 78,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "I",
+              "volume": 58
+            },
+            {
+              "amount": 68,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "B",
+              "volume": 187
+            },
+            {
+              "amount": 61,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "E",
+              "volume": 77
+            },
+            {
+              "amount": 76,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "J",
+              "volume": 97
+            }
+          ],
+          "target": 185,
+          "tolerance": 17
+        },
+        {
+          "center": 330,
+          "streams": [
+            {
+              "amount": 62,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "O",
+              "volume": 219
+            },
+            {
+              "amount": 67,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "D",
+              "volume": 60
+            },
+            {
+              "amount": 81,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "P",
+              "volume": 53
+            },
+            {
+              "amount": 53,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "H",
+              "volume": 109
+            },
+            {
+              "amount": 49,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "G",
+              "volume": 112
+            },
+            {
+              "amount": 58,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "K",
+              "volume": 102
+            },
+            {
+              "amount": 69,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "A",
+              "volume": 99
+            },
+            {
+              "amount": 80,
+              "prices": {
+                "filter_then_replay": 6,
+                "replay_then_filter": 2
+              },
+              "stream": "C",
+              "volume": 100
+            },
+            {
+              "amount": 63,
+              "prices": {
+                "filter_then_replay": 2,
+                "replay_then_filter": 6
+              },
+              "stream": "L",
+              "volume": 164
+            },
+            {
+              "amount": 51,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "F",
+              "volume": 209
+            },
+            {
+              "amount": 66,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "Q",
+              "volume": 195
+            },
+            {
+              "amount": 73,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "M",
+              "volume": 45
+            },
+            {
+              "amount": 70,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "N",
+              "volume": 86
+            },
+            {
+              "amount": 82,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "I",
+              "volume": 145
+            },
+            {
+              "amount": 55,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "B",
+              "volume": 79
+            },
+            {
+              "amount": 68,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "E",
+              "volume": 70
+            },
+            {
+              "amount": 48,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "J",
+              "volume": 207
+            }
+          ],
+          "target": 185,
+          "tolerance": 17
+        }
+      ],
+      "order": "ODPHGKACLFQMNIBEJ",
+      "owner": 2,
+      "reverse": true,
+      "sequence": [
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 17,
+          "slot": "formal-0042",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 17,
+          "slot": "formal-0043",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 18,
+          "slot": "formal-0044",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 18,
+          "slot": "formal-0045",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 19,
+          "slot": "formal-0046",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 19,
+          "slot": "formal-0047",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 20,
+          "slot": "formal-0048",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 20,
+          "slot": "formal-0049",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 21,
+          "slot": "formal-0050",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 21,
+          "slot": "formal-0051",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 22,
+          "slot": "formal-0052",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 22,
+          "slot": "formal-0053",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 23,
+          "slot": "formal-0054",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 23,
+          "slot": "formal-0055",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 24,
+          "slot": "formal-0056",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 24,
+          "slot": "formal-0057",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 25,
+          "slot": "formal-0058",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 25,
+          "slot": "formal-0059",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 26,
+          "slot": "formal-0060",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 26,
+          "slot": "formal-0061",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 27,
+          "slot": "formal-0062",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 27,
+          "slot": "formal-0063",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 28,
+          "slot": "formal-0064",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 28,
+          "slot": "formal-0065",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 29,
+          "slot": "formal-0066",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 29,
+          "slot": "formal-0067",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 30,
+          "slot": "formal-0068",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 30,
+          "slot": "formal-0069",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 31,
+          "slot": "formal-0070",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 31,
+          "slot": "formal-0071",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 32,
+          "slot": "formal-0072",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 32,
+          "slot": "formal-0073",
+          "width": 52
+        }
+      ],
+      "volume_shift": 0
+    },
+    {
+      "acquisition": [
+        "formal-0007",
+        "formal-0008",
+        "formal-0009"
+      ],
+      "amount_shift": 40,
+      "layout": [
+        true,
+        true
+      ],
+      "names": "PBJCQALKEOGMDIHNF",
+      "old": [
+        {
+          "center": 372,
+          "streams": [
+            {
+              "amount": 48,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "O",
+              "volume": 189
+            },
+            {
+              "amount": 78,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "I",
+              "volume": 96
+            },
+            {
+              "amount": 54,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "K",
+              "volume": 196
+            },
+            {
+              "amount": 65,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "H",
+              "volume": 137
+            },
+            {
+              "amount": 82,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "Q",
+              "volume": 197
+            },
+            {
+              "amount": 51,
+              "prices": {
+                "filter_then_replay": 6,
+                "replay_then_filter": 2
+              },
+              "stream": "L",
+              "volume": 122
+            },
+            {
+              "amount": 49,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "A",
+              "volume": 153
+            },
+            {
+              "amount": 55,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "D",
+              "volume": 203
+            },
+            {
+              "amount": 52,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "J",
+              "volume": 74
+            },
+            {
+              "amount": 80,
+              "prices": {
+                "filter_then_replay": 2,
+                "replay_then_filter": 6
+              },
+              "stream": "P",
+              "volume": 121
+            },
+            {
+              "amount": 76,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "C",
+              "volume": 65
+            },
+            {
+              "amount": 50,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "B",
+              "volume": 93
+            },
+            {
+              "amount": 57,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "G",
+              "volume": 214
+            },
+            {
+              "amount": 77,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "F",
+              "volume": 46
+            },
+            {
+              "amount": 64,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "M",
+              "volume": 89
+            },
+            {
+              "amount": 61,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "E",
+              "volume": 124
+            },
+            {
+              "amount": 69,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "N",
+              "volume": 205
+            }
+          ],
+          "target": 179,
+          "tolerance": 17
+        },
+        {
+          "center": 372,
+          "streams": [
+            {
+              "amount": 71,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "O",
+              "volume": 150
+            },
+            {
+              "amount": 54,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "I",
+              "volume": 213
+            },
+            {
+              "amount": 65,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "K",
+              "volume": 130
+            },
+            {
+              "amount": 82,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "H",
+              "volume": 212
+            },
+            {
+              "amount": 55,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "Q",
+              "volume": 105
+            },
+            {
+              "amount": 81,
+              "prices": {
+                "filter_then_replay": 6,
+                "replay_then_filter": 2
+              },
+              "stream": "L",
+              "volume": 54
+            },
+            {
+              "amount": 70,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "A",
+              "volume": 85
+            },
+            {
+              "amount": 59,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "D",
+              "volume": 218
+            },
+            {
+              "amount": 74,
+              "prices": {
+                "filter_then_replay": 4,
+                "replay_then_filter": 4
+              },
+              "stream": "J",
+              "volume": 69
+            },
+            {
+              "amount": 58,
+              "prices": {
+                "filter_then_replay": 2,
+                "replay_then_filter": 6
+              },
+              "stream": "P",
+              "volume": 125
+            },
+            {
+              "amount": 67,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "C",
+              "volume": 110
+            },
+            {
+              "amount": 51,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "B",
+              "volume": 178
+            },
+            {
+              "amount": 63,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "G",
+              "volume": 200
+            },
+            {
+              "amount": 72,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "F",
+              "volume": 98
+            },
+            {
+              "amount": 48,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "M",
+              "volume": 102
+            },
+            {
+              "amount": 50,
+              "prices": {
+                "filter_then_replay": 5,
+                "replay_then_filter": 3
+              },
+              "stream": "E",
+              "volume": 142
+            },
+            {
+              "amount": 73,
+              "prices": {
+                "filter_then_replay": 3,
+                "replay_then_filter": 5
+              },
+              "stream": "N",
+              "volume": 181
+            }
+          ],
+          "target": 179,
+          "tolerance": 17
+        }
+      ],
+      "order": "OIKHQLADJPCBGFMEN",
+      "owner": 3,
+      "reverse": true,
+      "sequence": [
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 33,
+          "slot": "formal-0074",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 33,
+          "slot": "formal-0075",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 34,
+          "slot": "formal-0076",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 34,
+          "slot": "formal-0077",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 35,
+          "slot": "formal-0078",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 35,
+          "slot": "formal-0079",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 36,
+          "slot": "formal-0080",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 36,
+          "slot": "formal-0081",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 37,
+          "slot": "formal-0082",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 37,
+          "slot": "formal-0083",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 38,
+          "slot": "formal-0084",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 38,
+          "slot": "formal-0085",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 39,
+          "slot": "formal-0086",
+          "width": 36
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 39,
+          "slot": "formal-0087",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 40,
+          "slot": "formal-0088",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 40,
+          "slot": "formal-0089",
+          "width": 36
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 41,
+          "slot": "formal-0090",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 41,
+          "slot": "formal-0091",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 42,
+          "slot": "formal-0092",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 42,
+          "slot": "formal-0093",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 43,
+          "slot": "formal-0094",
+          "width": 52
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 43,
+          "slot": "formal-0095",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 44,
+          "slot": "formal-0096",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 44,
+          "slot": "formal-0097",
+          "width": 52
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 0,
+          "scene": 45,
+          "slot": "formal-0098",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": true,
+          "position": 1,
+          "scene": 45,
+          "slot": "formal-0099",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 0,
+          "scene": 46,
+          "slot": "formal-0100",
+          "width": 20
+        },
+        {
+          "aid": false,
+          "changed": true,
+          "position": 1,
+          "scene": 46,
+          "slot": "formal-0101",
+          "width": 20
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 0,
+          "scene": 47,
+          "slot": "formal-0102",
+          "width": 4
+        },
+        {
+          "aid": true,
+          "changed": false,
+          "position": 1,
+          "scene": 47,
+          "slot": "formal-0103",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 0,
+          "scene": 48,
+          "slot": "formal-0104",
+          "width": 4
+        },
+        {
+          "aid": false,
+          "changed": false,
+          "position": 1,
+          "scene": 48,
+          "slot": "formal-0105",
+          "width": 4
+        }
+      ],
+      "volume_shift": 14
+    }
+  ],
+  "seed": "f777b53a40af47dd7fb891ecf2e220b10da8812398d6373e7f4a5378f9c390f6",
+  "study": "release-v51-amount-aid"
+}
