@@ -1,0 +1,17 @@
+{
+  "acquisition_jobs": 16,
+  "assigned_optimum_including_prepayment": [
+    64,
+    68
+  ],
+  "copies": 2,
+  "deposit": 14,
+  "free_optimum": 60,
+  "heldout_pairs": 32,
+  "histories": 8,
+  "inspection_fee": 2,
+  "legal_plans": 8,
+  "model_calls": 0,
+  "possible_calls": 216,
+  "study": "release-v61-inspection-timing"
+}

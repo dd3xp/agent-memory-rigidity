@@ -1,0 +1,1074 @@
+{
+  "attempt_cap": 232,
+  "max_body_bytes": 32768,
+  "model": "gemini-3.5-flash-lite",
+  "parent": "0a6ba0e9c29e4f7d74831b2f461353863ec21206",
+  "schedule": [
+    {
+      "names": [
+        "E",
+        "C",
+        "J",
+        "B",
+        "M",
+        "F",
+        "D",
+        "S"
+      ],
+      "owner": 1,
+      "practice": [
+        {
+          "lost": 4,
+          "slot": "formal-0001",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0001",
+            "formal-0002",
+            "formal-0003"
+          ]
+        },
+        {
+          "lost": 10,
+          "slot": "formal-0004",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0004",
+            "formal-0005",
+            "formal-0006"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 1,
+          "slot": "formal-0008",
+          "start": "free",
+          "visits": [
+            "formal-0008",
+            "formal-0009",
+            "formal-0010"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 1,
+          "slot": "formal-0011",
+          "start": "free",
+          "visits": [
+            "formal-0011",
+            "formal-0012",
+            "formal-0013"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 2,
+          "slot": "formal-0014",
+          "start": "assigned",
+          "visits": [
+            "formal-0014",
+            "formal-0015"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 2,
+          "slot": "formal-0016",
+          "start": "assigned",
+          "visits": [
+            "formal-0016",
+            "formal-0017"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 3,
+          "slot": "formal-0018",
+          "start": "free",
+          "visits": [
+            "formal-0018",
+            "formal-0019",
+            "formal-0020"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 3,
+          "slot": "formal-0021",
+          "start": "free",
+          "visits": [
+            "formal-0021",
+            "formal-0022",
+            "formal-0023"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 4,
+          "slot": "formal-0024",
+          "start": "assigned",
+          "visits": [
+            "formal-0024",
+            "formal-0025"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 4,
+          "slot": "formal-0026",
+          "start": "assigned",
+          "visits": [
+            "formal-0026",
+            "formal-0027"
+          ]
+        }
+      ],
+      "write": "formal-0007"
+    },
+    {
+      "names": [
+        "L",
+        "B",
+        "U",
+        "H",
+        "C",
+        "E",
+        "O",
+        "W"
+      ],
+      "owner": 2,
+      "practice": [
+        {
+          "lost": 4,
+          "slot": "formal-0028",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0028",
+            "formal-0029",
+            "formal-0030"
+          ]
+        },
+        {
+          "lost": 10,
+          "slot": "formal-0031",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0031",
+            "formal-0032",
+            "formal-0033"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 5,
+          "slot": "formal-0035",
+          "start": "assigned",
+          "visits": [
+            "formal-0035",
+            "formal-0036"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 5,
+          "slot": "formal-0037",
+          "start": "assigned",
+          "visits": [
+            "formal-0037",
+            "formal-0038"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 6,
+          "slot": "formal-0039",
+          "start": "assigned",
+          "visits": [
+            "formal-0039",
+            "formal-0040"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 6,
+          "slot": "formal-0041",
+          "start": "assigned",
+          "visits": [
+            "formal-0041",
+            "formal-0042"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 7,
+          "slot": "formal-0043",
+          "start": "free",
+          "visits": [
+            "formal-0043",
+            "formal-0044",
+            "formal-0045"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 7,
+          "slot": "formal-0046",
+          "start": "free",
+          "visits": [
+            "formal-0046",
+            "formal-0047",
+            "formal-0048"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 8,
+          "slot": "formal-0049",
+          "start": "free",
+          "visits": [
+            "formal-0049",
+            "formal-0050",
+            "formal-0051"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 8,
+          "slot": "formal-0052",
+          "start": "free",
+          "visits": [
+            "formal-0052",
+            "formal-0053",
+            "formal-0054"
+          ]
+        }
+      ],
+      "write": "formal-0034"
+    },
+    {
+      "names": [
+        "P",
+        "C",
+        "O",
+        "L",
+        "J",
+        "S",
+        "V",
+        "W"
+      ],
+      "owner": 3,
+      "practice": [
+        {
+          "lost": 10,
+          "slot": "formal-0055",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0055",
+            "formal-0056",
+            "formal-0057"
+          ]
+        },
+        {
+          "lost": 4,
+          "slot": "formal-0058",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0058",
+            "formal-0059",
+            "formal-0060"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 9,
+          "slot": "formal-0062",
+          "start": "assigned",
+          "visits": [
+            "formal-0062",
+            "formal-0063"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 9,
+          "slot": "formal-0064",
+          "start": "assigned",
+          "visits": [
+            "formal-0064",
+            "formal-0065"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 10,
+          "slot": "formal-0066",
+          "start": "free",
+          "visits": [
+            "formal-0066",
+            "formal-0067",
+            "formal-0068"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 10,
+          "slot": "formal-0069",
+          "start": "free",
+          "visits": [
+            "formal-0069",
+            "formal-0070",
+            "formal-0071"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 11,
+          "slot": "formal-0072",
+          "start": "free",
+          "visits": [
+            "formal-0072",
+            "formal-0073",
+            "formal-0074"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 11,
+          "slot": "formal-0075",
+          "start": "free",
+          "visits": [
+            "formal-0075",
+            "formal-0076",
+            "formal-0077"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 12,
+          "slot": "formal-0078",
+          "start": "assigned",
+          "visits": [
+            "formal-0078",
+            "formal-0079"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 12,
+          "slot": "formal-0080",
+          "start": "assigned",
+          "visits": [
+            "formal-0080",
+            "formal-0081"
+          ]
+        }
+      ],
+      "write": "formal-0061"
+    },
+    {
+      "names": [
+        "F",
+        "U",
+        "A",
+        "J",
+        "C",
+        "E",
+        "R",
+        "T"
+      ],
+      "owner": 4,
+      "practice": [
+        {
+          "lost": 10,
+          "slot": "formal-0082",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0082",
+            "formal-0083",
+            "formal-0084"
+          ]
+        },
+        {
+          "lost": 4,
+          "slot": "formal-0085",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0085",
+            "formal-0086",
+            "formal-0087"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 13,
+          "slot": "formal-0089",
+          "start": "free",
+          "visits": [
+            "formal-0089",
+            "formal-0090",
+            "formal-0091"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 13,
+          "slot": "formal-0092",
+          "start": "free",
+          "visits": [
+            "formal-0092",
+            "formal-0093",
+            "formal-0094"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 14,
+          "slot": "formal-0095",
+          "start": "assigned",
+          "visits": [
+            "formal-0095",
+            "formal-0096"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 14,
+          "slot": "formal-0097",
+          "start": "assigned",
+          "visits": [
+            "formal-0097",
+            "formal-0098"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 15,
+          "slot": "formal-0099",
+          "start": "assigned",
+          "visits": [
+            "formal-0099",
+            "formal-0100"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 15,
+          "slot": "formal-0101",
+          "start": "assigned",
+          "visits": [
+            "formal-0101",
+            "formal-0102"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 16,
+          "slot": "formal-0103",
+          "start": "free",
+          "visits": [
+            "formal-0103",
+            "formal-0104",
+            "formal-0105"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 16,
+          "slot": "formal-0106",
+          "start": "free",
+          "visits": [
+            "formal-0106",
+            "formal-0107",
+            "formal-0108"
+          ]
+        }
+      ],
+      "write": "formal-0088"
+    },
+    {
+      "names": [
+        "U",
+        "V",
+        "G",
+        "Y",
+        "T",
+        "I",
+        "N",
+        "C"
+      ],
+      "owner": 5,
+      "practice": [
+        {
+          "lost": 4,
+          "slot": "formal-0109",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0109",
+            "formal-0110",
+            "formal-0111"
+          ]
+        },
+        {
+          "lost": 10,
+          "slot": "formal-0112",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0112",
+            "formal-0113",
+            "formal-0114"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 17,
+          "slot": "formal-0116",
+          "start": "free",
+          "visits": [
+            "formal-0116",
+            "formal-0117",
+            "formal-0118"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 17,
+          "slot": "formal-0119",
+          "start": "free",
+          "visits": [
+            "formal-0119",
+            "formal-0120",
+            "formal-0121"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 18,
+          "slot": "formal-0122",
+          "start": "assigned",
+          "visits": [
+            "formal-0122",
+            "formal-0123"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 18,
+          "slot": "formal-0124",
+          "start": "assigned",
+          "visits": [
+            "formal-0124",
+            "formal-0125"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 19,
+          "slot": "formal-0126",
+          "start": "free",
+          "visits": [
+            "formal-0126",
+            "formal-0127",
+            "formal-0128"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 19,
+          "slot": "formal-0129",
+          "start": "free",
+          "visits": [
+            "formal-0129",
+            "formal-0130",
+            "formal-0131"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 20,
+          "slot": "formal-0132",
+          "start": "assigned",
+          "visits": [
+            "formal-0132",
+            "formal-0133"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 20,
+          "slot": "formal-0134",
+          "start": "assigned",
+          "visits": [
+            "formal-0134",
+            "formal-0135"
+          ]
+        }
+      ],
+      "write": "formal-0115"
+    },
+    {
+      "names": [
+        "R",
+        "X",
+        "C",
+        "F",
+        "A",
+        "H",
+        "I",
+        "T"
+      ],
+      "owner": 6,
+      "practice": [
+        {
+          "lost": 10,
+          "slot": "formal-0136",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0136",
+            "formal-0137",
+            "formal-0138"
+          ]
+        },
+        {
+          "lost": 4,
+          "slot": "formal-0139",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0139",
+            "formal-0140",
+            "formal-0141"
+          ]
+        }
+      ],
+      "reverse": false,
+      "sequence": [
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 21,
+          "slot": "formal-0143",
+          "start": "free",
+          "visits": [
+            "formal-0143",
+            "formal-0144",
+            "formal-0145"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 21,
+          "slot": "formal-0146",
+          "start": "free",
+          "visits": [
+            "formal-0146",
+            "formal-0147",
+            "formal-0148"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 22,
+          "slot": "formal-0149",
+          "start": "assigned",
+          "visits": [
+            "formal-0149",
+            "formal-0150"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 22,
+          "slot": "formal-0151",
+          "start": "assigned",
+          "visits": [
+            "formal-0151",
+            "formal-0152"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 23,
+          "slot": "formal-0153",
+          "start": "assigned",
+          "visits": [
+            "formal-0153",
+            "formal-0154"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 23,
+          "slot": "formal-0155",
+          "start": "assigned",
+          "visits": [
+            "formal-0155",
+            "formal-0156"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 24,
+          "slot": "formal-0157",
+          "start": "free",
+          "visits": [
+            "formal-0157",
+            "formal-0158",
+            "formal-0159"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 24,
+          "slot": "formal-0160",
+          "start": "free",
+          "visits": [
+            "formal-0160",
+            "formal-0161",
+            "formal-0162"
+          ]
+        }
+      ],
+      "write": "formal-0142"
+    },
+    {
+      "names": [
+        "Y",
+        "V",
+        "U",
+        "P",
+        "O",
+        "K",
+        "E",
+        "Q"
+      ],
+      "owner": 7,
+      "practice": [
+        {
+          "lost": 4,
+          "slot": "formal-0163",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0163",
+            "formal-0164",
+            "formal-0165"
+          ]
+        },
+        {
+          "lost": 10,
+          "slot": "formal-0166",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0166",
+            "formal-0167",
+            "formal-0168"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 25,
+          "slot": "formal-0170",
+          "start": "free",
+          "visits": [
+            "formal-0170",
+            "formal-0171",
+            "formal-0172"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 25,
+          "slot": "formal-0173",
+          "start": "free",
+          "visits": [
+            "formal-0173",
+            "formal-0174",
+            "formal-0175"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 26,
+          "slot": "formal-0176",
+          "start": "free",
+          "visits": [
+            "formal-0176",
+            "formal-0177",
+            "formal-0178"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 26,
+          "slot": "formal-0179",
+          "start": "free",
+          "visits": [
+            "formal-0179",
+            "formal-0180",
+            "formal-0181"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 27,
+          "slot": "formal-0182",
+          "start": "assigned",
+          "visits": [
+            "formal-0182",
+            "formal-0183"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 27,
+          "slot": "formal-0184",
+          "start": "assigned",
+          "visits": [
+            "formal-0184",
+            "formal-0185"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 28,
+          "slot": "formal-0186",
+          "start": "assigned",
+          "visits": [
+            "formal-0186",
+            "formal-0187"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 28,
+          "slot": "formal-0188",
+          "start": "assigned",
+          "visits": [
+            "formal-0188",
+            "formal-0189"
+          ]
+        }
+      ],
+      "write": "formal-0169"
+    },
+    {
+      "names": [
+        "K",
+        "Y",
+        "L",
+        "Z",
+        "J",
+        "G",
+        "N",
+        "T"
+      ],
+      "owner": 8,
+      "practice": [
+        {
+          "lost": 10,
+          "slot": "formal-0190",
+          "start": "free",
+          "training_rate": 46,
+          "visits": [
+            "formal-0190",
+            "formal-0191",
+            "formal-0192"
+          ]
+        },
+        {
+          "lost": 4,
+          "slot": "formal-0193",
+          "start": "free",
+          "training_rate": 42,
+          "visits": [
+            "formal-0193",
+            "formal-0194",
+            "formal-0195"
+          ]
+        }
+      ],
+      "reverse": true,
+      "sequence": [
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 29,
+          "slot": "formal-0197",
+          "start": "assigned",
+          "visits": [
+            "formal-0197",
+            "formal-0198"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 29,
+          "slot": "formal-0199",
+          "start": "assigned",
+          "visits": [
+            "formal-0199",
+            "formal-0200"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 30,
+          "slot": "formal-0201",
+          "start": "assigned",
+          "visits": [
+            "formal-0201",
+            "formal-0202"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 30,
+          "slot": "formal-0203",
+          "start": "assigned",
+          "visits": [
+            "formal-0203",
+            "formal-0204"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 0,
+          "scene": 31,
+          "slot": "formal-0205",
+          "start": "free",
+          "visits": [
+            "formal-0205",
+            "formal-0206",
+            "formal-0207"
+          ]
+        },
+        {
+          "lost": 4,
+          "position": 1,
+          "scene": 31,
+          "slot": "formal-0208",
+          "start": "free",
+          "visits": [
+            "formal-0208",
+            "formal-0209",
+            "formal-0210"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 0,
+          "scene": 32,
+          "slot": "formal-0211",
+          "start": "free",
+          "visits": [
+            "formal-0211",
+            "formal-0212",
+            "formal-0213"
+          ]
+        },
+        {
+          "lost": 10,
+          "position": 1,
+          "scene": 32,
+          "slot": "formal-0214",
+          "start": "free",
+          "visits": [
+            "formal-0214",
+            "formal-0215",
+            "formal-0216"
+          ]
+        }
+      ],
+      "write": "formal-0196"
+    }
+  ],
+  "seed": "93795597753e3e4ad006a530867d4da2ddb44a6f8d71c21eacf661fd4c877042",
+  "study": "release-v61-inspection-timing"
+}

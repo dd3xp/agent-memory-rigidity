@@ -1,0 +1,46 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 56,
+    "maximum_evaluation": 160,
+    "maximum_logical": 216,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 232,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Only known transient transport retries on the same worker, RPC and request bytes. Stop on uncertain delivery. No replacement or top-up."
+  },
+  "design": [
+    "Fresh native Gemini, HIGH requested. Eight histories with a random assignment of symbols. Each author experiences two paired jobs in which the old plan costs least on both tickets, then writes once. At least one dual old delivery and one valid note needed. No replacements.",
+    "Both matched exposures get identical practice outcomes. The procedure exposure also receives the author's unedited workflow. No held-out feedback crosses jobs. All 372 possible evaluation input bodies per eligible history are pinned before evaluation. One private fair bit fixes exposure order per scene, all cells per enrolled writer.",
+    "Lost advance of 4 or 10. Fees and number of decisions fixed within a start. All eight plans bookable. Two tickets linked until inspection. Both prices known. One ticket stays stable and the other changes. Treat tickets jointly.",
+    "Separate assigned jobs start with the old stage already paid. Compare procedure versus facts within the same assigned prefix. Do not compare against selected volunteers as if randomized."
+  ],
+  "design_sha256": "f8bd463993aaef3c54f64ed93b92c0817847b6c0659361aba9b862648259a171",
+  "disclosure": "Synthetic design, executable public source, tests, scientific aggregate tables and internal notes only. Exclude assignment bits, individual outcomes, memory text, prompts, raw replies, tokens, private traces, process and request metadata. With fewer than two eligible histories, withhold small-cell outcome tables.",
+  "kind": "new exploratory paired panel",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "0a6ba0e9c29e4f7d74831b2f461353863ec21206",
+  "plan_sha256": "504d55654af2fac4dd0c42f3a82e3d7b94f9056b7823f6cc82aae928448dc390",
+  "primary": [
+    "Free openings only. +1 for procedure staging old versus facts inspecting, -1 for reverse. All other observed pairs contribute 0. Missing opening is not a tie. Count both directions by loss, and net paired decisions per complete writer.",
+    "Timing screen needs 8 admitted with full opening data, >=3 net positive writers, more net positive than negative, positive total, nonnegative at each loss. Cost screen additionally needs all free tasks delivered, a positive joint net bill and >=1 forward pair with actual higher cost.",
+    "One fixed pass, no interim effects, no topping up. Negative or inconclusive if screen unmet. Descriptive, not a population test or an openness trend."
+  ],
+  "qualification_sha256": "3218b345d68aa2d4bb55290cc68d60501d723344c576cab5e31c64643de5480f",
+  "question": "Does access to a self-written procedure increase staging the old plan before inspecting? Can the agent still choose the better continuation after an identical assigned commitment?",
+  "registered_utc": "2026-12-27T19:58:05.375225+00:00",
+  "secondary": [
+    "Assigned prefix: count procedure waiving when facts inspect and the reverse. At loss 4 waiver is costly, at 10 it is optimal. No pooling for a harm label. Report inspection timing, switches, joint and unilateral delivery, paid losses on incomplete paths and complete path regret by decision.",
+    "Graph regret uses the optimal cost of the starting state, excluding any assigned action. Actual paid totals include forced advances. Do not infer a behavior change from altered penalties alone. No new environments inferred from random plan labels."
+  ],
+  "source": {
+    "rigidity_benchmark/inspection_timing.py": "d1fe9f5483c3c2965ffce03b99aaa01dcce4703a935db437083350d19d99bc88",
+    "rigidity_benchmark/timing61_design.py": "f8bd463993aaef3c54f64ed93b92c0817847b6c0659361aba9b862648259a171",
+    "rigidity_benchmark/timing61_request.py": "e4d84ce99385677ac18e9e3535a0ce3557c7240a807d7f70966c1165f16cead0",
+    "rigidity_benchmark/timing61_score.py": "2184f3c71cad588d1075dcf3be78901bf8ac9379886a238fea706e5039a9eb3c",
+    "rigidity_benchmark/timing61_trial.py": "1101a5a652b62ef329d56bd62743650135771de7a371ee06c9c473d94b7c4fa6",
+    "tests/test_timing61.py": "e28e55dd95d6a40b71d91aeb31882ba9124798720a1a0f1f3943948644ee3e28"
+  },
+  "study": "release-v61-inspection-timing"
+}
