@@ -18,6 +18,16 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 [Author checks and numerical tables](research/paper/AUTHOR-CHECKLIST.zh-CN.md) | [AI-generated research notes for internal review](research/paper/manuscript.md) · [Scope and remaining checks](research/paper/README.zh-CN.md)
 
+### What happens after the deposit has been paid?
+
+[Paired actions and costs](research/benchmark-results/release-v61-inspection-timing/REPORT.zh-CN.md) · [Registered rules](research/protocols/inspection-timing-v61.json) · [First decisions](research/benchmark-results/release-v61-inspection-timing/choices.svg)
+
+All 64 jobs from eight new Gemini 3.5 Flash-Lite histories were delivered. On free starts, three pairs moved from inspecting first under facts alone to paying the old deposit first with the workflow. Three moved the other way. Neither registered screen passed. On separately assigned starts with identical deposits, inspection remained worthwhile at the lower switching cost. Facts alone led to 8/8 inspections and adding the workflow to 3/8. The workflow side spent 12 extra units across those eight pairs. At the higher switching cost, both sides correctly waived all eight inspections. The assigned result is descriptive and needs replication. The menu size stayed fixed.
+
+[When the first decision looks worse but the bill is unchanged](research/benchmark-results/identification-controls/choice-order/README.zh-CN.md) A graph-only example holds the price distribution, 81 recipes and both final choices fixed. Redistributing the eight cheapest completions moves the first-step difference from −5.5 to +12 while the total difference stays at −8.
+
+[Did the same submissions change?](research/benchmark-results/identification-controls/paired-submission-flow/README.zh-CN.md) Across the same 32 changed goals in v32 and v33, the excess of obsolete submissions fell from 14 to two. Eight came from the workflow side submitting fewer obsolete products and four from the comparison side submitting more. History information differed by study, without randomization between studies.
+
 ### Does a workflow discourage a search that would pay off?
 
 [Search fees on eight feasible plans](research/benchmark-results/release-v60-search-fee/REPORT.zh-CN.md) · [Prospective rules](research/protocols/search-fee-v60.json) · [Grouped results](research/benchmark-results/release-v60-search-fee/aggregates.json)

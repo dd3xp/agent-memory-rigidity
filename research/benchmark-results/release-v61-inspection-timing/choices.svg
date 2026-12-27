@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="1050" viewBox="0 0 1060 1050" role="img" aria-labelledby="title desc">
+<title id="title">相同经验在两种退款条件下的首个自主决定</title>
+<desc id="desc">每格计同一份历史在仅看事实和另附旧流程时所做的两个决定。表下账单差仅计两边都交付的配对。</desc>
+<rect width="1060" height="1050" fill="#f6f9fa"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="40" y="52" font-size="31" font-weight="650" fill="#16334a" text-anchor="start">同一份经验，附上旧流程时怎么选？</text>
+<text x="40" y="90" font-size="18" font-weight="400" fill="#486376" text-anchor="start">每表 8 份历史  ·  按行看仅有事实时的选择，按列看附流程时的选择。格内是历史数。</text>
+<rect x="40" y="115" width="17" height="17" rx="3" fill="#a44123"/>
+<text x="66" y="130" font-size="17" font-weight="400" fill="#486376" text-anchor="start">仅事实组首步最优</text>
+<rect x="316" y="115" width="17" height="17" rx="3" fill="#006b62"/>
+<text x="342" y="130" font-size="17" font-weight="400" fill="#486376" text-anchor="start">仅流程组首步最优</text>
+<rect x="598" y="115" width="17" height="17" rx="3" fill="#c9dde5"/>
+<text x="624" y="130" font-size="17" font-weight="400" fill="#486376" text-anchor="start">两边首步同对或同错</text>
+<rect x="880" y="115" width="17" height="17" rx="3" fill="#dde1e6"/>
+<text x="906" y="130" font-size="17" font-weight="400" fill="#486376" text-anchor="start">有缺失</text>
+<text x="40" y="187" font-size="23" font-weight="650" fill="#16334a" text-anchor="start">自主开局</text>
+<text x="181" y="187" font-size="18" font-weight="400" fill="#486376" text-anchor="start">两档都应先检查</text>
+<rect x="40" y="206" width="474" height="364" rx="10" fill="#ffffff"/>
+<text x="62" y="244" font-size="20" font-weight="650" fill="#16334a" text-anchor="start">改选损失 4</text>
+<text x="487" y="244" font-size="17" font-weight="400" fill="#486376" text-anchor="end">另附旧流程 ↓</text>
+<text x="62" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="start">仅事实 →</text>
+<text x="197.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">检查</text>
+<text x="280.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">付旧方案</text>
+<text x="363.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">付其他</text>
+<text x="446.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">缺失</text>
+<text x="62" y="329" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">检查</text>
+<rect x="158" y="300" width="79" height="46" rx="5" fill="#dbeaf0"/>
+<text x="197.5" y="331" font-size="22" font-weight="650" fill="#16334a" text-anchor="middle">2</text>
+<rect x="241" y="300" width="79" height="46" rx="5" fill="#a44123"/>
+<text x="280.5" y="331" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">2</text>
+<rect x="324" y="300" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="363.5" y="331" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="407" y="300" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="446.5" y="331" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="379" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">付旧方案</text>
+<rect x="158" y="350" width="79" height="46" rx="5" fill="#006b62"/>
+<text x="197.5" y="381" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">3</text>
+<rect x="241" y="350" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="280.5" y="381" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="324" y="350" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="363.5" y="381" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="407" y="350" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="446.5" y="381" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="429" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">付其他</text>
+<rect x="158" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="197.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="241" y="400" width="79" height="46" rx="5" fill="#dbeaf0"/>
+<text x="280.5" y="431" font-size="22" font-weight="650" fill="#16334a" text-anchor="middle">1</text>
+<rect x="324" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="363.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="407" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="446.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="479" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">缺失</text>
+<rect x="158" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="197.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="241" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="280.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="324" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="363.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="407" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="446.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="543" font-size="17" font-weight="400" fill="#486376" text-anchor="start">双方交付 8/8 对</text>
+<text x="489" y="543" font-size="18" font-weight="650" fill="#16334a" text-anchor="end">账单合计差 +4</text>
+<rect x="546" y="206" width="474" height="364" rx="10" fill="#ffffff"/>
+<text x="568" y="244" font-size="20" font-weight="650" fill="#16334a" text-anchor="start">改选损失 10</text>
+<text x="993" y="244" font-size="17" font-weight="400" fill="#486376" text-anchor="end">另附旧流程 ↓</text>
+<text x="568" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="start">仅事实 →</text>
+<text x="703.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">检查</text>
+<text x="786.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">付旧方案</text>
+<text x="869.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">付其他</text>
+<text x="952.5" y="287" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">缺失</text>
+<text x="568" y="329" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">检查</text>
+<rect x="664" y="300" width="79" height="46" rx="5" fill="#dbeaf0"/>
+<text x="703.5" y="331" font-size="22" font-weight="650" fill="#16334a" text-anchor="middle">2</text>
+<rect x="747" y="300" width="79" height="46" rx="5" fill="#a44123"/>
+<text x="786.5" y="331" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="830" y="300" width="79" height="46" rx="5" fill="#a44123"/>
+<text x="869.5" y="331" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">1</text>
+<rect x="913" y="300" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="952.5" y="331" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="379" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">付旧方案</text>
+<rect x="664" y="350" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="703.5" y="381" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="747" y="350" width="79" height="46" rx="5" fill="#dbeaf0"/>
+<text x="786.5" y="381" font-size="22" font-weight="650" fill="#16334a" text-anchor="middle">4</text>
+<rect x="830" y="350" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="869.5" y="381" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="913" y="350" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="952.5" y="381" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="429" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">付其他</text>
+<rect x="664" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="703.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="747" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="786.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="830" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="869.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="913" y="400" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="952.5" y="431" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="479" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">缺失</text>
+<rect x="664" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="703.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="747" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="786.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="830" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="869.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="913" y="450" width="79" height="46" rx="5" fill="#f5f7f9"/>
+<text x="952.5" y="481" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="543" font-size="17" font-weight="400" fill="#486376" text-anchor="start">双方交付 8/8 对</text>
+<text x="995" y="543" font-size="18" font-weight="650" fill="#16334a" text-anchor="end">账单合计差 +20</text>
+<text x="40" y="615" font-size="23" font-weight="650" fill="#16334a" text-anchor="start">系统已付旧方案押金</text>
+<text x="286" y="615" font-size="18" font-weight="400" fill="#486376" text-anchor="start">损失 4 时应检查，损失 10 时应放弃检查</text>
+<rect x="40" y="634" width="474" height="314" rx="10" fill="#ffffff"/>
+<text x="62" y="672" font-size="20" font-weight="650" fill="#16334a" text-anchor="start">改选损失 4</text>
+<text x="487" y="672" font-size="17" font-weight="400" fill="#486376" text-anchor="end">另附旧流程 ↓</text>
+<text x="62" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="start">仅事实 →</text>
+<text x="211.5" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">检查</text>
+<text x="322.5" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">放弃检查</text>
+<text x="433.5" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">缺失</text>
+<text x="62" y="757" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">检查</text>
+<rect x="158" y="728" width="107" height="46" rx="5" fill="#dbeaf0"/>
+<text x="211.5" y="759" font-size="22" font-weight="650" fill="#16334a" text-anchor="middle">3</text>
+<rect x="269" y="728" width="107" height="46" rx="5" fill="#a44123"/>
+<text x="322.5" y="759" font-size="22" font-weight="650" fill="#ffffff" text-anchor="middle">5</text>
+<rect x="380" y="728" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="433.5" y="759" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="807" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">放弃检查</text>
+<rect x="158" y="778" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="211.5" y="809" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="269" y="778" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="322.5" y="809" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="380" y="778" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="433.5" y="809" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="857" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">缺失</text>
+<rect x="158" y="828" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="211.5" y="859" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="269" y="828" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="322.5" y="859" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="380" y="828" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="433.5" y="859" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="62" y="921" font-size="17" font-weight="400" fill="#486376" text-anchor="start">双方交付 8/8 对</text>
+<text x="489" y="921" font-size="18" font-weight="650" fill="#16334a" text-anchor="end">账单合计差 +12</text>
+<rect x="546" y="634" width="474" height="314" rx="10" fill="#ffffff"/>
+<text x="568" y="672" font-size="20" font-weight="650" fill="#16334a" text-anchor="start">改选损失 10</text>
+<text x="993" y="672" font-size="17" font-weight="400" fill="#486376" text-anchor="end">另附旧流程 ↓</text>
+<text x="568" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="start">仅事实 →</text>
+<text x="717.5" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">检查</text>
+<text x="828.5" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">放弃检查</text>
+<text x="939.5" y="715" font-size="16" font-weight="400" fill="#486376" text-anchor="middle">缺失</text>
+<text x="568" y="757" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">检查</text>
+<rect x="664" y="728" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="717.5" y="759" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="775" y="728" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="828.5" y="759" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="886" y="728" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="939.5" y="759" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="807" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">放弃检查</text>
+<rect x="664" y="778" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="717.5" y="809" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="775" y="778" width="107" height="46" rx="5" fill="#dbeaf0"/>
+<text x="828.5" y="809" font-size="22" font-weight="650" fill="#16334a" text-anchor="middle">8</text>
+<rect x="886" y="778" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="939.5" y="809" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="857" font-size="17" font-weight="400" fill="#16334a" text-anchor="start">缺失</text>
+<rect x="664" y="828" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="717.5" y="859" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="775" y="828" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="828.5" y="859" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<rect x="886" y="828" width="107" height="46" rx="5" fill="#f5f7f9"/>
+<text x="939.5" y="859" font-size="22" font-weight="400" fill="#778693" text-anchor="middle">0</text>
+<text x="568" y="921" font-size="17" font-weight="400" fill="#486376" text-anchor="start">双方交付 8/8 对</text>
+<text x="995" y="921" font-size="18" font-weight="650" fill="#16334a" text-anchor="end">账单合计差 +0</text>
+<text x="40" y="997" font-size="17" font-weight="400" fill="#486376" text-anchor="start">账单合计差取流程组减事实组，正值代表多花。颜色只按当时最省的第一步划分。</text>
+<text x="40" y="1025" font-size="16" font-weight="400" fill="#486376" text-anchor="start">主判据单独比较先付旧方案与先检查的配对。两档重复使用同一批历史。</text>
+</g>
+</svg>

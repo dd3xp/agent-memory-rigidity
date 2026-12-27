@@ -1,0 +1,221 @@
+{
+  "assigned": {
+    "actions_at_fixed_price": [
+      -12,
+      24
+    ],
+    "average_action_component": 6,
+    "average_price_component": -18,
+    "bills": [
+      [
+        12,
+        -24
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "choices": {
+      "10": {
+        "counts": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "labels": [
+          "inspect",
+          "waive",
+          "missing"
+        ]
+      },
+      "4": {
+        "counts": [
+          [
+            3,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "labels": [
+          "inspect",
+          "waive",
+          "missing"
+        ]
+      }
+    },
+    "complete": 8,
+    "incomplete": 0,
+    "price_at_fixed_actions": [
+      -36,
+      0
+    ],
+    "raw_change": -12,
+    "totals": {
+      "10": {
+        "facts": {
+          "base": 544,
+          "switches": 0
+        },
+        "procedure": {
+          "base": 544,
+          "switches": 0
+        }
+      },
+      "4": {
+        "facts": {
+          "base": 484,
+          "switches": 9
+        },
+        "procedure": {
+          "base": 520,
+          "switches": 3
+        }
+      }
+    }
+  },
+  "free": {
+    "actions_at_fixed_price": [
+      16,
+      34
+    ],
+    "average_action_component": 25,
+    "average_price_component": -9,
+    "bills": [
+      [
+        4,
+        -14
+      ],
+      [
+        20,
+        20
+      ]
+    ],
+    "choices": {
+      "10": {
+        "counts": [
+          [
+            2,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "labels": [
+          "inspect",
+          "stage_old",
+          "stage_other",
+          "missing"
+        ]
+      },
+      "4": {
+        "counts": [
+          [
+            2,
+            2,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "labels": [
+          "inspect",
+          "stage_old",
+          "stage_other",
+          "missing"
+        ]
+      }
+    },
+    "complete": 8,
+    "incomplete": 0,
+    "price_at_fixed_actions": [
+      -18,
+      0
+    ],
+    "raw_change": 16,
+    "totals": {
+      "10": {
+        "facts": {
+          "base": 512,
+          "switches": 0
+        },
+        "procedure": {
+          "base": 532,
+          "switches": 0
+        }
+      },
+      "4": {
+        "facts": {
+          "base": 480,
+          "switches": 4
+        },
+        "procedure": {
+          "base": 496,
+          "switches": 1
+        }
+      }
+    }
+  },
+  "histories": 8,
+  "prices": [
+    4,
+    10
+  ]
+}
