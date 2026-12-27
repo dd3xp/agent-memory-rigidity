@@ -1,0 +1,17 @@
+{
+  "checks": "Enumerate 64 legal separate and 8 linked completions for each menu, assignment and loss. Check the full branch and terminal cost equivalence, component by component, under simultaneous exchange of the two prepaid labels and final choices. Compare to replacing only the prepaid plan on the original menu as a negative control. Include a twin priced equally on one ticket only to test the shortcut.",
+  "fixed": "v61 assigned graph, prices visible, fee 2 per order, two deposits of 14, switch losses 4 and 10, all eight plans always available. Compare the original and a separate alternative menu. In the alternative only, plan 7 joins plan 0 at price 34 for both tickets. Vary only the prepaid plan between 0 and 7 within this menu. Preserve all offers, decision counts and feedback.",
+  "kind": "Synthetic design check after v61. No new model study registered or started.",
+  "limits": "The original and new menus differ. Do not pool them. A transfer to the new assignment may reflect practice history, text salience or sheer naming. Same tariffs do not equalize all prior associations or demonstrate behavior.",
+  "model_calls": 0,
+  "parent": "b5101024259047a9017bf59d4a7859075a47a468",
+  "pins": {
+    "research/benchmark-results/release-v61-inspection-timing/REPORT.zh-CN.md": "7a67fc5066128534f2200c992967750e606953b07f77f5afbb9f6d3a526df341",
+    "research/benchmark-results/release-v61-inspection-timing/aggregates.json": "6263d7ee8432d0f1476764ed29cb89a1a07a0f5ebb6c54cc519897323274141c",
+    "research/benchmark-results/release-v61-inspection-timing/price-audit/summary.json": "a8c73521f0c83731a89634574df673f37e240825ec096d6652c643f0654fa81f",
+    "research/benchmark-results/release-v61-inspection-timing/two-prices/summary.json": "b0190f13f5229e5e4e4f95dc8973146a6e8cf7bc6d58bdb6cb8e46aee5797a1e",
+    "research/protocols/inspection-timing-v61.json": "71c7104627e8222063ac1cf5718d07ebe0823812a4dc111d0d5780babce394a4",
+    "rigidity_benchmark/inspection_timing.py": "d1fe9f5483c3c2965ffce03b99aaa01dcce4703a935db437083350d19d99bc88"
+  },
+  "question": "Would an identical deposit made on another current plan leave the same opportunity to check and switch? Separate an old label match from a general tendency to skip inspection."
+}

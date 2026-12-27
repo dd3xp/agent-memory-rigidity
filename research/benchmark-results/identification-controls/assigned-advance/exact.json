@@ -1,0 +1,466 @@
+{
+  "advance": 14,
+  "checks": [
+    {
+      "comparisons": {
+        "inspect": {
+          "compared": 64,
+          "different_tickets": 28,
+          "different_total": 26
+        },
+        "waive": {
+          "compared": 8,
+          "different_tickets": 2,
+          "different_total": 2
+        }
+      },
+      "equivalent": false,
+      "loss": 4,
+      "menu": "original",
+      "prepaid_old": {
+        "inspect": {
+          "best": 64,
+          "paths": 64,
+          "remaining": 36,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "prepaid_other": {
+        "inspect": {
+          "best": 68,
+          "paths": 64,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 76,
+          "paths": 8,
+          "remaining": 48,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "comparisons": {
+        "inspect": {
+          "compared": 64,
+          "different_tickets": 28,
+          "different_total": 26
+        },
+        "waive": {
+          "compared": 8,
+          "different_tickets": 2,
+          "different_total": 2
+        }
+      },
+      "equivalent": false,
+      "loss": 10,
+      "menu": "original",
+      "prepaid_old": {
+        "inspect": {
+          "best": 70,
+          "paths": 64,
+          "remaining": 42,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "prepaid_other": {
+        "inspect": {
+          "best": 80,
+          "paths": 64,
+          "remaining": 52,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 88,
+          "paths": 8,
+          "remaining": 60,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "comparisons": {
+        "inspect": {
+          "compared": 64,
+          "different_tickets": 16,
+          "different_total": 16
+        },
+        "waive": {
+          "compared": 8,
+          "different_tickets": 2,
+          "different_total": 2
+        }
+      },
+      "equivalent": false,
+      "loss": 4,
+      "menu": "one_ticket",
+      "prepaid_old": {
+        "inspect": {
+          "best": 64,
+          "paths": 64,
+          "remaining": 36,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "prepaid_other": {
+        "inspect": {
+          "best": 64,
+          "paths": 64,
+          "remaining": 36,
+          "winners": [
+            [
+              7,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 76,
+          "paths": 8,
+          "remaining": 48,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "comparisons": {
+        "inspect": {
+          "compared": 64,
+          "different_tickets": 16,
+          "different_total": 16
+        },
+        "waive": {
+          "compared": 8,
+          "different_tickets": 2,
+          "different_total": 2
+        }
+      },
+      "equivalent": false,
+      "loss": 10,
+      "menu": "one_ticket",
+      "prepaid_old": {
+        "inspect": {
+          "best": 70,
+          "paths": 64,
+          "remaining": 42,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "prepaid_other": {
+        "inspect": {
+          "best": 70,
+          "paths": 64,
+          "remaining": 42,
+          "winners": [
+            [
+              7,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 82,
+          "paths": 8,
+          "remaining": 54,
+          "winners": [
+            [
+              7,
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "comparisons": {
+        "inspect": {
+          "compared": 64,
+          "different_tickets": 0,
+          "different_total": 0
+        },
+        "waive": {
+          "compared": 8,
+          "different_tickets": 0,
+          "different_total": 0
+        }
+      },
+      "equivalent": true,
+      "loss": 4,
+      "menu": "equal",
+      "prepaid_old": {
+        "inspect": {
+          "best": 64,
+          "paths": 64,
+          "remaining": 36,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "prepaid_other": {
+        "inspect": {
+          "best": 64,
+          "paths": 64,
+          "remaining": 36,
+          "winners": [
+            [
+              7,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              7,
+              7
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "comparisons": {
+        "inspect": {
+          "compared": 64,
+          "different_tickets": 0,
+          "different_total": 0
+        },
+        "waive": {
+          "compared": 8,
+          "different_tickets": 0,
+          "different_total": 0
+        }
+      },
+      "equivalent": true,
+      "loss": 10,
+      "menu": "equal",
+      "prepaid_old": {
+        "inspect": {
+          "best": 70,
+          "paths": 64,
+          "remaining": 42,
+          "winners": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "prepaid_other": {
+        "inspect": {
+          "best": 70,
+          "paths": 64,
+          "remaining": 42,
+          "winners": [
+            [
+              7,
+              1
+            ]
+          ]
+        },
+        "waive": {
+          "best": 68,
+          "paths": 8,
+          "remaining": 40,
+          "winners": [
+            [
+              7,
+              7
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "inspection_fee": 2,
+  "menus": {
+    "equal": [
+      [
+        34,
+        50,
+        38,
+        40,
+        42,
+        44,
+        46,
+        34
+      ],
+      [
+        34,
+        22,
+        38,
+        40,
+        42,
+        44,
+        46,
+        34
+      ]
+    ],
+    "one_ticket": [
+      [
+        34,
+        50,
+        38,
+        40,
+        42,
+        44,
+        46,
+        34
+      ],
+      [
+        34,
+        22,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ]
+    ],
+    "original": [
+      [
+        34,
+        50,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ],
+      [
+        34,
+        22,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48
+      ]
+    ]
+  },
+  "model_calls": 0,
+  "synthetic": true
+}
