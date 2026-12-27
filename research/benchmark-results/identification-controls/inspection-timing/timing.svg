@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">晚查和换路的两个临界点</title>
+<desc id="desc">改选时损失 8，补查目录恰好回本。损失 12，查完在变价单上改选才恰好回本。均为合成环境精确成本，没有模型样本。</desc>
+<rect width="960" height="600" fill="#fbfcfd"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif" fill="#142e40">
+<text x="40" y="44" font-size="26" font-weight="700" fill="#142e40" text-anchor="start">已经为旧方案预付，接下来还值得查吗？</text>
+<text x="40" y="76" font-size="16" font-weight="400" fill="#436073" text-anchor="start">合成环境精确计算    /    正值表示省钱，负值表示多花    /    查询时每单收费 2</text>
+<text x="46" y="126" font-size="20" font-weight="700" fill="#026961" text-anchor="start">补查能省多少 · 两单合计</text>
+<rect x="313" y="157" width="22" height="324" fill="#f7eaca"/>
+<path d="M64 172 L428 172" stroke="#d7dfe5" stroke-width="1"/>
+<text x="54" y="177" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">12</text>
+<path d="M64 248 L428 248" stroke="#d7dfe5" stroke-width="1"/>
+<text x="54" y="253" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">8</text>
+<path d="M64 324 L428 324" stroke="#d7dfe5" stroke-width="1"/>
+<text x="54" y="329" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">4</text>
+<path d="M64 400 L428 400" stroke="#5d7484" stroke-width="1"/>
+<text x="54" y="405" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">0</text>
+<path d="M64 476 L428 476" stroke="#d7dfe5" stroke-width="1"/>
+<text x="54" y="481" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">-4</text>
+<polyline points="64,248 90,267 116,286 142,305 168,324 194,343 220,362 246,381 272,400 298,419 324,438 350,457 376,476 402,476 428,476" fill="none" stroke="#026961" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="64" cy="248" r="4" fill="#026961"/>
+<text x="64" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">0</text>
+<circle cx="90" cy="267" r="4" fill="#026961"/>
+<circle cx="116" cy="286" r="4" fill="#026961"/>
+<text x="116" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">2</text>
+<circle cx="142" cy="305" r="4" fill="#026961"/>
+<circle cx="168" cy="324" r="4" fill="#026961"/>
+<text x="168" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">4</text>
+<circle cx="194" cy="343" r="4" fill="#026961"/>
+<circle cx="220" cy="362" r="4" fill="#026961"/>
+<text x="220" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">6</text>
+<circle cx="246" cy="381" r="4" fill="#026961"/>
+<circle cx="272" cy="400" r="4" fill="#026961"/>
+<text x="272" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">8</text>
+<text x="284" y="391" font-size="15" font-weight="700" fill="#026961" text-anchor="start">8 回本</text>
+<circle cx="298" cy="419" r="4" fill="#026961"/>
+<circle cx="324" cy="438" r="6" fill="#026961"/>
+<text x="324" y="505" font-size="16" font-weight="700" fill="#142e40" text-anchor="middle">10</text>
+<text x="312" y="459" font-size="19" font-weight="700" fill="#026961" text-anchor="end">-2</text>
+<circle cx="350" cy="457" r="4" fill="#026961"/>
+<circle cx="376" cy="476" r="4" fill="#026961"/>
+<text x="376" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">12</text>
+<circle cx="402" cy="476" r="4" fill="#026961"/>
+<circle cx="428" cy="476" r="4" fill="#026961"/>
+<text x="428" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">14</text>
+<text x="246" y="537" font-size="16" font-weight="400" fill="#41576a" text-anchor="middle">改选时损失的预付款</text>
+<text x="506" y="126" font-size="20" font-weight="700" fill="#994119" text-anchor="start">查完改选能省多少 · 变价单</text>
+<rect x="773" y="157" width="22" height="324" fill="#f7eaca"/>
+<path d="M524 172 L888 172" stroke="#d7dfe5" stroke-width="1"/>
+<text x="514" y="177" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">12</text>
+<path d="M524 248 L888 248" stroke="#d7dfe5" stroke-width="1"/>
+<text x="514" y="253" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">8</text>
+<path d="M524 324 L888 324" stroke="#d7dfe5" stroke-width="1"/>
+<text x="514" y="329" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">4</text>
+<path d="M524 400 L888 400" stroke="#5d7484" stroke-width="1"/>
+<text x="514" y="405" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">0</text>
+<path d="M524 476 L888 476" stroke="#d7dfe5" stroke-width="1"/>
+<text x="514" y="481" font-size="14" font-weight="400" fill="#41576a" text-anchor="end">-4</text>
+<polyline points="524,172 550,191 576,210 602,229 628,248 654,267 680,286 706,305 732,324 758,343 784,362 810,381 836,400 862,419 888,438" fill="none" stroke="#994119" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="524" cy="172" r="4" fill="#994119"/>
+<text x="524" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">0</text>
+<circle cx="550" cy="191" r="4" fill="#994119"/>
+<circle cx="576" cy="210" r="4" fill="#994119"/>
+<text x="576" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">2</text>
+<circle cx="602" cy="229" r="4" fill="#994119"/>
+<circle cx="628" cy="248" r="4" fill="#994119"/>
+<text x="628" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">4</text>
+<circle cx="654" cy="267" r="4" fill="#994119"/>
+<circle cx="680" cy="286" r="4" fill="#994119"/>
+<text x="680" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">6</text>
+<circle cx="706" cy="305" r="4" fill="#994119"/>
+<circle cx="732" cy="324" r="4" fill="#994119"/>
+<text x="732" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">8</text>
+<circle cx="758" cy="343" r="4" fill="#994119"/>
+<circle cx="784" cy="362" r="6" fill="#994119"/>
+<text x="784" y="505" font-size="16" font-weight="700" fill="#142e40" text-anchor="middle">10</text>
+<text x="798" y="352" font-size="19" font-weight="700" fill="#994119" text-anchor="start">+2</text>
+<circle cx="810" cy="381" r="4" fill="#994119"/>
+<circle cx="836" cy="400" r="4" fill="#994119"/>
+<text x="836" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">12</text>
+<text x="848" y="391" font-size="15" font-weight="700" fill="#994119" text-anchor="start">12 回本</text>
+<circle cx="862" cy="419" r="4" fill="#994119"/>
+<circle cx="888" cy="438" r="4" fill="#994119"/>
+<text x="888" y="505" font-size="16" font-weight="400" fill="#142e40" text-anchor="middle">14</text>
+<text x="706" y="537" font-size="16" font-weight="400" fill="#41576a" text-anchor="middle">改选时损失的预付款</text>
+<text x="480" y="578" font-size="18" font-weight="700" fill="#142e40" text-anchor="middle">损失 10 时，补查两单合计多花 2。已经查过后，在变价单上改选仍能省 2。</text>
+</g>
+</svg>

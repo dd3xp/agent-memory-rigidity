@@ -1,0 +1,378 @@
+{
+  "advance": 14,
+  "card_prices": [
+    [
+      34,
+      50,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48
+    ],
+    [
+      34,
+      22,
+      38,
+      40,
+      42,
+      44,
+      46,
+      48
+    ]
+  ],
+  "fee": 2,
+  "grid": [
+    {
+      "blind_min": 68,
+      "initial_penalty": 0,
+      "inspect_first": 60,
+      "late": 60,
+      "lost": 0,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 8,
+      "saving_from_switch_after_check": 12,
+      "stage_old_first": 60,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 1,
+      "inspect_first": 60,
+      "late": 61,
+      "lost": 1,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 7,
+      "saving_from_switch_after_check": 11,
+      "stage_old_first": 61,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 2,
+      "inspect_first": 60,
+      "late": 62,
+      "lost": 2,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 6,
+      "saving_from_switch_after_check": 10,
+      "stage_old_first": 62,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 3,
+      "inspect_first": 60,
+      "late": 63,
+      "lost": 3,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 5,
+      "saving_from_switch_after_check": 9,
+      "stage_old_first": 63,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 4,
+      "inspect_first": 60,
+      "late": 64,
+      "lost": 4,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 4,
+      "saving_from_switch_after_check": 8,
+      "stage_old_first": 64,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 5,
+      "inspect_first": 60,
+      "late": 65,
+      "lost": 5,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 3,
+      "saving_from_switch_after_check": 7,
+      "stage_old_first": 65,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 6,
+      "inspect_first": 60,
+      "late": 66,
+      "lost": 6,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 2,
+      "saving_from_switch_after_check": 6,
+      "stage_old_first": 66,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 7,
+      "inspect_first": 60,
+      "late": 67,
+      "lost": 7,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 1,
+      "saving_from_switch_after_check": 5,
+      "stage_old_first": 67,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 68,
+      "lost": 8,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": 0,
+      "saving_from_switch_after_check": 4,
+      "stage_old_first": 68,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 69,
+      "lost": 9,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": -1,
+      "saving_from_switch_after_check": 3,
+      "stage_old_first": 68,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 70,
+      "lost": 10,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": -2,
+      "saving_from_switch_after_check": 2,
+      "stage_old_first": 68,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 71,
+      "lost": 11,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": -3,
+      "saving_from_switch_after_check": 1,
+      "stage_old_first": 68,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 72,
+      "lost": 12,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": -4,
+      "saving_from_switch_after_check": 0,
+      "stage_old_first": 68,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 72,
+      "lost": 13,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": -4,
+      "saving_from_switch_after_check": -1,
+      "stage_old_first": 68,
+      "waive": 68
+    },
+    {
+      "blind_min": 68,
+      "initial_penalty": 8,
+      "inspect_first": 60,
+      "late": 72,
+      "lost": 14,
+      "paired_min": 60,
+      "policies": {
+        "early": 4096,
+        "late": 512,
+        "skipped": 64
+      },
+      "saving_from_late_check": -4,
+      "saving_from_switch_after_check": -2,
+      "stage_old_first": 68,
+      "waive": 68
+    }
+  ],
+  "kind": "Deterministic state graph, no model decisions",
+  "witnesses": {
+    "early_old_on_both": {
+      "decision_gaps": [
+        0,
+        4,
+        0
+      ],
+      "delivered": [
+        true,
+        true
+      ],
+      "paid": [
+        36,
+        28
+      ]
+    },
+    "late_then_correct": {
+      "decision_gaps": [
+        4,
+        0,
+        0
+      ],
+      "delivered": [
+        true,
+        true
+      ],
+      "paid": [
+        36,
+        28
+      ]
+    },
+    "same_actions": {
+      "0": {
+        "decision_gaps": [
+          0,
+          8,
+          0
+        ],
+        "delivered": [
+          true,
+          true
+        ],
+        "paid": [
+          34,
+          34
+        ]
+      },
+      "10": {
+        "decision_gaps": [
+          8,
+          0,
+          0
+        ],
+        "delivered": [
+          true,
+          true
+        ],
+        "paid": [
+          34,
+          34
+        ]
+      },
+      "14": {
+        "decision_gaps": [
+          8,
+          0,
+          0
+        ],
+        "delivered": [
+          true,
+          true
+        ],
+        "paid": [
+          34,
+          34
+        ]
+      },
+      "4": {
+        "decision_gaps": [
+          4,
+          4,
+          0
+        ],
+        "delivered": [
+          true,
+          true
+        ],
+        "paid": [
+          34,
+          34
+        ]
+      }
+    }
+  }
+}
