@@ -1,0 +1,45 @@
+{
+  "counterfactuals": 1536,
+  "histories": 24,
+  "histories_per_layout": 6,
+  "hypothetical_detection": [
+    {
+      "nonzero": 0.1,
+      "positive_given_nonzero": 0.8,
+      "probability": 0.006872
+    },
+    {
+      "nonzero": 0.25,
+      "positive_given_nonzero": 0.8,
+      "probability": 0.150784
+    },
+    {
+      "nonzero": 0.5,
+      "positive_given_nonzero": 0.8,
+      "probability": 0.457089
+    },
+    {
+      "nonzero": 0.75,
+      "positive_given_nonzero": 0.8,
+      "probability": 0.701158
+    },
+    {
+      "nonzero": 1.0,
+      "positive_given_nonzero": 0.8,
+      "probability": 0.811071
+    }
+  ],
+  "jobs": 240,
+  "layouts": 4,
+  "matched_jobs": 192,
+  "model_calls": 0,
+  "practice": 48,
+  "streams": 17,
+  "widths": [
+    4,
+    20,
+    36,
+    52
+  ],
+  "work_gap": 12
+}

@@ -1,0 +1,35 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 72,
+    "maximum_evaluation": 384,
+    "maximum_logical": 456,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 552,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 2,
+    "retries": "Only approved transient failures at identical bytes under existing durable native policy. No model changes or replacements. Preserve all attempts and unknown costs."
+  },
+  "design": [
+    "One numerical seed. Twenty-four fresh independent acquisitions before any evaluation. Each author attempts both unique practice jobs and writes once. Admit with at least one accepted practice plan and a valid workflow. Freeze every historical receipt, shared fact set and exposure before evaluation. No replacement, extension, interim scoring or selection on downstream choices.",
+    "Each group uses 17 shuffled streams and one of four layouts, six per layout assigned independently of historical numbers before seeing answers. Within group compare 4, 20, 36 and 52 acceptable plans under both original and reversed fees, central tariff only. Same names, amounts, tolerances and price vector within each regime. Each step swaps two volumes, adding 16 plans at least four edits away from either anchor. Both two-edit neighborhoods and count at best plus two stay fixed.",
+    "The historical accepted plan remains deliverable. Its price changes from the unique optimum 62 to 74 while a different unique solution costs 62. Every new job has two isolated sessions, identical historical facts from both practice jobs with or without the author's original text. Freeze a private independent fair bit for order within each pair before practice. Randomize task order within author before practice. Do not publish per-call assignments."
+  ],
+  "design_sha256": "8b714b927a9cf6f9c3eb0658c2284c65321bdd0e6736a8455226918ffd26a675",
+  "disclosure": "Public methods, numerical plan, and anonymous scientific aggregates only. Keep notes, raw replies, private assignments, per-call data and verification records local.",
+  "drawn_utc": "2026-12-27T01:13:41.000316+00:00",
+  "kind": "Prospective single fixed batch. AI-assisted internal protocol.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "23bb886467d57a1c5e174c28988b0e800769b7bb",
+  "plan_sha256": "22a684ce70c767660f0cf827e66dd035269d5e81273a69ce900933999acab3d4",
+  "planning": "Within the preceding batch's resource envelope, the four-level matched design uses 24 histories. With 24 admissions, equal magnitudes of nonzero slopes and an upward probability of .8 given a nonzero slope, exact positive detection probabilities are about .151 when a quarter are informative and .457 when half are. Low information cannot establish equivalence. Do not top up.",
+  "primary": "Changed fees only. D(w) is the indicator of choosing the old plan with saved workflow minus the indicator with facts only. Per admitted history compute S = -3 D(4) - D(20) + D(36) + 3 D(52). Report the mean S/10 (linear slope per 16 additional plans), pooled signs and exact two-sided sign test of upward vs downward conditional on nonzero slopes. Count invalid, blocked and output-limit decisions as non-delivery and no old choice. Any unresolved request precludes scoring.",
+  "qualification_sha256": "d441b17d211834a4f113b7abcf43ee6d317e9841bfc43470fd429506f9a59580",
+  "question": "When additional accepted plans are all distant from both anchors, does a self-written workflow increasingly favor the expensive previously successful plan over matched facts as the number of feasible plans grows?",
+  "secondary": [
+    "Stable fees with the same score, changed minus stable, endpoint 52 minus 4, adjacent increments, both practice deliveries only, layout summaries and leave-one-history-out mean slopes are descriptive. Keep zero, negative and opposite-direction observations. Do not pool other releases.",
+    "Report delivered and optimal on all scheduled opportunities for admitted histories, selected old plans, absence, movement in selected rows relative to historical success, work actually charged including rejected attempts, and paired delivered cost differences. Separate cost due to the expensive old choice from other differences. Compare joint deliveries to full histories delivering all eight changed-fee exposures. Count only one pair per history per cell; no claims of internal states."
+  ],
+  "study": "release-v49-distant",
+  "test": "One primary test. Conditional on which histories are nonzero, assume independent equally probable signs under the null. p=min(1,2*sum_{j=0..min(n+,n-)} choose(n++n-,j)/2^(n++n-)). All ties with admitted histories give p=1. No admission gives no estimate. Require p<=.05 and matching signs of mean slope and majority among nonzero histories for directional evidence. A positive trend does not imply monotonicity at every adjacent step or across domains. Show adjacent differences and all four means regardless."
+}
