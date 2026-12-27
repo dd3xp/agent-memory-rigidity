@@ -1,0 +1,16 @@
+{
+  "at_commit": "2f5619c1e4483b70545e5deddbe796cf36289dc6",
+  "constraints": "Eight histories at most. Within each low or high level the same writer is the matching unit. Retain every direction and zero. No hypotheses about increasing openness or optimal policies beyond these presented menus. No attempt to replace missing pairs.",
+  "frozen_utc": "2026-12-27T21:06:43.449619+00:00",
+  "kind": "Supplementary trace checks. No model calls or change to the registered screens.",
+  "plan_sha256": "6c004732d2ce05928f18f00754d7fe535ccb0c25e38d6f113454ea0ef6f28f55",
+  "protocol_sha256": "4df58a851366d9039841139b950a527e92fe4de4c55e7411b80924d6dfad1c6f",
+  "scope": [
+    "Independently re-price all complete paths by summing each ticket's deposit, optional inspection and final charge less refund. For each decision use the lowest total still reachable. Reconstruct every joint procedure-minus-facts bill as foregone value at the check plus later routing loss. Preserve incomplete paths and do not impute.",
+    "For twins B and C report, within each arm and loss, both directions of check changes and the difference in check counts. Verify that the procedure-minus-facts interaction equals the difference of these two within-arm changes on the exact same complete quartets. Do not label a difference arising in the facts arm as deterioration of procedure performance.",
+    "For joint B/C deliveries within each arm and loss, the stable ticket has exactly one cheapest choice conditional on either check decision: the prepaid plan. Classify the response when the prepayment changes as following both assignments, keeping the practiced optimum twice, keeping the counterpart twice, moving against both, or other. Also compare full traces under exchange of the two labels. A path mapped by exchange must have the same total and the same attainable losses at every step. Equal totals need not identify matched actions. This checks behavior, not the model's internal use of a memory.",
+    "On A4 classify paired check directions by sign of actual cost difference on joint deliveries. Show the possible change in the screen under deletion of any one history via the smallest and largest leave-one-out signed and bill totals. These are sensitivity summaries only, not new tests or a seven-history pass rule. Suppress them below eight complete pairs. No per-author releases."
+  ],
+  "study": "release-v62-matched-advance",
+  "timing": "Written after the single launch, before any behavioral results were inspected. Fixed for four supporting descriptions. These are not additional replication criteria."
+}
