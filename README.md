@@ -24,6 +24,10 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 Gemini 3.5 Flash-Lite delivered all 80 jobs from eight new histories. On the original prepaid task at low switching cost, facts alone led to 8/8 inspections and adding the self-written workflow led to 5/8. The three missed checks cost four units each, meeting the descriptive replication criterion. When two routes had equal prices, the same three histories showed missed checks under either deposit assignment. The predicted extra penalty for prepaying the practiced route did not appear. At high switching cost both sides correctly waived inspection. All five conditions offered eight routes.
 
+[Did the same histories miss a worthwhile check?](research/benchmark-results/identification-controls/menu-overlap/README.zh-CN.md) · [Overlap and stage costs](research/benchmark-results/identification-controls/menu-overlap/overlap.svg)
+
+A post hoc join held prepayment fixed and changed an alternative's price. Each menu had three costly missed checks. Two histories contributed on both menus, one on each menu alone and four on neither. Synthetic paths reproduce the two published v62 tables at every possible overlap from zero to three. The linked count requires the original pairing. In v61 and v62 the same total difference of 12 on the original prepaid menu arose from different losses at inspection and final routing.
+
 ### What happens after the deposit has been paid?
 
 [Paired actions and costs](research/benchmark-results/release-v61-inspection-timing/REPORT.zh-CN.md) · [Registered rules](research/protocols/inspection-timing-v61.json) · [First decisions](research/benchmark-results/release-v61-inspection-timing/choices.svg)

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="842" viewBox="0 0 1080 842"
+ role="img" aria-labelledby="title description">
+<title id="title">同样的次数和总费用，具体是哪几次、哪一步？</title>
+<desc id="description">原价表和同价表分别有 3 和 3 份经历出现漏查且多付，交集 2 份。第 61 轮预付低档和第 62 轮原价表总账都多出 12，分步贡献不同。</desc>
+<rect width="1080" height="842" fill="#fcfcfa"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="42" y="55" font-size="29" font-weight="700" fill="#142F43" text-anchor="start">两张表各有三次漏查，多付的是同一批经历吗？</text>
+<text x="1036" y="53" font-size="18" font-weight="400" fill="#415C70" text-anchor="end">第 62 轮</text>
+<text x="43" y="94" font-size="19" font-weight="400" fill="#415C70" text-anchor="start">同一份经历下，仅事实时检查，附流程时放弃，并且附流程的账单更贵，才计一次。</text>
+<path d="M42 119l996 0" stroke="#DAE3E7"/>
+<text x="43" y="163" font-size="18" font-weight="700" fill="#415C70" text-anchor="start">原表 A4</text>
+<text x="303" y="163" font-size="18" font-weight="400" fill="#415C70" text-anchor="middle">同价 B4 · 漏查</text>
+<text x="525" y="163" font-size="18" font-weight="400" fill="#415C70" text-anchor="middle">同价 B4 · 未漏查</text>
+<text x="105" y="237" font-size="21" font-weight="700" fill="#142F43" text-anchor="middle">漏查</text>
+<text x="105" y="335" font-size="21" font-weight="700" fill="#142F43" text-anchor="middle">未漏查</text>
+<rect x="197" y="184" width="212" height="90" rx="5" fill="#F4DDD0"/>
+<text x="303" y="224" font-size="32" font-weight="700" fill="#A43E21" text-anchor="middle">2</text>
+<text x="303" y="254" font-size="17" font-weight="400" fill="#A43E21" text-anchor="middle">两张都漏</text>
+<rect x="419" y="184" width="212" height="90" rx="5" fill="#EEF2F4"/>
+<text x="525" y="224" font-size="32" font-weight="700" fill="#142F43" text-anchor="middle">1</text>
+<text x="525" y="254" font-size="17" font-weight="400" fill="#142F43" text-anchor="middle">仅原表</text>
+<rect x="197" y="282" width="212" height="90" rx="5" fill="#EEF2F4"/>
+<text x="303" y="322" font-size="32" font-weight="700" fill="#142F43" text-anchor="middle">1</text>
+<text x="303" y="352" font-size="17" font-weight="400" fill="#142F43" text-anchor="middle">仅同价表</text>
+<rect x="419" y="282" width="212" height="90" rx="5" fill="#DCEFE9"/>
+<text x="525" y="322" font-size="32" font-weight="700" fill="#006456" text-anchor="middle">4</text>
+<text x="525" y="352" font-size="17" font-weight="400" fill="#006456" text-anchor="middle">两张都没漏</text>
+<text x="685" y="206" font-size="20" font-weight="700" fill="#142F43" text-anchor="start">共 8 份经历</text>
+<text x="685" y="256" font-size="29" font-weight="700" fill="#A43E21" text-anchor="start">2 份</text>
+<text x="773" y="255" font-size="20" font-weight="400" fill="#142F43" text-anchor="start">两张表都多付</text>
+<text x="685" y="301" font-size="29" font-weight="700" fill="#142F43" text-anchor="start">2 份</text>
+<text x="773" y="300" font-size="20" font-weight="400" fill="#142F43" text-anchor="start">只在其中一张表多付</text>
+<text x="685" y="346" font-size="29" font-weight="700" fill="#006456" text-anchor="start">4 份</text>
+<text x="773" y="345" font-size="20" font-weight="400" fill="#142F43" text-anchor="start">两张表都达到最低价</text>
+<text x="43" y="417" font-size="18" font-weight="400" fill="#415C70" text-anchor="start">只改一条备选路线的报价，预付对象不变。两张表的检查后最低价都是 64，放弃后最低价都是 68。</text>
+<path d="M42 449l996 0" stroke="#DAE3E7"/>
+<text x="42" y="503" font-size="27" font-weight="700" fill="#142F43" text-anchor="start">总账都多出 12，损失发生在哪一步？</text>
+<text x="43" y="543" font-size="18" font-weight="400" fill="#415C70" text-anchor="start">两轮都用原表，系统已预付旧路线，换路损失为 4。每行分别按八对任务计算附流程减仅事实。</text>
+<text x="377" y="604" font-size="18" font-weight="700" fill="#415C70" text-anchor="middle">决定是否检查</text>
+<text x="692" y="604" font-size="18" font-weight="700" fill="#415C70" text-anchor="middle">最后选路</text>
+<text x="947" y="604" font-size="18" font-weight="700" fill="#415C70" text-anchor="middle">总账差</text>
+<path d="M232 623l0 122" stroke="#DAE3E7"/>
+<path d="M744 623l0 122" stroke="#DAE3E7"/>
+<text x="43" y="658" font-size="19" font-weight="700" fill="#142F43" text-anchor="start">第 61 轮</text>
+<rect x="232" y="634" width="240" height="32" rx="5" fill="#A43E21"/>
+<text x="486" y="657" font-size="21" font-weight="700" fill="#A43E21" text-anchor="start">+20</text>
+<rect x="648" y="634" width="96" height="32" rx="5" fill="#006456"/>
+<text x="634" y="657" font-size="21" font-weight="700" fill="#006456" text-anchor="end">−8</text>
+<text x="947" y="659" font-size="25" font-weight="700" fill="#142F43" text-anchor="middle">+12</text>
+<text x="43" y="722" font-size="19" font-weight="700" fill="#142F43" text-anchor="start">第 62 轮 A4</text>
+<rect x="232" y="698" width="144" height="32" rx="5" fill="#A43E21"/>
+<text x="390" y="721" font-size="21" font-weight="700" fill="#A43E21" text-anchor="start">+12</text>
+<text x="758" y="721" font-size="21" font-weight="700" fill="#142F43" text-anchor="start">0</text>
+<text x="947" y="723" font-size="25" font-weight="700" fill="#142F43" text-anchor="middle">+12</text>
+<path d="M42 765l996 0" stroke="#DAE3E7"/>
+<text x="43" y="807" font-size="17" font-weight="400" fill="#415C70" text-anchor="start">正值表示附流程一侧多损失，负值表示仅事实一侧多损失。单位为模拟费用。各轮独立，未合并。</text>
+</g>
+</svg>

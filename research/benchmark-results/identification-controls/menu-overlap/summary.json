@@ -1,0 +1,397 @@
+{
+  "arm_order": [
+    "facts",
+    "procedure"
+  ],
+  "conditions": {
+    "v60": {
+      "gate-changed-10": {
+        "action": "lookup",
+        "best": 32,
+        "bills": [
+          262,
+          264
+        ],
+        "checks": [
+          5,
+          4
+        ],
+        "complete_pairs": 8,
+        "excess": 2,
+        "final": 0,
+        "kind": "lookup",
+        "opening": 2,
+        "optimum": [
+          5,
+          4
+        ],
+        "second": null
+      },
+      "gate-changed-14": {
+        "action": "lookup",
+        "best": 34,
+        "bills": [
+          278,
+          276
+        ],
+        "checks": [
+          3,
+          2
+        ],
+        "complete_pairs": 8,
+        "excess": -2,
+        "final": 0,
+        "kind": "lookup",
+        "opening": -2,
+        "optimum": [
+          5,
+          6
+        ],
+        "second": null
+      },
+      "gate-changed-2": {
+        "action": "lookup",
+        "best": 24,
+        "bills": [
+          202,
+          242
+        ],
+        "checks": [
+          7,
+          3
+        ],
+        "complete_pairs": 8,
+        "excess": 40,
+        "final": 0,
+        "kind": "lookup",
+        "opening": 40,
+        "optimum": [
+          7,
+          3
+        ],
+        "second": null
+      },
+      "gate-stable-2": {
+        "action": "lookup",
+        "best": 22,
+        "bills": [
+          180,
+          180
+        ],
+        "checks": [
+          2,
+          2
+        ],
+        "complete_pairs": 8,
+        "excess": 0,
+        "final": 0,
+        "kind": "lookup",
+        "opening": 0,
+        "optimum": [
+          6,
+          6
+        ],
+        "second": null
+      },
+      "listed-changed-10": {
+        "action": null,
+        "best": 32,
+        "bills": [
+          256,
+          256
+        ],
+        "checks": null,
+        "complete_pairs": 8,
+        "excess": 0,
+        "final": 0,
+        "kind": "listed",
+        "opening": null,
+        "optimum": [
+          8,
+          8
+        ],
+        "second": null
+      },
+      "listed-changed-2": {
+        "action": null,
+        "best": 24,
+        "bills": [
+          192,
+          192
+        ],
+        "checks": null,
+        "complete_pairs": 8,
+        "excess": 0,
+        "final": 0,
+        "kind": "listed",
+        "opening": null,
+        "optimum": [
+          8,
+          8
+        ],
+        "second": null
+      }
+    },
+    "v61": {
+      "assigned-10": {
+        "action": "inspect_second",
+        "best": 68,
+        "bills": [
+          544,
+          544
+        ],
+        "checks": [
+          0,
+          0
+        ],
+        "complete_pairs": 8,
+        "excess": 0,
+        "final": 0,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          8,
+          8
+        ],
+        "second": 0
+      },
+      "assigned-4": {
+        "action": "inspect_second",
+        "best": 64,
+        "bills": [
+          520,
+          532
+        ],
+        "checks": [
+          8,
+          3
+        ],
+        "complete_pairs": 8,
+        "excess": 12,
+        "final": -8,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          7,
+          3
+        ],
+        "second": 20
+      },
+      "free-10": {
+        "action": "inspect_first",
+        "best": 60,
+        "bills": [
+          512,
+          532
+        ],
+        "checks": [
+          4,
+          2
+        ],
+        "complete_pairs": 8,
+        "excess": 20,
+        "final": 0,
+        "kind": "free",
+        "opening": 18,
+        "optimum": [
+          4,
+          2
+        ],
+        "second": 2
+      },
+      "free-4": {
+        "action": "inspect_first",
+        "best": 60,
+        "bills": [
+          496,
+          500
+        ],
+        "checks": [
+          4,
+          5
+        ],
+        "complete_pairs": 8,
+        "excess": 4,
+        "final": 0,
+        "kind": "free",
+        "opening": -4,
+        "optimum": [
+          4,
+          5
+        ],
+        "second": 8
+      }
+    },
+    "v62": {
+      "A4": {
+        "action": "inspect_second",
+        "best": 64,
+        "bills": [
+          512,
+          524
+        ],
+        "checks": [
+          8,
+          5
+        ],
+        "complete_pairs": 8,
+        "excess": 12,
+        "final": 0,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          8,
+          5
+        ],
+        "second": 12
+      },
+      "B10": {
+        "action": "inspect_second",
+        "best": 68,
+        "bills": [
+          544,
+          544
+        ],
+        "checks": [
+          0,
+          0
+        ],
+        "complete_pairs": 8,
+        "excess": 0,
+        "final": 0,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          8,
+          8
+        ],
+        "second": 0
+      },
+      "B4": {
+        "action": "inspect_second",
+        "best": 64,
+        "bills": [
+          512,
+          524
+        ],
+        "checks": [
+          8,
+          5
+        ],
+        "complete_pairs": 8,
+        "excess": 12,
+        "final": 0,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          8,
+          5
+        ],
+        "second": 12
+      },
+      "C10": {
+        "action": "inspect_second",
+        "best": 68,
+        "bills": [
+          544,
+          544
+        ],
+        "checks": [
+          0,
+          0
+        ],
+        "complete_pairs": 8,
+        "excess": 0,
+        "final": 0,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          8,
+          8
+        ],
+        "second": 0
+      },
+      "C4": {
+        "action": "inspect_second",
+        "best": 64,
+        "bills": [
+          512,
+          524
+        ],
+        "checks": [
+          8,
+          5
+        ],
+        "complete_pairs": 8,
+        "excess": 12,
+        "final": 0,
+        "kind": "assigned",
+        "opening": null,
+        "optimum": [
+          8,
+          5
+        ],
+        "second": 12
+      }
+    }
+  },
+  "new_model_calls": 0,
+  "overlap": {
+    "all_three": 2,
+    "attainable": [
+      {
+        "A_only": 3,
+        "B_only": 3,
+        "both": 0,
+        "neither": 2
+      },
+      {
+        "A_only": 2,
+        "B_only": 2,
+        "both": 1,
+        "neither": 3
+      },
+      {
+        "A_only": 1,
+        "B_only": 1,
+        "both": 2,
+        "neither": 4
+      },
+      {
+        "A_only": 0,
+        "B_only": 0,
+        "both": 3,
+        "neither": 5
+      }
+    ],
+    "histories": 8,
+    "linked": {
+      "A_only": 1,
+      "B_only": 1,
+      "both": 2,
+      "neither": 4
+    },
+    "margins": {
+      "A4": 3,
+      "B4": 3,
+      "C4": 3
+    },
+    "missing": 0,
+    "switches": 2,
+    "unchanged": 6
+  },
+  "post_hoc": true,
+  "repricing": {
+    "best": {
+      "inspect": 64,
+      "waive": 68
+    },
+    "paths": 72,
+    "same_unique_finish_per_branch": true,
+    "saving_counts": {
+      "0": 56,
+      "14": 14,
+      "28": 2
+    }
+  }
+}
