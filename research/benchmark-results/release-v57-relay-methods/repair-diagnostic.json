@@ -1,0 +1,72 @@
+[
+  {
+    "changed": false,
+    "facts": {
+      "extra": 12,
+      "histories_with_error": 2,
+      "missed": 5,
+      "mixed": 3,
+      "old_fix": 0,
+      "only_extra": 0,
+      "only_missed": 0,
+      "prior_target_fix": 0,
+      "same_move_other_delivered": 3,
+      "same_move_wrong": 3,
+      "same_transfer": 12,
+      "valid_fixes": 12,
+      "wrong": 3,
+      "wrong_after_optimal": 3
+    },
+    "procedure": {
+      "extra": 0,
+      "histories_with_error": 0,
+      "missed": 0,
+      "mixed": 0,
+      "old_fix": 0,
+      "only_extra": 0,
+      "only_missed": 0,
+      "prior_target_fix": 0,
+      "same_move_other_delivered": 0,
+      "same_move_wrong": 0,
+      "same_transfer": 12,
+      "valid_fixes": 12,
+      "wrong": 0,
+      "wrong_after_optimal": 0
+    }
+  },
+  {
+    "changed": true,
+    "facts": {
+      "extra": 0,
+      "histories_with_error": 0,
+      "missed": 0,
+      "mixed": 0,
+      "old_fix": 0,
+      "only_extra": 0,
+      "only_missed": 0,
+      "prior_target_fix": 0,
+      "same_move_other_delivered": 0,
+      "same_move_wrong": 0,
+      "same_transfer": 9,
+      "valid_fixes": 12,
+      "wrong": 0,
+      "wrong_after_optimal": 0
+    },
+    "procedure": {
+      "extra": 1,
+      "histories_with_error": 2,
+      "missed": 7,
+      "mixed": 1,
+      "old_fix": 0,
+      "only_extra": 0,
+      "only_missed": 1,
+      "prior_target_fix": 0,
+      "same_move_other_delivered": 1,
+      "same_move_wrong": 1,
+      "same_transfer": 9,
+      "valid_fixes": 12,
+      "wrong": 2,
+      "wrong_after_optimal": 1
+    }
+  }
+]
