@@ -1,0 +1,30 @@
+{
+  "disclosure": "Grouped results only. Keep individual notes, choices, linkage and any recoverable sparse splits private.",
+  "frozen_sha256": {
+    "literal.py": "3df2c936363a20d65292d76ab08d2fff90f99ff5c12a73593d062cb795c7d61c",
+    "recovery.py": "635312eb21b6b0444a056014c389c39196034b4191312634e47b56218b13d62f",
+    "test_fact_recovery.py": "7ad77d8a778a0c41b9b8ccb19f1b146031f79f5340eef468ddde9c5d82196a39"
+  },
+  "inputs_sha256": {
+    "release-v47-openness": "7af9a20fb0ac8d61235134b46f8fac9be1450908e160a3c56addbb95d523a5ba",
+    "release-v48-crossed-notes": "f613bce193b682a284d66393989734680bd43bf17248aad64234f4bd480dc78b"
+  },
+  "kind": "AI-assisted internal measurement check, fixed after the earlier grouped results",
+  "lexical": "Exact stand-alone stream assignments in literal.py. A through G, both operation names as specified by the task, equality, colon or arrow. Optional stream prefix and quotes. Each ID contributes to one of correct, opposite, conflicting or unparsed. Repeats count once. Veto listed negative contexts within a sentence. No grouped lists, paraphrase inference or semantic attribution.",
+  "model_calls": 0,
+  "name": "fact-recovery-and-direct-assignments",
+  "outcomes": {
+    "event": "More expensive old delivery paired with a cheaper delivered facts-only decision. Preserve the reverse and non-delivery counts. No hypothetical charge for failure.",
+    "limits": "No new tests of significance, pooling or additional model calls. A literal feature measures formatting as well as content. Insufficient variation ends the comparison.",
+    "stable": "Old delivery and joint old alignment at unchanged prices. Keep factual controls shared within each job.",
+    "v47": "Seven unambiguous correct mappings against all other histories. Repriced widths 2, 8 and 16 separately and together, with all opportunities. Include the original-price comparisons. Do not analyze when either group is empty.",
+    "v48": "Within each history rank by number of unambiguous correct mappings. Give ties zero contrast. Compare losses at widths 8 and 16, retaining all ten histories, and report omitted-history sensitivity. Use original prices as an alignment check. Skip if all ties."
+  },
+  "scope": "Enumerate both old jobs separately and together in each history. Decode valid solutions from the amount target, volume window, both constraints, delivered totals and price. Distinguish unique feasibility from recovering an action in the feedback. Include rejected old attempts separately.",
+  "studies": [
+    "release-v47-openness",
+    "release-v48-crossed-notes"
+  ],
+  "timing": "Freeze parser and synthetic checks before feature extraction. Bind the historical records to the frozen exposure locks. Freeze feature counts separately before joining evaluation outcomes. No adaptation to observed coverage.",
+  "unit": "v47 has 32 histories. v48 has ten matched histories with two independently written workflows each. Keep studies separate."
+}
