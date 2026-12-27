@@ -18,6 +18,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback and produced distinct workflows. Which workflow appeared mattered for repeated reuse of the expensive old plan on paired jobs (registered one-sided exact p = 1/36). Only four of 20 job pairs could inform that test. Dropping one history group brought the statistic from five to zero. The excess old-plan choice rate over facts alone was 7.5 percentage points at both eight and sixteen solutions.
 
+### Does changing an unchosen route change the final repair?
+
+[Within-goal results](research/benchmark-results/release-v59-relay-rival/REPORT.zh-CN.md) · [Registered comparison](research/protocols/relay-rival-v59.json) · [Grouped counts](research/benchmark-results/release-v59-relay-rival/aggregates.json) · [Why match deliveries by goal?](research/benchmark-results/release-v59-relay-rival/PAIRING.zh-CN.md)
+
+In v59, six new Gemini 3.5 Flash-Lite histories faced the same assigned prefix under two menus differing by one unselected route. On changed goals the workflow arm delivered 13/24 times and facts alone 9/24. Each arm made one obsolete repair while the other delivered. Neither arm followed the substituted route on both presentations of any of its 18 matched goals. Neither registered contrast passed in either direction. This closes the relay series. The two synthetic examples preserve every registered summary but differ in which goals were lost.
+
 ### Can a larger solution set reveal costly repetition?
 
 [Can the final action complete a different route?](research/benchmark-results/release-v58-relay-balanced/REPORT.zh-CN.md) · [Registered comparison](research/protocols/relay-balanced-v58.json) · [Anonymous counts](research/benchmark-results/release-v58-relay-balanced/aggregates.json) · [Branch check](research/benchmark-results/release-v58-relay-balanced/branch_alignment.py)

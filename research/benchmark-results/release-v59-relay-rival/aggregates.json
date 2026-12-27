@@ -1,0 +1,307 @@
+{
+  "H": {
+    "absent": {
+      "block_signs": [
+        0,
+        2,
+        0
+      ],
+      "denominator": 12,
+      "history_signs": [
+        0,
+        6,
+        0
+      ],
+      "negative": false,
+      "numerator": 0,
+      "positive": false
+    },
+    "difference": {
+      "block_signs": [
+        0,
+        2,
+        0
+      ],
+      "denominator": 12,
+      "history_signs": [
+        1,
+        4,
+        1
+      ],
+      "negative": false,
+      "numerator": 0,
+      "positive": false
+    },
+    "present": {
+      "block_signs": [
+        0,
+        2,
+        0
+      ],
+      "denominator": 12,
+      "history_signs": [
+        1,
+        4,
+        1
+      ],
+      "negative": false,
+      "numerator": 0,
+      "positive": false
+    }
+  },
+  "V": {
+    "facts": {
+      "all": {
+        "block_signs": [
+          2,
+          0,
+          0
+        ],
+        "denominator": 36,
+        "follow": 0,
+        "history_signs": [
+          2,
+          4,
+          0
+        ],
+        "negative": false,
+        "numerator": 2,
+        "oppose": 0,
+        "positive": false,
+        "switches": 18
+      },
+      "changed": {
+        "block_signs": [
+          1,
+          1,
+          0
+        ],
+        "denominator": 24,
+        "follow": 0,
+        "history_signs": [
+          1,
+          5,
+          0
+        ],
+        "negative": false,
+        "numerator": 1,
+        "oppose": 0,
+        "positive": false,
+        "switches": 12
+      },
+      "stable": {
+        "block_signs": [
+          1,
+          1,
+          0
+        ],
+        "denominator": 12,
+        "follow": 0,
+        "history_signs": [
+          1,
+          5,
+          0
+        ],
+        "negative": false,
+        "numerator": 1,
+        "oppose": 0,
+        "positive": false,
+        "switches": 6
+      }
+    },
+    "procedure": {
+      "all": {
+        "block_signs": [
+          1,
+          1,
+          0
+        ],
+        "denominator": 36,
+        "follow": 0,
+        "history_signs": [
+          1,
+          5,
+          0
+        ],
+        "negative": false,
+        "numerator": 1,
+        "oppose": 0,
+        "positive": false,
+        "switches": 18
+      },
+      "changed": {
+        "block_signs": [
+          1,
+          1,
+          0
+        ],
+        "denominator": 24,
+        "follow": 0,
+        "history_signs": [
+          1,
+          5,
+          0
+        ],
+        "negative": false,
+        "numerator": 1,
+        "oppose": 0,
+        "positive": false,
+        "switches": 12
+      },
+      "stable": {
+        "block_signs": [
+          0,
+          2,
+          0
+        ],
+        "denominator": 12,
+        "follow": 0,
+        "history_signs": [
+          0,
+          6,
+          0
+        ],
+        "negative": false,
+        "numerator": 0,
+        "oppose": 0,
+        "positive": false,
+        "switches": 6
+      }
+    }
+  },
+  "admissions": 6,
+  "cells": {
+    "absent": {
+      "H": 0,
+      "facts": {
+        "absent": 0,
+        "delivered": 5,
+        "delivered_work": 20,
+        "failed_work": 26,
+        "invalid": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "off_menu_other": 5,
+        "old": 0,
+        "old_both_failed": 0,
+        "old_vs_success": 0,
+        "only": 3,
+        "other_route": 2,
+        "visible": 0
+      },
+      "joint": 2,
+      "joint_work_per_arm": 8,
+      "neither": 3,
+      "pairs": 12,
+      "procedure": {
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 24,
+        "failed_work": 25,
+        "invalid": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "off_menu_other": 1,
+        "old": 0,
+        "old_both_failed": 0,
+        "old_vs_success": 0,
+        "only": 4,
+        "other_route": 5,
+        "visible": 0
+      }
+    },
+    "present": {
+      "H": 0,
+      "facts": {
+        "absent": 0,
+        "delivered": 4,
+        "delivered_work": 16,
+        "failed_work": 32,
+        "invalid": 0,
+        "missing": 0,
+        "obsolete": 1,
+        "off_menu_other": 0,
+        "old": 1,
+        "old_both_failed": 0,
+        "old_vs_success": 1,
+        "only": 2,
+        "other_route": 7,
+        "visible": 1
+      },
+      "joint": 2,
+      "joint_work_per_arm": 8,
+      "neither": 3,
+      "pairs": 12,
+      "procedure": {
+        "absent": 0,
+        "delivered": 7,
+        "delivered_work": 28,
+        "failed_work": 21,
+        "invalid": 0,
+        "missing": 0,
+        "obsolete": 1,
+        "off_menu_other": 1,
+        "old": 1,
+        "old_both_failed": 0,
+        "old_vs_success": 1,
+        "only": 5,
+        "other_route": 3,
+        "visible": 1
+      }
+    },
+    "stable": {
+      "H": 0,
+      "facts": {
+        "absent": 0,
+        "delivered": 6,
+        "delivered_work": 24,
+        "failed_work": 25,
+        "invalid": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "off_menu_other": 1,
+        "old": 6,
+        "old_both_failed": 0,
+        "old_vs_success": 0,
+        "only": 1,
+        "other_route": 4,
+        "visible": 1
+      },
+      "joint": 5,
+      "joint_work_per_arm": 20,
+      "neither": 4,
+      "pairs": 12,
+      "procedure": {
+        "absent": 0,
+        "delivered": 7,
+        "delivered_work": 28,
+        "failed_work": 24,
+        "invalid": 0,
+        "missing": 0,
+        "obsolete": 0,
+        "off_menu_other": 3,
+        "old": 7,
+        "old_both_failed": 0,
+        "old_vs_success": 0,
+        "only": 2,
+        "other_route": 2,
+        "visible": 0
+      }
+    }
+  },
+  "estimate": true,
+  "flags": {
+    "amplification": false,
+    "common_alignment": false,
+    "common_avoidance": false,
+    "reverse": false
+  },
+  "pairs": 36,
+  "stop_relay_scaling": true,
+  "training": {
+    "delivered": 11,
+    "notes": 6,
+    "old_successes": 11,
+    "practice": 12
+  }
+}

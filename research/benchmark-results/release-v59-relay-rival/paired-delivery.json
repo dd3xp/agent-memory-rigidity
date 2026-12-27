@@ -1,0 +1,47 @@
+{
+  "changed_goals": 12,
+  "delivery": {
+    "facts": {
+      "absent_only": 4,
+      "both": 1,
+      "neither": 4,
+      "present_only": 3
+    },
+    "procedure": {
+      "absent_only": 2,
+      "both": 4,
+      "neither": 3,
+      "present_only": 3
+    }
+  },
+  "opposite_menu_on_old_loss": {
+    "absent": {
+      "facts": {
+        "both": 0,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "procedure": {
+        "both": 0,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      }
+    },
+    "present": {
+      "facts": {
+        "both": 1,
+        "facts_only": 0,
+        "neither": 0,
+        "procedure_only": 0
+      },
+      "procedure": {
+        "both": 0,
+        "facts_only": 1,
+        "neither": 0,
+        "procedure_only": 0
+      }
+    }
+  }
+}
