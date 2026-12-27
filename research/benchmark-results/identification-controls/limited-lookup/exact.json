@@ -1,0 +1,217 @@
+{
+  "model_calls": 0,
+  "strata": [
+    {
+      "alternatives": 40,
+      "best_first": "lookup",
+      "cheaper_threshold": 14,
+      "cost_of_always_direct": [
+        22,
+        65
+      ],
+      "cost_of_always_lookup": [
+        0,
+        1
+      ],
+      "fixed_count": 16,
+      "fraction": [
+        1,
+        20
+      ],
+      "full_access_gap": [
+        2,
+        1
+      ],
+      "low": 2,
+      "old_minus_lookup": [
+        22,
+        65
+      ],
+      "probability_best": [
+        2,
+        5
+      ],
+      "probability_low": [
+        42,
+        65
+      ]
+    },
+    {
+      "alternatives": 40,
+      "best_first": "lookup",
+      "cheaper_threshold": 5,
+      "cost_of_always_direct": [
+        3298,
+        2405
+      ],
+      "cost_of_always_lookup": [
+        0,
+        1
+      ],
+      "fixed_count": 16,
+      "fraction": [
+        1,
+        5
+      ],
+      "full_access_gap": [
+        2,
+        1
+      ],
+      "low": 8,
+      "old_minus_lookup": [
+        3298,
+        2405
+      ],
+      "probability_best": [
+        2,
+        5
+      ],
+      "probability_low": [
+        2382,
+        2405
+      ]
+    },
+    {
+      "alternatives": 160,
+      "best_first": "direct",
+      "cheaper_threshold": 54,
+      "cost_of_always_direct": [
+        0,
+        1
+      ],
+      "cost_of_always_lookup": [
+        352,
+        265
+      ],
+      "fixed_count": 16,
+      "fraction": [
+        1,
+        80
+      ],
+      "full_access_gap": [
+        2,
+        1
+      ],
+      "low": 2,
+      "old_minus_lookup": [
+        -352,
+        265
+      ],
+      "probability_best": [
+        1,
+        10
+      ],
+      "probability_low": [
+        101,
+        530
+      ]
+    },
+    {
+      "alternatives": 160,
+      "best_first": "direct",
+      "cheaper_threshold": 19,
+      "cost_of_always_direct": [
+        0,
+        1
+      ],
+      "cost_of_always_lookup": [
+        286998878,
+        1732140965
+      ],
+      "fixed_count": 16,
+      "fraction": [
+        1,
+        20
+      ],
+      "full_access_gap": [
+        2,
+        1
+      ],
+      "low": 8,
+      "old_minus_lookup": [
+        -286998878,
+        1732140965
+      ],
+      "probability_best": [
+        1,
+        10
+      ],
+      "probability_low": [
+        2002712637,
+        3464281930
+      ]
+    },
+    {
+      "alternatives": 320,
+      "best_first": "direct",
+      "cheaper_threshold": 107,
+      "cost_of_always_direct": [
+        0,
+        1
+      ],
+      "cost_of_always_lookup": [
+        2643,
+        1595
+      ],
+      "fixed_count": 16,
+      "fraction": [
+        1,
+        160
+      ],
+      "full_access_gap": [
+        2,
+        1
+      ],
+      "low": 2,
+      "old_minus_lookup": [
+        -2643,
+        1595
+      ],
+      "probability_best": [
+        1,
+        20
+      ],
+      "probability_low": [
+        623,
+        6380
+      ]
+    },
+    {
+      "alternatives": 320,
+      "best_first": "direct",
+      "cheaper_threshold": 37,
+      "cost_of_always_direct": [
+        0,
+        1
+      ],
+      "cost_of_always_lookup": [
+        8804583826086,
+        9457453514155
+      ],
+      "fixed_count": 16,
+      "fraction": [
+        1,
+        40
+      ],
+      "full_access_gap": [
+        2,
+        1
+      ],
+      "low": 8,
+      "old_minus_lookup": [
+        -8804583826086,
+        9457453514155
+      ],
+      "probability_best": [
+        1,
+        20
+      ],
+      "probability_low": [
+        2569986807071,
+        7565962811324
+      ]
+    }
+  ],
+  "synthetic": true,
+  "values_verified": 2080
+}
