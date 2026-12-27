@@ -1,0 +1,1195 @@
+{
+  "cells": {
+    "assigned-10": {
+      "actual_gap": 0,
+      "all_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            32,
+            432
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -432,
+            -32
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            30,
+            380
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -380,
+            -30
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            28,
+            328
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -328,
+            -28
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            26,
+            276
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -276,
+            -26
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            24,
+            224
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -224,
+            -24
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            22,
+            172
+          ],
+          "must_save": false,
+          "optimal_after": 5,
+          "saving": [
+            -172,
+            -22
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            20,
+            120
+          ],
+          "must_save": false,
+          "optimal_after": 6,
+          "saving": [
+            -120,
+            -20
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            18,
+            68
+          ],
+          "must_save": false,
+          "optimal_after": 7,
+          "saving": [
+            -68,
+            -18
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            16
+          ],
+          "must_save": false,
+          "optimal_after": 8,
+          "saving": [
+            -16,
+            -16
+          ],
+          "tie_possible": false
+        }
+      ],
+      "best_checked": 70,
+      "candidates": 8,
+      "charged_before": 68,
+      "edited": 8,
+      "restricted_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            32,
+            224
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -224,
+            -32
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            30,
+            198
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -198,
+            -30
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            28,
+            172
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -172,
+            -28
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            26,
+            146
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -146,
+            -26
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            24,
+            120
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -120,
+            -24
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            22,
+            94
+          ],
+          "must_save": false,
+          "optimal_after": 5,
+          "saving": [
+            -94,
+            -22
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            20,
+            68
+          ],
+          "must_save": false,
+          "optimal_after": 6,
+          "saving": [
+            -68,
+            -20
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            18,
+            42
+          ],
+          "must_save": false,
+          "optimal_after": 7,
+          "saving": [
+            -42,
+            -18
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            16
+          ],
+          "must_save": false,
+          "optimal_after": 8,
+          "saving": [
+            -16,
+            -16
+          ],
+          "tie_possible": false
+        }
+      ],
+      "restricted_rule": "retain_stable",
+      "saving_if_kept": -32
+    },
+    "assigned-4": {
+      "actual_gap": 12,
+      "all_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            32,
+            222
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -210,
+            -20
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            24,
+            176
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -164,
+            -12
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            130
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -118,
+            -4
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            8,
+            84
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -72,
+            4
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            0,
+            38
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -26,
+            12
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            -8,
+            -8
+          ],
+          "must_save": true,
+          "optimal_after": 5,
+          "saving": [
+            20,
+            20
+          ],
+          "tie_possible": false
+        }
+      ],
+      "best_checked": 64,
+      "candidates": 8,
+      "charged_before": 68,
+      "edited": 5,
+      "restricted_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            32,
+            122
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -110,
+            -20
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            24,
+            96
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -84,
+            -12
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            70
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -58,
+            -4
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            8,
+            44
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -32,
+            4
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            0,
+            18
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -6,
+            12
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            -8,
+            -8
+          ],
+          "must_save": true,
+          "optimal_after": 5,
+          "saving": [
+            20,
+            20
+          ],
+          "tie_possible": false
+        }
+      ],
+      "restricted_rule": "retain_stable",
+      "saving_if_kept": -20
+    },
+    "gate-changed-10": {
+      "actual_gap": 2,
+      "all_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            4,
+            42
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -40,
+            -2
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            0,
+            30
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -28,
+            2
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -2,
+            18
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -16,
+            4
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -4,
+            6
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -4,
+            6
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            -6,
+            -6
+          ],
+          "must_save": true,
+          "optimal_after": 4,
+          "saving": [
+            8,
+            8
+          ],
+          "tie_possible": false
+        }
+      ],
+      "best_checked": 32,
+      "candidates": 8,
+      "charged_before": 34,
+      "edited": 4,
+      "restricted_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            4,
+            32
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -30,
+            -2
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            0,
+            24
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -22,
+            2
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -2,
+            14
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -12,
+            4
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -4,
+            4
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -2,
+            6
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            -6,
+            -6
+          ],
+          "must_save": true,
+          "optimal_after": 4,
+          "saving": [
+            8,
+            8
+          ],
+          "tie_possible": false
+        }
+      ],
+      "restricted_rule": "switch",
+      "saving_if_kept": -40
+    },
+    "gate-changed-14": {
+      "actual_gap": -2,
+      "all_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            28,
+            82
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -84,
+            -30
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            24,
+            70
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -72,
+            -26
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            20,
+            58
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -60,
+            -22
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            46
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -48,
+            -18
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            14,
+            34
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -36,
+            -16
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            12,
+            22
+          ],
+          "must_save": false,
+          "optimal_after": 5,
+          "saving": [
+            -24,
+            -14
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            10,
+            10
+          ],
+          "must_save": false,
+          "optimal_after": 6,
+          "saving": [
+            -12,
+            -12
+          ],
+          "tie_possible": false
+        }
+      ],
+      "best_checked": 36,
+      "candidates": 8,
+      "charged_before": 34,
+      "edited": 6,
+      "restricted_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            28,
+            64
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -66,
+            -30
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            24,
+            56
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -58,
+            -26
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            20,
+            48
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -50,
+            -22
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            40
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -42,
+            -18
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            14,
+            30
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -32,
+            -16
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            12,
+            20
+          ],
+          "must_save": false,
+          "optimal_after": 5,
+          "saving": [
+            -22,
+            -14
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            10,
+            10
+          ],
+          "must_save": false,
+          "optimal_after": 6,
+          "saving": [
+            -12,
+            -12
+          ],
+          "tie_possible": false
+        }
+      ],
+      "restricted_rule": "switch",
+      "saving_if_kept": -84
+    },
+    "gate-changed-2": {
+      "actual_gap": 40,
+      "all_deliveries": [
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            4,
+            50
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -10,
+            36
+          ],
+          "tie_possible": true
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            0,
+            38
+          ],
+          "must_save": true,
+          "optimal_after": 1,
+          "saving": [
+            2,
+            40
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -4,
+            26
+          ],
+          "must_save": true,
+          "optimal_after": 2,
+          "saving": [
+            14,
+            44
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -6,
+            14
+          ],
+          "must_save": true,
+          "optimal_after": 3,
+          "saving": [
+            26,
+            46
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -8,
+            2
+          ],
+          "must_save": true,
+          "optimal_after": 4,
+          "saving": [
+            38,
+            48
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            -10,
+            -10
+          ],
+          "must_save": true,
+          "optimal_after": 5,
+          "saving": [
+            50,
+            50
+          ],
+          "tie_possible": false
+        }
+      ],
+      "best_checked": 24,
+      "candidates": 8,
+      "charged_before": 34,
+      "edited": 5,
+      "restricted_deliveries": [
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            4,
+            36
+          ],
+          "must_save": true,
+          "optimal_after": 0,
+          "saving": [
+            4,
+            36
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            0,
+            28
+          ],
+          "must_save": true,
+          "optimal_after": 1,
+          "saving": [
+            12,
+            40
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -4,
+            20
+          ],
+          "must_save": true,
+          "optimal_after": 2,
+          "saving": [
+            20,
+            44
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -6,
+            10
+          ],
+          "must_save": true,
+          "optimal_after": 3,
+          "saving": [
+            30,
+            46
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": true,
+          "gap_to_facts": [
+            -8,
+            0
+          ],
+          "must_save": true,
+          "optimal_after": 4,
+          "saving": [
+            40,
+            48
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": true,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            -10,
+            -10
+          ],
+          "must_save": true,
+          "optimal_after": 5,
+          "saving": [
+            50,
+            50
+          ],
+          "tie_possible": false
+        }
+      ],
+      "restricted_rule": "switch",
+      "saving_if_kept": -10
+    },
+    "gate-stable-2": {
+      "actual_gap": 0,
+      "all_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            30,
+            84
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -84,
+            -30
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            26,
+            72
+          ],
+          "must_save": false,
+          "optimal_after": 1,
+          "saving": [
+            -72,
+            -26
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            22,
+            60
+          ],
+          "must_save": false,
+          "optimal_after": 2,
+          "saving": [
+            -60,
+            -22
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            18,
+            48
+          ],
+          "must_save": false,
+          "optimal_after": 3,
+          "saving": [
+            -48,
+            -18
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            16,
+            36
+          ],
+          "must_save": false,
+          "optimal_after": 4,
+          "saving": [
+            -36,
+            -16
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            14,
+            24
+          ],
+          "must_save": false,
+          "optimal_after": 5,
+          "saving": [
+            -24,
+            -14
+          ],
+          "tie_possible": false
+        },
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            12,
+            12
+          ],
+          "must_save": false,
+          "optimal_after": 6,
+          "saving": [
+            -12,
+            -12
+          ],
+          "tie_possible": false
+        }
+      ],
+      "best_checked": 24,
+      "candidates": 8,
+      "charged_before": 22,
+      "edited": 6,
+      "restricted_deliveries": [
+        {
+          "can_save": false,
+          "can_tie_facts": false,
+          "gap_to_facts": [
+            30,
+            84
+          ],
+          "must_save": false,
+          "optimal_after": 0,
+          "saving": [
+            -84,
+            -30
+          ],
+          "tie_possible": false
+        }
+      ],
+      "restricted_rule": "switch",
+      "saving_if_kept": -12
+    }
+  },
+  "conditioned_on_delivery": true,
+  "model_calls": 0,
+  "post_hoc": true
+}

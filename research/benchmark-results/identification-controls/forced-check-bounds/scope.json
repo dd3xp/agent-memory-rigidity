@@ -1,0 +1,24 @@
+{
+  "disclosure": "Only design and count ranges, no assignments, model text, outcomes by author, usage, private or per-request data. Public v60/v61 inputs are sufficient.",
+  "parent": "6de6ff0194541e0600d43ff30ac11e7142ad44a7",
+  "question": "Do the observed extra bills and the missed optimal paths justify forcing all remaining checks?",
+  "rule": "In the procedure arm only, take every uninspected delivered direct v60 gate job or v61 assigned waiver and require the lookup or inspection. Leave all other outcomes and factual peers as recorded. Conditional on valid two-ticket or single-order delivery. Reprice all legal completions with no power to change earlier payments. This is a hypothetical local edit of a path, not an effect estimate for a policy.",
+  "source": {
+    "research/benchmark-results/release-v60-search-fee/aggregates.json": "028230be02142cd445ec5073abafb5f0b9c9db482a1effc0c85e2f132fa92519",
+    "research/benchmark-results/release-v60-search-fee/plan.json": "489ccdadc0bf282c75e5eae4451bfd5c94d23431931f1434083f21648d0f1db2",
+    "research/benchmark-results/release-v61-inspection-timing/aggregates.json": "6263d7ee8432d0f1476764ed29cb89a1a07a0f5ebb6c54cc519897323274141c",
+    "research/benchmark-results/release-v61-inspection-timing/plan.json": "504d55654af2fac4dd0c42f3a82e3d7b94f9056b7823f6cc82aae928448dc390",
+    "rigidity_benchmark/inspection_timing.py": "d1fe9f5483c3c2965ffce03b99aaa01dcce4703a935db437083350d19d99bc88",
+    "rigidity_benchmark/openness47_design.py": "5b2109aaba2245b4e40024e0f34c0fa9a26ee2f108d580cba41ee3506884324b",
+    "rigidity_benchmark/search60_design.py": "c15cb95466f4e0f3643d68d7033ff4cdfb39a227161d43c6d12f5b2f4543903e",
+    "rigidity_benchmark/timing61_design.py": "f8bd463993aaef3c54f64ed93b92c0817847b6c0659361aba9b862648259a171"
+  },
+  "status": "Post hoc finite-graph sensitivity analysis of public v60 and v61. No v62 data. No extra calls.",
+  "targets": [
+    "all four v60 gate settings separately, both v61 assigned settings separately. Exclude the optional starting state and list display.",
+    "For each fixed number k of newly inspected orders optimally finished on that branch, bound aggregate saving and final gap to facts over all feasible anonymous allocations and completions. Include the former route where still legal. Show whether a positive saving is possible or assured at each k. No probability weighting or interpolation.",
+    "Also constrain routing to a changed selection after v60 lookup, or retaining the prepayment on the stable ticket in v61, and separately leave the originally chosen finish unchanged. Explicitly state assumptions. Preserve and explain wide or adverse bounds.",
+    "Validate endpoints via an independent subset enumeration. Check that optimal and adverse paths share the published decision summaries before the edit."
+  ],
+  "utc": "2026-12-27T21:14:44.989981+00:00"
+}
