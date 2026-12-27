@@ -1,0 +1,540 @@
+{
+  "families": 3,
+  "fixed_policies": "copy versus uniform over all feasible triples",
+  "menu_width_combinations": 120,
+  "model_calls": 0,
+  "neighbor_5": {
+    "repriced": [
+      {
+        "best": 18,
+        "feasible_sum": 18,
+        "flat": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 1,
+        "split": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 168,
+        "flat": {
+          "cheaper": 1,
+          "gross_loss": 16,
+          "gross_saving": 4,
+          "more_expensive": 8,
+          "net": 12,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 10,
+        "split": {
+          "cheaper": 1,
+          "gross_loss": 16,
+          "gross_saving": 4,
+          "more_expensive": 8,
+          "net": 12,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 1118,
+        "flat": {
+          "cheaper": 51,
+          "gross_loss": 16,
+          "gross_saving": 54,
+          "more_expensive": 8,
+          "net": -38,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 60,
+        "split": {
+          "cheaper": 26,
+          "gross_loss": 66,
+          "gross_saving": 104,
+          "more_expensive": 33,
+          "net": -38,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 2068,
+        "flat": {
+          "cheaper": 101,
+          "gross_loss": 16,
+          "gross_saving": 104,
+          "more_expensive": 8,
+          "net": -88,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 110,
+        "split": {
+          "cheaper": 51,
+          "gross_loss": 116,
+          "gross_saving": 204,
+          "more_expensive": 58,
+          "net": -88,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 3018,
+        "flat": {
+          "cheaper": 151,
+          "gross_loss": 16,
+          "gross_saving": 154,
+          "more_expensive": 8,
+          "net": -138,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 160,
+        "split": {
+          "cheaper": 76,
+          "gross_loss": 166,
+          "gross_saving": 304,
+          "more_expensive": 83,
+          "net": -138,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        }
+      }
+    ],
+    "stable": [
+      {
+        "best": 12,
+        "feasible_sum": 12,
+        "flat": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 1,
+        "split": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 144,
+        "flat": {
+          "cheaper": 9,
+          "gross_loss": 0,
+          "gross_saving": 24,
+          "more_expensive": 0,
+          "net": -24,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 10,
+        "split": {
+          "cheaper": 9,
+          "gross_loss": 0,
+          "gross_saving": 24,
+          "more_expensive": 0,
+          "net": -24,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 1094,
+        "flat": {
+          "cheaper": 59,
+          "gross_loss": 0,
+          "gross_saving": 374,
+          "more_expensive": 0,
+          "net": -374,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 60,
+        "split": {
+          "cheaper": 59,
+          "gross_loss": 0,
+          "gross_saving": 374,
+          "more_expensive": 0,
+          "net": -374,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 2044,
+        "flat": {
+          "cheaper": 109,
+          "gross_loss": 0,
+          "gross_saving": 724,
+          "more_expensive": 0,
+          "net": -724,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 110,
+        "split": {
+          "cheaper": 109,
+          "gross_loss": 0,
+          "gross_saving": 724,
+          "more_expensive": 0,
+          "net": -724,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 2994,
+        "flat": {
+          "cheaper": 159,
+          "gross_loss": 0,
+          "gross_saving": 1074,
+          "more_expensive": 0,
+          "net": -1074,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 160,
+        "split": {
+          "cheaper": 159,
+          "gross_loss": 0,
+          "gross_saving": 1074,
+          "more_expensive": 0,
+          "net": -1074,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        }
+      }
+    ]
+  },
+  "neighbor_7": {
+    "repriced": [
+      {
+        "best": 18,
+        "feasible_sum": 18,
+        "flat": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 1,
+        "split": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 192,
+        "flat": {
+          "cheaper": 8,
+          "gross_loss": 4,
+          "gross_saving": 16,
+          "more_expensive": 1,
+          "net": -12,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 10,
+        "split": {
+          "cheaper": 8,
+          "gross_loss": 4,
+          "gross_saving": 16,
+          "more_expensive": 1,
+          "net": -12,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 1142,
+        "flat": {
+          "cheaper": 58,
+          "gross_loss": 4,
+          "gross_saving": 66,
+          "more_expensive": 1,
+          "net": -62,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 60,
+        "split": {
+          "cheaper": 33,
+          "gross_loss": 54,
+          "gross_saving": 116,
+          "more_expensive": 26,
+          "net": -62,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 2092,
+        "flat": {
+          "cheaper": 108,
+          "gross_loss": 4,
+          "gross_saving": 116,
+          "more_expensive": 1,
+          "net": -112,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 110,
+        "split": {
+          "cheaper": 58,
+          "gross_loss": 104,
+          "gross_saving": 216,
+          "more_expensive": 51,
+          "net": -112,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 14,
+        "feasible_sum": 3042,
+        "flat": {
+          "cheaper": 158,
+          "gross_loss": 4,
+          "gross_saving": 166,
+          "more_expensive": 1,
+          "net": -162,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        },
+        "old": 18,
+        "solutions": 160,
+        "split": {
+          "cheaper": 83,
+          "gross_loss": 154,
+          "gross_saving": 316,
+          "more_expensive": 76,
+          "net": -162,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        }
+      }
+    ],
+    "stable": [
+      {
+        "best": 12,
+        "feasible_sum": 12,
+        "flat": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 1,
+        "split": {
+          "cheaper": 0,
+          "gross_loss": 0,
+          "gross_saving": 0,
+          "more_expensive": 0,
+          "net": 0,
+          "old_count_gap": 0,
+          "opportunities": 1,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 168,
+        "flat": {
+          "cheaper": 9,
+          "gross_loss": 0,
+          "gross_saving": 48,
+          "more_expensive": 0,
+          "net": -48,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 10,
+        "split": {
+          "cheaper": 9,
+          "gross_loss": 0,
+          "gross_saving": 48,
+          "more_expensive": 0,
+          "net": -48,
+          "old_count_gap": 9,
+          "opportunities": 10,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 1118,
+        "flat": {
+          "cheaper": 59,
+          "gross_loss": 0,
+          "gross_saving": 398,
+          "more_expensive": 0,
+          "net": -398,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 60,
+        "split": {
+          "cheaper": 59,
+          "gross_loss": 0,
+          "gross_saving": 398,
+          "more_expensive": 0,
+          "net": -398,
+          "old_count_gap": 59,
+          "opportunities": 60,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 2068,
+        "flat": {
+          "cheaper": 109,
+          "gross_loss": 0,
+          "gross_saving": 748,
+          "more_expensive": 0,
+          "net": -748,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 110,
+        "split": {
+          "cheaper": 109,
+          "gross_loss": 0,
+          "gross_saving": 748,
+          "more_expensive": 0,
+          "net": -748,
+          "old_count_gap": 109,
+          "opportunities": 110,
+          "same_price": 1
+        }
+      },
+      {
+        "best": 12,
+        "feasible_sum": 3018,
+        "flat": {
+          "cheaper": 159,
+          "gross_loss": 0,
+          "gross_saving": 1098,
+          "more_expensive": 0,
+          "net": -1098,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        },
+        "old": 12,
+        "solutions": 160,
+        "split": {
+          "cheaper": 159,
+          "gross_loss": 0,
+          "gross_saving": 1098,
+          "more_expensive": 0,
+          "net": -1098,
+          "old_count_gap": 159,
+          "opportunities": 160,
+          "same_price": 1
+        }
+      }
+    ]
+  },
+  "synthetic_only": true,
+  "triples_per_menu": 1728
+}

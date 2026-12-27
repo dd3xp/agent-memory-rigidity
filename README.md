@@ -24,6 +24,8 @@ Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback
 
 Three new histories faced the same selection task with 1, 10, 60, 110 or 160 valid combinations. After repricing, both arms abandoned the old combination on all 24 open orders. The workflow arm delivered two more orders. On the 22 joint deliveries, it spent 12 extra units in total, all of the net difference at ten solutions. Each arm used a solution beyond the original ten on 11/18 wider repriced orders. The pilot met its feasibility criteria. Old-choice reuse reached zero even at ten, leaving no observed gradient.
 
+[How often does repeating cost more?](research/benchmark-results/identification-controls/cheaper-additions/README.zh-CN.md) An offline counterexample holds both decision rules fixed. As the number of feasible choices rises from 10 to 160, the chance that copying costs more than a uniform draw falls from 1/10 to 1/160 under one tariff and rises from 1/10 to 76/160 under another. The mean cost difference matches exactly at every width. The two tariffs differ in how many added options undercut the original choice.
+
 ### Can amount hints make the cost comparison informative?
 
 [Matched results in Chinese](research/benchmark-results/release-v51-amount-aid/REPORT.zh-CN.md) · [Aggregate counts](research/benchmark-results/release-v51-amount-aid/aggregates.json) · [Work ceilings](research/benchmark-results/release-v51-amount-aid/price-ceilings.zh-CN.md)
