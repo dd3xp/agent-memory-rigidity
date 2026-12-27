@@ -1,0 +1,16 @@
+{
+  "audit_sha256": "1782e7ec6f72bb532b1aaddf6d11117069d9a6a64cd998c698b05a56add94762",
+  "checkpoints": 410,
+  "graph_reconstructions": 384,
+  "model_calls": 0,
+  "replay_workers": [
+    2,
+    1
+  ],
+  "score_sha256": "fcc5363af67bd329c79c73b44ebd32a6b7eaeafbda55d588a54a62397dd49b03",
+  "scripted_baselines": 192,
+  "scripted_histories": 24,
+  "scripted_matched_sets": 192,
+  "scripted_slots": 456,
+  "synthetic_only": true
+}
