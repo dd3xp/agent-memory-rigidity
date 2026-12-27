@@ -18,6 +18,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback and produced distinct workflows. Which workflow appeared mattered for repeated reuse of the expensive old plan on paired jobs (registered one-sided exact p = 1/36). Only four of 20 job pairs could inform that test. Dropping one history group brought the statistic from five to zero. The excess old-plan choice rate over facts alone was 7.5 percentage points at both eight and sixteen solutions.
 
+### Fixed transfer study with six histories
+
+[Study design](research/benchmark-results/release-v50-distant-transfer/README.zh-CN.md) · [Protocol](research/protocols/distant-transfer-v50.json) · [Offline test](research/benchmark-results/release-v50-distant-transfer/synthetic.json)
+
+Six of the nine completed practice histories met the original enrollment criteria. The separate evaluation fixes 48 pairs across 4, 20, 36 and 52 solutions at two prices. If a reply is lost, the analysis retains observed decisions and computes ranges over missing choices for all six histories. Scripted responses test the calculation only.
+
 ### Does a larger set of solutions offer more ways to revise one?
 
 [Enumerated edit graphs](research/benchmark-results/identification-controls/volume-information/revisions.zh-CN.md) · [Numerical checks](research/benchmark-results/identification-controls/volume-information/revisions.json) · [Interrupted four-width study](research/benchmark-results/release-v49b-distant/OUTCOME.zh-CN.md)
