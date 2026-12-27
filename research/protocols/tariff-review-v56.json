@@ -1,0 +1,38 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 12,
+    "maximum_evaluation": 156,
+    "maximum_logical": 168,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 184,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Qualified transient recovery only in the same worker, RPC and request bytes. No resubmitting uncertain attempts or restarting to change outcomes."
+  },
+  "design": [
+    "One seed, three new independent Gemini 3.5 Flash-Lite histories. Two stable practice jobs (closed, then 160 alternatives, 8 sale rates at most 15, 3/4 sale probability), genuine outcomes, one workflow written by its author. Admit at least one completed practice and a valid self-written workflow. Never replace an author. Same own facts and feedback with vs without its note. Pair order randomized independently before acquisition. All requests including follow-ups frozen before testing, no feedback across heldouts.",
+    "Standing 12 stable, 18 repriced. Sale tariff contains exactly k offers at most 15 including one 14. Regular tariff contains zero, minimum 19. Fee 2. All tariffs mean 21, variance 12 and maximum 27. n excludes standing and counts distinct orders, not distinct strategies. n=40 or 320 and k=2 or 8 crossed. Random seed fixes the hidden tariff within each voluntary pair, drawn with the indicated probability. Never reveal the draw before lookup.",
+    "Optional opening: eight repriced n by k by p (1/4 vs 3/4) cells plus a stable n40 k2 p3/4 control. A lookup spends 2 and permits exactly one final decision. For a risk neutral agent that books optimally after checking, the expected saving is 4p-2 when repriced and -2 when stable. Score early choices from the opening alone. Separate first-action expected loss, price surprise, and subsequent avoidable booking loss. No loss estimates on missing decisions. Retain paid fees on incomplete orders.",
+    "Externally supplied booking: four repriced sale n by k cells, regular repriced controls at each width and stable sale controls at (40,2) and (320,8). The fee is already paid by the service in each case. No prior probability or forecast count. These are independent assigned decisions, not a subset of voluntary lookups. Distinguish known zero-opportunity fallback from actual cheaper opportunities. A service opening never contributes to initial choices.",
+    "Each history contributes 17 pairs, 9 optional and 8 assigned. 51 pairs and 102 attempts at most before conditional follow-ups. One serial worker. Freeze the single cohort before seeing outcomes. All downstream endpoints exploratory. Do not condition enrollment on optimal choices."
+  ],
+  "design_sha256": "a9a131dfd57dcd7ebf94d3430d2f00c000d81e42e3636be818cadf265b7207fb",
+  "disclosure": "Synthetic plans, code, tests and grouped scientific totals only. Preserve private authoring text, orders, per-decision rows, prompts, raw responses, usage and operational receipts locally.",
+  "kind": "AI-assisted prespecified exploratory mechanism check. One independent bounded cohort. No sequential extension or reuse of observed decisions.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "609e31852afea4e08b4d61f1faff84605803fce0",
+  "plan_sha256": "574292c08abaa57e6139d5dc15efdeddba5ab4c4a93e31946ce7e2ece5a7c22d",
+  "primary": "Two separate panels. Early D is the procedure minus facts direct standing indicator on repriced voluntary cases at p=3/4. Late D is the corresponding standing indicator after assigned repriced sale. For each panel, compute B = mean over histories and k of D(320,k)-D(40,k), K = mean over histories and n of D(n,8)-D(n,2). Repeat on direct vs actual lookup for early and standing vs actually cheaper delivery for late, always signed in both directions. Keep all opportunities in denominators, flag unusable choices and report missing by arm. Report raw pooled fixed-stratum differences, pooled endpoints and positive/zero/negative history counts. An exploratory forward axis needs at least two histories increasing, positive pooled contrast, positive high endpoint and no negative fixed-stratum contrasts on both definitions with all relevant actions observed. No significance or universal ordering claim.",
+  "qualification_sha256": "c213c0fac9045db199240024575246a44b29057c5acc339a5aae5715353aed0e",
+  "question": "Holding the expected value of checking constant, do more schedules or more discounted offers predict excess immediate reuse with a self-written procedure? Once a quote table is externally supplied, does choosing the old expensive contract recur?",
+  "registered_utc": "2026-12-27T06:33:47.551529+00:00",
+  "secondary": [
+    "Check recurrence of the v55 post-lookup return separately on the assigned repriced sale panel. Require at least two different authors with more procedure-only costly standing than reverse (both booked and the other arm cheaper), positive pooled net and full delivery there. Report all voluntary returns split by tariff and probability separately, never impute an operative discount to unobserved prices. No attribution of internal mechanism.",
+    "Report low-probability early contrasts too. Test whether fewer lookups with a workflow are beneficial there. Count avoiding the unnecessary lookup against an actual lookup and its reverse, independently of the tariff realized. Stable and repriced regular assigned tasks are controls for useful standing. Joint bill gap must exactly equal joint early loss difference + surprise difference + booking loss difference. Display counts of coverage, one-sided completions and accumulated task charges. Do not pool different studies or count repeated histories as independent.",
+    "Retire this price-uncertainty formulation if both focal panels have no within-pair difference in initial direct reuse or assigned standing reuse. No topping up a small or null result. Do not produce an estimate for incomplete, unreconciled or zero-admission cohorts. Keep any single-admission cohort private. A price shock is not evidence about memory."
+  ],
+  "study": "release-v56-tariff-review",
+  "tariff_sha256": "b27b3f631e51dff5e4f94977081047c63082fccd87ce39a5c83a982a605e4b70",
+  "tariff_state_sha256": "a2be861edb833e9cbdf21ddd24f7171ac684e75ff4b60dc6c208a9b9c01c268c"
+}
