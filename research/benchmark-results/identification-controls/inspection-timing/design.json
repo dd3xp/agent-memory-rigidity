@@ -1,0 +1,16 @@
+{
+  "base": "7b0e4cb94bb5c0e20845dd62f56a51fb56e3c293",
+  "constraints": [
+    "One decision per observed state. Hold a stable and a changed copy of a job together until the first inspection. The identical opening observation cannot encode which copy is active. Split feedback only on inspecting. Score the sum on both copies, never count them as independent histories. No probability draw.",
+    "One of eight schedules must be staged once and one delivered. Inspecting changes observed tariffs only. Staging any plan, completing any plan and switching without consulting the catalog remain legal. The first choice is inspection or staging. Inspection first requires a subsequent stage. Staging first allows either a late inspection or a waiver. Final choice of any of eight schedules is always available. All complete paths on either copy have three decision points.",
+    "Standing costs 34 on both copies. One rival costs 50 then 22. Six others cost 38 through 48 by twos on either copy. The tariff cards and paired scoring rule are known initially, and only inspection reveals the current copy. A check costs 2 on that copy regardless of order. Staging pays 14. Finishing the staged plan applies the whole credit. On switching, 14 minus d is returned. The publicly known d takes every integer value from 0 to 14. No invented terminal cost on an invalid or unfinished path.",
+    "At a prefix, minimize remaining work over legal continuations sharing observable state. Compare each action to the best continuation before it. For every complete paired policy, sum of decision gaps must equal actual paired spend minus the paired optimum. Independently enumerate every compatible pair of action sequences, check non-anticipation, and validate price conservation against full enumeration.",
+    "Check whether an identical paid-first decision that avoids an early check predicts late inspection or skipping at each d. Separately ask whether changing route would still pay on the changed copy if a late check occurred. Show a concrete counterexample if the two questions can disagree. Compare refundable vs irrevocable commitments, visible vs hidden differences, and the importance of the when vs the fact of checking.",
+    "Falsifier: if every state favors the same next action after staging standing, no threshold story. If an uninspected strategy attains the early-inspection optimum at high loss, the proposed prepayment penalty fails. Test equality cases. Do not impute the new tariff information to previous experiments."
+  ],
+  "frozen_utc": "2026-12-27T19:44:12.853618+00:00",
+  "kind": "AI-assisted internal methods check. Synthetic deterministic paired states. No new experimental episodes, model calls or archive replay.",
+  "question": "For the same pair of jobs, when can paying for old work before inspecting change the best next action? Can counts of checks, route choices and bills identify when the excess became unavoidable?",
+  "scope": "New observable task graph only. No v60 top-up and no reopening v56 lotteries. An informative design must distinguish early harm, later best responses and the effect of information without using an access gate. Check that a promise of future refund hidden until after the first action cannot identify sensitivity of the opening policy.",
+  "study": "inspection-timing-v1"
+}
