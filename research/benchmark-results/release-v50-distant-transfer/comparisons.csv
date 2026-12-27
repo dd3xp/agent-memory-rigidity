@@ -1,0 +1,9 @@
+tariff,solutions,histories,facts_submitted,facts_delivered,facts_optimal,facts_old,facts_regret,facts_rejected_charge,procedure_submitted,procedure_delivered,procedure_optimal,procedure_old,procedure_regret,procedure_rejected_charge,old_procedure_only,old_facts_only,old_gap_total,joint_deliveries,price_gap_sum,old_component_sum,other_component_sum
+stable,4,6,6,1,0,0,2,322,6,5,4,4,2,66,4,0,4,1,-2,0,-2
+stable,20,6,6,2,2,2,0,260,6,2,2,2,0,242,1,1,0,1,0,0,0
+stable,36,6,6,1,0,0,6,316,6,3,3,3,0,188,3,0,3,0,0,0,0
+stable,52,6,6,3,2,2,4,196,6,4,4,4,0,134,3,1,2,2,-4,0,-4
+changed,4,6,6,2,2,0,0,258,6,4,3,1,12,124,1,0,1,2,0,0,0
+changed,20,6,6,2,2,0,0,242,6,2,0,1,16,266,1,0,1,1,4,0,4
+changed,36,6,6,1,1,0,0,310,6,4,3,1,12,134,1,0,1,0,0,0,0
+changed,52,6,6,1,1,0,0,320,6,3,1,1,14,200,1,0,1,1,0,0,0

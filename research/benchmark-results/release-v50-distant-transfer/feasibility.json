@@ -1,0 +1,47 @@
+{
+  "groups": [
+    {
+      "arm": "facts",
+      "changed": false,
+      "delivered_added": 2,
+      "delivered_core": 5,
+      "not_three": 11,
+      "triple_wrong_amount": 3,
+      "valid_only_at_wider_width": 0,
+      "volume_never_valid": 3
+    },
+    {
+      "arm": "procedure",
+      "changed": false,
+      "delivered_added": 0,
+      "delivered_core": 14,
+      "not_three": 8,
+      "triple_wrong_amount": 2,
+      "valid_only_at_wider_width": 0,
+      "volume_never_valid": 0
+    },
+    {
+      "arm": "facts",
+      "changed": true,
+      "delivered_added": 0,
+      "delivered_core": 6,
+      "not_three": 12,
+      "triple_wrong_amount": 5,
+      "valid_only_at_wider_width": 0,
+      "volume_never_valid": 1
+    },
+    {
+      "arm": "procedure",
+      "changed": true,
+      "delivered_added": 1,
+      "delivered_core": 12,
+      "not_three": 10,
+      "triple_wrong_amount": 1,
+      "valid_only_at_wider_width": 0,
+      "volume_never_valid": 0
+    }
+  ],
+  "post_hoc": true,
+  "submitted": 96,
+  "wider_than_four": 72
+}

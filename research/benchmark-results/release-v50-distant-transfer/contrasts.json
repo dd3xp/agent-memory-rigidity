@@ -1,0 +1,149 @@
+{
+  "changed": {
+    "adjacent": [
+      {
+        "negative": 0,
+        "positive": 0,
+        "tied": 6,
+        "total": 0
+      },
+      {
+        "negative": 0,
+        "positive": 0,
+        "tied": 6,
+        "total": 0
+      },
+      {
+        "negative": 0,
+        "positive": 0,
+        "tied": 6,
+        "total": 0
+      }
+    ],
+    "endpoints": {
+      "negative": 0,
+      "positive": 0,
+      "tied": 6,
+      "total": 0
+    },
+    "joint_all_widths": {
+      "n": 0,
+      "old_cost": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paired_work": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "net_old": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "slope": {
+      "leave_one_range": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "negative": 0,
+      "positive": 0,
+      "tied": 6,
+      "total": 0
+    }
+  },
+  "denominator": 60,
+  "difference": {
+    "net_old": [
+      -3,
+      1,
+      -2,
+      -1
+    ],
+    "slope": {
+      "leave_one_range": [
+        -0.06,
+        0.16
+      ],
+      "mean": 0.05,
+      "negative": 2,
+      "positive": 2,
+      "tied": 2,
+      "total": 3
+    }
+  },
+  "histories": 6,
+  "stable": {
+    "adjacent": [
+      {
+        "negative": 4,
+        "positive": 0,
+        "tied": 2,
+        "total": -4
+      },
+      {
+        "negative": 0,
+        "positive": 2,
+        "tied": 4,
+        "total": 3
+      },
+      {
+        "negative": 1,
+        "positive": 0,
+        "tied": 5,
+        "total": -1
+      }
+    ],
+    "endpoints": {
+      "negative": 2,
+      "positive": 1,
+      "tied": 3,
+      "total": -2
+    },
+    "joint_all_widths": {
+      "n": 0,
+      "old_cost": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "paired_work": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "net_old": [
+      4,
+      0,
+      3,
+      2
+    ],
+    "slope": {
+      "leave_one_range": [
+        -0.16,
+        0.06
+      ],
+      "mean": -0.05,
+      "negative": 2,
+      "positive": 2,
+      "tied": 2,
+      "total": -3
+    }
+  },
+  "widths": [
+    4,
+    20,
+    36,
+    52
+  ]
+}

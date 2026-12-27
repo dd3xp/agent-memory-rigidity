@@ -1,0 +1,203 @@
+{
+  "by_width": [
+    {
+      "both_delivered_changed": 2,
+      "both_old_stable": 0,
+      "both_old_stable_and_both_delivered_changed": 0,
+      "changed_old_disagreements": {
+        "alternative_failed": {
+          "facts_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 1
+          }
+        },
+        "common_origin": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        },
+        "other_joint": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        }
+      },
+      "changed_price_gap_joint": 0,
+      "gap_without_old_disagreement": 0,
+      "histories": 6,
+      "old_gap_changed": 1,
+      "old_gap_stable": 4,
+      "width": 4
+    },
+    {
+      "both_delivered_changed": 1,
+      "both_old_stable": 1,
+      "both_old_stable_and_both_delivered_changed": 0,
+      "changed_old_disagreements": {
+        "alternative_failed": {
+          "facts_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 1
+          }
+        },
+        "common_origin": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        },
+        "other_joint": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        }
+      },
+      "changed_price_gap_joint": 4,
+      "gap_without_old_disagreement": 4,
+      "histories": 6,
+      "old_gap_changed": 1,
+      "old_gap_stable": 0,
+      "width": 20
+    },
+    {
+      "both_delivered_changed": 0,
+      "both_old_stable": 0,
+      "both_old_stable_and_both_delivered_changed": 0,
+      "changed_old_disagreements": {
+        "alternative_failed": {
+          "facts_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 1
+          }
+        },
+        "common_origin": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        },
+        "other_joint": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        }
+      },
+      "changed_price_gap_joint": 0,
+      "gap_without_old_disagreement": 0,
+      "histories": 6,
+      "old_gap_changed": 1,
+      "old_gap_stable": 3,
+      "width": 36
+    },
+    {
+      "both_delivered_changed": 1,
+      "both_old_stable": 1,
+      "both_old_stable_and_both_delivered_changed": 0,
+      "changed_old_disagreements": {
+        "alternative_failed": {
+          "facts_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": null,
+            "excess": null,
+            "n": 1
+          }
+        },
+        "common_origin": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        },
+        "other_joint": {
+          "facts_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          },
+          "procedure_only": {
+            "alternative_optimal": 0,
+            "excess": 0,
+            "n": 0
+          }
+        }
+      },
+      "changed_price_gap_joint": 0,
+      "gap_without_old_disagreement": 0,
+      "histories": 6,
+      "old_gap_changed": 1,
+      "old_gap_stable": 2,
+      "width": 52
+    }
+  ],
+  "causal": false,
+  "exposure_count": 96,
+  "secondary": true
+}
