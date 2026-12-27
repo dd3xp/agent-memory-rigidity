@@ -20,6 +20,10 @@ Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback
 
 ### Can a larger solution set reveal costly repetition?
 
+[Do agents check before booking?](research/benchmark-results/release-v55-optional-schedules/REPORT.zh-CN.md) · [Registered contrasts](research/protocols/optional-schedules-v55.json) · [Grouped counts](research/benchmark-results/release-v55-optional-schedules/aggregates.json) · [Partial lookup calculation](research/benchmark-results/identification-controls/limited-lookup/README.zh-CN.md)
+
+Three fresh Gemini 3.5 Flash-Lite histories produced 42 pairs. With the minimum rate guaranteed, both conditions checked the registry on 18/18 repriced open orders and booked directly on 18/18 stable open orders. Varying the number of alternatives and the number of cheaper offers independently left no first-action disagreement. On one repriced order the workflow arm booked the standing contract **after** checking and paid four units more. We retired this disclosure variant under the registered rule. The first-action ceiling leaves the relative influence of the two counts unresolved.
+
 [Does adding cheaper choices change reliance on an old plan?](research/benchmark-results/release-v54-better-choices/REPORT.zh-CN.md) · [Registered comparison](research/protocols/better-choices-v54.json) · [Grouped counts](research/benchmark-results/release-v54-better-choices/aggregates.json) · [Next synthetic control](research/benchmark-results/identification-controls/schedule-offers/README.zh-CN.md)
 
 Three new Gemini 3.5 Flash-Lite histories faced paired decisions with and without their self-written workflow. Both conditions reused the repriced plan in 5 of 24 open cases. At 60, 110 and 160 solutions, switching to a menu with more ways to save reduced reuse from 2/9 and 3/9 to 0/9 in both conditions. The two cases where only one condition reused the old plan had opposite cost differences. Neither menu showed increasing excess reuse with breadth.
