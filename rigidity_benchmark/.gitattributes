@@ -1,3 +1,17 @@
 # v54 registered SHA-256 values cover the original LF source bytes.
 breadth54_design.py text eol=lf
 pick_cheaper_additions.py text eol=lf
+
+# Preserve the recorded v62 bytes in Windows exports.
+advance62_check.py text eol=lf
+advance62_design.py text eol=lf
+advance62_paths.py text eol=lf
+advance62_request.py text eol=lf
+advance62_score.py text eol=lf
+advance62_trial.py text eol=lf
+assigned_advance.py text eol=lf
+inspection_timing.py text eol=lf
+timing61_design.py text eol=lf
+timing61_request.py text eol=lf
+timing61_score.py text eol=lf
+timing61_trial.py text eol=lf

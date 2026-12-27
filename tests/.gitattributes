@@ -1,0 +1,3 @@
+# Preserve the recorded v62 bytes in Windows exports.
+test_advance62.py text eol=lf
+test_advance62_paths.py text eol=lf
