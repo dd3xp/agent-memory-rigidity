@@ -1,0 +1,35 @@
+{
+  "acquisition_jobs": 16,
+  "copies": 2,
+  "deposit": 14,
+  "floors": {
+    "A4": {
+      "inspect": 64,
+      "waive": 68
+    },
+    "B10": {
+      "inspect": 70,
+      "waive": 68
+    },
+    "B4": {
+      "inspect": 64,
+      "waive": 68
+    },
+    "C10": {
+      "inspect": 70,
+      "waive": 68
+    },
+    "C4": {
+      "inspect": 64,
+      "waive": 68
+    }
+  },
+  "heldout_pairs": 40,
+  "histories": 8,
+  "inspection_fee": 2,
+  "legal_plans": 8,
+  "matched_paths_per_loss": 72,
+  "model_calls": 0,
+  "possible_calls": 216,
+  "study": "release-v62-matched-advance"
+}

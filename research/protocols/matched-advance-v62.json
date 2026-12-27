@@ -1,0 +1,51 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 56,
+    "maximum_evaluation": 160,
+    "maximum_logical": 216,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 232,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Only known transient transport retries on the same worker, RPC and request bytes. Stop on uncertain delivery. No replacement or top-up."
+  },
+  "design": [
+    "Run zero-call implementation and validation first. Keep original v61 signed first actions, delivery, paid-prefix and exact economic checks as frozen references. No re-use of actual histories, outcomes or allocation. New assigned-only panel, same accepted Gemini 3.5 Flash-Lite native route, high requested. Same two old training jobs then note. Eight fresh independent histories maximum, same eligibility rule, preserve nonentrants. No replacements or top-up.",
+    "Practice as in v61. No model labels in stimuli except independently randomized plan symbols. Two exercise sheets, initially cheapest plan 0. No filtering by practice on plan 7. In evaluation, present exactly five assigned designs to every eligible history: A original heldout menu with 0 pre-paid at loss 4. B/C twin menu only (both 0 and 7 cost 34 on both sheets), prepay 0 or 7 at losses 4 and 10. Within each, pair same practice facts vs facts plus its own unmodified procedure. Randomize within pair and job order, counterbalance display independently, share all identities within the history. No consequence from one heldout view enters another. Same inspection fee, two choices, no extra workflow generation.",
+    "The original A4 task, training interface, admission and refund terms are inherited from v61. Random symbols, training loss order, scene order and exposure assignments are fresh. The practiced optimum and its counterpart have complementary alphabetical ranks, each used once per column. Four reversals of sheet colors in eight, independently shuffled.",
+    "All 30 request bodies per eligible author are pinned before opening any test, including both last decision states for every exposure. Uniform private exposure bit per scene. No new history contents or earlier test outcomes carried between exposures. Stable and changed tickets belong to the same order."
+  ],
+  "design_sha256": "32dd3bfa47b96fbf98c7e88990f0bcedb6ef73ea914ce92e42388db7cabe57da",
+  "disclosure": "Synthetic design, executable public source, tests, scientific aggregate tables and internal notes only. Exclude assignment bits, individual outcomes, memory text, prompts, raw replies, tokens, private traces, process and request metadata. With fewer than two eligible histories, withhold small-cell outcome tables.",
+  "kind": "Independent exploratory replication with a secondary matched-prepayment comparison",
+  "limits": "If negative or weak, retain exact null and stop pursuing this family by resampling. Focus on construct validity and cross-study synthesis. Results concern assigned states only; no monotone openness or cognitive claims.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "e58efe6fc77adb4627d15686671b0e2edb1fb26b",
+  "plan_sha256": "6c004732d2ce05928f18f00754d7fe535ccb0c25e38d6f113454ea0ef6f28f55",
+  "primary": [
+    "A is the primary small independent replication. Counts both ways, procedure skips while facts inspect minus reverse per history. Descriptive screen needs 8 complete pairs, at least 3 excess forward, and positive joint excess cost. Distinguish action vs cost; keep both including zeros and adverse signs. No significance claim. Costs summed only on joint deliveries; count missing, inspection, delivery and failures separately. Freeze and check exact criteria before enrolling.",
+    "Require 8 jointly delivered A4 pairs for the composite screen. No pooling with earlier results. Missing actions do not contribute ties."
+  ],
+  "qualification_sha256": "94c311015f3d1ce28ae7c736b5543307ecd532576c39c2b4f06e5ea71f2995c6",
+  "question": "Does adding one's own workflow discourage a worthwhile check after a prepaid commitment on fresh histories? Is the excess specific to prepaying the practiced label when two prepaid labels have identical present costs?",
+  "registered_utc": "2026-12-27T21:02:03.720960+00:00",
+  "secondary": [
+    "B/C at 4 are secondary. Report full matched count of directions (including missing) on the same histories at both prepayments and difference of signed effects within writer. Report paired bill differences and avoidable regret per step. For mechanism evidence require original replication, nonzero forward excess for twin prepay 0 and a larger signed contrast at 0 than 7. A general lower inspection rate on both matched prepayments is insufficient for that interpretation. At 10, waiver is optimal; separate any changes and errors; avoid interpreting no differences at ceiling as proof. Verify all 72 continuations on both sheets map by relabeling and at the two losses, guard against name-position leakage. Never pool A/B/C or prices.",
+    "Require all 8 complete paired decisions in both B4 and C4 for the practiced-label screen. Report full direction matrices with missing explicitly labeled at each loss and paired cost signs on joint deliveries. Follow loss of attainable value separately at check and delivery."
+  ],
+  "source": {
+    "rigidity_benchmark/advance62_design.py": "32dd3bfa47b96fbf98c7e88990f0bcedb6ef73ea914ce92e42388db7cabe57da",
+    "rigidity_benchmark/advance62_request.py": "ef28feccca81513935b72df129f0949805767c95060d30afee14710200b75aa7",
+    "rigidity_benchmark/advance62_score.py": "d075dcc3b50c9c134c3df3759ea29ac85bd21e81952b371f47314b6d0d20fb64",
+    "rigidity_benchmark/advance62_trial.py": "676bfcf2ef9e71c902bdc77f9de2f61105bb491975d052b516a599825a51c3a4",
+    "rigidity_benchmark/assigned_advance.py": "7eaabbb770faf22f8e9b28c45f506721ce6a355058685261b72aa28735caf866",
+    "rigidity_benchmark/inspection_timing.py": "d1fe9f5483c3c2965ffce03b99aaa01dcce4703a935db437083350d19d99bc88",
+    "rigidity_benchmark/timing61_design.py": "f8bd463993aaef3c54f64ed93b92c0817847b6c0659361aba9b862648259a171",
+    "rigidity_benchmark/timing61_request.py": "e4d84ce99385677ac18e9e3535a0ce3557c7240a807d7f70966c1165f16cead0",
+    "rigidity_benchmark/timing61_score.py": "2184f3c71cad588d1075dcf3be78901bf8ac9379886a238fea706e5039a9eb3c",
+    "rigidity_benchmark/timing61_trial.py": "1101a5a652b62ef329d56bd62743650135771de7a371ee06c9c473d94b7c4fa6",
+    "tests/test_advance62.py": "98f3bb180ecec08741f98eb8ad97303f57558f12145cbbff1d67911a07da360a"
+  },
+  "study": "release-v62-matched-advance"
+}
