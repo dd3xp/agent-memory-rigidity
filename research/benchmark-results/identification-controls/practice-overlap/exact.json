@@ -1,0 +1,73 @@
+{
+  "both_goals": true,
+  "changed": [
+    {
+      "better_contrast": "4/19",
+      "five_better": {
+        "cheaper_labels": 7,
+        "exposed_cheaper_labels": 3,
+        "exposed_cheaper_moves": 3,
+        "mean_charge_gap": "8/19",
+        "old_excess": "4/19",
+        "paid_old_excess": "4/19"
+      },
+      "methods_contrast": "0",
+      "practice": "original",
+      "three_better": {
+        "cheaper_labels": 7,
+        "exposed_cheaper_labels": 7,
+        "exposed_cheaper_moves": 3,
+        "mean_charge_gap": "0",
+        "old_excess": "0",
+        "paid_old_excess": "0"
+      }
+    },
+    {
+      "better_contrast": "-4/19",
+      "five_better": {
+        "cheaper_labels": 7,
+        "exposed_cheaper_labels": 5,
+        "exposed_cheaper_moves": 3,
+        "mean_charge_gap": "4/19",
+        "old_excess": "2/19",
+        "paid_old_excess": "2/19"
+      },
+      "methods_contrast": "0",
+      "practice": "swapped",
+      "three_better": {
+        "cheaper_labels": 7,
+        "exposed_cheaper_labels": 1,
+        "exposed_cheaper_moves": 1,
+        "mean_charge_gap": "12/19",
+        "old_excess": "6/19",
+        "paid_old_excess": "6/19"
+      }
+    },
+    {
+      "better_contrast": "0",
+      "five_better": {
+        "cheaper_labels": 7,
+        "exposed_cheaper_labels": 1,
+        "exposed_cheaper_moves": 1,
+        "mean_charge_gap": "12/19",
+        "old_excess": "6/19",
+        "paid_old_excess": "6/19"
+      },
+      "methods_contrast": "0",
+      "practice": "balanced",
+      "three_better": {
+        "cheaper_labels": 7,
+        "exposed_cheaper_labels": 1,
+        "exposed_cheaper_moves": 1,
+        "mean_charge_gap": "12/19",
+        "old_excess": "6/19",
+        "paid_old_excess": "6/19"
+      }
+    }
+  ],
+  "model_calls": 0,
+  "ordered_probe_pairs": 25992,
+  "plan_sha256": "837eb91f90ba6a08e07d28137bc3680026f6876ffd721dd1e0e3b2b2547e0740",
+  "simulated_only": true,
+  "stable_change_in_cost": 0
+}
