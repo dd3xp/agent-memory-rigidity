@@ -1,0 +1,67 @@
+{
+  "allocations": 30,
+  "alternative_repriced": 22,
+  "arms_per_job": 5,
+  "blocks": 10,
+  "distinct_heldouts": 80,
+  "distinct_old_jobs": 20,
+  "jobs": 100,
+  "masks": [
+    1,
+    1,
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    3,
+    1
+  ],
+  "menus_per_job": 128,
+  "old_repriced": 34,
+  "old_stable": 22,
+  "replacement_counts": [
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      2,
+      4
+    ]
+  ],
+  "writers": 20
+}

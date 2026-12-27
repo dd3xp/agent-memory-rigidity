@@ -1,0 +1,37 @@
+{
+  "assignment": "Before acquisition, privately draw one independent uniform integer from 0..29 for each job using secrets.randbelow. Index distinct sorted multiset permutations. Pin before sending. Reconstruct offline. Never publish per-decision placements. Individual exposure order random within each job.",
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 60,
+    "maximum_evaluation": 400,
+    "maximum_logical": 460,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 556,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 2,
+    "retries": "Only previously approved transient failures for the identical request under the same durable worker. No model changes, replacements or budget increases."
+  },
+  "design": [
+    "One independent seed. First ten eligible numerical blocks in a new width generator bank draw. Mask maximizes minimum then sum of alternative replacements across 8 and 16, then lowest mask. No live outcomes select data.",
+    "Two isolated writers per block. Each gets the same two unique old jobs followed by one write. Require two delivered jobs and a valid original write for each author, historical actions and common facts identical. Save every acquisition. No replacing exclusions. Freeze every exposure before first evaluation.",
+    "Widths 8,16 crossed with stable or reversed prices, each with both matched volume assignments. Within block eight jobs randomly ordered. One fact control, two unedited left note and two unedited right note exposures per job. Same model and facts. No other memory."
+  ],
+  "design_sha256": "41f36a7645217bc43c910742b55148382a2489c7c603f0f5e06c45535ef14bbd",
+  "disclosure": "AI-assisted internal protocol and code. Public numerical plans, aggregate outcomes and methods only. Keep originals, identities and failed attempts private.",
+  "drawn_utc": "2026-12-27T00:03:57.293797+00:00",
+  "kind": "prospective single finite matched experiment",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "2952488df9da05314064b358786d7068681c916b",
+  "plan_sha256": "f613bce193b682a284d66393989734680bd43bf17248aad64234f4bd480dc78b",
+  "planning": "Each block costs six acquisitions and up to forty held-out decisions. One perfectly separated twin pair alone has upper tail 2/36, which cannot pass 0.05. Two independent perfectly separated pairs as the only informative cells give 4/1296. An absence of signal does not establish equivalence.",
+  "primary": "Admitted blocks with byte-distinct text. Changed prices only. For each block and width compute D0*D1, where Dt is left minus right number of old-plan submissions across two replicates on twin t. Sum across the two widths and all eligible blocks. Invalid, blocked and output-limit terminal no-submissions count as zero old choices and failed deliveries. Missing decisions or unresolved transport preclude inference. Identical texts analyzed as shams only.",
+  "qualification_sha256": "18e6df44b512be1178a948305f591403d035918f244db84c5fe926ad2d9dba3d",
+  "question": "Within identical delivered history, does the particular generated workflow systematically change reuse of the old expensive solution across two matched jobs?",
+  "secondary": [
+    "Show both widths and prices, leave one eligible block out, expose sign counts, identical writes and replicate disagreement. No inference from treating repeated exposures as authors.",
+    "For counts k=(left0,left1,right0,right1) report squared note and task contrasts corrected for repeat noise as ((sum(sign*k))^2-sum(k*(2-k)))/16 for signs ++-- and +-+-. Keep negative estimates. Descriptive assuming independent exchangeable repeats per cell. No causal inference for the deterministic task transformation.",
+    "Report old choices, delivery and non-submissions by exposure with shared facts counted once. Compare regret and work only where both sides delivered. Keep absolute reversible cost gap 12. Report all attempts privately. No reader generalization, monotone openness claim, mechanical attribution or author ranking."
+  ],
+  "study": "release-v48-crossed-notes",
+  "test": "Single upper-tail exact test under sharp no-effect of exchanging authors at any workflow position, conditional on unrelated facts placement and fixed outcomes. Requires no interference between calls. Given m old choices among four, the number of left hits k has weight comb(m,k)*comb(4-m,2-k) out of six. Product by twins then convolve all changed block-width cells. Include equality. Signal only if T>0 and tail<=0.05. No eligible blocks means no estimate. No second primary, continuation or sequential stopping."
+}
