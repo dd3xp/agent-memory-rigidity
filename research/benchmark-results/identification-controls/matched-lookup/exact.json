@@ -1,0 +1,1663 @@
+{
+  "cells": [
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        14,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -2,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 12
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": true,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 14,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        19,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -1,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -3,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        19,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -1,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -3,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        19,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -1,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -3,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        19,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -1,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -3,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        19,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -1,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -3,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        19,
+        1
+      ],
+      "first": "direct",
+      "lookup_advantage": [
+        -1,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -3,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        18,
+        1
+      ],
+      "first": "tie",
+      "lookup_advantage": [
+        0,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -2,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        18,
+        1
+      ],
+      "first": "tie",
+      "lookup_advantage": [
+        0,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -2,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        18,
+        1
+      ],
+      "first": "tie",
+      "lookup_advantage": [
+        0,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -2,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        18,
+        1
+      ],
+      "first": "tie",
+      "lookup_advantage": [
+        0,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -2,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        18,
+        1
+      ],
+      "first": "tie",
+      "lookup_advantage": [
+        0,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -2,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        18,
+        1
+      ],
+      "first": "tie",
+      "lookup_advantage": [
+        0,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          1,
+          2
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -2,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        17,
+        1
+      ],
+      "first": "lookup",
+      "lookup_advantage": [
+        1,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -1,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 83,
+      "expected_lookup": [
+        17,
+        1
+      ],
+      "first": "lookup",
+      "lookup_advantage": [
+        1,
+        1
+      ],
+      "opening": {
+        "alternatives": 40,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -1,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        17,
+        1
+      ],
+      "first": "lookup",
+      "lookup_advantage": [
+        1,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -1,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 323,
+      "expected_lookup": [
+        17,
+        1
+      ],
+      "first": "lookup",
+      "lookup_advantage": [
+        1,
+        1
+      ],
+      "opening": {
+        "alternatives": 160,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -1,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        17,
+        1
+      ],
+      "first": "lookup",
+      "lookup_advantage": [
+        1,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 2,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 2,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -1,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            3,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "checked_traces": 643,
+      "expected_lookup": [
+        17,
+        1
+      ],
+      "first": "lookup",
+      "lookup_advantage": [
+        1,
+        1
+      ],
+      "opening": {
+        "alternatives": 320,
+        "fee": 2,
+        "regular_minimum": 19,
+        "sale_low_count": 8,
+        "sale_minimum": 14,
+        "sale_probability": [
+          3,
+          4
+        ],
+        "standing": 18
+      },
+      "outcomes": [
+        {
+          "net_cheaper": 8,
+          "optimal_after_fee": 16,
+          "sale": true,
+          "standing_after_fee_loss": 4,
+          "surprise": [
+            -1,
+            1
+          ]
+        },
+        {
+          "net_cheaper": 0,
+          "optimal_after_fee": 20,
+          "sale": false,
+          "standing_after_fee_loss": 0,
+          "surprise": [
+            3,
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "model_calls": 0,
+  "synthetic_only": true,
+  "traces": 12588
+}
