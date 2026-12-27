@@ -1,0 +1,13 @@
+{
+  "comparisons": [
+    "Keep the actual price table fixed when reversing decision order. Keep the global histogram and eight 22s fixed when redistributing them across rows. This is a branching control, not a change in solution count.",
+    "Always repeat (0,0) versus an even set of eight fixed partial repeats (i,0) for i=1..8. Also track fixed (1,1) and all nonzero pairs. No policy responds to price, clustering or the order of decisions.",
+    "Exact first regret: cheapest completion after first choice minus global minimum. Second: realized bill minus that completion. Prove conservation on every route, then report signed totals and reversals. Analyze unchanged and changed separately."
+  ],
+  "environment": "Two stages. Choose a row and a column irrevocably, in either assigned order. Nine choices at each stage, no fees until delivery. Every ordered recipe (row,column) works. Old (0,0) costs 18 in stable jobs or 34 in changed jobs. Every nonzero column j has one 22 at row 1+(j-1)%k for k in [1,2,4,8]. Others cost 42.",
+  "kind": "Independent finite counterexample, no reader outputs or new model experiment. No change to v61.",
+  "limits": "No observed data, estimate of a memory effect, or claim of distinct methods. Decision order changes the meaning of the first action; the bill and terminal choice are controls. Full algorithmic diversity is not manipulated.",
+  "model_calls": 0,
+  "parent": "95e0c379efda4ba97d9ce674d8240603cbdcba92",
+  "question": "Can the first-step difference reverse solely from changing where the cheapest plans branch, with legal solutions, exact prices, and both final choices held fixed?"
+}
