@@ -1,0 +1,385 @@
+{
+  "action_checks": 77824,
+  "balanced_column_value_checks": 988,
+  "example_parameters": [
+    1,
+    2,
+    5,
+    3
+  ],
+  "layouts": 38,
+  "model_calls": 0,
+  "nearest_edits_count_max_saving": [
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      5,
+      6
+    ]
+  ],
+  "outcomes_used": 0,
+  "parameters": [
+    [
+      1,
+      2,
+      5,
+      3
+    ],
+    [
+      1,
+      2,
+      6,
+      4
+    ],
+    [
+      1,
+      2,
+      7,
+      5
+    ],
+    [
+      1,
+      2,
+      8,
+      6
+    ],
+    [
+      1,
+      2,
+      9,
+      7
+    ],
+    [
+      1,
+      2,
+      10,
+      8
+    ],
+    [
+      1,
+      2,
+      11,
+      9
+    ],
+    [
+      1,
+      2,
+      12,
+      10
+    ],
+    [
+      1,
+      3,
+      7,
+      4
+    ],
+    [
+      1,
+      3,
+      8,
+      5
+    ],
+    [
+      1,
+      3,
+      9,
+      6
+    ],
+    [
+      1,
+      3,
+      10,
+      7
+    ],
+    [
+      1,
+      3,
+      11,
+      8
+    ],
+    [
+      1,
+      3,
+      12,
+      9
+    ],
+    [
+      1,
+      4,
+      9,
+      5
+    ],
+    [
+      1,
+      4,
+      10,
+      6
+    ],
+    [
+      1,
+      4,
+      11,
+      7
+    ],
+    [
+      1,
+      4,
+      12,
+      8
+    ],
+    [
+      1,
+      5,
+      11,
+      6
+    ],
+    [
+      1,
+      5,
+      12,
+      7
+    ],
+    [
+      2,
+      3,
+      8,
+      5
+    ],
+    [
+      2,
+      3,
+      9,
+      6
+    ],
+    [
+      2,
+      3,
+      10,
+      7
+    ],
+    [
+      2,
+      3,
+      11,
+      8
+    ],
+    [
+      2,
+      3,
+      12,
+      9
+    ],
+    [
+      2,
+      4,
+      9,
+      6
+    ],
+    [
+      2,
+      4,
+      10,
+      6
+    ],
+    [
+      2,
+      4,
+      10,
+      7
+    ],
+    [
+      2,
+      4,
+      11,
+      7
+    ],
+    [
+      2,
+      4,
+      11,
+      8
+    ],
+    [
+      2,
+      4,
+      12,
+      8
+    ],
+    [
+      2,
+      4,
+      12,
+      9
+    ],
+    [
+      2,
+      5,
+      11,
+      7
+    ],
+    [
+      2,
+      5,
+      12,
+      7
+    ],
+    [
+      2,
+      5,
+      12,
+      8
+    ],
+    [
+      3,
+      4,
+      11,
+      7
+    ],
+    [
+      3,
+      4,
+      12,
+      8
+    ],
+    [
+      3,
+      5,
+      12,
+      8
+    ]
+  ],
+  "previous": {
+    "release-v47-openness": {
+      "multiple_changed_jobs": 96,
+      "multiple_changed_solved": 96,
+      "multiple_stable_jobs": 96,
+      "multiple_stable_solved": 96,
+      "single_changed_jobs": 32,
+      "single_changed_solved": 0,
+      "single_stable_jobs": 32,
+      "single_stable_solved": 32
+    },
+    "release-v48-crossed-notes": {
+      "multiple_changed_jobs": 40,
+      "multiple_changed_solved": 40,
+      "multiple_stable_jobs": 40,
+      "multiple_stable_solved": 40
+    }
+  },
+  "prototype_jobs": 608,
+  "public_geometry_only": true,
+  "repriced_examples": [
+    {
+      "legal_prices": [
+        22,
+        24,
+        32,
+        34
+      ],
+      "mirror": false,
+      "optimum": [
+        "0011001"
+      ],
+      "volumes": [
+        24,
+        22,
+        21,
+        20,
+        23,
+        17,
+        27
+      ],
+      "width": 4
+    },
+    {
+      "legal_prices": [
+        22,
+        24,
+        32,
+        34
+      ],
+      "mirror": true,
+      "optimum": [
+        "0001101"
+      ],
+      "volumes": [
+        20,
+        22,
+        21,
+        24,
+        23,
+        27,
+        17
+      ],
+      "width": 4
+    },
+    {
+      "legal_prices": [
+        22,
+        24,
+        26,
+        26,
+        26,
+        28,
+        28,
+        28,
+        28,
+        30,
+        30,
+        30,
+        32,
+        34
+      ],
+      "mirror": false,
+      "optimum": [
+        "0011001"
+      ],
+      "volumes": [
+        17,
+        22,
+        21,
+        20,
+        23,
+        24,
+        27
+      ],
+      "width": 14
+    },
+    {
+      "legal_prices": [
+        22,
+        24,
+        26,
+        26,
+        26,
+        28,
+        28,
+        28,
+        28,
+        30,
+        30,
+        30,
+        32,
+        34
+      ],
+      "mirror": true,
+      "optimum": [
+        "0001101"
+      ],
+      "volumes": [
+        27,
+        22,
+        21,
+        24,
+        23,
+        20,
+        17
+      ],
+      "width": 14
+    }
+  ]
+}
