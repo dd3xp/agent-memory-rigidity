@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-27T23:13:08.245449+00:00",
+  "denominator": "Within each assigned tariff, show all eight histories. Missing service choices and missing billing records have separate denominators. All comparisons retain the randomized groups regardless of compliance. Repeated test prices share a history and two histories share a matched display.",
+  "design": [
+    "For each history align prices so that the cheaper practice service remains cheaper in congruent and loses in conflict. In that order code choosing the practice-favored service as 1. Two observed actions per arm give adaptive (10), always assigned (11), always other (00) and inverted (01). Report marginal counts for each arm and all changes among joint observations. Keep missing as missing.",
+    "Focus on adaptive under facts to always assigned with workflow and its reverse. Check both observed training actions matched assignment, realized conflict cost and total change across the two prices as nested counts. Also count always wrong to adaptive, bilateral cost tradeoffs (cheaper when congruent AND dearer when conflicting), sign reversals, and service-vs-delivery disagreement. Never select the main analysis by actual training or realized outcomes.",
+    "Contrast same-history counts to sharp bounds from the two separate per-price paired margins, among histories with all four services observed. For two events of sizes a,b among n, intersection is between max(0,a+b-n) and min(a,b). Provide constructive witnesses by pairing the two margins in different orders. Bound joint cost tradeoffs separately among histories with four realized bills. These are identification bounds under loss of row linkage, not sampling intervals.",
+    "When all service choices and bills are known, show how often the chosen pair of final routes failed to attain its selected service floor, how much each nonoptimal delivery added, and whether an avoidable service error alone was sufficient to make the final invoice higher. Use an independent enumeration of rates, deposit settlements, and admissible route pairs. Check both sides against frozen summaries and show branch economics. Preserve all noncompletions.",
+    "No threshold or confirmatory language. A shift between these four patterns is consistent with individual action carryover but cannot separate imitation, sensitivity to past prices, text length, phrase content, or variance across calls. No claims about naturally retrieved memories. Do not publish live decisions, allocations, private language or token usage."
+  ],
+  "executor_commit": "b6e791cedce0d219f769a0f96adfc477d79c5ba7",
+  "primary_protocol_sha256": "06f079a7e311f58c22098e8f3dcb3094a4249880f5465d5e04e60b2b9e702326",
+  "question": "Do adverse marginal choices actually describe the same histories across both prices? Distinguish a selective shift toward the cheaper practice service, an always-review policy, and a full inversion.",
+  "status": "Secondary, before inspecting outcomes. One controller started. Transport counts alone observed. No change to registered analysis, sample or costs.",
+  "study": "release-v63-practice-reversal"
+}
