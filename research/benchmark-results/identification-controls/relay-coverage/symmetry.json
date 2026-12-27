@@ -1,0 +1,43 @@
+{
+  "observed_conditioning": {
+    "state": {
+      "eligible": 14.88889,
+      "filler": 13.13889,
+      "forced_hit_eligible": 11,
+      "forced_hit_filler": 4,
+      "forced_hit_hidden": 0,
+      "forced_hit_visible": 0,
+      "forced_miss_eligible": 11,
+      "forced_miss_filler": 11,
+      "forced_miss_hidden": 32,
+      "forced_miss_visible": 32,
+      "hidden": 0.55556,
+      "n": 37,
+      "singleton": 3,
+      "visible": 0.55556
+    },
+    "state_and_practice": {
+      "eligible": 15.97222,
+      "filler": 14.22222,
+      "forced_hit_eligible": 11,
+      "forced_hit_filler": 4,
+      "forced_hit_hidden": 0,
+      "forced_hit_visible": 2,
+      "forced_miss_eligible": 13,
+      "forced_miss_filler": 13,
+      "forced_miss_hidden": 35,
+      "forced_miss_visible": 32,
+      "hidden": 0.22222,
+      "n": 37,
+      "singleton": 5,
+      "visible": 2.47222
+    }
+  },
+  "synthetic": {
+    "blind_candidates": 24,
+    "draws": 6,
+    "listed": 19,
+    "synthetic_agreement_both": 6,
+    "synthetic_divergence_on_replacement": 6
+  }
+}

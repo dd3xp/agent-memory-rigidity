@@ -24,6 +24,8 @@ Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback
 
 In v59, six new Gemini 3.5 Flash-Lite histories faced the same assigned prefix under two menus differing by one unselected route. On changed goals the workflow arm delivered 13/24 times and facts alone 9/24. Each arm made one obsolete repair while the other delivered. Neither arm followed the substituted route on both presentations of any of its 18 matched goals. Neither registered contrast passed in either direction. This closes the relay series. The two synthetic examples preserve every registered summary but differ in which goals were lost.
 
+[Can a wrong repair fit another route without consulting the menu?](research/benchmark-results/identification-controls/relay-coverage/RESULTS.zh-CN.md) Of 37 errors, 23 would have completed one of 45 unchanged routes. Their implied transfers occupied just 14 distinct rows. In a graph-only check, 19 of 24 candidate swaps constructed without reading other routes also fit displayed rows. Compatibility alone cannot tell us which route an agent considered.
+
 ### Can a larger solution set reveal costly repetition?
 
 [Which comparisons rely on the same choice?](research/benchmark-results/identification-controls/opening-counts/README.zh-CN.md) In v54, holding total methods fixed and adding cheaper ones reduced old choices in both arms. In v57 and v58 a single return per study supplied both nonzero slopes. The returning arm switched across studies.
