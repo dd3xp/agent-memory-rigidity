@@ -28,6 +28,8 @@ Gemini 3.5 Flash-Lite delivered all 80 jobs from eight new histories. On the ori
 
 A post hoc join held prepayment fixed and changed an alternative's price. Each menu had three costly missed checks. Two histories contributed on both menus, one on each menu alone and four on neither. Synthetic paths reproduce the two published v62 tables at every possible overlap from zero to three. The linked count requires the original pairing. In v61 and v62 the same total difference of 12 on the original prepaid menu arose from different losses at inspection and final routing.
 
+[Did a missed check repeat an old route?](research/benchmark-results/identification-controls/practiced-check/README.zh-CN.md) The same three histories missed a beneficial inspection even when the deposit moved to a different, equally priced route. None had practiced the resulting delivery pair. All eight histories had previously waived inspection, so these observations cannot separate repetition of that action from a general tendency to inspect less. An offline control reverses the cheaper service in practice while holding the optimal route and bill fixed. Only the synthetic costs have been tested for that design.
+
 ### What happens after the deposit has been paid?
 
 [Paired actions and costs](research/benchmark-results/release-v61-inspection-timing/REPORT.zh-CN.md) · [Registered rules](research/protocols/inspection-timing-v61.json) · [First decisions](research/benchmark-results/release-v61-inspection-timing/choices.svg)
