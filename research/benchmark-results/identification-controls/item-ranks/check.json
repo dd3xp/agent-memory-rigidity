@@ -1,0 +1,288 @@
+{
+  "candidates": 1728,
+  "cases": 60,
+  "model_calls": 0,
+  "numerical_families": 3,
+  "order": [
+    "extreme",
+    "interior"
+  ],
+  "tables": [
+    {
+      "altered_rejection_bills": 1406,
+      "changed": false,
+      "independent_minimum_counts": [
+        1,
+        20
+      ],
+      "many": false,
+      "maximum_submission_bills": [
+        28,
+        31
+      ],
+      "minimum_submission_bills": [
+        12,
+        9
+      ],
+      "panels": [
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 1
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 10
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 60
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 110
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 160
+        }
+      ]
+    },
+    {
+      "altered_rejection_bills": 1406,
+      "changed": false,
+      "independent_minimum_counts": [
+        1,
+        20
+      ],
+      "many": true,
+      "maximum_submission_bills": [
+        28,
+        32
+      ],
+      "minimum_submission_bills": [
+        12,
+        9
+      ],
+      "panels": [
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 1
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 10
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 60
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 110
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            1,
+            0
+          ],
+          "old": 12,
+          "optimal": 1,
+          "solutions": 160
+        }
+      ]
+    },
+    {
+      "altered_rejection_bills": 1406,
+      "changed": true,
+      "independent_minimum_counts": [
+        20,
+        20
+      ],
+      "many": false,
+      "maximum_submission_bills": [
+        24,
+        27
+      ],
+      "minimum_submission_bills": [
+        8,
+        5
+      ],
+      "panels": [
+        {
+          "best": 24,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 1
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 10
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 60
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 110
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 160
+        }
+      ]
+    },
+    {
+      "altered_rejection_bills": 1406,
+      "changed": true,
+      "independent_minimum_counts": [
+        20,
+        20
+      ],
+      "many": true,
+      "maximum_submission_bills": [
+        24,
+        27
+      ],
+      "minimum_submission_bills": [
+        8,
+        4
+      ],
+      "panels": [
+        {
+          "best": 24,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 1
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 1,
+          "solutions": 10
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 26,
+          "solutions": 60
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 51,
+          "solutions": 110
+        },
+        {
+          "best": 12,
+          "independent_minimum_hits": [
+            0,
+            0
+          ],
+          "old": 24,
+          "optimal": 76,
+          "solutions": 160
+        }
+      ]
+    }
+  ]
+}
