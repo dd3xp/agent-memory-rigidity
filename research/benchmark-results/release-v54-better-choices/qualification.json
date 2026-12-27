@@ -1,0 +1,47 @@
+{
+  "best_count": 1,
+  "extra_price_flat": [
+    19
+  ],
+  "extra_prices_split": [
+    16,
+    22
+  ],
+  "heldout_pairs": 60,
+  "histories": 3,
+  "model_calls": 0,
+  "neighbor_price": 7,
+  "numeric_jobs": 66,
+  "old_component": [
+    1,
+    8,
+    8,
+    8,
+    8
+  ],
+  "practice": 6,
+  "repriced_cheaper_flat": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "repriced_cheaper_split": [
+    0,
+    1,
+    26,
+    51,
+    76
+  ],
+  "repriced_old": 18,
+  "repriced_open_optimum": 14,
+  "stable_old": 12,
+  "widths": [
+    1,
+    10,
+    60,
+    110,
+    160
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 9,
+    "maximum_evaluation": 120,
+    "maximum_logical": 129,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 144,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Native previously qualified transient recovery, exact same RPC and payload only. An unresolved attempt ends the batch. No relaunch, no score-based continuation."
+  },
+  "design": [
+    "Gemini 3.5 Flash-Lite. Three new histories. Each solves two unique-solution practice orders with feedback and writes its own workflow. At least one delivered practice and a valid self-written note required. Keep all attempts, do not edit notes, replace people or generate replacement histories.",
+    "Use one draw of three numerical families disjoint from v52 and v53. Each qualified history faces 1, 10, 60, 110 and 160 feasible triples of 1728, stable and repriced, under both flat and split quotes. Five widths share the same choice interface and composition. In each setting two independent submissions with identical practice facts, actions and feedback. One also sees its own workflow. Neighbor item price 7. Both exposures in random order, pairs shuffled within each history. Freeze one private order coin per pair before acquisition and lock all matched test inputs before transfer. No transfer updates or repair.",
+    "Old costs 12 and is uniquely optimal in stable conditions. Repricing raises only its three parts, total now 18. At each repriced multi-solution level it is still uniquely cheapest inside the same eight feasible triples reachable by valid one-item edits. The same single remote optimum costs 14. Flat pricing adds only 19-cost triples. Split pricing adds equal counts at 16 and 22. Strict improvements over old by increasing open width are 1,1,1,1 versus 1,26,51,76. The first ten feasible prices match pointwise. At each width both price menus share the entire feasible graph, best and worst feasible prices, price sum and per-group price multisets. The cost spread, price associations and rejected bills can differ. Tolerance changes alongside breadth. A submitted choice identifies a graph vertex, not an internal search path."
+  ],
+  "design_sha256": "2306177d4e4a0d88e74763bf9e59fb9d0d61fe9f62f5bfc41455f7a6cf00204d",
+  "disclosure": "Anonymous grouped research counts, synthetic numerical tasks, methods and tests only. No calls, raw workflows, original replies, per-decision data, request orders, usage or audit logs. Avoid cells disclosing individual actions.",
+  "kind": "AI-assisted exploratory design and mechanism pilot on new experiences. One capped cohort. No significance claim, reuse of earlier model decisions or sequential extension.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "f53b13340c018eec088ed41c3f0b9fd4fb604a20",
+  "plan_sha256": "917ed04a080cfb07aae582e4c3b57aa35a09a738a66f8f7108177428f6c0b782",
+  "primary": "For each admitted history, subtract the old-plan indicator in the facts condition from its workflow counterpart in each repriced flat open pair. Keep failures in the denominator. Primary slope per 50 additional valid triples is the sum of the four differences weighted (-3,-1,1,3) over histories divided by 10*n. Report numerator, denominator, all adjacent changes and numbers of positive, zero and negative history slopes. A directional increase requires n>=2, at least two positive history slopes, positive pooled numerator, nondecreasing differences across open widths with at least one increase, and positive excess at 160. This is a descriptive rule only. Do not call a change in old choice a loss without observing the matched costs. No estimate for zero histories, incomplete exposure or unknown sends. With one history, retain the result privately only.",
+  "qualification_sha256": "bb067c39dea0b92d24e49fb9b8a1b6cce469929f98853e0ec872b245d75b1023",
+  "question": "When all additional solutions are more expensive than the old plan, does increasing feasible breadth increase the excess reuse of the repriced old plan with a self-written workflow? Contrast with the same graph where half the added choices offer a saving.",
+  "registered_utc": "2026-12-27T05:11:57.502846+00:00",
+  "secondary": [
+    "Apply the same slope to repriced split and to both stable schedules. Compare split minus flat slopes within histories, give direction counts and changes relative to ten (identical feasible prices, differing rejected offers). Single-solution controls separate. A split-only pattern is compatible with price incentives and their display. A flat trend may still depend on tolerance or a changing facts baseline. Report contrary directions and ties.",
+    "For each regime, schedule and open width, partition the signed old-choice difference into old against a cheaper successful alternative, old against a more expensive successful alternative, and old against a failure. Subtract opposite cases. No distinct legal choice ties the old price. Report widths, signs and slopes of the signed loss component (old versus cheaper) and the original-component indicator, retaining misses in opportunity denominators. Pay attention to price spread and the chance of a cheaper comparison under fixed behavior.",
+    "Count successful, optimal, rejected, absent, original, other local, remote and newly valid (outside ten) choices. Report paired joint, one-sided and neither deliveries. Sum joint prices, cheaper/tied pairs, paid gaps by width and aggregate. Separate failure charges and excess over optimum for delivered submissions. If no joint deliveries leave joint price gap undefined. Do not price a failure as a free completion.",
+    "Do not extend this series by drawing more of the same if fewer than two histories differ on any repriced multi-solution old choice between arms. Preserve ambiguous and reversed outcomes. Shift attention to observed checks and commitments or validity limits. Keep the tariffs separate from already completed cohorts."
+  ],
+  "study": "release-v54-better-choices",
+  "tariff_sha256": "d2bff9bd51f251e00cbf39298e75b25e407d1585f055dc14612b41c371fd5d0e"
+}
