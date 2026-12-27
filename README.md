@@ -20,6 +20,10 @@ Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback
 
 ### Can a larger solution set reveal costly repetition?
 
+[Does adding cheaper choices change reliance on an old plan?](research/benchmark-results/release-v54-better-choices/REPORT.zh-CN.md) · [Registered comparison](research/protocols/better-choices-v54.json) · [Grouped counts](research/benchmark-results/release-v54-better-choices/aggregates.json) · [Next synthetic control](research/benchmark-results/identification-controls/schedule-offers/README.zh-CN.md)
+
+Three new Gemini 3.5 Flash-Lite histories faced paired decisions with and without their self-written workflow. Both conditions reused the repriced plan in 5 of 24 open cases. At 60, 110 and 160 solutions, switching to a menu with more ways to save reduced reuse from 2/9 and 3/9 to 0/9 in both conditions. The two cases where only one condition reused the old plan had opposite cost differences. Neither menu showed increasing excess reuse with breadth.
+
 [Can the most expensive items make reuse too easy to avoid?](research/benchmark-results/release-v53-item-ranks/REPORT.zh-CN.md) · [Registered comparison](research/protocols/item-ranks-v53.json) · [Anonymous counts](research/benchmark-results/release-v53-item-ranks/aggregates.json)
 
 Three new Gemini 3.5 Flash-Lite histories faced two price displays that preserved the cost of every feasible combination. The only extra use of the expensive old choice occurred at ten solutions. One history had a positive display interaction and two tied, below the registered two-history criterion. The workflow arm delivered 24 of 24 repriced open orders versus 23 for facts alone. On joint deliveries its total cost gaps at 10, 60, 110 and 160 solutions were +24, +8, +6 and −4 units.

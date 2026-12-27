@@ -1,0 +1,2194 @@
+{
+  "admissions": 3,
+  "billing": [
+    {
+      "arms": {
+        "facts": {
+          "both_delivered": 3,
+          "exact_same": 3,
+          "selected_discounted": 0
+        },
+        "procedure": {
+          "both_delivered": 3,
+          "exact_same": 3,
+          "selected_discounted": 0
+        }
+      },
+      "changed": false,
+      "complete": 3,
+      "decomposition": {
+        "net": 0,
+        "twice_repricing": 0,
+        "twice_selection": 0
+      },
+      "opportunities": 3,
+      "price_gaps": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "widths": [
+        10
+      ]
+    },
+    {
+      "arms": {
+        "facts": {
+          "both_delivered": 8,
+          "exact_same": 8,
+          "selected_discounted": 0
+        },
+        "procedure": {
+          "both_delivered": 9,
+          "exact_same": 8,
+          "selected_discounted": 0
+        }
+      },
+      "changed": false,
+      "complete": 8,
+      "decomposition": {
+        "net": 2,
+        "twice_repricing": 0,
+        "twice_selection": 4
+      },
+      "opportunities": 9,
+      "price_gaps": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "widths": [
+        60,
+        110,
+        160
+      ]
+    },
+    {
+      "arms": {
+        "facts": {
+          "both_delivered": 2,
+          "exact_same": 2,
+          "selected_discounted": 0
+        },
+        "procedure": {
+          "both_delivered": 3,
+          "exact_same": 1,
+          "selected_discounted": 0
+        }
+      },
+      "changed": true,
+      "complete": 2,
+      "decomposition": {
+        "net": -4,
+        "twice_repricing": 0,
+        "twice_selection": -8
+      },
+      "opportunities": 3,
+      "price_gaps": [
+        [
+          4,
+          4
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "widths": [
+        10
+      ]
+    },
+    {
+      "arms": {
+        "facts": {
+          "both_delivered": 9,
+          "exact_same": 6,
+          "selected_discounted": 3
+        },
+        "procedure": {
+          "both_delivered": 9,
+          "exact_same": 4,
+          "selected_discounted": 5
+        }
+      },
+      "changed": true,
+      "complete": 9,
+      "decomposition": {
+        "net": 3,
+        "twice_repricing": -9,
+        "twice_selection": 15
+      },
+      "opportunities": 9,
+      "price_gaps": [
+        [
+          1,
+          -2
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "widths": [
+        60,
+        110,
+        160
+      ]
+    }
+  ],
+  "cells": [
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 1
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": true,
+      "width": 1
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 54,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 54,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 54,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 54,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 1
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 54,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 54,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 54,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 54,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": true,
+      "width": 1
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 10
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": true,
+      "width": 10
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 2,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 1,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 12,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 2,
+        "delivered": 3,
+        "delivered_work": 58,
+        "excess": 16,
+        "failure_work": 0,
+        "joint_work": 58,
+        "local_other": 0,
+        "lower": 0,
+        "old": 2,
+        "old_vs_cheaper": 1,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 0,
+        "rejected": 0,
+        "remote": 1,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 10
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 2,
+        "delivered_work": 32,
+        "excess": 4,
+        "failure_work": 16,
+        "joint_work": 32,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 1,
+        "rejected": 1,
+        "remote": 1,
+        "remote_optimal": 1
+      },
+      "joint": 2,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 32,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 1,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 2
+      },
+      "split": true,
+      "width": 10
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 2,
+        "delivered": 2,
+        "delivered_work": 24,
+        "excess": 0,
+        "failure_work": 12,
+        "joint_work": 24,
+        "local_other": 0,
+        "lower": 0,
+        "old": 2,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 1,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 2,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 24,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 1,
+        "only": 1,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 60
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": true,
+      "width": 60
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 1,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 5,
+      "procedure": {
+        "above_ten": 1,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 51,
+        "excess": 9,
+        "failure_work": 0,
+        "joint_work": 51,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 1,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 1
+      },
+      "split": false,
+      "width": 60
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 1,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 44,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 44,
+        "local_other": 0,
+        "lower": 1,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 2,
+      "procedure": {
+        "above_ten": 2,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 0,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 1,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 1
+      },
+      "split": true,
+      "width": 60
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 110
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": true,
+      "width": 110
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 1,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": -4,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 42,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 42,
+        "local_other": 0,
+        "lower": 1,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 3
+      },
+      "split": false,
+      "width": 110
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 1,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 44,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 44,
+        "local_other": 0,
+        "lower": 0,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 1,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 44,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 44,
+        "local_other": 0,
+        "lower": 0,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 2
+      },
+      "split": true,
+      "width": 110
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 0,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false,
+      "width": 160
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 3,
+        "delivered": 3,
+        "delivered_work": 36,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 36,
+        "local_other": 0,
+        "lower": 1,
+        "old": 3,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 1,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 3,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 3,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 2,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 2,
+        "delivered": 3,
+        "delivered_work": 38,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 38,
+        "local_other": 0,
+        "lower": 0,
+        "old": 2,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 1,
+        "remote_optimal": 0
+      },
+      "split": true,
+      "width": 160
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 3,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 1,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 2,
+        "remote_optimal": 2
+      },
+      "split": false,
+      "width": 160
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 1,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 44,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 44,
+        "local_other": 0,
+        "lower": 1,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 2,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 2
+      },
+      "joint": 3,
+      "joint_ties": 2,
+      "n": 3,
+      "neither": 0,
+      "paid_gap": 2,
+      "procedure": {
+        "above_ten": 2,
+        "absent": 0,
+        "component": 0,
+        "delivered": 3,
+        "delivered_work": 46,
+        "excess": 4,
+        "failure_work": 0,
+        "joint_work": 46,
+        "local_other": 0,
+        "lower": 0,
+        "old": 0,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 1,
+        "rejected": 0,
+        "remote": 3,
+        "remote_optimal": 1
+      },
+      "split": true,
+      "width": 160
+    }
+  ],
+  "directional": false,
+  "discordant_histories": 2,
+  "estimate": true,
+  "open_totals": [
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 11,
+        "delivered": 11,
+        "delivered_work": 132,
+        "excess": 0,
+        "failure_work": 12,
+        "joint_work": 132,
+        "local_other": 0,
+        "lower": 0,
+        "old": 11,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 11,
+        "rejected": 1,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 11,
+      "joint_ties": 11,
+      "n": 12,
+      "neither": 0,
+      "paid_gap": 0,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 12,
+        "delivered": 12,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 132,
+        "local_other": 0,
+        "lower": 0,
+        "old": 12,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 1,
+        "only": 1,
+        "optimal": 12,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "split": false
+    },
+    {
+      "changed": false,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 12,
+        "delivered": 12,
+        "delivered_work": 144,
+        "excess": 0,
+        "failure_work": 0,
+        "joint_work": 144,
+        "local_other": 0,
+        "lower": 1,
+        "old": 12,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 1,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 12,
+        "rejected": 0,
+        "remote": 0,
+        "remote_optimal": 0
+      },
+      "joint": 12,
+      "joint_ties": 11,
+      "n": 12,
+      "neither": 0,
+      "paid_gap": 2,
+      "procedure": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 11,
+        "delivered": 12,
+        "delivered_work": 146,
+        "excess": 2,
+        "failure_work": 0,
+        "joint_work": 146,
+        "local_other": 0,
+        "lower": 0,
+        "old": 11,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 11,
+        "rejected": 0,
+        "remote": 1,
+        "remote_optimal": 0
+      },
+      "split": true
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 0,
+        "absent": 0,
+        "component": 4,
+        "delivered": 12,
+        "delivered_work": 184,
+        "excess": 16,
+        "failure_work": 0,
+        "joint_work": 184,
+        "local_other": 0,
+        "lower": 3,
+        "old": 4,
+        "old_vs_cheaper": 1,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 8,
+        "rejected": 0,
+        "remote": 8,
+        "remote_optimal": 8
+      },
+      "joint": 12,
+      "joint_ties": 8,
+      "n": 12,
+      "neither": 0,
+      "paid_gap": 13,
+      "procedure": {
+        "above_ten": 1,
+        "absent": 0,
+        "component": 4,
+        "delivered": 12,
+        "delivered_work": 197,
+        "excess": 29,
+        "failure_work": 0,
+        "joint_work": 197,
+        "local_other": 0,
+        "lower": 1,
+        "old": 4,
+        "old_vs_cheaper": 1,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 8,
+        "remote_optimal": 6
+      },
+      "split": false
+    },
+    {
+      "changed": true,
+      "facts": {
+        "above_ten": 3,
+        "absent": 0,
+        "component": 1,
+        "delivered": 11,
+        "delivered_work": 164,
+        "excess": 10,
+        "failure_work": 16,
+        "joint_work": 164,
+        "local_other": 0,
+        "lower": 2,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 0,
+        "optimal": 7,
+        "rejected": 1,
+        "remote": 10,
+        "remote_optimal": 7
+      },
+      "joint": 11,
+      "joint_ties": 9,
+      "n": 12,
+      "neither": 0,
+      "paid_gap": 4,
+      "procedure": {
+        "above_ten": 5,
+        "absent": 0,
+        "component": 1,
+        "delivered": 12,
+        "delivered_work": 182,
+        "excess": 14,
+        "failure_work": 0,
+        "joint_work": 168,
+        "local_other": 0,
+        "lower": 0,
+        "old": 1,
+        "old_vs_cheaper": 0,
+        "old_vs_dearer": 0,
+        "old_vs_failure": 0,
+        "only": 1,
+        "optimal": 6,
+        "rejected": 0,
+        "remote": 11,
+        "remote_optimal": 6
+      },
+      "split": true
+    }
+  ],
+  "pairs": 60,
+  "stop_same_endpoint": false,
+  "trends": [
+    {
+      "changed": true,
+      "flat": {
+        "adjacent": [
+          -1,
+          -1,
+          1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 2,
+        "numerator": -4,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          -1,
+          -2,
+          -1
+        ],
+        "tied": 1,
+        "totals": [
+          1,
+          0,
+          -1,
+          0
+        ]
+      },
+      "metric": "old",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          1,
+          1,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 4,
+        "positive": 2,
+        "relative_to_ten": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "tied": 1,
+        "totals": [
+          -1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "changed": true,
+      "flat": {
+        "adjacent": [
+          -1,
+          -1,
+          1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 2,
+        "numerator": -4,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          -1,
+          -2,
+          -1
+        ],
+        "tied": 1,
+        "totals": [
+          1,
+          0,
+          -1,
+          0
+        ]
+      },
+      "metric": "component",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          1,
+          1,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 4,
+        "positive": 2,
+        "relative_to_ten": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "tied": 1,
+        "totals": [
+          -1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "changed": true,
+      "flat": {
+        "adjacent": [
+          -1,
+          -1,
+          1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 2,
+        "numerator": -4,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          -1,
+          -2,
+          -1
+        ],
+        "tied": 1,
+        "totals": [
+          1,
+          0,
+          -1,
+          0
+        ]
+      },
+      "metric": "old_vs_cheaper",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          1,
+          1,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 4,
+        "positive": 2,
+        "relative_to_ten": [
+          0,
+          1,
+          2,
+          1
+        ],
+        "tied": 1,
+        "totals": [
+          -1,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "changed": true,
+      "flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metric": "old_vs_dearer",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "changed": true,
+      "flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metric": "old_vs_failure",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "changed": false,
+      "flat": {
+        "adjacent": [
+          1,
+          -1,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -1,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "metric": "old",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -3,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          0,
+          0,
+          -1
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          -1,
+          1,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -2,
+        "positive": 1,
+        "relative_to_ten": [
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "tied": 1,
+        "totals": [
+          0,
+          -1,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "changed": false,
+      "flat": {
+        "adjacent": [
+          1,
+          -1,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -1,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "metric": "component",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -3,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          0,
+          0,
+          -1
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          -1,
+          1,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -2,
+        "positive": 1,
+        "relative_to_ten": [
+          0,
+          -1,
+          0,
+          -1
+        ],
+        "tied": 1,
+        "totals": [
+          0,
+          -1,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "changed": false,
+      "flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metric": "old_vs_cheaper",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "changed": false,
+      "flat": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "metric": "old_vs_dearer",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -3,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          0,
+          0,
+          -1
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          0,
+          0,
+          -1
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -3,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          -1
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          0,
+          0,
+          -1
+        ]
+      }
+    },
+    {
+      "changed": false,
+      "flat": {
+        "adjacent": [
+          1,
+          -1,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 1,
+        "numerator": -1,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "metric": "old_vs_failure",
+      "split": {
+        "adjacent": [
+          0,
+          0,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 0,
+        "positive": 0,
+        "relative_to_ten": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "tied": 3,
+        "totals": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "split_minus_flat": {
+        "adjacent": [
+          -1,
+          1,
+          0
+        ],
+        "denominator": 30,
+        "n": 3,
+        "negative": 0,
+        "numerator": 1,
+        "positive": 1,
+        "relative_to_ten": [
+          0,
+          -1,
+          0,
+          0
+        ],
+        "tied": 2,
+        "totals": [
+          0,
+          -1,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
