@@ -1,0 +1,524 @@
+{
+  "results": {
+    "43": {
+      "changed_pairs": 48,
+      "note_off_delivered": [
+        47,
+        48
+      ],
+      "note_off_obsolete": [
+        0,
+        0
+      ]
+    },
+    "44": {
+      "joint_gap": 96,
+      "multiple_joint": 18,
+      "note_only_old": 8,
+      "off_only_old": 0,
+      "single_note_only": 3,
+      "single_pairs": 30
+    },
+    "45": {
+      "joint": 16,
+      "joint_gap": 78,
+      "note_old": 6,
+      "observed_pairs": 16,
+      "off_old": 0,
+      "planned": 18
+    },
+    "46": {
+      "expensive": {
+        "changed": {
+          "cheap_history": 0,
+          "costly_history": 0,
+          "off": 0
+        },
+        "stable": {
+          "cheap_history": 0,
+          "costly_history": 7,
+          "off": 0
+        }
+      },
+      "n_per_regime_per_arm": 18
+    },
+    "47": {
+      "always_forward_count": 21,
+      "always_gross": 252,
+      "always_histories": 7,
+      "gross_forward": 312,
+      "gross_reverse": 12,
+      "histories": 32,
+      "joint": 95,
+      "joint_gap": 296,
+      "lost_at_16_vs_2": 1,
+      "new_at_16_vs_2": 0,
+      "old_vs_optimal": [
+        [
+          10,
+          0
+        ],
+        [
+          7,
+          1
+        ],
+        [
+          9,
+          0
+        ]
+      ],
+      "other_net": -4,
+      "pairs": 96,
+      "stable_both_old": [
+        32,
+        32,
+        31
+      ],
+      "strict_gross_bounds": [
+        216,
+        252
+      ],
+      "strict_history_bounds": [
+        6,
+        7
+      ],
+      "widths": [
+        2,
+        8,
+        16
+      ]
+    },
+    "48": {
+      "blocks": 10,
+      "facts_old": [
+        0,
+        0
+      ],
+      "facts_per_width": 20,
+      "informative": 4,
+      "job_pairs": 20,
+      "joint": [
+        80,
+        79
+      ],
+      "net_work": [
+        72,
+        76
+      ],
+      "widths": [
+        8,
+        16
+      ],
+      "workflow_identity_p": "1/36",
+      "workflow_old_vs_optimal": [
+        6,
+        6
+      ],
+      "workflow_per_width": 80
+    },
+    "49": {
+      "estimate": null,
+      "heldout": 0,
+      "new_histories": 4,
+      "unanswered": 2
+    },
+    "49b": {
+      "estimate": null,
+      "heldout": 0,
+      "new_histories": 5,
+      "unanswered": 1
+    },
+    "50": {
+      "facts_old": 0,
+      "facts_only": 2,
+      "joint": 4,
+      "joint_gap": 4,
+      "old_vs_cheaper": 0,
+      "old_vs_failed_peer": 4,
+      "pairs": 24,
+      "reused_eligible_histories": 6,
+      "workflow_only": 9
+    },
+    "51": {
+      "distinct_comparable_changed_jobs": 1,
+      "eligible": 1,
+      "facts_old": [
+        0,
+        0
+      ],
+      "joint": [
+        1,
+        1
+      ],
+      "joint_gap": [
+        12,
+        12
+      ],
+      "pairs": [
+        4,
+        4
+      ],
+      "workflow_old": [
+        4,
+        1
+      ]
+    },
+    "52": {
+      "delivered": [
+        24,
+        22
+      ],
+      "histories": 3,
+      "joint": 22,
+      "joint_gap": 12,
+      "old": [
+        0,
+        0
+      ],
+      "old_vs_cheaper": [
+        0,
+        0
+      ],
+      "pairs": 24
+    },
+    "53": {
+      "by_width": {
+        "10": [
+          1,
+          0
+        ],
+        "110": [
+          0,
+          0
+        ],
+        "160": [
+          0,
+          0
+        ],
+        "60": [
+          0,
+          0
+        ]
+      },
+      "delivered": [
+        24,
+        23
+      ],
+      "histories": 3,
+      "joint": 23,
+      "joint_gap": 34,
+      "old": [
+        1,
+        0
+      ],
+      "old_vs_cheaper": [
+        1,
+        0
+      ],
+      "pairs": 24
+    },
+    "54": {
+      "delivered": [
+        24,
+        23
+      ],
+      "histories": 3,
+      "joint": 23,
+      "joint_gap": 17,
+      "old": [
+        5,
+        5
+      ],
+      "old_vs_cheaper": [
+        1,
+        1
+      ],
+      "pairs": 24,
+      "vary_cheaper_count": {
+        "many": {
+          "by_width": {
+            "110": [
+              0,
+              0
+            ],
+            "160": [
+              0,
+              0
+            ],
+            "60": [
+              0,
+              0
+            ]
+          },
+          "old": [
+            0,
+            0
+          ],
+          "old_vs_cheaper": [
+            0,
+            0
+          ],
+          "pairs": 9
+        },
+        "one": {
+          "by_width": {
+            "110": [
+              0,
+              1
+            ],
+            "160": [
+              0,
+              0
+            ],
+            "60": [
+              0,
+              0
+            ]
+          },
+          "old": [
+            2,
+            3
+          ],
+          "old_vs_cheaper": [
+            0,
+            1
+          ],
+          "pairs": 9
+        }
+      }
+    },
+    "55": {
+      "changed_lookup": [
+        18,
+        18
+      ],
+      "changed_old": [
+        1,
+        0
+      ],
+      "pairs_per_regime": 18,
+      "stable_direct": [
+        18,
+        18
+      ]
+    },
+    "56": {
+      "1/4": {
+        "direct": [
+          12,
+          12
+        ],
+        "lookup": [
+          0,
+          0
+        ],
+        "pairs": 12
+      },
+      "3/4": {
+        "direct": [
+          0,
+          0
+        ],
+        "lookup": [
+          12,
+          12
+        ],
+        "pairs": 12
+      }
+    },
+    "57": {
+      "histories": 3,
+      "joint": 10,
+      "old": [
+        1,
+        0
+      ],
+      "old_vs_better_state": [
+        1,
+        0
+      ],
+      "paid_old": [
+        0,
+        0
+      ],
+      "pairs": 12
+    },
+    "58": {
+      "histories": 4,
+      "joint": 11,
+      "old": [
+        0,
+        1
+      ],
+      "old_vs_better_state": [
+        0,
+        1
+      ],
+      "paid_old": [
+        0,
+        0
+      ],
+      "pairs": 16
+    },
+    "59": {
+      "assigned_pairs": 24,
+      "delivered": [
+        13,
+        9
+      ],
+      "histories": 6,
+      "obsolete_vs_success": [
+        1,
+        1
+      ]
+    }
+  },
+  "sources_sha256": {
+    "benchmark-results/release-v43-nested-rollup/analysis/summary.json": "d05a2cc1166da5098d86dac783908d83bfea5d3bfba28b79b7f0159bb33459f0",
+    "benchmark-results/release-v43-nested-rollup/plan.json": "da0af564640575203fb169a9696f0effbd840a88570027f15cb734902a7b700a",
+    "benchmark-results/release-v43-nested-rollup/qualification.json": "65c457b23abaffad73287189a2ffff90b3b814487e92a20dc0d1625477289c98",
+    "benchmark-results/release-v44-priced-rollup/outcomes.csv": "f33eaed1f28c6742458112ceea3db8cac98832b31e6bd0a7009dddd193a6608f",
+    "benchmark-results/release-v44-priced-rollup/plan.json": "3dce9da90f5fd8ea002e56627c77aa102d9a75b725266ee30636e8dce3c11be6",
+    "benchmark-results/release-v44-priced-rollup/qualification.json": "373ddc987890e76f20f713fb1f161daf5b289917bd378b6fadc0788e94c53f84",
+    "benchmark-results/release-v45-price-replication/plan.json": "01e93689cb064b16563e5825925d0fed3989cd4eec06204da3d21b41771339f7",
+    "benchmark-results/release-v45-price-replication/qualification.json": "9d679541289c006b3d301ecec973f3ee8d6402b4205b1928ca24a337579326db",
+    "benchmark-results/release-v45-price-replication/stopped-groups.json": "56ebb641b440c7504adcefe20daaa95cd12e3d6512ee6faa32d1114e95bb80c0",
+    "benchmark-results/release-v46-history-exchange/actions.csv": "c46a7f37be724a3d8889faf41079fcdead98b0aa81837b7beb79b7a1fd875941",
+    "benchmark-results/release-v46-history-exchange/plan.json": "1bb8c616aa5d1b1c5b302b1caa0e8aa4c931a180d4ec49eada9c06fc6bb95a06",
+    "benchmark-results/release-v46-history-exchange/qualification.json": "9f71b3fd50196a79a2b2eeb72401e296bf8c7f93e6fb7d9ecdf2fe57349d37f1",
+    "benchmark-results/release-v47-openness/comparisons.csv": "e0cadac6ed1558db7f3f3111c33acc941e31ae52424716576eabcbf29cbc0960",
+    "benchmark-results/release-v47-openness/landscape.json": "294feff14c4264888fee309685bb9352eebbd6ba0c399472dd2c7af5a2c497d6",
+    "benchmark-results/release-v47-openness/plan.json": "7af9a20fb0ac8d61235134b46f8fac9be1450908e160a3c56addbb95d523a5ba",
+    "benchmark-results/release-v47-openness/qualification.json": "b185d7f330905e94134e450cc7c553807230e602421d2ce6889b76fc8a1c6609",
+    "benchmark-results/release-v47-openness/recurrence.json": "713b914612f7fb9ba11c1a1194ba8e9a50d87b5dbe2c02374e56bb051763031c",
+    "benchmark-results/release-v48-crossed-notes/comparisons.csv": "09fea68445aed0d354a48c139ecbacb56bd15da7a99155601b2f9c6c98a0a9ff",
+    "benchmark-results/release-v48-crossed-notes/counts.json": "8c9161d44e7df7ddfb4a53725022aefaa4ce22fcccc1020d4febfa017aceb0ca",
+    "benchmark-results/release-v48-crossed-notes/diagnostic.json": "f42887ca43cfb5f75eec7c78c83307ce2890bc4e80311e3bc5a83147c6d835ee",
+    "benchmark-results/release-v48-crossed-notes/plan.json": "f613bce193b682a284d66393989734680bd43bf17248aad64234f4bd480dc78b",
+    "benchmark-results/release-v48-crossed-notes/qualification.json": "18e6df44b512be1178a948305f591403d035918f244db84c5fe926ad2d9dba3d",
+    "benchmark-results/release-v49-distant/plan.json": "22a684ce70c767660f0cf827e66dd035269d5e81273a69ce900933999acab3d4",
+    "benchmark-results/release-v49-distant/qualification.json": "d441b17d211834a4f113b7abcf43ee6d317e9841bfc43470fd429506f9a59580",
+    "benchmark-results/release-v49b-distant/OUTCOME.zh-CN.md": "4034c6903542ad17fbf51f53a11168b00c1539d2d9148355471e5efad8c2f383",
+    "benchmark-results/release-v50-distant-transfer/comparisons.csv": "b5bd5cc5e5ccfd8387fee70351910bbef416c6001cb5afe02e5d6e177e88b0b8",
+    "benchmark-results/release-v50-distant-transfer/contrasts.json": "9be070a8b181cc792642dd650684f608079691ce67d15b599de788b1ed3e19eb",
+    "benchmark-results/release-v51-amount-aid/aggregates.json": "10104cec16561f1ec27a41c5a05c3d36a319c3c3f38a59c049938b2810108b4f",
+    "benchmark-results/release-v51-amount-aid/plan.json": "ad4fe2bc826ef4bb2556e9c5e382c5ad0c78495ddcc2de7c6e888aaad754db4d",
+    "benchmark-results/release-v51-amount-aid/qualification.json": "39157538e5ec9cc2d181d43782a9eef2f42bb6012b4aded3b3d530f275e65576",
+    "benchmark-results/release-v52-three-picks/aggregates.json": "ef40d5457150b0ba0af4fff7da34bfef3b5512e30ab75a311a1ddb93604eadb4",
+    "benchmark-results/release-v52-three-picks/plan.json": "0f2394717b26e0ebb4eff8e2a0152c166be8cad9270644a5725e58edead63e66",
+    "benchmark-results/release-v52-three-picks/qualification.json": "ffcc8b03a1527e49667d996f774fc217003927deef8951842c1a5c37526a0315",
+    "benchmark-results/release-v53-item-ranks/aggregates.json": "9ce6cdc45673116616654b4baea5ac86f96f6c69b3cfa73d5e1004337a8f55d2",
+    "benchmark-results/release-v53-item-ranks/plan.json": "88d5cad87d1f596e654a4f773c0c1cb135fbe1326fc77335827923abaa94df3a",
+    "benchmark-results/release-v53-item-ranks/qualification.json": "86f23c539f1b8e423c8c1a88e3ddd0ac6ea7d7d5986a42fd5a8b7dbf0ffc4d3d",
+    "benchmark-results/release-v54-better-choices/aggregates.json": "b56976e05c2db6004ef864daf6ac95c369ead30bf9efdf345ee3703f82c07c7c",
+    "benchmark-results/release-v54-better-choices/plan.json": "917ed04a080cfb07aae582e4c3b57aa35a09a738a66f8f7108177428f6c0b782",
+    "benchmark-results/release-v54-better-choices/qualification.json": "bb067c39dea0b92d24e49fb9b8a1b6cce469929f98853e0ec872b245d75b1023",
+    "benchmark-results/release-v55-optional-schedules/aggregates.json": "76947f952ec31dae3b1cb2feee380e0d6bb09c79ae7548808612795e1f463aa9",
+    "benchmark-results/release-v55-optional-schedules/plan.json": "a91db234f1e967eb1b3888914ea866f93e6c4d7722edd6d1b18f86c4307e6f66",
+    "benchmark-results/release-v55-optional-schedules/qualification.json": "70fdf7cfe63f37c8da02458e40ae1c060a42d436b15fd4af791ed3a0e53527d2",
+    "benchmark-results/release-v56-tariff-review/aggregates.json": "f150b3ef06d877f3c6ec0386ada28981a648e5676ee435d6ee78911d9327b90a",
+    "benchmark-results/release-v56-tariff-review/plan.json": "574292c08abaa57e6139d5dc15efdeddba5ab4c4a93e31946ce7e2ece5a7c22d",
+    "benchmark-results/release-v56-tariff-review/qualification.json": "c213c0fac9045db199240024575246a44b29057c5acc339a5aae5715353aed0e",
+    "benchmark-results/release-v57-relay-methods/aggregates.json": "d4b2accef400cecbf2f6fab9b9fc93e1ee8e3dd1a7f0a7f7ad780579491e2808",
+    "benchmark-results/release-v57-relay-methods/plan.json": "837eb91f90ba6a08e07d28137bc3680026f6876ffd721dd1e0e3b2b2547e0740",
+    "benchmark-results/release-v57-relay-methods/qualification.json": "e9d5c1ad91bf4794c90e6069da91a1f3a18d21707a9d6d1fe724eaf00afb7e0d",
+    "benchmark-results/release-v58-relay-balanced/aggregates.json": "e3c2cd351307d1824a39393b10c038060186b32073d22a5b12473dd8c6d4c9da",
+    "benchmark-results/release-v58-relay-balanced/plan.json": "02d22acd76cfafc80727e4158ab6e07b045439d228e7ab0ca59513001050690f",
+    "benchmark-results/release-v58-relay-balanced/qualification.json": "332e3515d242b2b07d9f9a9c18fb314559a168fdb7110f592eb0c1e76563054b",
+    "benchmark-results/release-v59-relay-rival/aggregates.json": "825f7524a552a99059ccb171a1924ce85f62bd45e42dd9c09fa9991dc5767176",
+    "benchmark-results/release-v59-relay-rival/plan.json": "9c126df3eb623e16e5561965a713a806ea8cb6282f617e08733a8d9fa4961379",
+    "benchmark-results/release-v59-relay-rival/qualification.json": "92ab47df2c67535b2de4a0f20981c2e13d6f29f0cfeccd5935a32d14d44f78fb",
+    "protocols/amount-aid-v51.json": "e14c70ec685640a3b335be78e1cf02dde58d8aaf8556a0dbe56db5249dc0b9fa",
+    "protocols/better-choices-v54.json": "d83a114d5a1e56cebf2604a22c87bbd59ad54e813904b8160fc95ffeb7a2c236",
+    "protocols/crossed-notes-v48.json": "586960781017ca82f2c99377e8af4d6c8191f8ce53f6ef3fc592ecb21b9a5572",
+    "protocols/distant-transfer-v50.json": "a0bf2304b50952bf2456368be66fbfe5e7ec04537619a6d3feff753293fb4515",
+    "protocols/distant-v49.json": "2be67d6978b59206976826dcf7a69233df6e1d07183d31468259638fe253d1a2",
+    "protocols/distant-v49b.json": "2cba0579e1a842f748199ecdfa492fd038c06458502152a9d75d2e25c2058a97",
+    "protocols/history-exchange-v46.json": "b7024823ae705e97fcb2402cc81a2538f51daf7781b71b25f0298b778c798496",
+    "protocols/item-ranks-v53.json": "40b56f107c85359cb4718faf4822a0ab750fe2d7552ce18b8dddaa96f7d8890f",
+    "protocols/nested-rollup-v43.json": "93983d69ed3e1a8b18435e75a7bf1d74b6ccf95ee365a82f657969854dd695e6",
+    "protocols/openness-v47.json": "8cbc21cb09f0436b9fd61f66c95c61362a26902495b4f9aad2b64caf154c49d9",
+    "protocols/optional-schedules-v55.json": "01da7b7966e47a04cd8f72bb90da7cf2c0622128c118c4091a4eddaad89e6f9f",
+    "protocols/price-replication-v45.json": "686b15e2cf2f5e6d57294f08651663a00f62cc2c03c9a1bbe71a2f8bc33f34ab",
+    "protocols/priced-rollup-v44.json": "23a2e3adccccc26514a7696db6ef4977ea2fc6092a422425848191e9164c553d",
+    "protocols/relay-balanced-v58.json": "954e4607284085b1af62dc3e607a7460867734083bed3e105ed64da797fe83a9",
+    "protocols/relay-methods-v57.json": "0662429c79fb5cd063dde9fa46c25aea7d7219ce93f01f01d1e2dbac00dad76a",
+    "protocols/relay-rival-v59.json": "4a6fc8dd6f765ebae7cbce8e8099f9308abadb92bd0338bfe8cb8115171b240b",
+    "protocols/tariff-review-v56.json": "dd98e75f531ef3997a2e2cbc4143926b77757bbaaf630efaef54dbadc376b9d7",
+    "protocols/three-picks-v52.json": "c0d20b5312705cc774753a553e9e401bc41c329134c3e9a9972f75e6d9b25721"
+  },
+  "studies": {
+    "43": {
+      "plan_from": "43",
+      "study": "release-v43-nested-rollup"
+    },
+    "44": {
+      "plan_from": "44",
+      "study": "release-v44-priced-rollup"
+    },
+    "45": {
+      "plan_from": "45",
+      "study": "release-v45-price-replication"
+    },
+    "46": {
+      "plan_from": "46",
+      "study": "release-v46-history-exchange"
+    },
+    "47": {
+      "plan_from": "47",
+      "study": "release-v47-openness"
+    },
+    "48": {
+      "plan_from": "48",
+      "study": "release-v48-crossed-notes"
+    },
+    "49": {
+      "plan_from": "49",
+      "study": "release-v49-distant"
+    },
+    "49b": {
+      "plan_from": "49",
+      "study": "release-v49b-distant"
+    },
+    "50": {
+      "plan_from": "49",
+      "study": "release-v50-distant-transfer"
+    },
+    "51": {
+      "plan_from": "51",
+      "study": "release-v51-amount-aid"
+    },
+    "52": {
+      "plan_from": "52",
+      "study": "release-v52-three-picks"
+    },
+    "53": {
+      "plan_from": "53",
+      "study": "release-v53-item-ranks"
+    },
+    "54": {
+      "plan_from": "54",
+      "study": "release-v54-better-choices"
+    },
+    "55": {
+      "plan_from": "55",
+      "study": "release-v55-optional-schedules"
+    },
+    "56": {
+      "plan_from": "56",
+      "study": "release-v56-tariff-review"
+    },
+    "57": {
+      "plan_from": "57",
+      "study": "release-v57-relay-methods"
+    },
+    "58": {
+      "plan_from": "58",
+      "study": "release-v58-relay-balanced"
+    },
+    "59": {
+      "plan_from": "59",
+      "study": "release-v59-relay-rival"
+    }
+  }
+}
