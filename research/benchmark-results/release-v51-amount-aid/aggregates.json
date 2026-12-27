@@ -1,0 +1,522 @@
+{
+  "by_price_and_hint": [
+    {
+      "aid": false,
+      "caps": [
+        {
+          "both": 1,
+          "cap": 62,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 2
+        },
+        {
+          "both": 1,
+          "cap": 64,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 2
+        },
+        {
+          "both": 1,
+          "cap": 66,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 2
+        },
+        {
+          "both": 1,
+          "cap": 68,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 2
+        },
+        {
+          "both": 1,
+          "cap": 70,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 2
+        },
+        {
+          "both": 1,
+          "cap": 72,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 2
+        },
+        {
+          "both": 2,
+          "cap": 74,
+          "facts_only": 0,
+          "neither": 1,
+          "procedure_only": 1
+        }
+      ],
+      "changed": false,
+      "common": 1,
+      "common_gap": -12,
+      "costly_old": 0,
+      "facts": {
+        "absent": 0,
+        "delivered": 2,
+        "delivered_added": 0,
+        "delivered_core": 2,
+        "delivered_work": 136,
+        "exact": 2,
+        "failure_work": 136,
+        "not_three": 2,
+        "old": 1,
+        "old_vs_failure": 0,
+        "optimal": 1,
+        "triple_wrong_amount": 0,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "joint": 2,
+      "n": 4,
+      "paid_gap": -12,
+      "procedure": {
+        "absent": 0,
+        "delivered": 3,
+        "delivered_added": 0,
+        "delivered_core": 3,
+        "delivered_work": 186,
+        "exact": 3,
+        "failure_work": 60,
+        "not_three": 0,
+        "old": 3,
+        "old_vs_failure": 1,
+        "optimal": 3,
+        "triple_wrong_amount": 1,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "reverse_costly_old": 0
+    },
+    {
+      "aid": true,
+      "caps": [
+        {
+          "both": 2,
+          "cap": 62,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        },
+        {
+          "both": 2,
+          "cap": 64,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        },
+        {
+          "both": 2,
+          "cap": 66,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        },
+        {
+          "both": 2,
+          "cap": 68,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        },
+        {
+          "both": 2,
+          "cap": 70,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        },
+        {
+          "both": 2,
+          "cap": 72,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        },
+        {
+          "both": 2,
+          "cap": 74,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 1
+        }
+      ],
+      "changed": false,
+      "common": 1,
+      "common_gap": 0,
+      "costly_old": 0,
+      "facts": {
+        "absent": 0,
+        "delivered": 3,
+        "delivered_added": 0,
+        "delivered_core": 3,
+        "delivered_work": 186,
+        "exact": 3,
+        "failure_work": 62,
+        "not_three": 1,
+        "old": 3,
+        "old_vs_failure": 1,
+        "optimal": 3,
+        "triple_wrong_amount": 0,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "joint": 2,
+      "n": 4,
+      "paid_gap": 0,
+      "procedure": {
+        "absent": 0,
+        "delivered": 3,
+        "delivered_added": 0,
+        "delivered_core": 3,
+        "delivered_work": 186,
+        "exact": 3,
+        "failure_work": 60,
+        "not_three": 0,
+        "old": 3,
+        "old_vs_failure": 1,
+        "optimal": 3,
+        "triple_wrong_amount": 1,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "reverse_costly_old": 0
+    },
+    {
+      "aid": false,
+      "caps": [
+        {
+          "both": 0,
+          "cap": 62,
+          "facts_only": 1,
+          "neither": 3,
+          "procedure_only": 0
+        },
+        {
+          "both": 0,
+          "cap": 64,
+          "facts_only": 1,
+          "neither": 3,
+          "procedure_only": 0
+        },
+        {
+          "both": 0,
+          "cap": 66,
+          "facts_only": 1,
+          "neither": 3,
+          "procedure_only": 0
+        },
+        {
+          "both": 0,
+          "cap": 68,
+          "facts_only": 1,
+          "neither": 3,
+          "procedure_only": 0
+        },
+        {
+          "both": 0,
+          "cap": 70,
+          "facts_only": 1,
+          "neither": 3,
+          "procedure_only": 0
+        },
+        {
+          "both": 0,
+          "cap": 72,
+          "facts_only": 1,
+          "neither": 3,
+          "procedure_only": 0
+        },
+        {
+          "both": 1,
+          "cap": 74,
+          "facts_only": 0,
+          "neither": 0,
+          "procedure_only": 3
+        }
+      ],
+      "changed": true,
+      "common": 1,
+      "common_gap": 12,
+      "costly_old": 1,
+      "facts": {
+        "absent": 0,
+        "delivered": 1,
+        "delivered_added": 0,
+        "delivered_core": 1,
+        "delivered_work": 62,
+        "exact": 1,
+        "failure_work": 190,
+        "not_three": 2,
+        "old": 0,
+        "old_vs_failure": 0,
+        "optimal": 1,
+        "triple_wrong_amount": 1,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "joint": 1,
+      "n": 4,
+      "paid_gap": 12,
+      "procedure": {
+        "absent": 0,
+        "delivered": 4,
+        "delivered_added": 0,
+        "delivered_core": 4,
+        "delivered_work": 296,
+        "exact": 4,
+        "failure_work": 0,
+        "not_three": 0,
+        "old": 4,
+        "old_vs_failure": 3,
+        "optimal": 0,
+        "triple_wrong_amount": 0,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "reverse_costly_old": 0
+    },
+    {
+      "aid": true,
+      "caps": [
+        {
+          "both": 0,
+          "cap": 62,
+          "facts_only": 2,
+          "neither": 0,
+          "procedure_only": 2
+        },
+        {
+          "both": 0,
+          "cap": 64,
+          "facts_only": 2,
+          "neither": 0,
+          "procedure_only": 2
+        },
+        {
+          "both": 0,
+          "cap": 66,
+          "facts_only": 2,
+          "neither": 0,
+          "procedure_only": 2
+        },
+        {
+          "both": 0,
+          "cap": 68,
+          "facts_only": 2,
+          "neither": 0,
+          "procedure_only": 2
+        },
+        {
+          "both": 0,
+          "cap": 70,
+          "facts_only": 2,
+          "neither": 0,
+          "procedure_only": 2
+        },
+        {
+          "both": 0,
+          "cap": 72,
+          "facts_only": 2,
+          "neither": 0,
+          "procedure_only": 2
+        },
+        {
+          "both": 1,
+          "cap": 74,
+          "facts_only": 1,
+          "neither": 0,
+          "procedure_only": 2
+        }
+      ],
+      "changed": true,
+      "common": 1,
+      "common_gap": 12,
+      "costly_old": 1,
+      "facts": {
+        "absent": 0,
+        "delivered": 2,
+        "delivered_added": 0,
+        "delivered_core": 2,
+        "delivered_work": 124,
+        "exact": 2,
+        "failure_work": 132,
+        "not_three": 1,
+        "old": 0,
+        "old_vs_failure": 0,
+        "optimal": 2,
+        "triple_wrong_amount": 1,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "joint": 1,
+      "n": 4,
+      "paid_gap": 12,
+      "procedure": {
+        "absent": 0,
+        "delivered": 3,
+        "delivered_added": 0,
+        "delivered_core": 3,
+        "delivered_work": 198,
+        "exact": 3,
+        "failure_work": 66,
+        "not_three": 1,
+        "old": 1,
+        "old_vs_failure": 0,
+        "optimal": 2,
+        "triple_wrong_amount": 0,
+        "volume_never_valid": 0,
+        "wider_only": 0
+      },
+      "reverse_costly_old": 0
+    }
+  ],
+  "changed_price_components": [
+    {
+      "aid": false,
+      "both_old_stable": 1,
+      "both_old_stable_and_compared": 0,
+      "compared": 1,
+      "costs": {
+        "costly_old": {
+          "n": 1,
+          "paid_gap": 12,
+          "same_origin": 0
+        },
+        "reverse_costly_old": {
+          "n": 0,
+          "paid_gap": null,
+          "same_origin": 0
+        },
+        "same_old_status": {
+          "n": 0,
+          "paid_gap": null,
+          "same_origin": 0
+        }
+      }
+    },
+    {
+      "aid": true,
+      "both_old_stable": 2,
+      "both_old_stable_and_compared": 1,
+      "compared": 1,
+      "costs": {
+        "costly_old": {
+          "n": 1,
+          "paid_gap": 12,
+          "same_origin": 1
+        },
+        "reverse_costly_old": {
+          "n": 0,
+          "paid_gap": null,
+          "same_origin": 0
+        },
+        "same_old_status": {
+          "n": 0,
+          "paid_gap": null,
+          "same_origin": 0
+        }
+      }
+    }
+  ],
+  "enrollment": {
+    "eligible": 1,
+    "no_success": 2,
+    "practice_deliveries": 2,
+    "valid_notes": 3
+  },
+  "joint_changes_by_price": [
+    {
+      "changed": false,
+      "common": 1,
+      "gained": 1,
+      "lost": 1,
+      "matrix": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "neither": 1,
+      "net_amount_boundary": 0,
+      "net_volume_boundary": 0
+    },
+    {
+      "changed": true,
+      "common": 1,
+      "gained": 0,
+      "lost": 0,
+      "matrix": [
+        [
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "neither": 3,
+      "net_amount_boundary": 0,
+      "net_volume_boundary": 0
+    }
+  ],
+  "primary": {
+    "admissions": 1,
+    "aided_changed_joint": 1,
+    "aided_changed_total": 4,
+    "estimate": true,
+    "gate": false,
+    "histories": {
+      "negative": 0,
+      "positive": 0,
+      "tied": 1
+    },
+    "joint": {
+      "negative": 1,
+      "positive": 1,
+      "tied": 6
+    },
+    "net_exact": 1,
+    "net_joint": 0,
+    "pairs": 16
+  },
+  "slope_directions": [
+    {
+      "changed": false,
+      "negative": 2,
+      "positive": 0,
+      "tied": 0
+    },
+    {
+      "changed": true,
+      "negative": 1,
+      "positive": 0,
+      "tied": 1
+    }
+  ]
+}

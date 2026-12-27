@@ -18,6 +18,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback and produced distinct workflows. Which workflow appeared mattered for repeated reuse of the expensive old plan on paired jobs (registered one-sided exact p = 1/36). Only four of 20 job pairs could inform that test. Dropping one history group brought the statistic from five to zero. The excess old-plan choice rate over facts alone was 7.5 percentage points at both eight and sixteen solutions.
 
+### Can amount hints make the cost comparison informative?
+
+[Matched results in Chinese](research/benchmark-results/release-v51-amount-aid/REPORT.zh-CN.md) · [Aggregate counts](research/benchmark-results/release-v51-amount-aid/aggregates.json) · [Work ceilings](research/benchmark-results/release-v51-amount-aid/price-ceilings.zh-CN.md)
+
+One of three new histories passed practice. A hint about feasible sums raised exact amounts from 10/16 to 11/16. Both arms delivered on 3/8 jobs with and without hints. On the same repriced job in both settings, the workflow arm paid 74 and the facts arm paid 62. None of the 24 wider-setting submissions used an added plan. The pilot missed its prespecified feasibility criteria.
+
 ### Four to 52 feasible plans with six previously acquired histories
 
 [Results in Chinese](research/benchmark-results/release-v50-distant-transfer/REPORT.zh-CN.md) · [Paired counts](research/benchmark-results/release-v50-distant-transfer/comparisons.csv) · [Public arithmetic check](research/benchmark-results/release-v50-distant-transfer/check_tables.py) · [Protocol](research/protocols/distant-transfer-v50.json)
