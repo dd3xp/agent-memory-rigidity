@@ -1,0 +1,19 @@
+{
+  "assigned_direct_corrections": true,
+  "assigned_pairs": 8,
+  "candidate_transfers_per_history": {
+    "cheaper": 9,
+    "other": 54
+  },
+  "distinct_assigned_jobs": 4,
+  "first_views": 32,
+  "heldout_pairs": 40,
+  "model_calls": 0,
+  "old_correction_size": 4,
+  "old_jobs": 8,
+  "open_labeled_paths": 1504,
+  "open_repair_states": 896,
+  "possible_calls": 164,
+  "practice_overlap_per_menu": 1,
+  "study": "release-v58-relay-balanced"
+}

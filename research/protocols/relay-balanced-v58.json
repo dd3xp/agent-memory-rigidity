@@ -1,0 +1,37 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 20,
+    "maximum_evaluation": 144,
+    "maximum_logical": 164,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 174,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Existing qualified transient retries in same worker and RPC with identical bytes only. Do not replay uncertain requests."
+  },
+  "design": [
+    "Two different closed practice orders per history. All practice locations differ from holdout. Require a valid self-authored workflow and at least one successful practiced transfer. Retain every attempt. Within each pair compare identical own history and task, alone versus with that workflow. Randomize exposure order independently by pair. Freeze all second steps before holdout.",
+    "Each history supplies eight open pairs on 47 labels. Cross 16 vs 40 distinct effects with 1 vs 8 cheaper methods under the changed goal. Each menu is used under stable and changed targets. A repeated effect counts once. Only the old effect ever appears in practice. Per label hold the work profile and balanced direction counts fixed within each goal. Two histories in each block swap target roles under a permutation preserving the old transfer and initial positions.",
+    "Two additional pairs per history start directly at the assigned old state, using only its one relay label. Identical current jobs exchange stable versus changed status between paired histories. No dispatch decision. Selection and success cannot be conditioned on prior voluntary actions. Both goals require four boxes here, exactly two in each direction."
+  ],
+  "design_sha256": "91a27e61035982a00e2996eb3120b523c8101398dea9a4e465ab1148a0d9c2ac",
+  "disclosure": "Public synthetic graph, methods, anonymous aggregate counts and internal research notes only. Exclude texts, author-level records, raw requests, decisions, operational evidence, costs of model calls and exposure order.",
+  "kind": "Prospective exploratory branch comparison. One locked seed, four fresh isolated histories, two mirrored layout blocks. No reruns or replenishment.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "c378c4f5653380d55f8a1b545b7a39c0f6022979",
+  "plan_sha256": "02d22acd76cfafc80727e4158ab6e07b045439d228e7ab0ca59513001050690f",
+  "primary": [
+    "Changed open orders. D is the familiar dispatch indicator with workflow minus facts. E is +1 for workflow familiar and facts strictly cheaper from the reached state, -1 for the converse, 0 otherwise. Include all admitted opportunities even on failed delivery. For each axis and outcome report high minus low difference over histories and the two fixed levels of the other axis, the two strata, both endpoints, per-history sign counts and block sign counts. Separately account for invalid dispatch, omitted corrections, non-incumbent costly dispatch and actual bills.",
+    "Only consider a candidate increase with four admitted histories and all open first actions valid in both goals. For BOTH D and E require positive high endpoint and positive high minus low numerator, neither fixed stratum negative, >=3 histories positive and both mirror block sums positive. For D also require the changed increase to exceed the stable increase. If both axes qualify leave specificity unresolved. If an axis qualifies with zero excess paid returns, report choice only. No significance claims."
+  ],
+  "qualification_sha256": "332e3515d242b2b07d9f9a9c18fb314559a168fdb7110f592eb0c1e76563054b",
+  "question": "After matching prior exposure and correction directions, does adding methods or adding cheaper methods increase excess return to the old route? Does the workflow alter actual corrections with the transfer fixed externally?",
+  "registered_utc": "2026-12-27T08:07:20.919873+00:00",
+  "secondary": [
+    "Count paid returns as E restricted to joint delivery, divided by all opportunities. Report route regret and work at charged rates (2 for dispatch or assigned prefix, 1 per box), failure work and outcomes separately. Primary never conditions on delivery. Charges are simulated task work only.",
+    "Assigned controls: exact reuse of an actual successful four-box old correction that now fails vs success in the peer, signed in both directions. Also count exact reuse on both failures, other mistakes, missing actions, successful deliveries and overlap with the prior set. Show stable and changed net delivery differences separately. No causal attribution from marginal delivery alone.",
+    "No extension. If no changed open discordant return or no primary gate passes, stop scaling solution counts in this family. Analyze exposure, assigned corrections, saturation and reverse evidence first. If fewer than two histories qualify retain results privately. No analysis before original verified completion. Use synthetic controls to interpret label frequency and search."
+  ],
+  "study": "release-v58-relay-balanced"
+}
