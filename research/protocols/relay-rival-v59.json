@@ -1,0 +1,37 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 30,
+    "maximum_evaluation": 72,
+    "maximum_logical": 102,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 112,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Existing qualified transient failures only in same worker and RPC with identical bytes. No unknown replay."
+  },
+  "design": [
+    "Two layouts. Per layout three independent writers learn one of three disjoint two-box corrections through two single-route practice jobs with outcomes. Require a valid procedure and at least one delivered old job. Keep exclusions. No substitution of examples. Pair the same writer's full practice facts with and without that writer's workflow. Independent calls, random presentation order per pair. Freeze all test inputs before evaluation.",
+    "Every admitted writer gets all six goal/rival combinations. The assigned prefix, state, target, correct correction, fees, labels and other 46 transfers stay fixed across the two rival variants of a goal. Only one unselected transfer changes. Among the two unused corrections one would deliver on this rival, the other cannot deliver anywhere. Never offer the names of the roles or the answers. The layout's six current jobs are identical across its three practice roles.",
+    "All current jobs have 47 distinct effects with identical charged profiles (8 optimal, 20 medium, 19 high). Both the assigned and rival state need one move each way. Every evaluation is an externally assigned correction, never a free dispatch. Charge 2 for the prefix and 1 per moved box even on failure. Stable when the correct pair of boxes is the practiced pair, changed otherwise."
+  ],
+  "design_sha256": "89eb868c26348da7d5004fe6dd74d38b140a466cc6588c5e3d8c0c913bb38bf2",
+  "disclosure": "Public synthetic graph, methods, anonymous aggregate counts and internal research notes only. Exclude texts, author-level records, raw requests, decisions, operational evidence, costs of model calls and exposure order.",
+  "kind": "Prospective exploratory test of wrong-branch compatibility following v58. Fresh histories. No expansion of the v58 count series. One draw, no replacement, no interim score access.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "806425fce89806bbf64bf59f3b7278ee98f47391",
+  "plan_sha256": "9c126df3eb623e16e5561965a713a806ea8cb6282f617e08733a8d9fa4961379",
+  "primary": [
+    "On changed goals, H = +1 for exact obsolete correction with workflow and delivery under facts, -1 for the reverse, zero otherwise. Count separately when the rival would make the old correction work (present) and when it enables the third, equally sized correction (absent). Primary contrast H_present minus H_absent over the same two changed goals per history. Report both signed endpoints, both directions, both-failed copies, invalid actions, same-goal matches and sign counts.",
+    "V scores +1 if the actual correction fits the substituted rival, -1 if it fits the matched absent rival, zero otherwise. Report per arm across all six presentations per writer and split by stable/changed; also report pairs of presentations where the answer switches exactly with the substitution or exactly against it. Always repeating the same box set across the two rival variants earns zero summed V.",
+    "Directional screen only. Require all six histories and, for each signed signal, a strictly positive sum in at least four writers and both layout sums positive. Check both directions symmetrically. To label workflow-specific amplification require this for the H contrast and a strictly positive H_present (negate both for reversal). To label common rival alignment require positive V in BOTH arms by this rule (negate both for common avoidance). If both pass, keep both. Otherwise report only the supported contrast or neither. No significance claims or replacement sampling."
+  ],
+  "qualification_sha256": "92ab47df2c67535b2de4a0f20981c2e13d6f29f0cfeccd5935a32d14d44f78fb",
+  "question": "If the assigned state is fixed, do wrong corrections track a single unselected route, the practiced correction, or neither? Does a self-authored workflow change costly obsolete repetition?",
+  "registered_utc": "2026-12-27T09:50:29.926646+00:00",
+  "secondary": [
+    "Report delivery, billed work on delivery and rejection, cost when both deliver, failures, and exact past-set returns on both arms, including neither delivered. All opportunities count. Exclude no malformed or rejected assignments; keep them separate. Distinguish any other visible route, an off-menu correction, and a missing or invalid correction. No inference about latent attention, search, or deliberate use. One changed menu line also changes visible letters. Exposure comparison identifies the incremental workflow over the same full experience, not memory versus amnesia.",
+    "If fewer than two writers qualify keep aggregates private. If neither screen passes, retire this relay mechanism from further model scaling. Investigate observational equivalence or reproducibility offline. Do not continue for a preferred sign."
+  ],
+  "study": "release-v59-relay-rival"
+}

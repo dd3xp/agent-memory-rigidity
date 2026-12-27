@@ -1,0 +1,15 @@
+{
+  "blocks": 2,
+  "cheapest": 8,
+  "control": "same prefix, correct repair, goal, history, per-label cost and workflow exposure",
+  "distinct_jobs": 12,
+  "heldout_pairs": 36,
+  "histories": 6,
+  "labels": 47,
+  "methods": 47,
+  "model_calls": 0,
+  "old_jobs": 12,
+  "possible_calls": 102,
+  "study": "release-v59-relay-rival",
+  "substituted_rows": 1
+}
