@@ -1,0 +1,101 @@
+{
+  "v54": {
+    "change_of_gap": "1/9",
+    "equal_counts": [
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "more_cheaper": [
+      0,
+      0
+    ],
+    "old_change": [
+      -2,
+      -3
+    ],
+    "one_cheaper": [
+      2,
+      3
+    ],
+    "per_equal_menu": 3,
+    "per_panel": 9
+  },
+  "v57": {
+    "contributing_cells": 1,
+    "contribution_rank": 1,
+    "net_cheaper": "-1/6",
+    "net_methods": "1/6",
+    "opportunities_per_arm": 12,
+    "per_axis_level": 6,
+    "returns": [
+      {
+        "cheaper": 3,
+        "facts": 0,
+        "methods": 8,
+        "procedure": 0
+      },
+      {
+        "cheaper": 5,
+        "facts": 0,
+        "methods": 8,
+        "procedure": 0
+      },
+      {
+        "cheaper": 3,
+        "facts": 0,
+        "methods": 16,
+        "procedure": 1
+      },
+      {
+        "cheaper": 5,
+        "facts": 0,
+        "methods": 16,
+        "procedure": 0
+      }
+    ],
+    "total_returns": 1,
+    "width": 20
+  },
+  "v58": {
+    "contributing_cells": 1,
+    "contribution_rank": 1,
+    "net_cheaper": "1/8",
+    "net_methods": "-1/8",
+    "opportunities_per_arm": 16,
+    "per_axis_level": 8,
+    "returns": [
+      {
+        "cheaper": 1,
+        "facts": 0,
+        "methods": 16,
+        "procedure": 0
+      },
+      {
+        "cheaper": 8,
+        "facts": 0,
+        "methods": 16,
+        "procedure": 0
+      },
+      {
+        "cheaper": 1,
+        "facts": 1,
+        "methods": 40,
+        "procedure": 0
+      },
+      {
+        "cheaper": 8,
+        "facts": 0,
+        "methods": 40,
+        "procedure": 0
+      }
+    ],
+    "total_returns": 1,
+    "width": 47
+  }
+}
