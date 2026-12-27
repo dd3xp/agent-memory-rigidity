@@ -1,0 +1,35 @@
+{
+  "heldout_pairs": 60,
+  "jobs": 66,
+  "model_calls": 0,
+  "optimal_changed_few": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "optimal_changed_many": [
+    1,
+    1,
+    26,
+    51,
+    76
+  ],
+  "original_component": [
+    1,
+    8,
+    8,
+    8,
+    8
+  ],
+  "practice": 6,
+  "widths": [
+    1,
+    10,
+    60,
+    110,
+    160
+  ],
+  "writers": 3
+}

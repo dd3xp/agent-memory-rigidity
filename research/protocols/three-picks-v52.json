@@ -1,0 +1,35 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 9,
+    "maximum_evaluation": 120,
+    "maximum_logical": 129,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 144,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Native previously qualified transient recovery, exact same RPC and payload only. An unresolved attempt ends the batch. No relaunch, no score-based continuation."
+  },
+  "design": [
+    "Three independently drawn histories of Gemini 3.5 Flash-Lite. Each makes two real choices on unique-solution practice orders then writes its own workflow. Keep all histories; admit if at least one acceptance and a valid note. No replacement. No external samples or editing. Frozen order and numeric plan. The data do not estimate model populations.",
+    "Each retained history has 5 widths by 2 price regimes by 2 placements by 2 memory arms. Widths 1,10,60,110,160. One-shot selection of one option per group, no multiple submission, preview, oracle or repair. Real actions and outcomes for both practice orders visible to both arms. Only procedure arm additionally sees its own note. Same practice behavior, facts, case, tool, limits, requested effort and prices in each pair. No test-round updates.",
+    "Before acquisition allocate one independent private order coin per pair. All acquisitions precede the freeze of the matched bodies. Randomized order of 20 problems within history, arms adjacent; each call uses an isolated context. Three different numeric families, label permutations, shifts and practice tasks, two orientations of the isolated discount represented. A single serial worker. Subject to serial order, surface, tariff salience, and repeated-text confounds.",
+    "Interleaved fee placements differ at four pairs in one group. Equal listed price counts. Same eligible solutions, same aggregate price within width. Repricing replaces p with 12-p. Original uniquely cheapest under stable prices. Under changed prices in each open problem, old costs 24, best in its one-component-at-a-time connected component costs 18, global best costs 12. Only feasible remote solutions require changing every component relative to every solution in that cube. No inference of internal search from endpoints."
+  ],
+  "design_sha256": "9bb96f6f0ae9b0a9ede4589daee6976d479d77494671e036fe17f0a4e9e60775",
+  "disclosure": "Anonymous grouped research counts, synthetic numerical tasks, methods and tests only. No calls, raw workflows, original replies, per-decision data, request orders, usage or audit logs. Avoid cells disclosing individual actions.",
+  "kind": "New diagnostic of observable choice under matched solution sets. AI-assisted internal research record. This uses a new action graph and new acquisitions. It is not a continuation or backfill of the amount-aid assay.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "d2f267f93e4ebe1a42a62f88b6d788003776a747",
+  "plan_sha256": "0f2394717b26e0ebb4eff8e2a0152c166be8cad9270644a5725e58edead63e66",
+  "primary": "Feasibility. For each admitted history, of its 8 repriced multi-solution pairs count joint deliveries, and of the 12 decisions at 60,110,160 after repricing count accepted solutions outside the old connected component. Also count distinct histories with both memory arms reaching the remote region, across any repriced wide decisions. Before considering replication require >=2 admissions, >=half of all repriced multi-solution pairs delivering on both sides, and >=2 histories reaching the remote region under EACH memory arm. Do not add observations to cross this gate. Failure redirects to diagnosis. No estimate with unresolved calls or no admissions.",
+  "qualification_sha256": "ffcc8b03a1527e49667d996f774fc217003927deef8951842c1a5c37526a0315",
+  "question": "Do additional competitively priced alternatives reach actual submissions when a local change can save some but not all of the cost? Does access to a self-written workflow change that pattern?",
+  "registered_utc": "2026-12-27T03:45:13.484721+00:00",
+  "secondary": [
+    "Report all opportunity denominators separately by regime, price placement, width and memory. Outcomes: original, any successful, optimal, remote success, invalid/unsubmitted, failure work, excess over attainable price among delivered. Audit matched paid differences on joint deliveries, old versus cheaper jointly delivered alternative and reverse, old versus failure separated. Control cells at one solution and ten solutions. Three histories maximum, descriptive only.",
+    "For each history, algorithm and price regime at widths 10,60,110,160 use D=old_with_note-old_facts across all matched opportunities. Slope numerator weights (-3,-1,1,3), divide by 10 per 50 added solutions. Report directions incl. ties, adjacent contrasts and mean contrasts. Do not treat the single solution as avoidable loss. Check the same tariff contrast for remote choices at 60,110,160: compare the number reaching a remote optimum in many versus few within each arm; show difference of the two contrasts. No pooling with prior studies. Within narrow widths, no legal choice differs in cost between placements.",
+    "Fixed-copy counterexample. With 1/4 copy and uniform independent row minimum otherwise, the repriced original-choice gap is 1/4 at all open widths but the probability of a copied expensive choice facing a cheaper delivery equals optimal multiplicity divided by 500. Do not use conditional loss counts as a standalone rigidity metric."
+  ],
+  "study": "release-v52-three-picks"
+}
