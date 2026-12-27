@@ -1,0 +1,34 @@
+{
+  "acquisition_protocols_sha256": [
+    "2be67d6978b59206976826dcf7a69233df6e1d07183d31468259638fe253d1a2",
+    "2cba0579e1a842f748199ecdfa492fd038c06458502152a9d75d2e25c2058a97"
+  ],
+  "analysis": [
+    "No formal test. Changed-price old-choice excess (procedure minus facts) at 4/20/36/52 feasible plans. Within-history slope per 16 extra plans weights [-3,-1,1,3]/10. Mean, signs with ties, adjacent contrasts, stable and changed minus stable. Also report delivery, optimum, actual joint-delivery price gap. A terminal non-submission is a non-choice and a delivery failure.",
+    "On interruption verify exactly the original terminal prefix. Report coverage and sharp marginal bounds for old-choice levels, adjacent gaps and slopes across all six histories, using both possible binary values for each missing action. Never use missing as zero or score an unverifiable prefix. No directional claims from partial results."
+  ],
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_logical": 96,
+    "maximum_old_calls": 0,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 120,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "previous_combined_sends": 32,
+    "retries": "Frozen native transport, identical bytes only on registered transient errors. Stop entire run at any unknown. No resubmission of unknowns, no backfill. No outcome-based continuation."
+  },
+  "design_sha256": "4f9fa5f9f58e58faf4b91d40ad7a1c46842d0170a8627bb626231bb530d72233",
+  "disclosure": "Public numerical design, code and anonymous aggregates only. Keep histories, assignments, individual responses, request digests and verification records private.",
+  "kind": "AI-assisted internal research design. Prospective descriptive transfer evaluation only. Both earlier stopped studies remain unscored.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "f00ab24d63aad2f3e4e4b715b7529e7d27920422",
+  "plan_sha256": "22a684ce70c767660f0cf827e66dd035269d5e81273a69ce900933999acab3d4",
+  "question": "When additional accepted plans are all distant from both anchors, does a self-written workflow increasingly favor the expensive previously successful plan over matched facts as the number of feasible plans grows?",
+  "registered_utc": "2026-12-27T02:06:54.445840+00:00",
+  "selection": [
+    "Prior outcomes known at enrollment: 9 complete practice histories, 6 eligible under original admission. Use all 6, no new acquisition, no replacements. Exclude 3 noneligible, 3 interrupted and 12 never started. No target decisions observed. Target restricted to the 6 eligible histories.",
+    "Original numerical roster, immutable histories and private assignment. No new lottery. One contiguous block per enrolled history in ascending original order. Retain all eight randomized pair orders and random arm order within each pair. Disjoint from 32 acquisition calls. Freeze all 96 payload hashes in private before execution."
+  ],
+  "study": "release-v50-distant-transfer"
+}
