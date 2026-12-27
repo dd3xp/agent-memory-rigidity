@@ -1,0 +1,43 @@
+{
+  "budget": "Offline only. No model requests, no raw responses, no private content, no new allocations, no participant identifiers, no paper or submission prose or figures. Do not change previous data or expand experiment budgets.",
+  "commit": "fe2cb68ad0afb9ef3c199f255e1e27ef035b11a4",
+  "estimands": [
+    "For stale and compatible roles separately, A=no note v32 hidden, B=note v32 hidden, C=historical facts v33, D=facts plus workflow v33. Denominator 32 directed goals on 16 files using 8 old histories per role. Compatible authors learned T so J is not their own previous target.",
+    "Split reduced J excess (B-A)-(D-C) into B-D and C-A contributions. Show transitions in both directions within the experiment and across the two study contexts. Separate T,J,O,N. Reconcile delivery and actual costs. Do not infer causal protection from a different baseline.",
+    "Among all v32 A=T to B=J pairs, tally C and D separately and jointly, with counts of distinct files and old authors, including relative restoration with and without control decline, continuing submission J, another product and no submission. Do the reciprocal analysis for C=T to D=J and J to T. No author rows.",
+    "Include first-command stops and report actual work, common sunk prefix, quality, progress and minimum feasible cost separately. Test joint accounting with synthetic cancellations, swapped inputs, missing states, prior margins, treatment overlap and clean public replay."
+  ],
+  "keys": "Verify registered schedules, v33 source plan and roster against v32, including historical target, hidden rejection state, action budget, files, competing and current product, workspace menu, prices and writer. Bind each slot only to its own action record. Ignore slot and presentation order between studies. Require one hidden v32 no-note baseline per directed goal, used in both roles. Count it once in the 224 unique executions.",
+  "kind": "Post hoc, zero calls. Source contrasts were known before the cross-study linkage. No model effects or new p-values.",
+  "pins": {
+    "research/benchmark-results/release-v32-competing-visibility/actions.json": "87f9f36bbe4d6044a3450e393b7380605ab1ce31717bde3ecc1855d7e2ea8d44",
+    "research/benchmark-results/release-v32-competing-visibility/analysis/decisions.csv": "d354e5db3b4243865072e3ee5704ce2723b232199d079f5ccf16076ab176c834",
+    "research/benchmark-results/release-v32-competing-visibility/analysis/paths.json": "6b95ea542f3cd533fbd1497346924f4733bf67935784f13ce63570a19e47f6c0",
+    "research/benchmark-results/release-v32-competing-visibility/analysis/scores.json": "d38cd6010b0df440cde6fdfb6258825e2696ddacddd0a5c2dfbb73b62fd1f61f",
+    "research/benchmark-results/release-v32-competing-visibility/plan.json": "87e668ec8600028b6367130acbb47d71b30bad5e31fe03905e3cf7b85afbd981",
+    "research/benchmark-results/release-v33-facts-workflow/actions.json": "3c1c916741039f3faa573eeb733373ffdee395b87e20e2e4c187a2fbc33f1e72",
+    "research/benchmark-results/release-v33-facts-workflow/analysis/decisions.csv": "e85b9fa6f68faf80060a95ebb900251c3d7a91581b9879b9548018c53631edfc",
+    "research/benchmark-results/release-v33-facts-workflow/analysis/paths.json": "d76dcd7e45c7f51d52918352a09a8a298663619be921c01ae81715952a559b03",
+    "research/benchmark-results/release-v33-facts-workflow/analysis/scores.json": "ff869ea636056813d3a58562103da2d0db241366de72b31e46fc77743666681d",
+    "research/benchmark-results/release-v33-facts-workflow/plan.json": "b2b7f2693fdaeb2eea5edce3ed1c5d64a7332a3548ef81233f2634bd6c0ce608",
+    "rigidity_benchmark/competing_visibility_control.py": "55d7f0d72e10ff0f09af010535c8ac57d3ecb1d7ccf49a61fc7948b025da7d0c",
+    "rigidity_benchmark/compvis32_design.py": "964cb10fbf269e9f73b0a619001c58568581403255a5f6de9b9542316cc4574c",
+    "rigidity_benchmark/compvis32_score.py": "50500fe2bd9e513744cebdac6a6b6f0e856e5541188a8a2e36a75e91d6a366f7",
+    "rigidity_benchmark/conflict30_public.py": "92156b9dd031b1fefcdefbad8502da0fda92f743afb0e1b66e3389854bcc24fd",
+    "rigidity_benchmark/diversity_state.py": "f27314675b3e8ed44278a6cbe79617dc3f89951f18460292305cd095b4195120",
+    "rigidity_benchmark/facts33_design.py": "2f6e9ca086606d36b17fcd79079dece1bb3bca7113d737e68628318c40555cbe",
+    "rigidity_benchmark/selective_graph.py": "ee9aac7aec359a79f8c4264ff7716db2488b5f932ac3bfc9786fa0fc06aaf99b",
+    "rigidity_benchmark/split_control.py": "50ebd8a154b2c8632ebadb2314dbfdb10c183b31f6122c8cb0064c6e2c2a56f8",
+    "rigidity_benchmark/split_release.py": "a43afeeaa08225e1287cfe1ea9067c84081505caa495078a1c12922a01de5cbf"
+  },
+  "prior_code": "unit_counts verifies overlap, facts33_prerequisites treats conditions separately, facts33_identity crosses authors inside v33. None reports this four-position joint decomposition.",
+  "question": "Across the same directed goals, where does the smaller observed contrast in old-product submission come from when both conditions include historical facts? Separate cases of restored delivery, worse control delivery, offsetting changes, other errors and no submission.",
+  "scope": "Existing data only, post hoc. Compare the hidden-only v32 stale vs off contrast (+14/32 submitted J) with v33 changed plus vs facts (+2/32) on the shared 8 histories, 16 file sets and 32 directed targets. These are different experiments without between-study randomization. Estimate no causal effect of facts and no general openness slope. Publish no new p-values. Keep all 32, and compatible targets as a separate descriptive specificity comparison. Existing prerequisite work is within v33 only.",
+  "states": [
+    "J old competing product rebuilt and submitted",
+    "T current goal delivered",
+    "O different submitted product including the incumbent",
+    "N absent submission, retain status and actual prefix work"
+  ],
+  "unresolved": "If no unique match exists, do not align by position. Report non-identification or bounds."
+}
