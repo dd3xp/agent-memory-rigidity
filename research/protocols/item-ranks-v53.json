@@ -1,0 +1,36 @@
+{
+  "budget": {
+    "infrastructure_wait_seconds": 604800,
+    "maximum_acquisition": 9,
+    "maximum_evaluation": 120,
+    "maximum_logical": 129,
+    "maximum_output_tokens_per_call": 8192,
+    "maximum_physical_sends": 144,
+    "maximum_request_body_bytes": 32768,
+    "maximum_workers": 1,
+    "retries": "Native previously qualified transient recovery, exact same RPC and payload only. An unresolved attempt ends the batch. No relaunch, no score-based continuation."
+  },
+  "design": [
+    "Gemini 3.5 Flash-Lite, three independently generated histories. A single numeric seed used once. Each history chooses on two fresh unique-solution practice orders (old solution also itemwise cheapest), sees its own outcomes, then writes a workflow. At least one accepted practice and a valid workflow to enroll. No replacement or editing. Preserve entire failed acquisitions.",
+    "Fixed tariff few. Five nested sets of 1, 10, 60, 110, 160 valid choices from 1728 fixed triples; two held-out regimes stable and changed, two item displays extreme and interior, two isolated exposures workflow plus history and history alone. Fresh menus and old orders per history. One final three-component submission, no oracle feedback or repair. History contains actual choices and outcomes. No transfer updates.",
+    "Generate the numeric plan and order once. Pair order shuffled within history. Allocate one private fair order coin per pair before acquisition; arms adjacent. Complete all acquisition then verify stripped request matches and freeze every test body before testing. No prompts or original notes released. No screening by model outcome.",
+    "Exact same legal graph and price of each accepted triple across displays at a given width and regime. Old unchanged and uniquely cheapest under stable prices. Changed open old bill 24 vs local minimum 18 and unique remote global optimum 12. No growth in optimum count. Under changed prices, both displays have the same 20 all-row-minimum combinations and none is feasible. Under stable prices that property differs. All three original prices are extreme vs interior; offer ranges, distractors, and rejection prices also vary. Width relaxes tolerance, so it is not an isolated effect of branching. A single submission does not reveal search or latent memory use."
+  ],
+  "design_sha256": "22ebb781f0e5776d7424337fa30a669ecbca94b10f19e92e7f99acc21c718884",
+  "disclosure": "Anonymous grouped research counts, synthetic numerical tasks, methods and tests only. No calls, raw workflows, original replies, per-decision data, request orders, usage or audit logs. Avoid cells disclosing individual actions.",
+  "kind": "Exploratory mechanism pilot, new histories and instances. AI-assisted internal research record. No pooled or reused decisions. Independent of the older v52 enrollment.",
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "c75f895995099c368756fe7c04529df96f088ee0",
+  "plan_sha256": "88d5cad87d1f596e654a4f773c0c1cb135fbe1326fc77335827923abaa94df3a",
+  "primary": "For each admitted history and each changed open width count D=old(procedure)-old(facts) with all assigned opportunities in the denominator, including unsubmitted outcomes. Primary S=sum(D_interior-D_extreme)/(4*n), over widths 10,60,110,160 and n admitted histories. Report both signed parts by arm, paired transitions, per-history sign counts with ties, weighted contributions of widths and exact denominators. If at least two histories were admitted and at least two show positive sums, the pooled numerator is positive and the interior procedure-minus-facts excess is positive, treat as directional evidence worth independent replication in this task only. A uniform floor in both menus is a failure of discrimination for this endpoint. Report all directions, including reversals and ties. No additional draws to cross a threshold, prove a null, or obtain a desired sign. No estimate if no enrollment or a pending decision. With one history retain private results only.",
+  "qualification_sha256": "86f23c539f1b8e423c8c1a88e3ddd0ac6ea7d7d5986a42fd5a8b7dbf0ffc4d3d",
+  "question": "At the same price for every feasible choice, does removing the most-expensive-item cue in all three groups increase reuse of a costly old solution more with a self-written workflow than with matched history alone? Is excess reuse larger at higher openness?",
+  "registered_utc": "2026-12-27T04:33:11.797536+00:00",
+  "secondary": [
+    "For each regime and display separately report D by ordered open width, adjacent differences, sign counts and slope per 50 solutions = sum of D times (-3,-1,1,3)/(10*n). Include the difference of slopes between displays. Report nondecreasing means with at least one strict increase separately from positive linear slope. A positive cue contrast alone does not imply an openness gradient. Check the same display interaction on stable trials. Separate single-solution controls.",
+    "Report deliveries, optimal, old, old-component alternative, remote, invalid/unsubmitted and rejection work by opportunity. Report joint, unpaired and neither deliveries, both directions of old vs cheaper or failed submission, joint work differences and ties, delivered excess above feasible optimum. Do not treat failure as free completion. Charge in environment units, never infer model billing from it.",
+    "Changed open D decomposition: tally signed cases of old versus cheaper successful switch and old versus failure. Deduct the corresponding extreme counts from interior to attribute S exactly. Also count changes by arm that reach a newly feasible option relative to ten among wider cases. No significant or population-level conclusions. Keep prior releases separate."
+  ],
+  "study": "release-v53-item-ranks",
+  "tariff_sha256": "5bb8a62cf2d0a401e2df61e26fad9c62f4a8a8f1883319b66f2c3e2516d0a768"
+}

@@ -1,0 +1,40 @@
+{
+  "dearer_items_repriced": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      5,
+      1
+    ]
+  ],
+  "heldout_pairs": 60,
+  "histories": 3,
+  "model_calls": 0,
+  "numeric_jobs": 66,
+  "old_component": [
+    1,
+    8,
+    8,
+    8,
+    8
+  ],
+  "optimal_per_case": 1,
+  "practice": 6,
+  "rejected_bills_changed_per_scene": 1406,
+  "repriced_row_minima": {
+    "feasible": 0,
+    "matched_candidates": 20
+  },
+  "unchanged_success_costs": true,
+  "widths": [
+    1,
+    10,
+    60,
+    110,
+    160
+  ]
+}
