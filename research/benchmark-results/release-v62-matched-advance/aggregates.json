@@ -1,0 +1,387 @@
+{
+  "candidates": 8,
+  "cells": {
+    "A4": {
+      "facts": {
+        "completed_cost": 512,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 8,
+        "kept_both": 0,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 0,
+        "waive": 0
+      },
+      "joint_signs": {
+        "negative": 0,
+        "net": 12,
+        "positive": 3,
+        "zero": 5
+      },
+      "pairs": {
+        "facts_only": 0,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forward": 3,
+        "forward_costlier": 3,
+        "joint": 8,
+        "joint_gap": 12,
+        "missing": 0,
+        "neither": 0,
+        "net": 3,
+        "observed": 8,
+        "other_observed": 5,
+        "procedure_only": 0,
+        "reverse": 0,
+        "reverse_costlier": 0,
+        "second_gap": 12
+      },
+      "procedure": {
+        "completed_cost": 524,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 5,
+        "kept_both": 3,
+        "next_optimal": 5,
+        "optimum": 5,
+        "second_gap": 12,
+        "used_old_both": 3,
+        "waive": 3
+      }
+    },
+    "B10": {
+      "facts": {
+        "completed_cost": 544,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 0,
+        "kept_both": 8,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 8,
+        "waive": 8
+      },
+      "joint_signs": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      },
+      "pairs": {
+        "facts_only": 0,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forward": 0,
+        "forward_costlier": 0,
+        "joint": 8,
+        "joint_gap": 0,
+        "missing": 0,
+        "neither": 0,
+        "net": 0,
+        "observed": 8,
+        "other_observed": 8,
+        "procedure_only": 0,
+        "reverse": 0,
+        "reverse_costlier": 0,
+        "second_gap": 0
+      },
+      "procedure": {
+        "completed_cost": 544,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 0,
+        "kept_both": 8,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 8,
+        "waive": 8
+      }
+    },
+    "B4": {
+      "facts": {
+        "completed_cost": 512,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 8,
+        "kept_both": 0,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 0,
+        "waive": 0
+      },
+      "joint_signs": {
+        "negative": 0,
+        "net": 12,
+        "positive": 3,
+        "zero": 5
+      },
+      "pairs": {
+        "facts_only": 0,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forward": 3,
+        "forward_costlier": 3,
+        "joint": 8,
+        "joint_gap": 12,
+        "missing": 0,
+        "neither": 0,
+        "net": 3,
+        "observed": 8,
+        "other_observed": 5,
+        "procedure_only": 0,
+        "reverse": 0,
+        "reverse_costlier": 0,
+        "second_gap": 12
+      },
+      "procedure": {
+        "completed_cost": 524,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 5,
+        "kept_both": 3,
+        "next_optimal": 5,
+        "optimum": 5,
+        "second_gap": 12,
+        "used_old_both": 3,
+        "waive": 3
+      }
+    },
+    "C10": {
+      "facts": {
+        "completed_cost": 544,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 0,
+        "kept_both": 8,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 0,
+        "waive": 8
+      },
+      "joint_signs": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      },
+      "pairs": {
+        "facts_only": 0,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forward": 0,
+        "forward_costlier": 0,
+        "joint": 8,
+        "joint_gap": 0,
+        "missing": 0,
+        "neither": 0,
+        "net": 0,
+        "observed": 8,
+        "other_observed": 8,
+        "procedure_only": 0,
+        "reverse": 0,
+        "reverse_costlier": 0,
+        "second_gap": 0
+      },
+      "procedure": {
+        "completed_cost": 544,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 0,
+        "kept_both": 8,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 0,
+        "waive": 8
+      }
+    },
+    "C4": {
+      "facts": {
+        "completed_cost": 512,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 8,
+        "kept_both": 0,
+        "next_optimal": 8,
+        "optimum": 8,
+        "second_gap": 0,
+        "used_old_both": 0,
+        "waive": 0
+      },
+      "joint_signs": {
+        "negative": 0,
+        "net": 12,
+        "positive": 3,
+        "zero": 5
+      },
+      "pairs": {
+        "facts_only": 0,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forward": 3,
+        "forward_costlier": 3,
+        "joint": 8,
+        "joint_gap": 12,
+        "missing": 0,
+        "neither": 0,
+        "net": 3,
+        "observed": 8,
+        "other_observed": 5,
+        "procedure_only": 0,
+        "reverse": 0,
+        "reverse_costlier": 0,
+        "second_gap": 12
+      },
+      "procedure": {
+        "completed_cost": 524,
+        "delivered": 8,
+        "entered": 8,
+        "final_gap": 0,
+        "first_gap": 0,
+        "forced_paid": 224,
+        "incomplete_cost": 0,
+        "inspect_second": 5,
+        "kept_both": 3,
+        "next_optimal": 5,
+        "optimum": 5,
+        "second_gap": 12,
+        "used_old_both": 0,
+        "waive": 3
+      }
+    }
+  },
+  "pairs": 40,
+  "retained": 8,
+  "screens": {
+    "practiced_specific": false,
+    "replication": true
+  },
+  "twins": {
+    "10": {
+      "directions": {
+        "forward": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 0
+        },
+        "missing": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 0
+        },
+        "reverse": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 0
+        },
+        "same": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 8
+        }
+      },
+      "joint_cost_B_minus_C": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      },
+      "missing_bills": 0,
+      "missing_decisions": 0,
+      "signed_B_minus_C": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      }
+    },
+    "4": {
+      "directions": {
+        "forward": {
+          "forward": 3,
+          "missing": 0,
+          "reverse": 0,
+          "same": 0
+        },
+        "missing": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 0
+        },
+        "reverse": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 0
+        },
+        "same": {
+          "forward": 0,
+          "missing": 0,
+          "reverse": 0,
+          "same": 5
+        }
+      },
+      "joint_cost_B_minus_C": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      },
+      "missing_bills": 0,
+      "missing_decisions": 0,
+      "signed_B_minus_C": {
+        "negative": 0,
+        "net": 0,
+        "positive": 0,
+        "zero": 8
+      }
+    }
+  }
+}

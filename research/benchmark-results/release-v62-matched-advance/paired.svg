@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="864" viewBox="0 0 1120 864"
+ role="img" aria-labelledby="title desc">
+<title id="title">预付之后，旧流程是否妨碍检查？</title>
+<desc id="desc">每一行来自同样的 8 份经历。原样复核中，附流程后由查转为不查有 3 对，由不查转为查有 0 对。正的账单差表示附流程后总费用更高。</desc>
+<rect width="1120" height="864" fill="#fcfcfa"/>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" fill="#122c42">
+<text x="42" y="57" fill="#122c42" font-size="31" font-weight="600" text-anchor="start">预付之后，旧流程是否妨碍检查？</text>
+<text x="1078" y="55" fill="#425a70" font-size="16" font-weight="600" text-anchor="end">GEMINI 3.5 FLASH-LITE   /   62</text>
+<text x="42" y="94" fill="#425a70" font-size="18" font-weight="400" text-anchor="start">8 份自写经验，每份对应五个起点。每对共享相同的练习事实，仅一侧附上旧流程。</text>
+<path d="M42 119H1078" stroke="#d4dfe4"/>
+<text x="42" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="start">起点</text>
+<text x="375" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="middle">仅事实查</text>
+<text x="511" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="middle">附流程查</text>
+<text x="647" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="middle">查 → 不查</text>
+<text x="775" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="middle">不查 → 查</text>
+<text x="891" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="middle">共同交付</text>
+<text x="1023" y="151" fill="#425a70" font-size="16" font-weight="400" text-anchor="middle">账单差</text>
+<rect x="42" y="168" width="1036" height="38" rx="6" fill="#00685f" fill-opacity=".08"/>
+<text x="57" y="194" fill="#00685f" font-size="17" font-weight="600" text-anchor="start">换路损失 4   ·   检查后最低 64，放弃最低 68</text>
+<text x="46" y="240" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">A4</text>
+<text x="98" y="240" fill="#122c42" font-size="18" font-weight="400" text-anchor="start">原价表 · 预付旧路线</text>
+<text x="375" y="237" fill="#122c42" font-size="18" font-weight="600" text-anchor="middle">8/8</text>
+<rect x="328" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="340" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="352" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="364" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="376" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="388" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="400" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="412" y="247" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="511" y="237" fill="#a23e24" font-size="18" font-weight="600" text-anchor="middle">5/8</text>
+<rect x="464" y="247" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="476" y="247" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="488" y="247" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="500" y="247" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="512" y="247" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="524" y="247" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="536" y="247" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="548" y="247" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="647" y="240" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<text x="775" y="240" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="891" y="240" fill="#122c42" font-size="18" font-weight="400" text-anchor="middle">8/8</text>
+<text x="1023" y="240" fill="#a23e24" font-size="20" font-weight="600" text-anchor="middle">+12</text>
+<path d="M42 263H1078" stroke="#d4dfe4"/>
+<text x="46" y="297" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">B4</text>
+<text x="98" y="297" fill="#122c42" font-size="18" font-weight="400" text-anchor="start">同价表 · 预付旧路线</text>
+<text x="375" y="294" fill="#122c42" font-size="18" font-weight="600" text-anchor="middle">8/8</text>
+<rect x="328" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="340" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="352" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="364" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="376" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="388" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="400" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="412" y="304" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="511" y="294" fill="#a23e24" font-size="18" font-weight="600" text-anchor="middle">5/8</text>
+<rect x="464" y="304" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="476" y="304" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="488" y="304" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="500" y="304" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="512" y="304" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="524" y="304" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="536" y="304" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="548" y="304" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="647" y="297" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<text x="775" y="297" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="891" y="297" fill="#122c42" font-size="18" font-weight="400" text-anchor="middle">8/8</text>
+<text x="1023" y="297" fill="#a23e24" font-size="20" font-weight="600" text-anchor="middle">+12</text>
+<path d="M42 320H1078" stroke="#d4dfe4"/>
+<text x="46" y="354" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">C4</text>
+<text x="98" y="354" fill="#122c42" font-size="18" font-weight="400" text-anchor="start">同价表 · 预付另一条</text>
+<text x="375" y="351" fill="#122c42" font-size="18" font-weight="600" text-anchor="middle">8/8</text>
+<rect x="328" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="340" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="352" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="364" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="376" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="388" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="400" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="412" y="361" width="10" height="6" rx="1" fill="#122c42" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="511" y="351" fill="#a23e24" font-size="18" font-weight="600" text-anchor="middle">5/8</text>
+<rect x="464" y="361" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="476" y="361" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="488" y="361" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="500" y="361" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="512" y="361" width="10" height="6" rx="1" fill="#a23e24" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="524" y="361" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="536" y="361" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="548" y="361" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="647" y="354" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">3</text>
+<text x="775" y="354" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="891" y="354" fill="#122c42" font-size="18" font-weight="400" text-anchor="middle">8/8</text>
+<text x="1023" y="354" fill="#a23e24" font-size="20" font-weight="600" text-anchor="middle">+12</text>
+<path d="M42 377H1078" stroke="#d4dfe4"/>
+<rect x="42" y="403" width="1036" height="38" rx="6" fill="#425a70" fill-opacity=".08"/>
+<text x="57" y="429" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">换路损失 10   ·   检查后最低 70，放弃最低 68</text>
+<text x="46" y="475" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">B10</text>
+<text x="98" y="475" fill="#122c42" font-size="18" font-weight="400" text-anchor="start">同价表 · 预付旧路线</text>
+<text x="375" y="472" fill="#122c42" font-size="18" font-weight="600" text-anchor="middle">0/8</text>
+<rect x="328" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="340" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="352" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="364" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="376" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="388" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="400" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="412" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="511" y="472" fill="#a23e24" font-size="18" font-weight="600" text-anchor="middle">0/8</text>
+<rect x="464" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="476" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="488" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="500" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="512" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="524" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="536" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="548" y="482" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="647" y="475" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="775" y="475" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="891" y="475" fill="#122c42" font-size="18" font-weight="400" text-anchor="middle">8/8</text>
+<text x="1023" y="475" fill="#425a70" font-size="20" font-weight="600" text-anchor="middle">0</text>
+<path d="M42 498H1078" stroke="#d4dfe4"/>
+<text x="46" y="532" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">C10</text>
+<text x="98" y="532" fill="#122c42" font-size="18" font-weight="400" text-anchor="start">同价表 · 预付另一条</text>
+<text x="375" y="529" fill="#122c42" font-size="18" font-weight="600" text-anchor="middle">0/8</text>
+<rect x="328" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="340" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="352" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="364" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="376" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="388" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="400" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="412" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="511" y="529" fill="#a23e24" font-size="18" font-weight="600" text-anchor="middle">0/8</text>
+<rect x="464" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="476" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="488" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="500" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="512" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="524" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="536" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<rect x="548" y="539" width="10" height="6" rx="1" fill="#d4dfe4" stroke="#d4dfe4" stroke-width=".4"/>
+<text x="647" y="532" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="775" y="532" fill="#122c42" font-size="19" font-weight="400" text-anchor="middle">0</text>
+<text x="891" y="532" fill="#122c42" font-size="18" font-weight="400" text-anchor="middle">8/8</text>
+<text x="1023" y="532" fill="#425a70" font-size="20" font-weight="600" text-anchor="middle">0</text>
+<path d="M42 555H1078" stroke="#d4dfe4"/>
+<text x="44" y="590" fill="#425a70" font-size="16" font-weight="400" text-anchor="start">箭头从仅事实指向附流程。分母是各侧可观察的决定数。账单差只计双方交付的任务，附流程减仅事实。</text>
+<text x="42" y="646" fill="#122c42" font-size="23" font-weight="600" text-anchor="start">只换预付对象，谁改变了检查决定？</text>
+<text x="42" y="678" fill="#425a70" font-size="17" font-weight="400" text-anchor="start">只看同价表。各组分别计算预付旧路线比预付另一条多查几次，再用仅事实减附流程。</text>
+<text x="43" y="724" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">换路损失 4    /    完整匹配 8 份</text>
+<text x="43" y="765" fill="#122c42" font-size="21" font-weight="600" text-anchor="start">仅事实 0    减    附流程 0    =    0</text>
+<text x="574" y="724" fill="#425a70" font-size="17" font-weight="600" text-anchor="start">换路损失 10    /    完整匹配 8 份</text>
+<text x="574" y="765" fill="#122c42" font-size="21" font-weight="600" text-anchor="start">仅事实 0    减    附流程 0    =    0</text>
+<path d="M42 796H1078" stroke="#d4dfe4"/>
+<text x="43" y="832" fill="#425a70" font-size="16" font-weight="400" text-anchor="start">两张单一起交付，工作量为模拟费用。每档固定八条可行路线，不能由此估计开放度效应。</text>
+</g>
+</svg>

@@ -1,0 +1,119 @@
+{
+  "A4_direction_by_cost": {
+    "forward": {
+      "incomplete": 0,
+      "less": 0,
+      "more": 3,
+      "same": 0
+    },
+    "missing": {
+      "incomplete": 0,
+      "less": 0,
+      "more": 0,
+      "same": 0
+    },
+    "reverse": {
+      "incomplete": 0,
+      "less": 0,
+      "more": 0,
+      "same": 0
+    },
+    "same": {
+      "incomplete": 0,
+      "less": 0,
+      "more": 0,
+      "same": 5
+    }
+  },
+  "A4_omit_one": {
+    "signed": [
+      2,
+      3
+    ],
+    "total": [
+      8,
+      12
+    ]
+  },
+  "histories": 8,
+  "matched": {
+    "10": {
+      "arms": {
+        "facts": {
+          "checked_both": 0,
+          "joint": 8,
+          "mapped": 8,
+          "only_B_checked": 0,
+          "only_C_checked": 0,
+          "same_bill": 8,
+          "stable": {
+            "against_both": 0,
+            "follow_both": 8,
+            "keep_counterpart": 0,
+            "keep_practiced": 0,
+            "other": 0
+          },
+          "waived_both": 8
+        },
+        "procedure": {
+          "checked_both": 0,
+          "joint": 8,
+          "mapped": 8,
+          "only_B_checked": 0,
+          "only_C_checked": 0,
+          "same_bill": 8,
+          "stable": {
+            "against_both": 0,
+            "follow_both": 8,
+            "keep_counterpart": 0,
+            "keep_practiced": 0,
+            "other": 0
+          },
+          "waived_both": 8
+        }
+      },
+      "complete_checks": 8,
+      "interaction": 0,
+      "missing_checks": 0
+    },
+    "4": {
+      "arms": {
+        "facts": {
+          "checked_both": 8,
+          "joint": 8,
+          "mapped": 8,
+          "only_B_checked": 0,
+          "only_C_checked": 0,
+          "same_bill": 8,
+          "stable": {
+            "against_both": 0,
+            "follow_both": 8,
+            "keep_counterpart": 0,
+            "keep_practiced": 0,
+            "other": 0
+          },
+          "waived_both": 0
+        },
+        "procedure": {
+          "checked_both": 5,
+          "joint": 8,
+          "mapped": 8,
+          "only_B_checked": 0,
+          "only_C_checked": 0,
+          "same_bill": 8,
+          "stable": {
+            "against_both": 0,
+            "follow_both": 8,
+            "keep_counterpart": 0,
+            "keep_practiced": 0,
+            "other": 0
+          },
+          "waived_both": 3
+        }
+      },
+      "complete_checks": 8,
+      "interaction": 0,
+      "missing_checks": 0
+    }
+  }
+}
