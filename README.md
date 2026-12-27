@@ -34,6 +34,8 @@ In v59, six new Gemini 3.5 Flash-Lite histories faced the same assigned prefix u
 
 [Can the facts alone recover the old solution?](research/benchmark-results/identification-controls/fact-recovery/README.zh-CN.md) In both v47 and v48, the row amounts and target uniquely determine all seven choices in each practice job. At least 20 of 26 costly v47 repetitions occurred with notes outside the narrow seven-assignment format.
 
+[When does a past bill identify a route?](research/benchmark-results/identification-controls/bill-and-feasibility/README.zh-CN.md) In v47 and v48 the prior bill and line prices identify the old plan if it remains feasible in the current job. A synthetic eight-solution control gives identical totals and losses with zero, one or two repeats across two possible histories.
+
 [Which comparisons rely on the same choice?](research/benchmark-results/identification-controls/opening-counts/README.zh-CN.md) In v54, holding total methods fixed and adding cheaper ones reduced old choices in both arms. In v57 and v58 a single return per study supplied both nonzero slopes. The returning arm switched across studies.
 
 [Can the final action complete a different route?](research/benchmark-results/release-v58-relay-balanced/REPORT.zh-CN.md) · [Registered comparison](research/protocols/relay-balanced-v58.json) · [Anonymous counts](research/benchmark-results/release-v58-relay-balanced/aggregates.json) · [Branch check](research/benchmark-results/release-v58-relay-balanced/branch_alignment.py)

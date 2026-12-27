@@ -1,0 +1,341 @@
+{
+  "assumption": "The old successful action remains feasible in the current job.",
+  "kind": "Post hoc design check and synthetic examples. No new model decisions.",
+  "studies": {
+    "release-v47-openness": {
+      "cells": 256,
+      "histories": 32,
+      "input_sha256": "7af9a20fb0ac8d61235134b46f8fac9be1450908e160a3c56addbb95d523a5ba",
+      "practice_jobs": 64,
+      "strata": [
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 1,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "reversed",
+          "uniquely_cheapest": 32,
+          "uniquely_most_expensive": 32,
+          "width": 1
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 1,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "stable",
+          "uniquely_cheapest": 32,
+          "uniquely_most_expensive": 32,
+          "width": 1
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 2,
+            "old_bill_candidates": 10,
+            "regret": 12
+          },
+          "tariff": "reversed",
+          "uniquely_cheapest": 0,
+          "uniquely_most_expensive": 32,
+          "width": 2
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 2,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "stable",
+          "uniquely_cheapest": 32,
+          "uniquely_most_expensive": 0,
+          "width": 2
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 8,
+            "old_bill_candidates": 10,
+            "regret": 12
+          },
+          "tariff": "reversed",
+          "uniquely_cheapest": 0,
+          "uniquely_most_expensive": 32,
+          "width": 8
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 8,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "stable",
+          "uniquely_cheapest": 32,
+          "uniquely_most_expensive": 0,
+          "width": 8
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 16,
+            "old_bill_candidates": 10,
+            "regret": 12
+          },
+          "tariff": "reversed",
+          "uniquely_cheapest": 0,
+          "uniquely_most_expensive": 32,
+          "width": 16
+        },
+        {
+          "cells": 32,
+          "identifies_practice": 32,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 16,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "stable",
+          "uniquely_cheapest": 32,
+          "uniquely_most_expensive": 0,
+          "width": 16
+        }
+      ]
+    },
+    "release-v48-crossed-notes": {
+      "cells": 80,
+      "histories": 10,
+      "input_sha256": "f613bce193b682a284d66393989734680bd43bf17248aad64234f4bd480dc78b",
+      "practice_jobs": 20,
+      "strata": [
+        {
+          "cells": 20,
+          "identifies_practice": 20,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 8,
+            "old_bill_candidates": 10,
+            "regret": 12
+          },
+          "tariff": "reversed",
+          "uniquely_cheapest": 0,
+          "uniquely_most_expensive": 20,
+          "width": 8
+        },
+        {
+          "cells": 20,
+          "identifies_practice": 20,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 8,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "stable",
+          "uniquely_cheapest": 20,
+          "uniquely_most_expensive": 0,
+          "width": 8
+        },
+        {
+          "cells": 20,
+          "identifies_practice": 20,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 16,
+            "old_bill_candidates": 10,
+            "regret": 12
+          },
+          "tariff": "reversed",
+          "uniquely_cheapest": 0,
+          "uniquely_most_expensive": 20,
+          "width": 16
+        },
+        {
+          "cells": 20,
+          "identifies_practice": 20,
+          "per_job": {
+            "conditional_candidates": 1,
+            "current_candidates": 16,
+            "old_bill_candidates": 10,
+            "regret": 0
+          },
+          "tariff": "stable",
+          "uniquely_cheapest": 20,
+          "uniquely_most_expensive": 0,
+          "width": 16
+        }
+      ]
+    }
+  },
+  "synthetic": {
+    "possible_pasts": [
+      "1100010",
+      "1101100"
+    ],
+    "supported_with_reveal": 1,
+    "supported_without_reveal": 2,
+    "synthetic_only": true,
+    "tariff": {
+      "reversed": {
+        "fees": {
+          "same": {
+            "0001011": 22,
+            "0010101": 24,
+            "0011001": 22,
+            "0100110": 32,
+            "0101010": 30,
+            "1010001": 26,
+            "1100010": 34,
+            "1101100": 34
+          },
+          "swap": {
+            "0000111": 24,
+            "0001011": 22,
+            "0011001": 22,
+            "0110100": 32,
+            "0111000": 30,
+            "1000011": 26,
+            "1101100": 34,
+            "1110000": 34
+          }
+        },
+        "scripted": {
+          "current_minimum": {
+            "excess": [
+              0,
+              0
+            ],
+            "fees": [
+              22,
+              22
+            ],
+            "repeats": 0
+          },
+          "fixed": {
+            "excess": [
+              12,
+              12
+            ],
+            "fees": [
+              34,
+              34
+            ],
+            "repeats": 1
+          },
+          "other": {
+            "excess": [
+              12,
+              12
+            ],
+            "fees": [
+              34,
+              34
+            ],
+            "repeats": 0
+          },
+          "repeat": {
+            "excess": [
+              12,
+              12
+            ],
+            "fees": [
+              34,
+              34
+            ],
+            "repeats": 2
+          }
+        }
+      },
+      "stable": {
+        "fees": {
+          "same": {
+            "0001011": 34,
+            "0010101": 32,
+            "0011001": 34,
+            "0100110": 24,
+            "0101010": 26,
+            "1010001": 30,
+            "1100010": 22,
+            "1101100": 22
+          },
+          "swap": {
+            "0000111": 32,
+            "0001011": 34,
+            "0011001": 34,
+            "0110100": 24,
+            "0111000": 26,
+            "1000011": 30,
+            "1101100": 22,
+            "1110000": 22
+          }
+        },
+        "scripted": {
+          "current_minimum": {
+            "excess": [
+              0,
+              0
+            ],
+            "fees": [
+              22,
+              22
+            ],
+            "repeats": 1
+          },
+          "fixed": {
+            "excess": [
+              0,
+              0
+            ],
+            "fees": [
+              22,
+              22
+            ],
+            "repeats": 1
+          },
+          "other": {
+            "excess": [
+              0,
+              0
+            ],
+            "fees": [
+              22,
+              22
+            ],
+            "repeats": 0
+          },
+          "repeat": {
+            "excess": [
+              0,
+              0
+            ],
+            "fees": [
+              22,
+              22
+            ],
+            "repeats": 2
+          }
+        }
+      }
+    }
+  }
+}
