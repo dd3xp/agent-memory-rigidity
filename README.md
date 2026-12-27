@@ -26,6 +26,8 @@ Six of the nine completed practice histories met the original enrollment criteri
 
 ### Does a larger set of solutions offer more ways to revise one?
 
+[Matching all signed volume errors](research/benchmark-results/identification-controls/volume-information/matched-errors.zh-CN.md) gives another pair of 28-solution tasks. The 145 amount-correct plans have identical joint histograms of cost, both anchor distances and signed volume error. One exchange component of size 24 splits into components of sizes 10 and 14. Individual row volumes differ between these tasks. This offline comparison is separate from the transfer panel.
+
 [Enumerated edit graphs](research/benchmark-results/identification-controls/volume-information/revisions.zh-CN.md) · [Numerical checks](research/benchmark-results/identification-controls/volume-information/revisions.json) · [Interrupted four-width study](research/benchmark-results/release-v49b-distant/OUTCOME.zh-CN.md)
 
 Two tasks have 28 feasible solutions each, identical prices per candidate and the same nearest alternatives to the old and new optima. Exchanging two volumes changes the number of strictly cheaper three-step paths from the old to the new optimum from 42 to 26 when each revision changes at most four rows. Allowing six changes gives 229 paths in both. These are hypothetical revisions. Neither of the two interrupted model batches reached the held-out decisions.
