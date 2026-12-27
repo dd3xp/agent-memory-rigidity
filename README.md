@@ -18,6 +18,12 @@ Reconstructing 1,456 decisions from v26–v33 gives all eight original primary t
 
 Ten pairs of Gemini 3.5 Flash-Lite writers received matching historical feedback and produced distinct workflows. Which workflow appeared mattered for repeated reuse of the expensive old plan on paired jobs (registered one-sided exact p = 1/36). Only four of 20 job pairs could inform that test. Dropping one history group brought the statistic from five to zero. The excess old-plan choice rate over facts alone was 7.5 percentage points at both eight and sixteen solutions.
 
+### Can a larger solution set reveal costly repetition?
+
+[Three-component orders](research/benchmark-results/release-v52-three-picks/REPORT.zh-CN.md) · [Anonymous counts](research/benchmark-results/release-v52-three-picks/aggregates.json) · [Grouped checks](research/benchmark-results/release-v52-three-picks/check_tables.py)
+
+Three new histories faced the same selection task with 1, 10, 60, 110 or 160 valid combinations. After repricing, both arms abandoned the old combination on all 24 open orders. The workflow arm delivered two more orders. On the 22 joint deliveries, it spent 12 extra units in total, all of the net difference at ten solutions. Each arm used a solution beyond the original ten on 11/18 wider repriced orders. The pilot met its feasibility criteria. Old-choice reuse reached zero even at ten, leaving no observed gradient.
+
 ### Can amount hints make the cost comparison informative?
 
 [Matched results in Chinese](research/benchmark-results/release-v51-amount-aid/REPORT.zh-CN.md) · [Aggregate counts](research/benchmark-results/release-v51-amount-aid/aggregates.json) · [Work ceilings](research/benchmark-results/release-v51-amount-aid/price-ceilings.zh-CN.md)
