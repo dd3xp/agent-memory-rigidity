@@ -32,6 +32,8 @@ In v59, six new Gemini 3.5 Flash-Lite histories faced the same assigned prefix u
 
 [Does the same workflow stay riskier across two solution counts?](research/benchmark-results/identification-controls/note-transfer/README.zh-CN.md) In v48, only two of ten matched histories distinguish the two notes at eight solutions. Reversing their relative outcomes at sixteen can reverse a cross-width prediction while preserving every original grouped comparison and the registered test.
 
+[Can the facts alone recover the old solution?](research/benchmark-results/identification-controls/fact-recovery/README.zh-CN.md) In both v47 and v48, the row amounts and target uniquely determine all seven choices in each practice job. At least 20 of 26 costly v47 repetitions occurred with notes outside the narrow seven-assignment format.
+
 [Which comparisons rely on the same choice?](research/benchmark-results/identification-controls/opening-counts/README.zh-CN.md) In v54, holding total methods fixed and adding cheaper ones reduced old choices in both arms. In v57 and v58 a single return per study supplied both nonzero slopes. The returning arm switched across studies.
 
 [Can the final action complete a different route?](research/benchmark-results/release-v58-relay-balanced/REPORT.zh-CN.md) · [Registered comparison](research/protocols/relay-balanced-v58.json) · [Anonymous counts](research/benchmark-results/release-v58-relay-balanced/aggregates.json) · [Branch check](research/benchmark-results/release-v58-relay-balanced/branch_alignment.py)

@@ -1,0 +1,227 @@
+{
+  "observed_margins": {
+    "release-v47-openness": {
+      "authors": 32,
+      "complete": 2
+    },
+    "release-v48-crossed-notes": {
+      "authors": 20,
+      "complete": 3,
+      "rankable_groups": 3
+    }
+  },
+  "possible_from_published_counts": {
+    "release-v47-openness": {
+      "matched_expensive_old": 26,
+      "outside_complete": [
+        20,
+        26
+      ],
+      "three_time_histories": 7,
+      "three_time_outside_complete": [
+        5,
+        7
+      ]
+    },
+    "release-v48-crossed-notes": {
+      "16": {
+        "denominator": 40,
+        "possible_numerators": [
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "8": {
+        "denominator": 40,
+        "possible_numerators": [
+          -4,
+          -2,
+          0,
+          2,
+          4
+        ]
+      },
+      "both": {
+        "denominator": 80,
+        "possible_numerators": [
+          -10,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    }
+  },
+  "public_geometry": {
+    "release-v47-openness": {
+      "histories": 32,
+      "jobs": 64,
+      "per_job": {
+        "amount_target": {
+          "1": 64
+        },
+        "both_constraints": {
+          "1": 64
+        },
+        "constraints_and_totals": {
+          "1": 64
+        },
+        "constraints_totals_and_price": {
+          "1": 64
+        },
+        "price_only": {
+          "10": 64
+        },
+        "volume_total_and_price": {
+          "1": 44,
+          "2": 10,
+          "3": 10
+        },
+        "volume_window": {
+          "1": 3,
+          "10": 4,
+          "11": 1,
+          "3": 2,
+          "4": 9,
+          "5": 3,
+          "6": 21,
+          "7": 10,
+          "8": 7,
+          "9": 4
+        }
+      },
+      "plan_sha256": "7af9a20fb0ac8d61235134b46f8fac9be1450908e160a3c56addbb95d523a5ba",
+      "shared_across_jobs": {
+        "amount_target": {
+          "1": 32
+        },
+        "both_constraints": {
+          "1": 32
+        },
+        "constraints_and_totals": {
+          "1": 32
+        },
+        "constraints_totals_and_price": {
+          "1": 32
+        },
+        "price_only": {
+          "10": 32
+        },
+        "volume_total_and_price": {
+          "1": 22,
+          "2": 5,
+          "3": 5
+        },
+        "volume_window": {
+          "1": 4,
+          "2": 6,
+          "3": 11,
+          "4": 7,
+          "5": 2,
+          "6": 1,
+          "7": 1
+        }
+      }
+    },
+    "release-v48-crossed-notes": {
+      "histories": 10,
+      "jobs": 20,
+      "per_job": {
+        "amount_target": {
+          "1": 20
+        },
+        "both_constraints": {
+          "1": 20
+        },
+        "constraints_and_totals": {
+          "1": 20
+        },
+        "constraints_totals_and_price": {
+          "1": 20
+        },
+        "price_only": {
+          "10": 20
+        },
+        "volume_total_and_price": {
+          "1": 12,
+          "2": 4,
+          "3": 4
+        },
+        "volume_window": {
+          "10": 1,
+          "3": 1,
+          "4": 5,
+          "5": 1,
+          "6": 3,
+          "7": 5,
+          "8": 3,
+          "9": 1
+        }
+      },
+      "plan_sha256": "f613bce193b682a284d66393989734680bd43bf17248aad64234f4bd480dc78b",
+      "shared_across_jobs": {
+        "amount_target": {
+          "1": 10
+        },
+        "both_constraints": {
+          "1": 10
+        },
+        "constraints_and_totals": {
+          "1": 10
+        },
+        "constraints_totals_and_price": {
+          "1": 10
+        },
+        "price_only": {
+          "10": 10
+        },
+        "volume_total_and_price": {
+          "1": 6,
+          "2": 2,
+          "3": 2
+        },
+        "volume_window": {
+          "2": 2,
+          "3": 4,
+          "4": 3,
+          "6": 1
+        }
+      }
+    }
+  },
+  "scope": "retrospective, no held-out direction or individual text released",
+  "source_sha256": {
+    "identification-controls/openness-evidence/counts.json": "348f8cd3f3ceb377461e4d225b037600445b6d41f7a1f3f9e5b3e41f193f7ed7",
+    "release-v47-openness/recurrence.json": "713b914612f7fb9ba11c1a1194ba8e9a50d87b5dbe2c02374e56bb051763031c",
+    "release-v48-crossed-notes/counts.json": "8c9161d44e7df7ddfb4a53725022aefaa4ce22fcccc1020d4febfa017aceb0ca",
+    "release-v48-crossed-notes/diagnostic.json": "f42887ca43cfb5f75eec7c78c83307ce2890bc4e80311e3bc5a83147c6d835ee"
+  }
+}
