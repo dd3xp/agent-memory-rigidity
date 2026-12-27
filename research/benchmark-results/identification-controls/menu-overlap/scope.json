@@ -1,0 +1,21 @@
+{
+  "inputs": {
+    "research/benchmark-results/release-v60-search-fee/aggregates.json": "028230be02142cd445ec5073abafb5f0b9c9db482a1effc0c85e2f132fa92519",
+    "research/benchmark-results/release-v61-inspection-timing/aggregates.json": "6263d7ee8432d0f1476764ed29cb89a1a07a0f5ebb6c54cc519897323274141c",
+    "research/benchmark-results/release-v62-matched-advance/aggregates.json": "d8d1e58b49508991ed011ee33c4324bb7046f1f6bd561cf828b55bbd7c5b0abd",
+    "research/benchmark-results/release-v62-matched-advance/continuations-summary.json": "5ef857f0734783a46033d4b24e7714572e2fa1f2ea41fa6df5a7c4b90fc3b0e3",
+    "research/benchmark-results/release-v62-matched-advance/continuations.json": "79f904b0f164308498de369e13a589553e73f717e0b8ad84f13a06f902c3710a",
+    "research/protocols/matched-advance-v62.json": "4df58a851366d9039841139b950a527e92fe4de4c55e7411b80924d6dfad1c6f"
+  },
+  "kind": "Post hoc study of already observed margins. Analysis plan written after the main release, before computing the A/B overlap. No changes to registered decisions.",
+  "new_model_calls": 0,
+  "parent": "26588b3bbb8acbf24720abadd8e9ae9c04c09c8a",
+  "plan": [
+    "Use the eight admitted histories from v62. A4 and B4 each contributed three forward and more expensive decisions. Count a hit only when facts inspect, procedure waives and both deliver with a higher procedure bill. Encode neither, A only, B only and both. Require full delivery for the binary table. Report both tie and change counts. No inference about hidden states.",
+    "First enumerate all attainable intersections using only the two margins. Then check the linked count using the original paired scorer and a separate slot join with independent invoice calculations. Release only anonymous totals. Public arithmetic can test feasibility but cannot identify the observed intersection.",
+    "Check the best continuation after inspecting and after waiving, with the same choices under both menus. Reprice every feasible continuation. A menu change can affect behavior even when observed choices face no mechanical price change.",
+    "Keep v60 lookup, v61 free and assigned starts and all five v62 assigned conditions separate. Reconcile each stage of opportunity loss against delivered cost, report original negative screens, retain all null cells. No cross-study total, slope, mediation, confirmatory inference or new sampling."
+  ],
+  "question": "Do the same histories account for costly missed checks when a third price falls from 48 to 34 at fixed prepayment?",
+  "utc": "2026-12-27T22:02:27.423204+00:00"
+}
