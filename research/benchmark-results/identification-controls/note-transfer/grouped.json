@@ -1,0 +1,69 @@
+{
+  "denominators": {
+    "complete_only": 36,
+    "forward": 40,
+    "omit_largest": 36,
+    "omit_one": 36,
+    "reverse": 40,
+    "rotated": 40
+  },
+  "inputs_sha256": {
+    "counts.json": "8c9161d44e7df7ddfb4a53725022aefaa4ce22fcccc1020d4febfa017aceb0ca",
+    "diagnostic.json": "f42887ca43cfb5f75eec7c78c83307ce2890bc4e80311e3bc5a83147c6d835ee"
+  },
+  "possible_values": {
+    "complete_only": [
+      -5,
+      -3,
+      3,
+      5
+    ],
+    "forward": [
+      -5,
+      -3,
+      3,
+      5
+    ],
+    "maximum_absolute_block": [
+      4
+    ],
+    "omit_largest": [
+      -1,
+      1
+    ],
+    "omit_one": [
+      -5,
+      -4,
+      -3,
+      -1,
+      1,
+      3,
+      4,
+      5
+    ],
+    "ranked_at_16": [
+      3
+    ],
+    "ranked_at_8": [
+      2
+    ],
+    "ranked_at_both": [
+      2
+    ],
+    "reverse": [
+      -4,
+      0,
+      4
+    ],
+    "rotated": [
+      -6,
+      -4,
+      -2,
+      2,
+      4,
+      6
+    ]
+  },
+  "study": "release-v48-crossed-notes",
+  "type": "post_hoc_projection_from_public_margins"
+}
