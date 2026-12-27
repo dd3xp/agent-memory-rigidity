@@ -1,0 +1,98 @@
+{
+  "model_calls": 0,
+  "profiles": [
+    {
+      "max_additions_no_new_two_edit": 5,
+      "min_two_edit_additions_for_ten": 3,
+      "profile": [
+        -3,
+        -1,
+        0,
+        1,
+        1
+      ],
+      "tariff_count": 6
+    },
+    {
+      "max_additions_no_new_two_edit": 4,
+      "min_two_edit_additions_for_ten": 3,
+      "profile": [
+        -2,
+        -2,
+        0,
+        1,
+        1
+      ],
+      "tariff_count": 6
+    },
+    {
+      "max_additions_no_new_two_edit": 3,
+      "min_two_edit_additions_for_ten": 4,
+      "profile": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "tariff_count": 5
+    },
+    {
+      "max_additions_no_new_two_edit": 7,
+      "min_two_edit_additions_for_ten": 2,
+      "profile": [
+        -2,
+        -1,
+        0,
+        2,
+        1
+      ],
+      "tariff_count": 6
+    },
+    {
+      "max_additions_no_new_two_edit": 4,
+      "min_two_edit_additions_for_ten": 3,
+      "profile": [
+        -1,
+        -1,
+        0,
+        1,
+        3
+      ],
+      "tariff_count": 4
+    },
+    {
+      "max_additions_no_new_two_edit": 6,
+      "min_two_edit_additions_for_ten": 2,
+      "profile": [
+        -1,
+        -1,
+        0,
+        2,
+        2
+      ],
+      "tariff_count": 5
+    },
+    {
+      "max_additions_no_new_two_edit": 1,
+      "min_two_edit_additions_for_ten": 5,
+      "profile": [
+        -1,
+        -1,
+        0,
+        3,
+        1
+      ],
+      "tariff_count": 6
+    }
+  ],
+  "prototype_profile": [
+    -2,
+    -1,
+    0,
+    1,
+    2
+  ],
+  "relaxation_only": true,
+  "tariff_count": 38
+}
