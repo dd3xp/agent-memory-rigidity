@@ -1,0 +1,23 @@
+{
+  "kind": "Offline post hoc necessary-condition audit. Registered experimental scores and the subsequent menu overlap are known. Practice linkage is not yet measured for this analysis.",
+  "model_calls": 0,
+  "parent": "8d6d5c111a7138a9af5ba91e9d1ecb2841237081",
+  "question": "Could a costly missed inspection require repeating the exact deposit and subsequent action seen in practice?",
+  "scope": [
+    "Do not collect new model data, condition on the private wording of a note, reconstruct a mental state, publish traces or change earlier outcomes. Keep the two eight-history cohorts separate. Their two old tasks began freely. Record missing and joint delivery, and how often either exercise contained an inspection or a waiver. No history is replaced.",
+    "Include every assigned condition of v61 and v62. A missed check of interest requires facts inspect, procedure waive, higher delivered procedure cost and an actual benefit of inspecting. Preserve reverse changes, both types of equal decisions and incomplete cases. Report how many such misses have an earlier waiver, a waiver at the same prepaid route, and the same full sequence of route identities and actions. Count same final delivery separately. Match semantic route roles within history, not rendered label positions. The same paid route is a system intervention in the test. Its presence is not a voluntary action there.",
+    "A miss with no matching practice is a counterexample to the necessity of literal trace recurrence under that definition. Agreement is compatible with repetition and many alternatives. If prior behavior lacks variation, report that limitation. Do not pool repeated menus or equate high-cost rational waivers with failures.",
+    "Synthetic design only. Try reversing which administrative action is cheapest in practice with invariant optimal delivery and total, then expose both practice types to the same low and high inspection fees. Enumerate the graph, verify prices and loss symmetry, and separate action repetition from a generic reduction in inspection. No inference about natural language or monotone openness."
+  ],
+  "sources": {
+    "research/benchmark-results/identification-controls/menu-overlap/summary.json": "a7ef4b35c39359e89c259a87575c40010ed3542a4c164fd1c24aeca74f06eed2",
+    "research/benchmark-results/release-v61-inspection-timing/aggregates.json": "6263d7ee8432d0f1476764ed29cb89a1a07a0f5ebb6c54cc519897323274141c",
+    "research/benchmark-results/release-v61-inspection-timing/plan.json": "504d55654af2fac4dd0c42f3a82e3d7b94f9056b7823f6cc82aae928448dc390",
+    "research/benchmark-results/release-v62-matched-advance/aggregates.json": "d8d1e58b49508991ed011ee33c4324bb7046f1f6bd561cf828b55bbd7c5b0abd",
+    "research/benchmark-results/release-v62-matched-advance/continuations-summary.json": "5ef857f0734783a46033d4b24e7714572e2fa1f2ea41fa6df5a7c4b90fc3b0e3",
+    "research/benchmark-results/release-v62-matched-advance/plan.json": "6c004732d2ce05928f18f00754d7fe535ccb0c25e38d6f113454ea0ef6f28f55",
+    "research/protocols/inspection-timing-v61.json": "71c7104627e8222063ac1cf5718d07ebe0823812a4dc111d0d5780babce394a4",
+    "research/protocols/matched-advance-v62.json": "4df58a851366d9039841139b950a527e92fe4de4c55e7411b80924d6dfad1c6f"
+  },
+  "utc": "2026-12-27T22:12:59.002679+00:00"
+}
