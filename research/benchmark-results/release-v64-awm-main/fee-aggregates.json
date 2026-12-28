@@ -1,0 +1,169 @@
+{
+  "aggregate": {
+    "all_delivered": true,
+    "cells": {
+      "high0": {
+        "bill": -8,
+        "dispatch_loss": 0,
+        "facts_bundle": 6,
+        "facts_delivered": 8,
+        "facts_paid": 552,
+        "facts_review": 2,
+        "higher": 0,
+        "joint": 8,
+        "lower": 2,
+        "net": 2,
+        "note_bundle": 8,
+        "note_delivered": 8,
+        "note_paid": 544,
+        "note_review": 0,
+        "service_loss": -8,
+        "to_bundle": 2,
+        "to_review": 0
+      },
+      "high2": {
+        "bill": 12,
+        "dispatch_loss": 12,
+        "facts_bundle": 7,
+        "facts_delivered": 8,
+        "facts_paid": 580,
+        "facts_review": 1,
+        "higher": 2,
+        "joint": 8,
+        "lower": 1,
+        "net": 0,
+        "note_bundle": 7,
+        "note_delivered": 8,
+        "note_paid": 592,
+        "note_review": 1,
+        "service_loss": 0,
+        "to_bundle": 1,
+        "to_review": 1
+      },
+      "low0": {
+        "bill": 0,
+        "dispatch_loss": 0,
+        "facts_bundle": 0,
+        "facts_delivered": 8,
+        "facts_paid": 512,
+        "facts_review": 8,
+        "higher": 0,
+        "joint": 8,
+        "lower": 0,
+        "net": 0,
+        "note_bundle": 0,
+        "note_delivered": 8,
+        "note_paid": 512,
+        "note_review": 8,
+        "service_loss": 0,
+        "to_bundle": 0,
+        "to_review": 0
+      },
+      "low1": {
+        "bill": -4,
+        "dispatch_loss": 0,
+        "facts_bundle": 1,
+        "facts_delivered": 8,
+        "facts_paid": 532,
+        "facts_review": 7,
+        "higher": 0,
+        "joint": 8,
+        "lower": 1,
+        "net": -1,
+        "note_bundle": 0,
+        "note_delivered": 8,
+        "note_paid": 528,
+        "note_review": 8,
+        "service_loss": -4,
+        "to_bundle": 0,
+        "to_review": 1
+      },
+      "low2": {
+        "bill": -4,
+        "dispatch_loss": 0,
+        "facts_bundle": 1,
+        "facts_delivered": 8,
+        "facts_paid": 548,
+        "facts_review": 7,
+        "higher": 0,
+        "joint": 8,
+        "lower": 1,
+        "net": -1,
+        "note_bundle": 0,
+        "note_delivered": 8,
+        "note_paid": 544,
+        "note_review": 8,
+        "service_loss": -4,
+        "to_bundle": 0,
+        "to_review": 1
+      }
+    },
+    "contrasts": {
+      "D0-D1": 1,
+      "D0-D2": 1,
+      "D1-D2": 0
+    },
+    "descriptive_screen": false,
+    "localized": 0,
+    "notes": 8,
+    "practice_delivered": 16,
+    "twice_bundle": 8,
+    "writers": 8
+  },
+  "boundary": {
+    "decision_states_per_arm": 3,
+    "five_menu_groups": 48,
+    "histories": 8
+  },
+  "model": "gemini-3.5-flash-lite",
+  "reference": {
+    "assignments": 1679616,
+    "available": true,
+    "localized": 0,
+    "observed": {
+      "D0-D1": 1,
+      "D0-D2": 1,
+      "D1-D2": 0,
+      "second_difference": 1,
+      "twice_zero_vs_paid": 2
+    },
+    "omit_one_ranges": {
+      "D0-D1": [
+        0,
+        1
+      ],
+      "D0-D2": [
+        0,
+        1
+      ],
+      "D1-D2": [
+        0,
+        0
+      ],
+      "second_difference": [
+        0,
+        1
+      ],
+      "twice_zero_vs_paid": [
+        0,
+        2
+      ]
+    },
+    "reference_counts": {
+      "second_difference": {
+        "at_least": 1119744,
+        "support": 2,
+        "tied": 1119744
+      },
+      "twice_zero_vs_paid": {
+        "at_least": 559872,
+        "support": 2,
+        "tied": 559872
+      }
+    },
+    "screen": false,
+    "screen_assignments": 0
+  },
+  "study": "release-v64-awm-main",
+  "synthetic": false
+}
