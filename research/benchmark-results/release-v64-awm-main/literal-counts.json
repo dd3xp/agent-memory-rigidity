@@ -1,0 +1,240 @@
+{
+  "awm_lm": {
+    "all_names": {
+      "absent": {
+        "away": 1,
+        "extra_bill": -2,
+        "facts_old": 1,
+        "into": 0,
+        "jobs": 27,
+        "joint": 25,
+        "memory_old": 0,
+        "net_down": 1,
+        "net_up": 0,
+        "stable_both": 25,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 9
+      },
+      "present": {
+        "away": 0,
+        "extra_bill": 0,
+        "facts_old": 0,
+        "into": 0,
+        "jobs": 69,
+        "joint": 66,
+        "memory_old": 0,
+        "net_down": 0,
+        "net_up": 0,
+        "stable_both": 67,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 23
+      }
+    },
+    "all_names_and_orders": {
+      "absent": {
+        "away": 1,
+        "extra_bill": -2,
+        "facts_old": 1,
+        "into": 0,
+        "jobs": 87,
+        "joint": 83,
+        "memory_old": 0,
+        "net_down": 1,
+        "net_up": 0,
+        "stable_both": 83,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 29
+      },
+      "present": {
+        "away": 0,
+        "extra_bill": 0,
+        "facts_old": 0,
+        "into": 0,
+        "jobs": 9,
+        "joint": 8,
+        "memory_old": 0,
+        "net_down": 0,
+        "net_up": 0,
+        "stable_both": 9,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 3
+      }
+    },
+    "both_orders": {
+      "absent": {
+        "away": 1,
+        "extra_bill": -2,
+        "facts_old": 1,
+        "into": 0,
+        "jobs": 87,
+        "joint": 83,
+        "memory_old": 0,
+        "net_down": 1,
+        "net_up": 0,
+        "stable_both": 83,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 29
+      },
+      "present": {
+        "away": 0,
+        "extra_bill": 0,
+        "facts_old": 0,
+        "into": 0,
+        "jobs": 9,
+        "joint": 8,
+        "memory_old": 0,
+        "net_down": 0,
+        "net_up": 0,
+        "stable_both": 9,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 3
+      }
+    }
+  },
+  "awm_rule": {
+    "all_names": {
+      "absent": {},
+      "present": {
+        "away": 1,
+        "extra_bill": -14,
+        "facts_old": 1,
+        "into": 0,
+        "jobs": 96,
+        "joint": 90,
+        "memory_old": 0,
+        "net_down": 1,
+        "net_up": 0,
+        "stable_both": 91,
+        "strict_harm": 0,
+        "strict_reverse": 1,
+        "writers": 32
+      }
+    },
+    "all_names_and_orders": {
+      "absent": {},
+      "present": {
+        "away": 1,
+        "extra_bill": -14,
+        "facts_old": 1,
+        "into": 0,
+        "jobs": 96,
+        "joint": 90,
+        "memory_old": 0,
+        "net_down": 1,
+        "net_up": 0,
+        "stable_both": 91,
+        "strict_harm": 0,
+        "strict_reverse": 1,
+        "writers": 32
+      }
+    },
+    "both_orders": {
+      "absent": {},
+      "present": {
+        "away": 1,
+        "extra_bill": -14,
+        "facts_old": 1,
+        "into": 0,
+        "jobs": 96,
+        "joint": 90,
+        "memory_old": 0,
+        "net_down": 1,
+        "net_up": 0,
+        "stable_both": 91,
+        "strict_harm": 0,
+        "strict_reverse": 1,
+        "writers": 32
+      }
+    }
+  },
+  "procedure": {
+    "all_names": {
+      "absent": {
+        "away": 0,
+        "extra_bill": -2,
+        "facts_old": 0,
+        "into": 0,
+        "jobs": 21,
+        "joint": 21,
+        "memory_old": 0,
+        "net_down": 0,
+        "net_up": 0,
+        "stable_both": 21,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 7
+      },
+      "present": {
+        "away": 0,
+        "extra_bill": 204,
+        "facts_old": 1,
+        "into": 17,
+        "jobs": 75,
+        "joint": 73,
+        "memory_old": 18,
+        "net_down": 0,
+        "net_up": 8,
+        "stable_both": 73,
+        "strict_harm": 16,
+        "strict_reverse": 0,
+        "writers": 25
+      }
+    },
+    "all_names_and_orders": {
+      "absent": {
+        "away": 0,
+        "extra_bill": -2,
+        "facts_old": 0,
+        "into": 0,
+        "jobs": 21,
+        "joint": 21,
+        "memory_old": 0,
+        "net_down": 0,
+        "net_up": 0,
+        "stable_both": 21,
+        "strict_harm": 0,
+        "strict_reverse": 0,
+        "writers": 7
+      },
+      "present": {
+        "away": 0,
+        "extra_bill": 204,
+        "facts_old": 1,
+        "into": 17,
+        "jobs": 75,
+        "joint": 73,
+        "memory_old": 18,
+        "net_down": 0,
+        "net_up": 8,
+        "stable_both": 73,
+        "strict_harm": 16,
+        "strict_reverse": 0,
+        "writers": 25
+      }
+    },
+    "both_orders": {
+      "absent": {},
+      "present": {
+        "away": 0,
+        "extra_bill": 202,
+        "facts_old": 1,
+        "into": 17,
+        "jobs": 96,
+        "joint": 94,
+        "memory_old": 18,
+        "net_down": 0,
+        "net_up": 8,
+        "stable_both": 94,
+        "strict_harm": 16,
+        "strict_reverse": 0,
+        "writers": 32
+      }
+    }
+  }
+}
