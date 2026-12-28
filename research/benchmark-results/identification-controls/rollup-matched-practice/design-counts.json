@@ -1,0 +1,46 @@
+{
+  "controls": {
+    "blind_anchor_matches": 256,
+    "practice_tables": 1024,
+    "signature_checks": 3072
+  },
+  "layouts": 4,
+  "model_calls": 0,
+  "old_plan_checks": 131072,
+  "policies": {
+    "blind_anchor": {
+      "bill": 86016,
+      "changed_overpaid": 1536,
+      "forced": 1024,
+      "forced_miss": 0,
+      "multi": 3072,
+      "overpaid": 1536,
+      "stable_overpaid": 0
+    },
+    "letters": {
+      "bill": 86016,
+      "changed_overpaid": 768,
+      "forced": 1024,
+      "forced_miss": 512,
+      "multi": 3072,
+      "overpaid": 1536,
+      "stable_overpaid": 768
+    },
+    "rows": {
+      "bill": 86016,
+      "changed_overpaid": 768,
+      "forced": 1024,
+      "forced_miss": 512,
+      "multi": 3072,
+      "overpaid": 1536,
+      "stable_overpaid": 768
+    }
+  },
+  "presence_only": {
+    "bill_gap": 1152,
+    "forced_or_stable_identical": 160,
+    "joint_delivery": 256,
+    "repriced_multi_to_old": 96
+  },
+  "sheets": 32
+}
