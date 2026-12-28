@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "both_prices_best": 6,
+    "comparable_practice_histories_floor": 30,
+    "loss35": 16,
+    "minimum_distinct_sheets": 2,
+    "practices_complete31": 31,
+    "procedure_best": 12,
+    "procedure_best_all_three_histories": 1,
+    "procedure_best_histories": 5,
+    "repriced_both_best": 10,
+    "same_period_within31": 4,
+    "same_practice": 13,
+    "widths": {
+      "16": {
+        "available31": 32,
+        "both_prices_best": 2,
+        "both_prices_best31_floor": 29,
+        "loss35": 6,
+        "procedure_best": 5,
+        "repriced_both_best": 4,
+        "repriced_both_best31": 31,
+        "same_practice": 5
+      },
+      "2": {
+        "available31": 31,
+        "both_prices_best": 2,
+        "both_prices_best31_floor": 30,
+        "loss35": 5,
+        "procedure_best": 3,
+        "repriced_both_best": 3,
+        "repriced_both_best31": 31,
+        "same_practice": 4
+      },
+      "8": {
+        "available31": 32,
+        "both_prices_best": 2,
+        "both_prices_best31_floor": 30,
+        "loss35": 5,
+        "procedure_best": 4,
+        "repriced_both_best": 3,
+        "repriced_both_best31": 31,
+        "same_practice": 4
+      }
+    }
+  },
+  "design": {
+    "equal_fact_inputs_if_both_succeed": 192,
+    "matched_sheets": 32,
+    "single_solution_practice_tasks_per_lane": 64
+  },
+  "study": "v64-common-practice-lower-bounds"
+}
