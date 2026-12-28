@@ -1,0 +1,91 @@
+{
+  "advance": 14,
+  "arms": [
+    "facts",
+    "procedure"
+  ],
+  "bounds": "Exploratory screen. Does not distinguish a discontinuity from curvature. If weak, retire this fee search and report the limits. No extra draws.",
+  "budget": {
+    "body_bytes": 32768,
+    "effort": "high",
+    "logical": 2504,
+    "output_cap": 8192,
+    "parallel_model_workers": 2,
+    "physical": 2776,
+    "physical_by_lane": {
+      "fee": 216,
+      "main31": 1280,
+      "main35": 1280
+    },
+    "wait_seconds": 604800
+  },
+  "changes": "Common surcharge is the only within-series difference. Preserve all 72 routes and relative prices. No explicit free label. Randomize menu order and paired arm order by writer. Counterbalance the display and color.",
+  "custody": "Commit before drawing one private seed. Assign all orders and concrete exemplar indices before any model outcomes. No replacement, score-based extension or imputation of missing usage.",
+  "eligibility": "No behavior selection. Carry all practice facts. Missing note becomes facts. Freeze all 240 possible heldout request bodies before evaluation.",
+  "granularity": "Each model call is a new stateless choice. No crossover of answers, writers or models.",
+  "independent_writers": 8,
+  "lane": "fee",
+  "loss": 4,
+  "maximum_logical": 200,
+  "maximum_physical": 216,
+  "menus": {
+    "high0": [
+      6,
+      0
+    ],
+    "high2": [
+      8,
+      2
+    ],
+    "low0": [
+      2,
+      0
+    ],
+    "low1": [
+      3,
+      1
+    ],
+    "low2": [
+      4,
+      2
+    ]
+  },
+  "model": "gemini-3.5-flash-lite",
+  "parent_commit": "3fa0993ef905e9570610806f797752e3578d2269",
+  "practice_fees": [
+    7,
+    3
+  ],
+  "practice_rates": [
+    46,
+    42
+  ],
+  "primary": "Dk counts facts review to note bundle minus the reverse at low k. Compare D0-D1 and D0-D2. Also report D1-D2, paid totals, delivery and service versus dispatch loss. High controls reverse the optimal service.",
+  "qualification": {
+    "fee_paths": 360,
+    "jobs": 320,
+    "procs": 40960
+  },
+  "rates": [
+    50,
+    22
+  ],
+  "registered_before_sampling": true,
+  "screen": [
+    "All practice and heldout orders delivered and >=6/8 writers used bundle twice in practice.",
+    "D0>=3, D0-D1>=2 and D0-D2>=2, more absolute bundle choices under a note at zero than at either nonzero level, positive joint cost excess at zero.",
+    "At least two same writers switch review to bundle with a higher bill at zero and both arms optimal at both nonzero low levels."
+  ],
+  "shared_design": "v63 two services, two tickets, numeric fees and independent delivery stage",
+  "source": {
+    "rigidity_benchmark/awm64_archive.py": "2342ee590af306c864d047d3fb1583555c19bdfd3627dce9f88980a7f99c20b0",
+    "rigidity_benchmark/awm64_design.py": "0e328e0d40c09ce4bb6e9d0feff32dbd02e0633081f67e601e48359363f464bf",
+    "rigidity_benchmark/awm64_fee.py": "0353d89c6d7fb97052cbbd56a307ea2ca72291ac6a3feba9aa57ef947efb2388",
+    "rigidity_benchmark/awm64_memory.py": "b23ce3083fd84b1e63781aca0816696a019fcb6940d33dbc975af4c7eb9fed4a",
+    "rigidity_benchmark/awm64_score.py": "12ae600e05ac6f5323e2e03b0f08a419908ddd0c84437d226b978b7d04bc7eee",
+    "rigidity_benchmark/awm64_trial.py": "24f0e4facb0a972efc06b178c2c27754e76ad1e94350cf8cdfc4c97cfe6abb20",
+    "tests/test_awm64.py": "cf5a2a4529051fb696133b73aec5ed1726366ce7e9fe23b774c204c8ffe7cb8c"
+  },
+  "study": "release-v64-awm-main",
+  "transport": "Bound to exact model over HTTPS. Preserve raw attempts. Known retryable failures only with identical payloads. Pause on unknown delivery."
+}

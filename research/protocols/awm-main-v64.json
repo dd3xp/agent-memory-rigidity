@@ -1,0 +1,71 @@
+{
+  "arms": [
+    "facts",
+    "procedure",
+    "awm_lm",
+    "awm_rule"
+  ],
+  "budget": {
+    "body_bytes": 32768,
+    "effort": "high",
+    "logical": 2504,
+    "output_cap": 8192,
+    "parallel_model_workers": 2,
+    "physical": 2776,
+    "physical_by_lane": {
+      "fee": 216,
+      "main31": 1280,
+      "main35": 1280
+    },
+    "wait_seconds": 604800
+  },
+  "custody": "Commit before drawing one private seed. Assign all orders and concrete exemplar indices before any model outcomes. No replacement, score-based extension or imputation of missing usage.",
+  "granularity": "Each model call is a new stateless choice. No crossover of answers, writers or models.",
+  "histories_per_model": 32,
+  "implementation": [
+    "Rebuild v47 jobs, fees, stream labels, permutations, per-writer order and same two practice opportunities. Reuse no responses. Independent newly generated histories per model.",
+    "All arms receive the same job, action grammar and practice facts. Procedure is the v47 writer after two attempts. Each AWM variant uses successful practice trajectories only.",
+    "Offline LM induces reusable goal and state/action workflows using placeholders, no private reasoning. Both text writers have a 160 word and 2048 byte bound. LM budget counts structured compact JSON bytes.",
+    "Offline rule deduplication by action name sequence and template reduces to one uniform successful concrete demonstration in this interface. No summarizer or retrieval. Keep actual input lengths.",
+    "Shuffle two writes independently of arm order. Evaluate after freezing the full request set per lane. Every missing artifact falls back to facts, retaining assignment. Skip LM induction only if no successful history.",
+    "One 3.5 practice history including writing precedes the independent fee lane, which precedes the remaining 3.5 acquisition. 3.1 runs concurrently. Compare arms within each model."
+  ],
+  "induction_per_history_max": 2,
+  "jobs_per_model": 256,
+  "joint_arms": 4,
+  "lanes": {
+    "main31": "gemini-3.1-flash-lite",
+    "main35": "gemini-3.5-flash-lite"
+  },
+  "logical_per_model": 1152,
+  "old_plan": "research/benchmark-results/release-v47-openness/plan.json",
+  "old_plan_sha256": "7af9a20fb0ac8d61235134b46f8fac9be1450908e160a3c56addbb95d523a5ba",
+  "parent_commit": "3fa0993ef905e9570610806f797752e3578d2269",
+  "practice_per_history": 2,
+  "precedent": "Wang et al. Agent Workflow Memory, arXiv:2409.07429v1 sections 2-3 and Appendix B",
+  "primary": "For each model and memory versus facts, report net excess of selecting the old expensive plan on all 96 repriced multi-solution jobs with writer-level direction counts, all 32 assigned. Report both discordance directions.",
+  "qualification": {
+    "fee_paths": 360,
+    "jobs": 320,
+    "procs": 40960
+  },
+  "registered_before_sampling": true,
+  "secondary": [
+    "Joint deliveries, signed bill gap and each direction of optimal-to-old switching. Count non-deliveries and failed attempts separately.",
+    "Stable versus changed in each width. Width 1 is forced. Present v47 wide-minus-two writer interactions as exploratory two-sided sign checks, no family-level discovery claim.",
+    "Joint artifact availability and original v47 eligible subset as sensitivity. Successful-only traces and unequal exposure lengths preclude a pure format or architecture claim."
+  ],
+  "source": {
+    "rigidity_benchmark/awm64_archive.py": "2342ee590af306c864d047d3fb1583555c19bdfd3627dce9f88980a7f99c20b0",
+    "rigidity_benchmark/awm64_design.py": "0e328e0d40c09ce4bb6e9d0feff32dbd02e0633081f67e601e48359363f464bf",
+    "rigidity_benchmark/awm64_fee.py": "0353d89c6d7fb97052cbbd56a307ea2ca72291ac6a3feba9aa57ef947efb2388",
+    "rigidity_benchmark/awm64_memory.py": "b23ce3083fd84b1e63781aca0816696a019fcb6940d33dbc975af4c7eb9fed4a",
+    "rigidity_benchmark/awm64_score.py": "12ae600e05ac6f5323e2e03b0f08a419908ddd0c84437d226b978b7d04bc7eee",
+    "rigidity_benchmark/awm64_trial.py": "24f0e4facb0a972efc06b178c2c27754e76ad1e94350cf8cdfc4c97cfe6abb20",
+    "tests/test_awm64.py": "cf5a2a4529051fb696133b73aec5ed1726366ce7e9fe23b774c204c8ffe7cb8c"
+  },
+  "stop": "Fixed panel. No independent-task inference from repeated cells. No retraining on new decisions.",
+  "study": "release-v64-awm-main",
+  "transport": "Bound to exact model over HTTPS. Preserve raw attempts. Known retryable failures only with identical payloads. Pause on unknown delivery.",
+  "trials_per_model": 1024
+}
