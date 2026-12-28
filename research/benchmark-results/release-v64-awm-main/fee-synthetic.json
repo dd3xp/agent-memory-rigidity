@@ -1,0 +1,53 @@
+{
+  "distinct_at_one_eighth": true,
+  "illustrative_label_reference": {
+    "assignments": 1679616,
+    "localized": 8,
+    "observed": {
+      "D0-D1": 8,
+      "D0-D2": 8,
+      "D1-D2": 0,
+      "second_difference": 8,
+      "twice_zero_vs_paid": 16
+    },
+    "omit_one_ranges": {
+      "D0-D1": [
+        7,
+        7
+      ],
+      "D0-D2": [
+        7,
+        7
+      ],
+      "D1-D2": [
+        0,
+        0
+      ],
+      "second_difference": [
+        7,
+        7
+      ],
+      "twice_zero_vs_paid": [
+        14,
+        14
+      ]
+    },
+    "reference_counts": {
+      "second_difference": {
+        "at_least": 65536,
+        "support": 9,
+        "tied": 65536
+      },
+      "twice_zero_vs_paid": {
+        "at_least": 256,
+        "support": 9,
+        "tied": 256
+      }
+    },
+    "screen": true,
+    "screen_assignments": 255232
+  },
+  "practice_settings_equal": 2,
+  "registered_menus_equal": 5,
+  "synthetic": true
+}
