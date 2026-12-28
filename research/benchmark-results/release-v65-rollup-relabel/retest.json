@@ -1,0 +1,504 @@
+{
+  "choices": {
+    "awm_rule": {
+      "original": {
+        "earlier": 0,
+        "earlier_only": 0,
+        "event": "alternative",
+        "later": 0,
+        "later_only": 0,
+        "possible_overlap": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "table": [
+          [
+            31,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "repriced": {
+        "earlier": 0,
+        "earlier_only": 0,
+        "event": "old",
+        "later": 0,
+        "later_only": 0,
+        "possible_overlap": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "table": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "facts": {
+      "original": {
+        "earlier": 0,
+        "earlier_only": 0,
+        "event": "alternative",
+        "later": 1,
+        "later_only": 1,
+        "possible_overlap": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "table": [
+          [
+            31,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "repriced": {
+        "earlier": 1,
+        "earlier_only": 1,
+        "event": "old",
+        "later": 0,
+        "later_only": 0,
+        "possible_overlap": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "table": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            30,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    "procedure": {
+      "original": {
+        "earlier": 0,
+        "earlier_only": 0,
+        "event": "alternative",
+        "later": 0,
+        "later_only": 0,
+        "possible_overlap": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "table": [
+          [
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "repriced": {
+        "earlier": 6,
+        "earlier_only": 0,
+        "event": "old",
+        "later": 11,
+        "later_only": 5,
+        "possible_overlap": [
+          0,
+          6
+        ],
+        "repeated": 6,
+        "table": [
+          [
+            6,
+            0,
+            0
+          ],
+          [
+            5,
+            21,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "contrasts": {
+    "awm_rule_vs_facts": {
+      "repeat_by_conflict": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          25,
+          2
+        ],
+        [
+          0,
+          0,
+          4,
+          1
+        ]
+      ],
+      "strict": {
+        "earlier": 0,
+        "earlier_only": 0,
+        "event": "harm",
+        "later": 0,
+        "later_only": 0,
+        "possible_overlap": [
+          0,
+          0
+        ],
+        "repeated": 0,
+        "table": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            26,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "procedure_vs_awm_rule": {
+      "repeat_by_conflict": [
+        [
+          5,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0
+        ]
+      ],
+      "strict": {
+        "earlier": 6,
+        "earlier_only": 0,
+        "event": "harm",
+        "later": 11,
+        "later_only": 5,
+        "possible_overlap": [
+          0,
+          6
+        ],
+        "repeated": 6,
+        "table": [
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            18,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "procedure_vs_facts": {
+      "repeat_by_conflict": [
+        [
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          0,
+          15,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "strict": {
+        "earlier": 5,
+        "earlier_only": 0,
+        "event": "harm",
+        "later": 11,
+        "later_only": 6,
+        "possible_overlap": [
+          0,
+          5
+        ],
+        "repeated": 5,
+        "table": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            19,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "histories": 32,
+  "repeated_inputs": 192,
+  "states": {
+    "choice": [
+      "old",
+      "alternative",
+      "miss"
+    ],
+    "conflict": [
+      "letter",
+      "row",
+      "tie",
+      "incomplete_delivery"
+    ],
+    "repeat": [
+      "both",
+      "earlier_only",
+      "later_only",
+      "neither",
+      "outside_or_miss"
+    ],
+    "strict": [
+      "harm",
+      "benefit",
+      "both_adjust",
+      "both_repeat",
+      "miss",
+      "outside"
+    ]
+  }
+}

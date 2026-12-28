@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## What changes when only the stream names change?
+
+[v65 results and limits](research/benchmark-results/release-v65-rollup-relabel/REPORT.zh-CN.md) · [Paired costs](research/benchmark-results/release-v65-rollup-relabel/bills.png) · [Aggregate tables](research/benchmark-results/release-v65-rollup-relabel/TABLES.zh-CN.md) · [Reproduction](research/benchmark-results/release-v65-rollup-relabel/reproduce.py)
+
+Gemini 3.5 Flash-Lite delivered all 256 two-solution orders with its own workflow. It chose the costly solution 30 times out of 128 when following the old letters would be expensive, and zero times out of 128 when it would be cheap. When the old letter and row pointed to different solutions, the counts were 14/64 for the letter alone pointing to the expensive solution and 0/64 for the row alone. All five earlier strict losses against facts recurred on the same orders. The 32 histories, each tested under eight settings, are the units of analysis. Stream names and tool keys still coincide, so the data cannot distinguish which one drove reuse.
+
 ## When the old plan still works but costs more
 
 [v64 matched results](research/benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v64-awm-main/main-outcomes.png) · [Aggregate counts](research/benchmark-results/release-v64-awm-main/main-aggregates.json) · [Methods](research/benchmark-results/release-v64-awm-main/README.zh-CN.md) · [Overlap across solution counts](research/benchmark-results/release-v64-awm-main/width-overlap.zh-CN.md)

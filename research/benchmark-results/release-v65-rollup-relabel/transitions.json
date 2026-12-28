@@ -1,0 +1,86 @@
+{
+  "awm_rule_vs_facts": {
+    "comparable_both": 27,
+    "conflicts_among_repeats": {
+      "incomplete_delivery": 0,
+      "letter": 0,
+      "row": 0,
+      "tie": 0
+    },
+    "destinations": {
+      "benefit": 0,
+      "both_adjust": 0,
+      "both_repeat": 0,
+      "harm": 0,
+      "miss": 0,
+      "outside": 0
+    },
+    "earlier_loss": 0,
+    "later_loss": 0,
+    "origins": {
+      "benefit": 0,
+      "both_adjust": 0,
+      "both_repeat": 0,
+      "harm": 0,
+      "miss": 0,
+      "outside": 0
+    },
+    "repeated": 0
+  },
+  "procedure_vs_awm_rule": {
+    "comparable_both": 29,
+    "conflicts_among_repeats": {
+      "incomplete_delivery": 1,
+      "letter": 5,
+      "row": 0,
+      "tie": 0
+    },
+    "destinations": {
+      "benefit": 0,
+      "both_adjust": 0,
+      "both_repeat": 0,
+      "harm": 6,
+      "miss": 0,
+      "outside": 0
+    },
+    "earlier_loss": 6,
+    "later_loss": 11,
+    "origins": {
+      "benefit": 0,
+      "both_adjust": 5,
+      "both_repeat": 0,
+      "harm": 6,
+      "miss": 0,
+      "outside": 0
+    },
+    "repeated": 6
+  },
+  "procedure_vs_facts": {
+    "comparable_both": 30,
+    "conflicts_among_repeats": {
+      "incomplete_delivery": 0,
+      "letter": 5,
+      "row": 0,
+      "tie": 0
+    },
+    "destinations": {
+      "benefit": 0,
+      "both_adjust": 0,
+      "both_repeat": 0,
+      "harm": 5,
+      "miss": 0,
+      "outside": 0
+    },
+    "earlier_loss": 5,
+    "later_loss": 11,
+    "origins": {
+      "benefit": 0,
+      "both_adjust": 5,
+      "both_repeat": 1,
+      "harm": 5,
+      "miss": 0,
+      "outside": 0
+    },
+    "repeated": 5
+  }
+}
