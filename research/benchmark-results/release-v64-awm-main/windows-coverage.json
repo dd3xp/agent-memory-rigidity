@@ -1,0 +1,188 @@
+{
+  "bounds": {
+    "observed": 9,
+    "unknown": 2,
+    "unopened": 1013,
+    "versus_facts": {
+      "awm_lm": {
+        "assigned": 96,
+        "available_from_old": 0,
+        "available_to_old": 0,
+        "complete_pairs": 0,
+        "coverage": {
+          "16": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          },
+          "2": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          },
+          "8": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          }
+        },
+        "net_bounds": [
+          -96,
+          95
+        ],
+        "registered_net": null,
+        "writer_direction_bounds": {
+          "minus": [
+            0,
+            32
+          ],
+          "plus": [
+            0,
+            32
+          ],
+          "tie": [
+            0,
+            32
+          ]
+        }
+      },
+      "awm_rule": {
+        "assigned": 96,
+        "available_from_old": 0,
+        "available_to_old": 0,
+        "complete_pairs": 0,
+        "coverage": {
+          "16": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          },
+          "2": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          },
+          "8": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          }
+        },
+        "net_bounds": [
+          -96,
+          95
+        ],
+        "registered_net": null,
+        "writer_direction_bounds": {
+          "minus": [
+            0,
+            32
+          ],
+          "plus": [
+            0,
+            32
+          ],
+          "tie": [
+            0,
+            32
+          ]
+        }
+      },
+      "procedure": {
+        "assigned": 96,
+        "available_from_old": 0,
+        "available_to_old": 0,
+        "complete_pairs": 0,
+        "coverage": {
+          "16": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          },
+          "2": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          },
+          "8": {
+            "changed_pairs": 0,
+            "stable_changed_quartets": 0
+          }
+        },
+        "net_bounds": [
+          -96,
+          96
+        ],
+        "registered_net": null,
+        "writer_direction_bounds": {
+          "minus": [
+            0,
+            32
+          ],
+          "plus": [
+            0,
+            32
+          ],
+          "tie": [
+            0,
+            32
+          ]
+        }
+      }
+    }
+  },
+  "interrupted": true,
+  "methods": {
+    "awm_lm": {
+      "changed": {
+        "assigned": 96,
+        "ceiling": 96,
+        "cross_period": 0,
+        "observed": 0,
+        "permanently_missing": 0,
+        "within_period": {}
+      },
+      "stable_and_changed": {
+        "assigned": 96,
+        "ceiling": 95,
+        "cross_period": 0,
+        "observed": 0,
+        "permanently_missing": 1,
+        "within_period": {}
+      }
+    },
+    "awm_rule": {
+      "changed": {
+        "assigned": 96,
+        "ceiling": 96,
+        "cross_period": 0,
+        "observed": 0,
+        "permanently_missing": 0,
+        "within_period": {}
+      },
+      "stable_and_changed": {
+        "assigned": 96,
+        "ceiling": 96,
+        "cross_period": 0,
+        "observed": 0,
+        "permanently_missing": 0,
+        "within_period": {}
+      }
+    },
+    "procedure": {
+      "changed": {
+        "assigned": 96,
+        "ceiling": 95,
+        "cross_period": 0,
+        "observed": 0,
+        "permanently_missing": 1,
+        "within_period": {}
+      },
+      "stable_and_changed": {
+        "assigned": 96,
+        "ceiling": 95,
+        "cross_period": 0,
+        "observed": 0,
+        "permanently_missing": 1,
+        "within_period": {}
+      }
+    }
+  },
+  "model": "gemini-3.1-flash-lite",
+  "period_counts": [
+    7,
+    2
+  ]
+}
