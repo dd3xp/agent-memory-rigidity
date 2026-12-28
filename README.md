@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## When the old plan still works but costs more
+
+[v64 matched results](research/benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v64-awm-main/main-outcomes.png) · [Aggregate counts](research/benchmark-results/release-v64-awm-main/main-aggregates.json) · [Methods](research/benchmark-results/release-v64-awm-main/README.zh-CN.md)
+
+On 96 repriced orders with alternatives, Gemini 3.5 Flash-Lite chose the costly old plan once with practice facts, 18 times with a self-written procedure, and zero times with either offline Agent Workflow Memory adaptation. The self-written procedure improved delivery from 94 to 96 but added 202 cost units across 94 jointly delivered orders. Its old-plan count was 6 out of 32 at each of 2, 8 and 16 feasible solutions. The original 3.1 branch was interrupted and has separate coverage accounting.
+
 ## When does an old workflow affect a decision?
 
 [Practice reversal and paired bills](research/benchmark-results/release-v63-practice-reversal/REPORT.zh-CN.md) · [What the agent saw](research/benchmark-results/release-v63-practice-reversal/VISIBILITY.zh-CN.md) · [Figure](research/benchmark-results/release-v63-practice-reversal/outcomes.png)

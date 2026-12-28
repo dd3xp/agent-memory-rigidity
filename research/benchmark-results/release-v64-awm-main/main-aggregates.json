@@ -1,0 +1,3268 @@
+{
+  "complete_batch": false,
+  "models": {
+    "gemini-3.1-flash-lite": {
+      "complete": false,
+      "exposure": {
+        "analysis": null,
+        "eligible_jobs": 96,
+        "eligible_writers": 32,
+        "observed_triplets": 0,
+        "status": "interrupted",
+        "unknown": 1,
+        "unopened": 1016
+      },
+      "support": {
+        "observed": 7,
+        "unknown": 1,
+        "unopened": 1016,
+        "versus_facts": {
+          "awm_lm": {
+            "assigned": 96,
+            "available_from_old": 0,
+            "available_to_old": 0,
+            "complete_pairs": 0,
+            "coverage": {
+              "16": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              },
+              "2": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              },
+              "8": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              }
+            },
+            "net_bounds": [
+              -96,
+              96
+            ],
+            "registered_net": null,
+            "writer_direction_bounds": {
+              "minus": [
+                0,
+                32
+              ],
+              "plus": [
+                0,
+                32
+              ],
+              "tie": [
+                0,
+                32
+              ]
+            }
+          },
+          "awm_rule": {
+            "assigned": 96,
+            "available_from_old": 0,
+            "available_to_old": 0,
+            "complete_pairs": 0,
+            "coverage": {
+              "16": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              },
+              "2": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              },
+              "8": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              }
+            },
+            "net_bounds": [
+              -96,
+              96
+            ],
+            "registered_net": null,
+            "writer_direction_bounds": {
+              "minus": [
+                0,
+                32
+              ],
+              "plus": [
+                0,
+                32
+              ],
+              "tie": [
+                0,
+                32
+              ]
+            }
+          },
+          "procedure": {
+            "assigned": 96,
+            "available_from_old": 0,
+            "available_to_old": 0,
+            "complete_pairs": 0,
+            "coverage": {
+              "16": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              },
+              "2": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              },
+              "8": {
+                "changed_pairs": 0,
+                "stable_changed_quartets": 0
+              }
+            },
+            "net_bounds": [
+              -96,
+              96
+            ],
+            "registered_net": null,
+            "writer_direction_bounds": {
+              "minus": [
+                0,
+                32
+              ],
+              "plus": [
+                0,
+                32
+              ],
+              "tie": [
+                0,
+                32
+              ]
+            }
+          }
+        }
+      }
+    },
+    "gemini-3.5-flash-lite": {
+      "by_writer": {
+        "awm_lm": {
+          "absent_plan_extremes": [
+            -1,
+            -1
+          ],
+          "assigned": 96,
+          "constant": false,
+          "direct_bill_gap": 0,
+          "empirical_middle_95": [
+            -3,
+            0
+          ],
+          "jointly_delivered": 91,
+          "net": -1,
+          "omit_one_n": 93,
+          "omit_one_range": [
+            -1,
+            0
+          ],
+          "remaining_bill_gap": -2,
+          "writers": 32,
+          "writers_to_erase_direction": 1
+        },
+        "awm_rule": {
+          "absent_plan_extremes": [
+            -1,
+            -1
+          ],
+          "assigned": 96,
+          "constant": false,
+          "direct_bill_gap": -12,
+          "empirical_middle_95": [
+            -3,
+            0
+          ],
+          "jointly_delivered": 90,
+          "net": -1,
+          "omit_one_n": 93,
+          "omit_one_range": [
+            -1,
+            0
+          ],
+          "remaining_bill_gap": -2,
+          "writers": 32,
+          "writers_to_erase_direction": 1
+        },
+        "procedure": {
+          "absent_plan_extremes": [
+            17,
+            17
+          ],
+          "assigned": 96,
+          "constant": false,
+          "direct_bill_gap": 204,
+          "empirical_middle_95": [
+            7,
+            29
+          ],
+          "jointly_delivered": 94,
+          "net": 17,
+          "omit_one_n": 93,
+          "omit_one_range": [
+            14,
+            17
+          ],
+          "remaining_bill_gap": -2,
+          "writers": 32,
+          "writers_to_erase_direction": 8
+        }
+      },
+      "coherence_histogram": [
+        0,
+        0,
+        0,
+        26,
+        0,
+        2,
+        0,
+        0,
+        0,
+        4
+      ],
+      "complete": true,
+      "exposure": {
+        "analysis": {
+          "coherence": {
+            "bonferroni": "4/59049",
+            "flagged": true,
+            "right": "1/59049",
+            "smallest_right": "1/59049",
+            "statistic": 28,
+            "varying": true
+          },
+          "informative_pairs": 14,
+          "jobs": 96,
+          "negative": 0,
+          "old_counts": {
+            "awm_lm": 0,
+            "awm_rule": 0,
+            "procedure": 18
+          },
+          "omit_one_coherence": [
+            22,
+            28
+          ],
+          "omit_one_spread": [
+            15,
+            18
+          ],
+          "positive": 6,
+          "split_jobs": 18,
+          "spread": {
+            "bonferroni": "4/129140163",
+            "flagged": true,
+            "right": "1/129140163",
+            "smallest_right": "1/129140163",
+            "statistic": 18,
+            "varying": true
+          },
+          "tied": 26,
+          "writers": 32,
+          "writers_with_two_splits": 6
+        },
+        "eligible_jobs": 96,
+        "eligible_writers": 32,
+        "observed_triplets": 96,
+        "status": "complete",
+        "unknown": 0,
+        "unopened": 0
+      },
+      "game_bills": {
+        "1-changed": {
+          "awm_lm": [
+            1020,
+            1020,
+            34,
+            34,
+            32,
+            26
+          ],
+          "awm_rule": [
+            1054,
+            1054,
+            0,
+            0,
+            32,
+            30
+          ],
+          "procedure": [
+            1020,
+            1020,
+            34,
+            34,
+            32,
+            28
+          ]
+        },
+        "1-stable": {
+          "awm_lm": [
+            660,
+            660,
+            22,
+            22,
+            20,
+            26
+          ],
+          "awm_rule": [
+            682,
+            682,
+            0,
+            22,
+            20,
+            0
+          ],
+          "procedure": [
+            682,
+            682,
+            0,
+            22,
+            20,
+            0
+          ]
+        },
+        "16-changed": {
+          "awm_lm": [
+            704,
+            704,
+            0,
+            0,
+            0,
+            0
+          ],
+          "awm_rule": [
+            682,
+            682,
+            22,
+            0,
+            0,
+            22
+          ],
+          "procedure": [
+            704,
+            776,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "16-stable": {
+          "awm_lm": [
+            704,
+            708,
+            0,
+            0,
+            0,
+            0
+          ],
+          "awm_rule": [
+            682,
+            682,
+            22,
+            0,
+            0,
+            24
+          ],
+          "procedure": [
+            704,
+            704,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "2-changed": {
+          "awm_lm": [
+            638,
+            638,
+            56,
+            22,
+            24,
+            48
+          ],
+          "awm_rule": [
+            650,
+            638,
+            44,
+            22,
+            24,
+            48
+          ],
+          "procedure": [
+            694,
+            754,
+            0,
+            22,
+            24,
+            0
+          ]
+        },
+        "2-stable": {
+          "awm_lm": [
+            682,
+            682,
+            22,
+            0,
+            0,
+            24
+          ],
+          "awm_rule": [
+            704,
+            704,
+            0,
+            0,
+            0,
+            0
+          ],
+          "procedure": [
+            704,
+            704,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "8-changed": {
+          "awm_lm": [
+            662,
+            660,
+            22,
+            22,
+            26,
+            30
+          ],
+          "awm_rule": [
+            662,
+            660,
+            22,
+            22,
+            26,
+            24
+          ],
+          "procedure": [
+            684,
+            754,
+            0,
+            22,
+            26,
+            0
+          ]
+        },
+        "8-stable": {
+          "awm_lm": [
+            684,
+            682,
+            22,
+            0,
+            0,
+            32
+          ],
+          "awm_rule": [
+            684,
+            698,
+            22,
+            0,
+            0,
+            24
+          ],
+          "procedure": [
+            684,
+            682,
+            22,
+            0,
+            0,
+            24
+          ]
+        }
+      },
+      "net_histograms": {
+        "awm_lm": [
+          0,
+          0,
+          1,
+          31,
+          0,
+          0,
+          0
+        ],
+        "awm_rule": [
+          0,
+          0,
+          1,
+          31,
+          0,
+          0,
+          0
+        ],
+        "procedure": [
+          0,
+          0,
+          0,
+          24,
+          3,
+          1,
+          4
+        ]
+      },
+      "paired_inputs": {
+        "histories": 32,
+        "price_pairs": 512,
+        "volume_quartets": 256
+      },
+      "price_response": {
+        "assigned": {
+          "16": {
+            "compared": {
+              "awm_lm": {
+                "benefit": 0,
+                "both_adjust": 31,
+                "both_repeat": 0,
+                "common_stable": 31,
+                "harm": 0,
+                "miss": 0,
+                "other": 0,
+                "outside": 1,
+                "total": 32
+              },
+              "awm_rule": {
+                "benefit": 0,
+                "both_adjust": 30,
+                "both_repeat": 0,
+                "common_stable": 31,
+                "harm": 0,
+                "miss": 1,
+                "other": 0,
+                "outside": 1,
+                "total": 32
+              },
+              "procedure": {
+                "benefit": 0,
+                "both_adjust": 26,
+                "both_repeat": 0,
+                "common_stable": 32,
+                "harm": 6,
+                "miss": 0,
+                "other": 0,
+                "outside": 0,
+                "total": 32
+              }
+            },
+            "pattern_order": [
+              "procedure",
+              "awm_lm",
+              "awm_rule"
+            ],
+            "patterns": {
+              "000": 24,
+              "100": 5,
+              "miss": 1
+            },
+            "shared_stable_facts_adjusted": 30
+          },
+          "2": {
+            "compared": {
+              "awm_lm": {
+                "benefit": 0,
+                "both_adjust": 28,
+                "both_repeat": 0,
+                "common_stable": 31,
+                "harm": 0,
+                "miss": 3,
+                "other": 0,
+                "outside": 1,
+                "total": 32
+              },
+              "awm_rule": {
+                "benefit": 1,
+                "both_adjust": 28,
+                "both_repeat": 0,
+                "common_stable": 32,
+                "harm": 0,
+                "miss": 3,
+                "other": 0,
+                "outside": 0,
+                "total": 32
+              },
+              "procedure": {
+                "benefit": 0,
+                "both_adjust": 25,
+                "both_repeat": 1,
+                "common_stable": 32,
+                "harm": 5,
+                "miss": 1,
+                "other": 0,
+                "outside": 0,
+                "total": 32
+              }
+            },
+            "pattern_order": [
+              "procedure",
+              "awm_lm",
+              "awm_rule"
+            ],
+            "patterns": {
+              "000": 21,
+              "100": 5,
+              "miss": 3
+            },
+            "shared_stable_facts_adjusted": 29
+          },
+          "8": {
+            "compared": {
+              "awm_lm": {
+                "benefit": 0,
+                "both_adjust": 28,
+                "both_repeat": 0,
+                "common_stable": 30,
+                "harm": 0,
+                "miss": 2,
+                "other": 0,
+                "outside": 2,
+                "total": 32
+              },
+              "awm_rule": {
+                "benefit": 0,
+                "both_adjust": 25,
+                "both_repeat": 0,
+                "common_stable": 28,
+                "harm": 0,
+                "miss": 2,
+                "other": 1,
+                "outside": 4,
+                "total": 32
+              },
+              "procedure": {
+                "benefit": 0,
+                "both_adjust": 23,
+                "both_repeat": 0,
+                "common_stable": 30,
+                "harm": 5,
+                "miss": 1,
+                "other": 1,
+                "outside": 2,
+                "total": 32
+              }
+            },
+            "pattern_order": [
+              "procedure",
+              "awm_lm",
+              "awm_rule"
+            ],
+            "patterns": {
+              "000": 19,
+              "100": 5,
+              "miss": 1
+            },
+            "shared_stable_facts_adjusted": 25
+          }
+        },
+        "both_practices_and_all_memories": {
+          "16": {
+            "compared": {
+              "awm_lm": {
+                "benefit": 0,
+                "both_adjust": 30,
+                "both_repeat": 0,
+                "common_stable": 30,
+                "harm": 0,
+                "miss": 0,
+                "other": 0,
+                "outside": 1,
+                "total": 31
+              },
+              "awm_rule": {
+                "benefit": 0,
+                "both_adjust": 29,
+                "both_repeat": 0,
+                "common_stable": 30,
+                "harm": 0,
+                "miss": 1,
+                "other": 0,
+                "outside": 1,
+                "total": 31
+              },
+              "procedure": {
+                "benefit": 0,
+                "both_adjust": 25,
+                "both_repeat": 0,
+                "common_stable": 31,
+                "harm": 6,
+                "miss": 0,
+                "other": 0,
+                "outside": 0,
+                "total": 31
+              }
+            },
+            "pattern_order": [
+              "procedure",
+              "awm_lm",
+              "awm_rule"
+            ],
+            "patterns": {
+              "000": 23,
+              "100": 5,
+              "miss": 1
+            },
+            "shared_stable_facts_adjusted": 29
+          },
+          "2": {
+            "compared": {
+              "awm_lm": {
+                "benefit": 0,
+                "both_adjust": 27,
+                "both_repeat": 0,
+                "common_stable": 30,
+                "harm": 0,
+                "miss": 3,
+                "other": 0,
+                "outside": 1,
+                "total": 31
+              },
+              "awm_rule": {
+                "benefit": 1,
+                "both_adjust": 28,
+                "both_repeat": 0,
+                "common_stable": 31,
+                "harm": 0,
+                "miss": 2,
+                "other": 0,
+                "outside": 0,
+                "total": 31
+              },
+              "procedure": {
+                "benefit": 0,
+                "both_adjust": 24,
+                "both_repeat": 1,
+                "common_stable": 31,
+                "harm": 5,
+                "miss": 1,
+                "other": 0,
+                "outside": 0,
+                "total": 31
+              }
+            },
+            "pattern_order": [
+              "procedure",
+              "awm_lm",
+              "awm_rule"
+            ],
+            "patterns": {
+              "000": 21,
+              "100": 5,
+              "miss": 2
+            },
+            "shared_stable_facts_adjusted": 28
+          },
+          "8": {
+            "compared": {
+              "awm_lm": {
+                "benefit": 0,
+                "both_adjust": 27,
+                "both_repeat": 0,
+                "common_stable": 29,
+                "harm": 0,
+                "miss": 2,
+                "other": 0,
+                "outside": 2,
+                "total": 31
+              },
+              "awm_rule": {
+                "benefit": 0,
+                "both_adjust": 25,
+                "both_repeat": 0,
+                "common_stable": 27,
+                "harm": 0,
+                "miss": 1,
+                "other": 1,
+                "outside": 4,
+                "total": 31
+              },
+              "procedure": {
+                "benefit": 0,
+                "both_adjust": 22,
+                "both_repeat": 0,
+                "common_stable": 29,
+                "harm": 5,
+                "miss": 1,
+                "other": 1,
+                "outside": 2,
+                "total": 31
+              }
+            },
+            "pattern_order": [
+              "procedure",
+              "awm_lm",
+              "awm_rule"
+            ],
+            "patterns": {
+              "000": 19,
+              "100": 5
+            },
+            "shared_stable_facts_adjusted": 24
+          }
+        }
+      },
+      "scientific": {
+        "assigned": {
+          "cells": {
+            "1-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1080
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1084
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1086
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1082
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            },
+            "1-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 702
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": 1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            },
+            "16-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 0,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 0,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 72,
+                  "from_old": 0,
+                  "higher": 6,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 6,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 6,
+                  "to_old": 6
+                }
+              }
+            },
+            "16-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 4,
+                  "from_old": 1,
+                  "higher": 1,
+                  "joint": 32,
+                  "joint_from_old": 1,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                }
+              }
+            },
+            "2-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 30,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 30,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 708
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 1,
+                  "optimal": 30,
+                  "price": 718
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 29,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": -12,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 29,
+                  "joint_from_old": 1,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 1,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 60,
+                  "from_old": 0,
+                  "higher": 5,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 5,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 5,
+                  "to_old": 5
+                }
+              }
+            },
+            "2-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                }
+              }
+            },
+            "8-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 712
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 710
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": -2,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": -2,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 70,
+                  "from_old": 0,
+                  "higher": 6,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 6,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 6,
+                  "to_old": 6
+                }
+              }
+            },
+            "8-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 714
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 29,
+                  "optimal": 29,
+                  "price": 722
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": -2,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 14,
+                  "from_old": 3,
+                  "higher": 2,
+                  "joint": 31,
+                  "joint_from_old": 2,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "procedure": {
+                  "delivery_gain": -1,
+                  "excess": -2,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            }
+          },
+          "changed_multi": {
+            "n": 96,
+            "totals": {
+              "awm_lm": {
+                "absent": 0,
+                "delivered": 93,
+                "old": 0,
+                "optimal": 93,
+                "price": 2124
+              },
+              "awm_rule": {
+                "absent": 0,
+                "delivered": 92,
+                "old": 0,
+                "optimal": 92,
+                "price": 2118
+              },
+              "facts": {
+                "absent": 0,
+                "delivered": 94,
+                "old": 1,
+                "optimal": 92,
+                "price": 2132
+              },
+              "procedure": {
+                "absent": 0,
+                "delivered": 96,
+                "old": 18,
+                "optimal": 78,
+                "price": 2328
+              }
+            },
+            "versus_facts": {
+              "awm_lm": {
+                "delivery_gain": -1,
+                "excess": -2,
+                "from_old": 1,
+                "higher": 0,
+                "joint": 91,
+                "joint_from_old": 0,
+                "joint_to_old": 0,
+                "lower": 1,
+                "n": 96,
+                "old_to_optimal": 0,
+                "optimal_to_old": 0,
+                "to_old": 0
+              },
+              "awm_rule": {
+                "delivery_gain": -2,
+                "excess": -14,
+                "from_old": 1,
+                "higher": 0,
+                "joint": 90,
+                "joint_from_old": 1,
+                "joint_to_old": 0,
+                "lower": 2,
+                "n": 96,
+                "old_to_optimal": 1,
+                "optimal_to_old": 0,
+                "to_old": 0
+              },
+              "procedure": {
+                "delivery_gain": 2,
+                "excess": 202,
+                "from_old": 0,
+                "higher": 17,
+                "joint": 94,
+                "joint_from_old": 0,
+                "joint_to_old": 17,
+                "lower": 1,
+                "n": 96,
+                "old_to_optimal": 0,
+                "optimal_to_old": 17,
+                "to_old": 17
+              }
+            }
+          },
+          "wide_minus_two": {
+            "awm_lm": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 1,
+                "plus": 0,
+                "tie": 31
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            },
+            "awm_rule": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 1,
+                "plus": 0,
+                "tie": 31
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            },
+            "procedure": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 0,
+                "plus": 8,
+                "tie": 24
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            }
+          },
+          "writers": 32
+        },
+        "available": {
+          "awm_lm": 32,
+          "awm_rule": 32,
+          "procedure": 32
+        },
+        "joint_memory": {
+          "cells": {
+            "1-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1080
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1084
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1086
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1082
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            },
+            "1-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 702
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": 1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            },
+            "16-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 0,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 0,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 72,
+                  "from_old": 0,
+                  "higher": 6,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 6,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 6,
+                  "to_old": 6
+                }
+              }
+            },
+            "16-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 4,
+                  "from_old": 1,
+                  "higher": 1,
+                  "joint": 32,
+                  "joint_from_old": 1,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                }
+              }
+            },
+            "2-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 30,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 30,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 708
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 1,
+                  "optimal": 30,
+                  "price": 718
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 29,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": -12,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 29,
+                  "joint_from_old": 1,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 1,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 60,
+                  "from_old": 0,
+                  "higher": 5,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 5,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 5,
+                  "to_old": 5
+                }
+              }
+            },
+            "2-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                }
+              }
+            },
+            "8-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 712
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 710
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": -2,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": -2,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 70,
+                  "from_old": 0,
+                  "higher": 6,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 6,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 6,
+                  "to_old": 6
+                }
+              }
+            },
+            "8-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 714
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 29,
+                  "optimal": 29,
+                  "price": 722
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": -2,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 14,
+                  "from_old": 3,
+                  "higher": 2,
+                  "joint": 31,
+                  "joint_from_old": 2,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "procedure": {
+                  "delivery_gain": -1,
+                  "excess": -2,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            }
+          },
+          "changed_multi": {
+            "n": 96,
+            "totals": {
+              "awm_lm": {
+                "absent": 0,
+                "delivered": 93,
+                "old": 0,
+                "optimal": 93,
+                "price": 2124
+              },
+              "awm_rule": {
+                "absent": 0,
+                "delivered": 92,
+                "old": 0,
+                "optimal": 92,
+                "price": 2118
+              },
+              "facts": {
+                "absent": 0,
+                "delivered": 94,
+                "old": 1,
+                "optimal": 92,
+                "price": 2132
+              },
+              "procedure": {
+                "absent": 0,
+                "delivered": 96,
+                "old": 18,
+                "optimal": 78,
+                "price": 2328
+              }
+            },
+            "versus_facts": {
+              "awm_lm": {
+                "delivery_gain": -1,
+                "excess": -2,
+                "from_old": 1,
+                "higher": 0,
+                "joint": 91,
+                "joint_from_old": 0,
+                "joint_to_old": 0,
+                "lower": 1,
+                "n": 96,
+                "old_to_optimal": 0,
+                "optimal_to_old": 0,
+                "to_old": 0
+              },
+              "awm_rule": {
+                "delivery_gain": -2,
+                "excess": -14,
+                "from_old": 1,
+                "higher": 0,
+                "joint": 90,
+                "joint_from_old": 1,
+                "joint_to_old": 0,
+                "lower": 2,
+                "n": 96,
+                "old_to_optimal": 1,
+                "optimal_to_old": 0,
+                "to_old": 0
+              },
+              "procedure": {
+                "delivery_gain": 2,
+                "excess": 202,
+                "from_old": 0,
+                "higher": 17,
+                "joint": 94,
+                "joint_from_old": 0,
+                "joint_to_old": 17,
+                "lower": 1,
+                "n": 96,
+                "old_to_optimal": 0,
+                "optimal_to_old": 17,
+                "to_old": 17
+              }
+            }
+          },
+          "wide_minus_two": {
+            "awm_lm": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 1,
+                "plus": 0,
+                "tie": 31
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            },
+            "awm_rule": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 1,
+                "plus": 0,
+                "tie": 31
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            },
+            "procedure": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 0,
+                "plus": 8,
+                "tie": 24
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            }
+          },
+          "writers": 32
+        },
+        "v47_eligible": {
+          "cells": {
+            "1-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1080
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1084
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1086
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 1082
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            },
+            "1-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 702
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": 1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            },
+            "16-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 0,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 0,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 72,
+                  "from_old": 0,
+                  "higher": 6,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 6,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 6,
+                  "to_old": 6
+                }
+              }
+            },
+            "16-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": 4,
+                  "from_old": 1,
+                  "higher": 1,
+                  "joint": 32,
+                  "joint_from_old": 1,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                }
+              }
+            },
+            "2-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 30,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 708
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 30,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 708
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 1,
+                  "optimal": 30,
+                  "price": 718
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 29,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": -12,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 29,
+                  "joint_from_old": 1,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 1,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 60,
+                  "from_old": 0,
+                  "higher": 5,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 5,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 5,
+                  "to_old": 5
+                }
+              }
+            },
+            "2-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 32,
+                  "optimal": 32,
+                  "price": 704
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": 0,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 0,
+                  "excess": 0,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 32,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 0,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                }
+              }
+            },
+            "8-changed": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 712
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 0,
+                  "optimal": 30,
+                  "price": 710
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 6,
+                  "optimal": 26,
+                  "price": 776
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": 0,
+                  "excess": -2,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "awm_rule": {
+                  "delivery_gain": 0,
+                  "excess": -2,
+                  "from_old": 0,
+                  "higher": 0,
+                  "joint": 30,
+                  "joint_from_old": 0,
+                  "joint_to_old": 0,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 0
+                },
+                "procedure": {
+                  "delivery_gain": 1,
+                  "excess": 70,
+                  "from_old": 0,
+                  "higher": 6,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 6,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 6,
+                  "to_old": 6
+                }
+              }
+            },
+            "8-stable": {
+              "n": 32,
+              "totals": {
+                "awm_lm": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 714
+                },
+                "awm_rule": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 29,
+                  "optimal": 29,
+                  "price": 722
+                },
+                "facts": {
+                  "absent": 0,
+                  "delivered": 32,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                },
+                "procedure": {
+                  "absent": 0,
+                  "delivered": 31,
+                  "old": 31,
+                  "optimal": 31,
+                  "price": 706
+                }
+              },
+              "versus_facts": {
+                "awm_lm": {
+                  "delivery_gain": -1,
+                  "excess": -2,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "awm_rule": {
+                  "delivery_gain": -1,
+                  "excess": 14,
+                  "from_old": 3,
+                  "higher": 2,
+                  "joint": 31,
+                  "joint_from_old": 2,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                },
+                "procedure": {
+                  "delivery_gain": -1,
+                  "excess": -2,
+                  "from_old": 1,
+                  "higher": 0,
+                  "joint": 31,
+                  "joint_from_old": 0,
+                  "joint_to_old": 1,
+                  "lower": 1,
+                  "n": 32,
+                  "old_to_optimal": 0,
+                  "optimal_to_old": 0,
+                  "to_old": 1
+                }
+              }
+            }
+          },
+          "changed_multi": {
+            "n": 96,
+            "totals": {
+              "awm_lm": {
+                "absent": 0,
+                "delivered": 93,
+                "old": 0,
+                "optimal": 93,
+                "price": 2124
+              },
+              "awm_rule": {
+                "absent": 0,
+                "delivered": 92,
+                "old": 0,
+                "optimal": 92,
+                "price": 2118
+              },
+              "facts": {
+                "absent": 0,
+                "delivered": 94,
+                "old": 1,
+                "optimal": 92,
+                "price": 2132
+              },
+              "procedure": {
+                "absent": 0,
+                "delivered": 96,
+                "old": 18,
+                "optimal": 78,
+                "price": 2328
+              }
+            },
+            "versus_facts": {
+              "awm_lm": {
+                "delivery_gain": -1,
+                "excess": -2,
+                "from_old": 1,
+                "higher": 0,
+                "joint": 91,
+                "joint_from_old": 0,
+                "joint_to_old": 0,
+                "lower": 1,
+                "n": 96,
+                "old_to_optimal": 0,
+                "optimal_to_old": 0,
+                "to_old": 0
+              },
+              "awm_rule": {
+                "delivery_gain": -2,
+                "excess": -14,
+                "from_old": 1,
+                "higher": 0,
+                "joint": 90,
+                "joint_from_old": 1,
+                "joint_to_old": 0,
+                "lower": 2,
+                "n": 96,
+                "old_to_optimal": 1,
+                "optimal_to_old": 0,
+                "to_old": 0
+              },
+              "procedure": {
+                "delivery_gain": 2,
+                "excess": 202,
+                "from_old": 0,
+                "higher": 17,
+                "joint": 94,
+                "joint_from_old": 0,
+                "joint_to_old": 17,
+                "lower": 1,
+                "n": 96,
+                "old_to_optimal": 0,
+                "optimal_to_old": 17,
+                "to_old": 17
+              }
+            }
+          },
+          "wide_minus_two": {
+            "awm_lm": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 1,
+                "plus": 0,
+                "tie": 31
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            },
+            "awm_rule": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 1,
+                "plus": 0,
+                "tie": 31
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            },
+            "procedure": {
+              "counts": [
+                0,
+                0,
+                31,
+                1,
+                0
+              ],
+              "extreme": 2,
+              "histories": 32,
+              "mean": 0.03125,
+              "negative": 0,
+              "net_by_writer": {
+                "minus": 0,
+                "plus": 8,
+                "tie": 24
+              },
+              "p": 1.0,
+              "positive": 1,
+              "sign_share": 1.0,
+              "support": 2,
+              "tied": 31
+            }
+          },
+          "writers": 32
+        },
+        "wins": {
+          "0": 0,
+          "1": 1,
+          "2": 31
+        }
+      },
+      "split_histogram": [
+        24,
+        2,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "support": {
+        "observed": 1024,
+        "unknown": 0,
+        "unopened": 0,
+        "versus_facts": {
+          "awm_lm": {
+            "assigned": 96,
+            "available_from_old": 1,
+            "available_to_old": 0,
+            "complete_pairs": 96,
+            "coverage": {
+              "16": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              },
+              "2": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              },
+              "8": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              }
+            },
+            "net_bounds": [
+              -1,
+              -1
+            ],
+            "registered_net": -1,
+            "writer_direction_bounds": {
+              "minus": [
+                1,
+                1
+              ],
+              "plus": [
+                0,
+                0
+              ],
+              "tie": [
+                31,
+                31
+              ]
+            }
+          },
+          "awm_rule": {
+            "assigned": 96,
+            "available_from_old": 1,
+            "available_to_old": 0,
+            "complete_pairs": 96,
+            "coverage": {
+              "16": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              },
+              "2": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              },
+              "8": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              }
+            },
+            "net_bounds": [
+              -1,
+              -1
+            ],
+            "registered_net": -1,
+            "writer_direction_bounds": {
+              "minus": [
+                1,
+                1
+              ],
+              "plus": [
+                0,
+                0
+              ],
+              "tie": [
+                31,
+                31
+              ]
+            }
+          },
+          "procedure": {
+            "assigned": 96,
+            "available_from_old": 0,
+            "available_to_old": 17,
+            "complete_pairs": 96,
+            "coverage": {
+              "16": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              },
+              "2": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              },
+              "8": {
+                "changed_pairs": 32,
+                "stable_changed_quartets": 32
+              }
+            },
+            "net_bounds": [
+              17,
+              17
+            ],
+            "registered_net": 17,
+            "writer_direction_bounds": {
+              "minus": [
+                0,
+                0
+              ],
+              "plus": [
+                8,
+                8
+              ],
+              "tie": [
+                24,
+                24
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "study": "release-v64-awm-main",
+  "synthetic": false
+}
