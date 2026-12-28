@@ -6,7 +6,7 @@ The benchmark uses a task state graph to set the feasible routes. Execution trac
 
 ## When the old plan still works but costs more
 
-[v64 matched results](research/benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v64-awm-main/main-outcomes.png) · [Aggregate counts](research/benchmark-results/release-v64-awm-main/main-aggregates.json) · [Methods](research/benchmark-results/release-v64-awm-main/README.zh-CN.md)
+[v64 matched results](research/benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [Figure](research/benchmark-results/release-v64-awm-main/main-outcomes.png) · [Aggregate counts](research/benchmark-results/release-v64-awm-main/main-aggregates.json) · [Methods](research/benchmark-results/release-v64-awm-main/README.zh-CN.md) · [Overlap across solution counts](research/benchmark-results/release-v64-awm-main/width-overlap.zh-CN.md)
 
 On 96 repriced orders with alternatives, Gemini 3.5 Flash-Lite chose the costly old plan once with practice facts, 18 times with a self-written procedure, and zero times with either offline Agent Workflow Memory adaptation. The self-written procedure improved delivery from 94 to 96 but added 202 cost units across 94 jointly delivered orders. Its old-plan count was 6 out of 32 at each of 2, 8 and 16 feasible solutions. The original 3.1 branch was interrupted and has separate coverage accounting.
 
