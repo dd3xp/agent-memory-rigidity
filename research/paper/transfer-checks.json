@@ -1,0 +1,713 @@
+{
+  "complete": {
+    "both_stable": {
+      "16": {
+        "benefit": 0,
+        "both_adjust": 26,
+        "both_repeat": 0,
+        "common_stable": 32,
+        "harm": 6,
+        "miss": 0,
+        "other": 0,
+        "outside": 0,
+        "total": 32
+      },
+      "2": {
+        "benefit": 0,
+        "both_adjust": 25,
+        "both_repeat": 1,
+        "common_stable": 32,
+        "harm": 5,
+        "miss": 1,
+        "other": 0,
+        "outside": 0,
+        "total": 32
+      },
+      "8": {
+        "benefit": 0,
+        "both_adjust": 23,
+        "both_repeat": 0,
+        "common_stable": 30,
+        "harm": 5,
+        "miss": 1,
+        "other": 1,
+        "outside": 2,
+        "total": 32
+      }
+    },
+    "changed": {
+      "n": 96,
+      "totals": {
+        "awm_lm": {
+          "absent": 0,
+          "delivered": 93,
+          "old": 0,
+          "optimal": 93,
+          "price": 2124
+        },
+        "awm_rule": {
+          "absent": 0,
+          "delivered": 92,
+          "old": 0,
+          "optimal": 92,
+          "price": 2118
+        },
+        "facts": {
+          "absent": 0,
+          "delivered": 94,
+          "old": 1,
+          "optimal": 92,
+          "price": 2132
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 96,
+          "old": 18,
+          "optimal": 78,
+          "price": 2328
+        }
+      },
+      "versus_facts": {
+        "awm_lm": {
+          "delivery_gain": -1,
+          "excess": -2,
+          "from_old": 1,
+          "higher": 0,
+          "joint": 91,
+          "joint_from_old": 0,
+          "joint_to_old": 0,
+          "lower": 1,
+          "n": 96,
+          "old_to_optimal": 0,
+          "optimal_to_old": 0,
+          "to_old": 0
+        },
+        "awm_rule": {
+          "delivery_gain": -2,
+          "excess": -14,
+          "from_old": 1,
+          "higher": 0,
+          "joint": 90,
+          "joint_from_old": 1,
+          "joint_to_old": 0,
+          "lower": 2,
+          "n": 96,
+          "old_to_optimal": 1,
+          "optimal_to_old": 0,
+          "to_old": 0
+        },
+        "procedure": {
+          "delivery_gain": 2,
+          "excess": 202,
+          "from_old": 0,
+          "higher": 17,
+          "joint": 94,
+          "joint_from_old": 0,
+          "joint_to_old": 17,
+          "lower": 1,
+          "n": 96,
+          "old_to_optimal": 0,
+          "optimal_to_old": 17,
+          "to_old": 17
+        }
+      }
+    },
+    "excess_old": {
+      "distribution": {
+        "0": 24,
+        "1": 3,
+        "2": 1,
+        "3": 4
+      },
+      "divisor": 96,
+      "n": 32,
+      "percentile95_numerators": [
+        7,
+        29
+      ],
+      "sum": 17
+    },
+    "exposure": {
+      "bonferroni": "4/129140163",
+      "flagged": true,
+      "right": "1/129140163",
+      "smallest_right": "1/129140163",
+      "statistic": 18,
+      "varying": true
+    },
+    "observed": 1024,
+    "single": {
+      "changed": {
+        "awm_lm": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 1080
+        },
+        "awm_rule": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 1084
+        },
+        "facts": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 1086
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 1082
+        }
+      },
+      "stable": {
+        "awm_lm": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 708
+        },
+        "awm_rule": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        },
+        "facts": {
+          "absent": 0,
+          "delivered": 31,
+          "old": 31,
+          "optimal": 31,
+          "price": 702
+        },
+        "procedure": {
+          "absent": 0,
+          "delivered": 32,
+          "old": 32,
+          "optimal": 32,
+          "price": 704
+        }
+      }
+    },
+    "stable": {
+      "awm_lm": {
+        "delivered": 94,
+        "old": 93,
+        "optimal": 93
+      },
+      "awm_rule": {
+        "delivered": 94,
+        "old": 92,
+        "optimal": 92
+      },
+      "facts": {
+        "delivered": 96,
+        "old": 95,
+        "optimal": 95
+      },
+      "procedure": {
+        "delivered": 95,
+        "old": 95,
+        "optimal": 95
+      }
+    },
+    "swap_check": {
+      "16": {
+        "corrected_cost": 48,
+        "cost": 72,
+        "joint": 32,
+        "optimal_to_old": 6,
+        "orders": 32,
+        "saved_on_switches": 24,
+        "self_old": 6
+      },
+      "2": {
+        "corrected_cost": 60,
+        "cost": 60,
+        "joint": 31,
+        "optimal_to_old": 5,
+        "orders": 32,
+        "saved_on_switches": 0,
+        "self_old": 6
+      },
+      "8": {
+        "corrected_cost": 46,
+        "cost": 70,
+        "joint": 31,
+        "optimal_to_old": 6,
+        "orders": 32,
+        "saved_on_switches": 24,
+        "self_old": 6
+      }
+    }
+  },
+  "design": "Post hoc offline experiments from released designs and counts",
+  "earlier": {
+    "facts": 1,
+    "procedure": 26
+  },
+  "fees": {
+    "high0": {
+      "facts": {
+        "paid": 552,
+        "routing": 0,
+        "service": 8
+      },
+      "floors": {
+        "bundle": 68,
+        "review": 72
+      },
+      "note": {
+        "paid": 544,
+        "routing": 0,
+        "service": 0
+      }
+    },
+    "high2": {
+      "facts": {
+        "paid": 580,
+        "routing": 0,
+        "service": 4
+      },
+      "floors": {
+        "bundle": 72,
+        "review": 76
+      },
+      "note": {
+        "paid": 592,
+        "routing": 12,
+        "service": 4
+      }
+    },
+    "low0": {
+      "facts": {
+        "paid": 512,
+        "routing": 0,
+        "service": 0
+      },
+      "floors": {
+        "bundle": 68,
+        "review": 64
+      },
+      "note": {
+        "paid": 512,
+        "routing": 0,
+        "service": 0
+      }
+    },
+    "low1": {
+      "facts": {
+        "paid": 532,
+        "routing": 0,
+        "service": 4
+      },
+      "floors": {
+        "bundle": 70,
+        "review": 66
+      },
+      "note": {
+        "paid": 528,
+        "routing": 0,
+        "service": 0
+      }
+    },
+    "low2": {
+      "facts": {
+        "paid": 548,
+        "routing": 0,
+        "service": 4
+      },
+      "floors": {
+        "bundle": 72,
+        "review": 68
+      },
+      "note": {
+        "paid": 544,
+        "routing": 0,
+        "service": 0
+      }
+    }
+  },
+  "geometry": {
+    "1": {
+      "chains": {},
+      "jobs": 32,
+      "neighbors": {},
+      "radius": {},
+      "saving": {}
+    },
+    "16": {
+      "chains": {
+        "28": 2,
+        "37": 18,
+        "48": 12
+      },
+      "jobs": 32,
+      "neighbors": {
+        "5": 12,
+        "6": 20
+      },
+      "radius": {
+        "1": 32
+      },
+      "saving": {
+        "4": 32
+      }
+    },
+    "2": {
+      "chains": {
+        "0": 32
+      },
+      "jobs": 32,
+      "neighbors": {
+        "0": 32
+      },
+      "radius": {
+        "3": 32
+      },
+      "saving": {
+        "0": 32
+      }
+    },
+    "8": {
+      "chains": {
+        "0": 10,
+        "2": 6,
+        "4": 15,
+        "6": 1
+      },
+      "jobs": 32,
+      "neighbors": {
+        "2": 19,
+        "3": 13
+      },
+      "radius": {
+        "1": 22,
+        "2": 10
+      },
+      "saving": {
+        "4": 32
+      }
+    }
+  },
+  "partial": {
+    "methods": {
+      "awm_lm": {
+        "changed": {
+          "delivered": 95,
+          "observed": 96,
+          "old": 0,
+          "optimal": 93
+        },
+        "cost": -4,
+        "joint": 95,
+        "old_bounds": [
+          0,
+          0
+        ],
+        "stable": {
+          "delivered": 95,
+          "observed": 95,
+          "old": 94,
+          "optimal": 94
+        }
+      },
+      "awm_rule": {
+        "changed": {
+          "delivered": 96,
+          "observed": 96,
+          "old": 0,
+          "optimal": 96
+        },
+        "cost": -8,
+        "joint": 96,
+        "old_bounds": [
+          0,
+          0
+        ],
+        "stable": {
+          "delivered": 95,
+          "observed": 96,
+          "old": 94,
+          "optimal": 94
+        }
+      },
+      "facts": {
+        "changed": {
+          "delivered": 96,
+          "observed": 96,
+          "old": 0,
+          "optimal": 94
+        },
+        "stable": {
+          "delivered": 94,
+          "observed": 96,
+          "old": 94,
+          "optimal": 94
+        }
+      },
+      "procedure": {
+        "changed": {
+          "delivered": 95,
+          "observed": 95,
+          "old": 0,
+          "optimal": 95
+        },
+        "cost": -8,
+        "joint": 95,
+        "old_bounds": [
+          0,
+          1
+        ],
+        "stable": {
+          "delivered": 96,
+          "observed": 96,
+          "old": 94,
+          "optimal": 94
+        }
+      }
+    },
+    "missing": 2,
+    "observed": 1022
+  },
+  "placement": {
+    "changed": {
+      "after": {
+        "counts": {
+          "absent": 0,
+          "old": 2,
+          "other": 34,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "delivered_cost": 816,
+        "optimal": 34,
+        "rejected_cost": 0
+      },
+      "early": {
+        "counts": {
+          "absent": 0,
+          "old": 8,
+          "other": 27,
+          "rejected": 1,
+          "unknown": 0
+        },
+        "delivered_cost": 866,
+        "optimal": 27,
+        "rejected_cost": 36
+      },
+      "near": {
+        "counts": {
+          "absent": 0,
+          "old": 1,
+          "other": 35,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "delivered_cost": 804,
+        "optimal": 35,
+        "rejected_cost": 0
+      }
+    },
+    "controls": {
+      "awm_rule": {
+        "counts": {
+          "comparator": [
+            18,
+            16,
+            18
+          ],
+          "procedure": [
+            14,
+            17,
+            17
+          ]
+        },
+        "interaction": {
+          "distribution": {
+            "0": 13,
+            "1": 5
+          },
+          "divisor": 18,
+          "n": 18,
+          "percentile95_numerators": [
+            2,
+            9
+          ],
+          "sum": 5
+        }
+      },
+      "facts": {
+        "counts": {
+          "comparator": [
+            18,
+            18,
+            18
+          ],
+          "procedure": [
+            13,
+            18,
+            17
+          ]
+        },
+        "interaction": {
+          "distribution": {
+            "0": 13,
+            "1": 5
+          },
+          "divisor": 18,
+          "n": 18,
+          "percentile95_numerators": [
+            2,
+            9
+          ],
+          "sum": 5
+        }
+      }
+    },
+    "interaction": {
+      "distribution": {
+        "0": 26,
+        "1": 10
+      },
+      "divisor": 36,
+      "n": 36,
+      "percentile95_numerators": [
+        5,
+        15
+      ],
+      "sum": 10
+    },
+    "joint": 35,
+    "joint_saving": 84,
+    "main": {
+      "distribution": {
+        "-1": 1,
+        "0": 26,
+        "1": 9
+      },
+      "divisor": 36,
+      "n": 36,
+      "percentile95_numerators": [
+        3,
+        14
+      ],
+      "sum": 8
+    },
+    "observed": 432,
+    "preregistered_p": 0.021484375,
+    "stable": {
+      "after": {
+        "counts": {
+          "absent": 0,
+          "old": 35,
+          "other": 0,
+          "rejected": 1,
+          "unknown": 0
+        },
+        "delivered_cost": 770,
+        "optimal": 35,
+        "rejected_cost": 26
+      },
+      "early": {
+        "counts": {
+          "absent": 0,
+          "old": 36,
+          "other": 0,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "delivered_cost": 792,
+        "optimal": 36,
+        "rejected_cost": 0
+      },
+      "near": {
+        "counts": {
+          "absent": 0,
+          "old": 36,
+          "other": 0,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "delivered_cost": 792,
+        "optimal": 36,
+        "rejected_cost": 0
+      }
+    },
+    "total_saving": 98,
+    "transitions": {
+      "absent": {
+        "absent": 0,
+        "old": 0,
+        "other": 0,
+        "rejected": 0,
+        "unknown": 0
+      },
+      "old": {
+        "absent": 0,
+        "old": 0,
+        "other": 8,
+        "rejected": 0,
+        "unknown": 0
+      },
+      "other": {
+        "absent": 0,
+        "old": 1,
+        "other": 26,
+        "rejected": 0,
+        "unknown": 0
+      },
+      "rejected": {
+        "absent": 0,
+        "old": 0,
+        "other": 1,
+        "rejected": 0,
+        "unknown": 0
+      },
+      "unknown": {
+        "absent": 0,
+        "old": 0,
+        "other": 0,
+        "rejected": 0,
+        "unknown": 0
+      }
+    }
+  },
+  "rename": {
+    "name": {
+      "available_positive": true,
+      "average": 0.2421875,
+      "divisor": 256,
+      "four_test_adjusted": 6.103515625e-05,
+      "histories": 32,
+      "missing": 0,
+      "negative": 0,
+      "positive": 17,
+      "sum_numerators": 62,
+      "tied": 15,
+      "two_sided_sign": 1.52587890625e-05
+    },
+    "name_minus_position": {
+      "available_positive": true,
+      "average": 0.21875,
+      "divisor": 256,
+      "four_test_adjusted": 0.013671875,
+      "histories": 32,
+      "missing": 0,
+      "negative": 1,
+      "positive": 12,
+      "sum_numerators": 56,
+      "tied": 19,
+      "two_sided_sign": 0.00341796875
+    }
+  }
+}
