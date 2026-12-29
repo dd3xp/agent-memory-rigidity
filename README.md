@@ -4,6 +4,14 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Does calling the same note a case change the cost?
+
+[v67 results](research/benchmark-results/release-v67-rollup-scope/REPORT.zh-CN.md) · [Choices and bills](research/benchmark-results/release-v67-rollup-scope/CHOICES.png) · [Reproduction](research/benchmark-results/release-v67-rollup-scope/reproduce.py)
+
+On repriced orders, Gemini 3.5 Flash-Lite chose the expensive old solution 10/32 times under each of two labels for the same self-written workflows. Two choices changed in each direction. Neither planned contrast against the facts-only condition passed. In a post hoc comparison, eight histories showed the same loss under all three labels, including the unclassified condition. Both controls switched to the cheapest solution on those histories.
+
+[Separating stream names and submission fields in v66](research/benchmark-results/release-v66-rollup-keys/REPORT.zh-CN.md)
+
 ## What changes when only the stream names change?
 
 [v65 results and limits](research/benchmark-results/release-v65-rollup-relabel/REPORT.zh-CN.md) · [Paired costs](research/benchmark-results/release-v65-rollup-relabel/bills.png) · [Aggregate tables](research/benchmark-results/release-v65-rollup-relabel/TABLES.zh-CN.md) · [Reproduction](research/benchmark-results/release-v65-rollup-relabel/reproduce.py)
