@@ -1,0 +1,539 @@
+{
+  "complete_35_by_same_price_and_midpoint": {
+    "0/0": {
+      "jobs": 96,
+      "self_minus_facts": {
+        "bill": 196,
+        "unfilled": -2
+      },
+      "tie": "98"
+    },
+    "0/1": {
+      "jobs": 32,
+      "self_minus_facts": {
+        "bill": -4,
+        "unfilled": 0
+      },
+      "tie": null
+    },
+    "1/0": {
+      "jobs": 96,
+      "self_minus_facts": {
+        "bill": 0,
+        "unfilled": 1
+      },
+      "tie": "0"
+    },
+    "1/1": {
+      "jobs": 32,
+      "self_minus_facts": {
+        "bill": 2,
+        "unfilled": -1
+      },
+      "tie": "2"
+    }
+  },
+  "kind": "v64_recombination_of_released_cells",
+  "models": {
+    "3.1": {
+      "awm_lm": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6042,
+          6078
+        ],
+        "observed": {
+          "delivered": 254,
+          "failed_bill": 24,
+          "observed": 255,
+          "paid": 6002
+        }
+      },
+      "awm_rule": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6040,
+          6040
+        ],
+        "observed": {
+          "delivered": 255,
+          "failed_bill": 22,
+          "observed": 256,
+          "paid": 6020
+        }
+      },
+      "either": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6032,
+          6032
+        ],
+        "observed": {
+          "delivered": 256,
+          "failed_bill": 0,
+          "observed": 256,
+          "paid": 6032
+        },
+        "show_procedure": 160,
+        "versus": {
+          "facts": {
+            "both": 251,
+            "failed_bill_gap": -138,
+            "gained": 5,
+            "joint_bill_gap": 8,
+            "lost": 0,
+            "paired": 256,
+            "unmatched_delivery_gap": 146
+          },
+          "procedure": {
+            "both": 255,
+            "failed_bill_gap": 0,
+            "gained": 0,
+            "joint_bill_gap": 8,
+            "lost": 0,
+            "paired": 255,
+            "unmatched_delivery_gap": 0
+          }
+        }
+      },
+      "facts": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6116,
+          6116
+        ],
+        "observed": {
+          "delivered": 251,
+          "failed_bill": 138,
+          "observed": 256,
+          "paid": 6016
+        },
+        "show_procedure": 0,
+        "versus": {
+          "facts": {
+            "both": 251,
+            "failed_bill_gap": 0,
+            "gained": 0,
+            "joint_bill_gap": 0,
+            "lost": 0,
+            "paired": 256,
+            "unmatched_delivery_gap": 0
+          },
+          "procedure": {
+            "both": 250,
+            "failed_bill_gap": 138,
+            "gained": 0,
+            "joint_bill_gap": 0,
+            "lost": 5,
+            "paired": 255,
+            "unmatched_delivery_gap": -146
+          }
+        }
+      },
+      "midpoint": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6068,
+          6068
+        ],
+        "observed": {
+          "delivered": 254,
+          "failed_bill": 48,
+          "observed": 256,
+          "paid": 6028
+        },
+        "show_procedure": 64,
+        "versus": {
+          "facts": {
+            "both": 251,
+            "failed_bill_gap": -90,
+            "gained": 3,
+            "joint_bill_gap": 0,
+            "lost": 0,
+            "paired": 256,
+            "unmatched_delivery_gap": 102
+          },
+          "procedure": {
+            "both": 253,
+            "failed_bill_gap": 48,
+            "gained": 0,
+            "joint_bill_gap": 0,
+            "lost": 2,
+            "paired": 255,
+            "unmatched_delivery_gap": -44
+          }
+        }
+      },
+      "procedure": {
+        "assigned": 256,
+        "changed_multi_observed": 95,
+        "costly_old": 0,
+        "loss_bounds": [
+          6022,
+          6058
+        ],
+        "observed": {
+          "delivered": 255,
+          "failed_bill": 0,
+          "observed": 255,
+          "paid": 6002
+        },
+        "show_procedure": 256,
+        "versus": {
+          "facts": {
+            "both": 250,
+            "failed_bill_gap": -138,
+            "gained": 5,
+            "joint_bill_gap": 0,
+            "lost": 0,
+            "paired": 255,
+            "unmatched_delivery_gap": 146
+          },
+          "procedure": {
+            "both": 255,
+            "failed_bill_gap": 0,
+            "gained": 0,
+            "joint_bill_gap": 0,
+            "lost": 0,
+            "paired": 255,
+            "unmatched_delivery_gap": 0
+          }
+        }
+      },
+      "same_prices": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6080,
+          6080
+        ],
+        "observed": {
+          "delivered": 253,
+          "failed_bill": 90,
+          "observed": 256,
+          "paid": 6020
+        },
+        "show_procedure": 128,
+        "versus": {
+          "facts": {
+            "both": 251,
+            "failed_bill_gap": -48,
+            "gained": 2,
+            "joint_bill_gap": 8,
+            "lost": 0,
+            "paired": 256,
+            "unmatched_delivery_gap": 44
+          },
+          "procedure": {
+            "both": 252,
+            "failed_bill_gap": 90,
+            "gained": 0,
+            "joint_bill_gap": 8,
+            "lost": 3,
+            "paired": 255,
+            "unmatched_delivery_gap": -102
+          }
+        }
+      }
+    },
+    "3.5": {
+      "awm_lm": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6180,
+          6180
+        ],
+        "observed": {
+          "delivered": 249,
+          "failed_bill": 186,
+          "observed": 256,
+          "paid": 6040
+        }
+      },
+      "awm_rule": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 0,
+        "loss_bounds": [
+          6178,
+          6178
+        ],
+        "observed": {
+          "delivered": 249,
+          "failed_bill": 172,
+          "observed": 256,
+          "paid": 6038
+        }
+      },
+      "either": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 1,
+        "loss_bounds": [
+          6112,
+          6112
+        ],
+        "observed": {
+          "delivered": 252,
+          "failed_bill": 102,
+          "observed": 256,
+          "paid": 6032
+        },
+        "show_procedure": 160,
+        "versus": {
+          "facts": {
+            "both": 250,
+            "failed_bill_gap": 0,
+            "gained": 2,
+            "joint_bill_gap": -2,
+            "lost": 2,
+            "paired": 256,
+            "unmatched_delivery_gap": 0
+          },
+          "procedure": {
+            "both": 252,
+            "failed_bill_gap": 50,
+            "gained": 0,
+            "joint_bill_gap": -202,
+            "lost": 2,
+            "paired": 256,
+            "unmatched_delivery_gap": -44
+          }
+        }
+      },
+      "facts": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 1,
+        "loss_bounds": [
+          6114,
+          6114
+        ],
+        "observed": {
+          "delivered": 252,
+          "failed_bill": 102,
+          "observed": 256,
+          "paid": 6034
+        },
+        "show_procedure": 0,
+        "versus": {
+          "facts": {
+            "both": 252,
+            "failed_bill_gap": 0,
+            "gained": 0,
+            "joint_bill_gap": 0,
+            "lost": 0,
+            "paired": 256,
+            "unmatched_delivery_gap": 0
+          },
+          "procedure": {
+            "both": 250,
+            "failed_bill_gap": 50,
+            "gained": 2,
+            "joint_bill_gap": -200,
+            "lost": 4,
+            "paired": 256,
+            "unmatched_delivery_gap": -44
+          }
+        }
+      },
+      "midpoint": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 1,
+        "loss_bounds": [
+          6092,
+          6092
+        ],
+        "observed": {
+          "delivered": 253,
+          "failed_bill": 78,
+          "observed": 256,
+          "paid": 6032
+        },
+        "show_procedure": 64,
+        "versus": {
+          "facts": {
+            "both": 251,
+            "failed_bill_gap": -24,
+            "gained": 2,
+            "joint_bill_gap": 0,
+            "lost": 1,
+            "paired": 256,
+            "unmatched_delivery_gap": 22
+          },
+          "procedure": {
+            "both": 252,
+            "failed_bill_gap": 26,
+            "gained": 1,
+            "joint_bill_gap": -200,
+            "lost": 2,
+            "paired": 256,
+            "unmatched_delivery_gap": -22
+          }
+        }
+      },
+      "procedure": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 18,
+        "loss_bounds": [
+          6268,
+          6268
+        ],
+        "observed": {
+          "delivered": 254,
+          "failed_bill": 52,
+          "observed": 256,
+          "paid": 6228
+        },
+        "show_procedure": 256,
+        "versus": {
+          "facts": {
+            "both": 250,
+            "failed_bill_gap": -50,
+            "gained": 4,
+            "joint_bill_gap": 200,
+            "lost": 2,
+            "paired": 256,
+            "unmatched_delivery_gap": 44
+          },
+          "procedure": {
+            "both": 254,
+            "failed_bill_gap": 0,
+            "gained": 0,
+            "joint_bill_gap": 0,
+            "lost": 0,
+            "paired": 256,
+            "unmatched_delivery_gap": 0
+          }
+        }
+      },
+      "same_prices": {
+        "assigned": 256,
+        "changed_multi_observed": 96,
+        "costly_old": 1,
+        "loss_bounds": [
+          6116,
+          6116
+        ],
+        "observed": {
+          "delivered": 252,
+          "failed_bill": 106,
+          "observed": 256,
+          "paid": 6036
+        },
+        "show_procedure": 128,
+        "versus": {
+          "facts": {
+            "both": 251,
+            "failed_bill_gap": 4,
+            "gained": 1,
+            "joint_bill_gap": -2,
+            "lost": 1,
+            "paired": 256,
+            "unmatched_delivery_gap": 0
+          },
+          "procedure": {
+            "both": 251,
+            "failed_bill_gap": 54,
+            "gained": 1,
+            "joint_bill_gap": -202,
+            "lost": 3,
+            "paired": 256,
+            "unmatched_delivery_gap": -44
+          }
+        }
+      }
+    }
+  },
+  "new_model_calls": 0,
+  "original_anchor": 1,
+  "penalty": 20,
+  "practice_design_counts": {
+    "1": {
+      "forced_matches": 64,
+      "hide_when_optimal": 0,
+      "matches_by_width": {
+        "1": 64,
+        "16": 0,
+        "2": 0,
+        "8": 0
+      },
+      "multiple_matches": 0,
+      "show_when_costly": 0,
+      "tasks": 256
+    },
+    "16": {
+      "forced_matches": 0,
+      "hide_when_optimal": 32,
+      "matches_by_width": {
+        "1": 0,
+        "16": 64,
+        "2": 0,
+        "8": 0
+      },
+      "multiple_matches": 64,
+      "show_when_costly": 32,
+      "tasks": 256
+    },
+    "2": {
+      "forced_matches": 0,
+      "hide_when_optimal": 32,
+      "matches_by_width": {
+        "1": 0,
+        "16": 0,
+        "2": 64,
+        "8": 0
+      },
+      "multiple_matches": 64,
+      "show_when_costly": 32,
+      "tasks": 256
+    },
+    "8": {
+      "forced_matches": 0,
+      "hide_when_optimal": 32,
+      "matches_by_width": {
+        "1": 0,
+        "16": 0,
+        "2": 0,
+        "8": 64
+      },
+      "multiple_matches": 64,
+      "show_when_costly": 32,
+      "tasks": 256
+    }
+  },
+  "procedure_cells": {
+    "either": [
+      "1-changed",
+      "1-stable",
+      "16-stable",
+      "2-stable",
+      "8-stable"
+    ],
+    "midpoint": [
+      "1-changed",
+      "1-stable"
+    ],
+    "same_prices": [
+      "1-stable",
+      "16-stable",
+      "2-stable",
+      "8-stable"
+    ]
+  }
+}
