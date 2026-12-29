@@ -1,0 +1,404 @@
+{
+  "after_forced_by_width": {
+    "16": 20,
+    "2": 15,
+    "8": 14
+  },
+  "forced_position_counts": [
+    9,
+    6,
+    10,
+    7
+  ],
+  "gemini31": {
+    "conditional_full_bounds": {
+      "no_warning": {
+        "avoided": 0,
+        "bill": {
+          "extra_vs_self": [
+            0,
+            8
+          ],
+          "loss": [
+            3198,
+            3242
+          ],
+          "multi_withdrawn": [
+            49,
+            49
+          ],
+          "saved_vs_facts": [
+            14,
+            58
+          ]
+        },
+        "certificate": {
+          "extra_vs_self": [
+            0,
+            0
+          ],
+          "loss": [
+            3198,
+            3234
+          ],
+          "multi_withdrawn": [
+            0,
+            0
+          ],
+          "saved_vs_facts": [
+            22,
+            58
+          ]
+        },
+        "extra_bill_loss_vs_certificate": [
+          0,
+          8
+        ],
+        "possible_lost_singles": [
+          0,
+          0
+        ],
+        "self_loss": [
+          3198,
+          3234
+        ],
+        "singles_withdrawn": 0
+      },
+      "would_warn": {
+        "avoided": 0,
+        "bill": {
+          "extra_vs_self": [
+            0,
+            30
+          ],
+          "loss": [
+            3212,
+            3242
+          ],
+          "multi_withdrawn": [
+            49,
+            51
+          ],
+          "saved_vs_facts": [
+            14,
+            44
+          ]
+        },
+        "certificate": {
+          "extra_vs_self": [
+            0,
+            30
+          ],
+          "loss": [
+            3212,
+            3242
+          ],
+          "multi_withdrawn": [
+            2,
+            2
+          ],
+          "saved_vs_facts": [
+            14,
+            44
+          ]
+        },
+        "extra_bill_loss_vs_certificate": [
+          0,
+          8
+        ],
+        "possible_lost_singles": [
+          0,
+          1
+        ],
+        "self_loss": [
+          3212,
+          3212
+        ],
+        "singles_withdrawn": 1
+      }
+    },
+    "no_signal_on_missing": {
+      "avoided": 0,
+      "bill_multi_withdrawn": 49,
+      "bill_paid": [
+        3178,
+        3186
+      ],
+      "bill_saved_vs_facts": [
+        48,
+        56
+      ],
+      "both_delivered": 127,
+      "certificate_candidate_checks": 128,
+      "certificate_multi_withdrawn": 0,
+      "certificate_paid": 3178,
+      "certificate_saved_vs_facts": 56,
+      "facts_delivered": 124,
+      "facts_paid": 3174,
+      "jobs": 127,
+      "matched_facts_loss": 3234,
+      "singles_withdrawn": 0
+    },
+    "reference_observed": {
+      "facts": {
+        "delivered": 125,
+        "loss": 3256,
+        "observed": 128,
+        "paid": 3196
+      },
+      "procedure": {
+        "delivered": 127,
+        "loss": 3178,
+        "observed": 127,
+        "paid": 3178
+      }
+    },
+    "single_rejection_fee": [
+      20,
+      36
+    ]
+  },
+  "gemini35": {
+    "bill": {
+      "avoided": [
+        9,
+        17
+      ],
+      "delivered": [
+        124,
+        128
+      ],
+      "delivery_change": [
+        -3,
+        1
+      ],
+      "fee_savings_by_delivery_change": {
+        "-1": [
+          94,
+          206
+        ],
+        "-2": [
+          96,
+          204
+        ],
+        "-3": [
+          102,
+          200
+        ],
+        "0": [
+          96,
+          204
+        ],
+        "1": [
+          100,
+          198
+        ]
+      },
+      "loss": [
+        3212,
+        3388
+      ],
+      "multi_deliveries_lost": [
+        0,
+        2
+      ],
+      "multi_withdrawn": [
+        46,
+        64
+      ],
+      "multi_withdrawn_no_multi_warning_history": [
+        22,
+        48
+      ],
+      "paid": [
+        3204,
+        3316
+      ],
+      "saved_fees": [
+        94,
+        206
+      ],
+      "saved_loss": [
+        42,
+        218
+      ],
+      "saved_loss_vs_facts": [
+        -110,
+        66
+      ],
+      "single_delivery_change": [
+        -1,
+        1
+      ],
+      "singles_withdrawn": [
+        0,
+        8
+      ]
+    },
+    "bill_only_extra": {
+      "avoided": [
+        0,
+        8
+      ],
+      "delivery_change": [
+        -2,
+        0
+      ],
+      "fee_savings_by_delivery_change": {
+        "-1": [
+          -6,
+          94
+        ],
+        "-2": [
+          -8,
+          90
+        ],
+        "0": [
+          -2,
+          96
+        ]
+      },
+      "multi_deliveries_lost": [
+        0,
+        2
+      ],
+      "multi_withdrawn": [
+        30,
+        49
+      ],
+      "multi_withdrawn_no_multi_warning_history": [
+        22,
+        48
+      ],
+      "saved_fees": [
+        -8,
+        96
+      ],
+      "saved_loss": [
+        -48,
+        96
+      ],
+      "single_delivery_change": [
+        0,
+        0
+      ],
+      "singles_withdrawn": [
+        0,
+        0
+      ]
+    },
+    "certificate": {
+      "avoided": [
+        9,
+        10
+      ],
+      "candidate_checks": [
+        124,
+        156
+      ],
+      "delivered": [
+        124,
+        128
+      ],
+      "delivery_change": [
+        -3,
+        1
+      ],
+      "fee_savings_by_delivery_change": {
+        "-1": [
+          94,
+          122
+        ],
+        "-2": [
+          96,
+          120
+        ],
+        "-3": [
+          102,
+          116
+        ],
+        "0": [
+          96,
+          120
+        ],
+        "1": [
+          100,
+          114
+        ]
+      },
+      "loss": [
+        3296,
+        3388
+      ],
+      "multi_deliveries_lost": [
+        0,
+        2
+      ],
+      "multi_withdrawn": [
+        10,
+        16
+      ],
+      "multi_withdrawn_no_multi_warning_history": [
+        0,
+        0
+      ],
+      "paid": [
+        3288,
+        3316
+      ],
+      "saved_fees": [
+        94,
+        122
+      ],
+      "saved_loss": [
+        42,
+        134
+      ],
+      "saved_loss_vs_facts": [
+        -110,
+        -18
+      ],
+      "single_delivery_change": [
+        -1,
+        1
+      ],
+      "singles_withdrawn": [
+        0,
+        8
+      ]
+    },
+    "reference": {
+      "facts": {
+        "delivered": 125,
+        "loss": 3278,
+        "observed": 128,
+        "paid": 3218
+      },
+      "procedure": {
+        "delivered": 127,
+        "loss": 3430,
+        "observed": 128,
+        "paid": 3410
+      }
+    },
+    "timing_comparison": {
+      "additional_checks_vs_certificate": [
+        40,
+        72
+      ],
+      "first_harms": [
+        7,
+        8
+      ],
+      "first_warnings": 8,
+      "pre_commit_candidate_checks": 196,
+      "saved_loss_vs_certificate": [
+        82,
+        174
+      ],
+      "self_repaired_before_commit_loss": 3214
+    }
+  },
+  "kind": "v64_anonymous_mixed_price_alarm_bounds",
+  "penalty": 20
+}
