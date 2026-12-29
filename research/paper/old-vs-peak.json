@@ -1,0 +1,110 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "v46": {
+    "by_price": {
+      "changed": {
+        "cheap_history": 0,
+        "costly_history": 0,
+        "off": 0,
+        "only_cheap_history": 0,
+        "only_costly_history": 0,
+        "orders": 18,
+        "ties": 18
+      },
+      "stable": {
+        "cheap_history": 0,
+        "costly_history": 7,
+        "off": 0,
+        "only_cheap_history": 0,
+        "only_costly_history": 7,
+        "orders": 18,
+        "ties": 11
+      }
+    },
+    "note_pairs_with_positive_difference": 3,
+    "repeated_now_cheapest": 7
+  },
+  "v54": {
+    "delivered_hits": {
+      "facts": {
+        "old": 5,
+        "peak": 0
+      },
+      "procedure": {
+        "old": 5,
+        "peak": 1
+      }
+    },
+    "joint": 23,
+    "outside_joint": 1,
+    "paid_gap": 17,
+    "ties": 17,
+    "unequal_pairs": {
+      "both": {
+        "gap": 0,
+        "less": 0,
+        "more": 0
+      },
+      "neither": {
+        "gap": 9,
+        "less": 0,
+        "more": 3
+      },
+      "old": {
+        "gap": 0,
+        "less": 1,
+        "more": 1
+      },
+      "peak": {
+        "gap": 8,
+        "less": 0,
+        "more": 1
+      }
+    }
+  },
+  "v64": {
+    "arms": {
+      "awm_lm": {
+        "changed_delivered": 93,
+        "changed_peak_and_old": 0,
+        "orders": 96,
+        "stable_delivered": 94,
+        "stable_old": 93,
+        "stable_peak_max": 0,
+        "stable_peak_min": 0
+      },
+      "awm_rule": {
+        "changed_delivered": 92,
+        "changed_peak_and_old": 0,
+        "orders": 96,
+        "stable_delivered": 94,
+        "stable_old": 92,
+        "stable_peak_max": 1,
+        "stable_peak_min": 0
+      },
+      "facts": {
+        "changed_delivered": 94,
+        "changed_peak_and_old": 1,
+        "orders": 96,
+        "stable_delivered": 96,
+        "stable_old": 95,
+        "stable_peak_max": 0,
+        "stable_peak_min": 0
+      },
+      "procedure": {
+        "changed_delivered": 96,
+        "changed_peak_and_old": 18,
+        "orders": 96,
+        "stable_delivered": 95,
+        "stable_old": 95,
+        "stable_peak_max": 0,
+        "stable_peak_min": 0
+      }
+    },
+    "procedure_peak_both_prices": 0,
+    "procedure_repeat_old_bounds": [
+      17,
+      18
+    ]
+  }
+}
