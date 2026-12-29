@@ -1,0 +1,1432 @@
+{
+  "gemini31": {
+    "arms": {
+      "awm_lm": {
+        "both_confirmed": [
+          92,
+          92
+        ],
+        "both_possible": [
+          92,
+          93
+        ],
+        "changed": {
+          "costly_old": 0,
+          "low": 93,
+          "other": 2,
+          "rejected": 1,
+          "unknown": 0
+        },
+        "incomplete": 1,
+        "stable": {
+          "costly_old": 0,
+          "low": 94,
+          "other": 1,
+          "rejected": 0,
+          "unknown": 1
+        },
+        "versus_facts": {
+          "both": {
+            "extra_confirmed": [
+              4,
+              4
+            ],
+            "facts_only_confirmed": 4,
+            "shared_low": 88
+          },
+          "changed": {
+            "extra_confirmed": [
+              2,
+              2
+            ],
+            "facts_only_confirmed": 3,
+            "shared_low": 91
+          },
+          "excluded": {
+            "extra_confirmed": [
+              2,
+              2
+            ],
+            "facts_only_confirmed": 2
+          },
+          "screened": {
+            "eligible": 92,
+            "facts_low": 90,
+            "facts_only": 2,
+            "memory_low": 90,
+            "memory_only": 2
+          }
+        }
+      },
+      "awm_rule": {
+        "both_confirmed": [
+          94,
+          94
+        ],
+        "both_possible": [
+          94,
+          94
+        ],
+        "changed": {
+          "costly_old": 0,
+          "low": 96,
+          "other": 0,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "incomplete": 0,
+        "stable": {
+          "costly_old": 0,
+          "low": 94,
+          "other": 1,
+          "rejected": 1,
+          "unknown": 0
+        },
+        "versus_facts": {
+          "both": {
+            "extra_confirmed": [
+              4,
+              4
+            ],
+            "facts_only_confirmed": 2,
+            "shared_low": 90
+          },
+          "changed": {
+            "extra_confirmed": [
+              2,
+              2
+            ],
+            "facts_only_confirmed": 0,
+            "shared_low": 94
+          },
+          "excluded": {
+            "extra_confirmed": [
+              2,
+              2
+            ],
+            "facts_only_confirmed": 2
+          },
+          "screened": {
+            "eligible": 92,
+            "facts_low": 90,
+            "facts_only": 0,
+            "memory_low": 92,
+            "memory_only": 2
+          }
+        }
+      },
+      "facts": {
+        "both_confirmed": [
+          92,
+          92
+        ],
+        "both_possible": [
+          92,
+          92
+        ],
+        "changed": {
+          "costly_old": 0,
+          "low": 94,
+          "other": 2,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "incomplete": 0,
+        "stable": {
+          "costly_old": 0,
+          "low": 94,
+          "other": 0,
+          "rejected": 2,
+          "unknown": 0
+        }
+      },
+      "procedure": {
+        "both_confirmed": [
+          93,
+          93
+        ],
+        "both_possible": [
+          93,
+          94
+        ],
+        "changed": {
+          "costly_old": 0,
+          "low": 95,
+          "other": 0,
+          "rejected": 0,
+          "unknown": 1
+        },
+        "incomplete": 1,
+        "stable": {
+          "costly_old": 0,
+          "low": 94,
+          "other": 2,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "versus_facts": {
+          "both": {
+            "extra_confirmed": [
+              4,
+              4
+            ],
+            "facts_only_confirmed": 3,
+            "shared_low": 89
+          },
+          "changed": {
+            "extra_confirmed": [
+              2,
+              2
+            ],
+            "facts_only_confirmed": 1,
+            "shared_low": 93
+          },
+          "excluded": {
+            "extra_confirmed": [
+              2,
+              2
+            ],
+            "facts_only_confirmed": 3
+          },
+          "screened": {
+            "eligible": 91,
+            "facts_low": 89,
+            "facts_only": 0,
+            "memory_low": 91,
+            "memory_only": 2
+          }
+        }
+      }
+    },
+    "assigned": 96,
+    "common_stable": {
+      "awm_lm": {
+        "benefit": 0,
+        "both_adjust": 88,
+        "both_repeat": 0,
+        "common_stable": 92,
+        "harm": 0,
+        "miss": 1,
+        "other": 3,
+        "outside": 3,
+        "total": 95
+      },
+      "awm_rule": {
+        "benefit": 0,
+        "both_adjust": 90,
+        "both_repeat": 0,
+        "common_stable": 92,
+        "harm": 0,
+        "miss": 0,
+        "other": 2,
+        "outside": 4,
+        "total": 96
+      },
+      "procedure": {
+        "benefit": 0,
+        "both_adjust": 89,
+        "both_repeat": 0,
+        "common_stable": 91,
+        "harm": 0,
+        "miss": 0,
+        "other": 2,
+        "outside": 4,
+        "total": 95
+      }
+    },
+    "widths": {
+      "16": {
+        "arms": {
+          "awm_lm": {
+            "both_confirmed": [
+              29,
+              29
+            ],
+            "both_possible": [
+              29,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 2,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 1,
+            "stable": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 1,
+              "rejected": 0,
+              "unknown": 1
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 3,
+                "shared_low": 28
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 29
+              }
+            }
+          },
+          "awm_rule": {
+            "both_confirmed": [
+              32,
+              32
+            ],
+            "both_possible": [
+              32,
+              32
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              }
+            }
+          },
+          "facts": {
+            "both_confirmed": [
+              31,
+              31
+            ],
+            "both_possible": [
+              31,
+              31
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 1,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            }
+          },
+          "procedure": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 2,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 29
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              }
+            }
+          }
+        },
+        "assigned": 32
+      },
+      "2": {
+        "arms": {
+          "awm_lm": {
+            "both_confirmed": [
+              32,
+              32
+            ],
+            "both_possible": [
+              32,
+              32
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              },
+              "changed": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 32
+              }
+            }
+          },
+          "awm_rule": {
+            "both_confirmed": [
+              32,
+              32
+            ],
+            "both_possible": [
+              32,
+              32
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              },
+              "changed": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 32
+              }
+            }
+          },
+          "facts": {
+            "both_confirmed": [
+              31,
+              31
+            ],
+            "both_possible": [
+              31,
+              31
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            }
+          },
+          "procedure": {
+            "both_confirmed": [
+              31,
+              31
+            ],
+            "both_possible": [
+              31,
+              32
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 1
+            },
+            "incomplete": 1,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 30
+              },
+              "changed": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 31
+              }
+            }
+          }
+        },
+        "assigned": 32
+      },
+      "8": {
+        "arms": {
+          "awm_lm": {
+            "both_confirmed": [
+              31,
+              31
+            ],
+            "both_possible": [
+              31,
+              31
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 29
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 30
+              }
+            }
+          },
+          "awm_rule": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 1,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 28
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              }
+            }
+          },
+          "facts": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 1,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            }
+          },
+          "procedure": {
+            "both_confirmed": [
+              32,
+              32
+            ],
+            "both_possible": [
+              32,
+              32
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 30
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 31
+              }
+            }
+          }
+        },
+        "assigned": 32
+      }
+    }
+  },
+  "gemini35": {
+    "arms": {
+      "awm_lm": {
+        "both_confirmed": [
+          90,
+          90
+        ],
+        "both_possible": [
+          90,
+          90
+        ],
+        "changed": {
+          "costly_old": 0,
+          "low": 93,
+          "other": 0,
+          "rejected": 3,
+          "unknown": 0
+        },
+        "incomplete": 0,
+        "stable": {
+          "costly_old": 0,
+          "low": 93,
+          "other": 1,
+          "rejected": 2,
+          "unknown": 0
+        },
+        "versus_facts": {
+          "both": {
+            "extra_confirmed": [
+              3,
+              3
+            ],
+            "facts_only_confirmed": 4,
+            "shared_low": 87
+          },
+          "changed": {
+            "extra_confirmed": [
+              3,
+              3
+            ],
+            "facts_only_confirmed": 2,
+            "shared_low": 90
+          },
+          "excluded": {
+            "extra_confirmed": [
+              1,
+              1
+            ],
+            "facts_only_confirmed": 2
+          },
+          "screened": {
+            "eligible": 92,
+            "facts_low": 89,
+            "facts_only": 2,
+            "memory_low": 89,
+            "memory_only": 2
+          }
+        }
+      },
+      "awm_rule": {
+        "both_confirmed": [
+          88,
+          88
+        ],
+        "both_possible": [
+          88,
+          88
+        ],
+        "changed": {
+          "costly_old": 0,
+          "low": 92,
+          "other": 0,
+          "rejected": 4,
+          "unknown": 0
+        },
+        "incomplete": 0,
+        "stable": {
+          "costly_old": 0,
+          "low": 92,
+          "other": 2,
+          "rejected": 2,
+          "unknown": 0
+        },
+        "versus_facts": {
+          "both": {
+            "extra_confirmed": [
+              5,
+              5
+            ],
+            "facts_only_confirmed": 8,
+            "shared_low": 83
+          },
+          "changed": {
+            "extra_confirmed": [
+              4,
+              4
+            ],
+            "facts_only_confirmed": 4,
+            "shared_low": 88
+          },
+          "excluded": {
+            "extra_confirmed": [
+              1,
+              1
+            ],
+            "facts_only_confirmed": 4
+          },
+          "screened": {
+            "eligible": 91,
+            "facts_low": 87,
+            "facts_only": 4,
+            "memory_low": 87,
+            "memory_only": 4
+          }
+        }
+      },
+      "facts": {
+        "both_confirmed": [
+          91,
+          91
+        ],
+        "both_possible": [
+          91,
+          91
+        ],
+        "changed": {
+          "costly_old": 1,
+          "low": 92,
+          "other": 1,
+          "rejected": 2,
+          "unknown": 0
+        },
+        "incomplete": 0,
+        "stable": {
+          "costly_old": 0,
+          "low": 95,
+          "other": 1,
+          "rejected": 0,
+          "unknown": 0
+        }
+      },
+      "procedure": {
+        "both_confirmed": [
+          77,
+          78
+        ],
+        "both_possible": [
+          77,
+          78
+        ],
+        "changed": {
+          "costly_old": 18,
+          "low": 78,
+          "other": 0,
+          "rejected": 0,
+          "unknown": 0
+        },
+        "incomplete": 0,
+        "stable": {
+          "costly_old": 0,
+          "low": 95,
+          "other": 0,
+          "rejected": 1,
+          "unknown": 0
+        },
+        "versus_facts": {
+          "both": {
+            "extra_confirmed": [
+              3,
+              4
+            ],
+            "facts_only_confirmed": 17,
+            "shared_low": 74
+          },
+          "changed": {
+            "extra_confirmed": [
+              3,
+              3
+            ],
+            "facts_only_confirmed": 17,
+            "shared_low": 75
+          },
+          "excluded": {
+            "extra_confirmed": [
+              0,
+              1
+            ],
+            "facts_only_confirmed": 1
+          },
+          "screened": {
+            "eligible": 94,
+            "facts_low": 90,
+            "facts_only": 16,
+            "memory_low": 77,
+            "memory_only": 3
+          }
+        }
+      }
+    },
+    "assigned": 96,
+    "common_stable": {
+      "awm_lm": {
+        "benefit": 0,
+        "both_adjust": 87,
+        "both_repeat": 0,
+        "common_stable": 92,
+        "harm": 0,
+        "miss": 5,
+        "other": 0,
+        "outside": 4,
+        "total": 96
+      },
+      "awm_rule": {
+        "benefit": 1,
+        "both_adjust": 83,
+        "both_repeat": 0,
+        "common_stable": 91,
+        "harm": 0,
+        "miss": 6,
+        "other": 1,
+        "outside": 5,
+        "total": 96
+      },
+      "procedure": {
+        "benefit": 0,
+        "both_adjust": 74,
+        "both_repeat": 1,
+        "common_stable": 94,
+        "harm": 16,
+        "miss": 2,
+        "other": 1,
+        "outside": 2,
+        "total": 96
+      }
+    },
+    "widths": {
+      "16": {
+        "arms": {
+          "awm_lm": {
+            "both_confirmed": [
+              31,
+              31
+            ],
+            "both_possible": [
+              31,
+              31
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 1,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 31
+              },
+              "changed": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 0,
+                "shared_low": 32
+              }
+            }
+          },
+          "awm_rule": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 30
+              },
+              "changed": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 31
+              }
+            }
+          },
+          "facts": {
+            "both_confirmed": [
+              32,
+              32
+            ],
+            "both_possible": [
+              32,
+              32
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            }
+          },
+          "procedure": {
+            "both_confirmed": [
+              26,
+              26
+            ],
+            "both_possible": [
+              26,
+              26
+            ],
+            "changed": {
+              "costly_old": 6,
+              "low": 26,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 6,
+                "shared_low": 26
+              },
+              "changed": {
+                "extra_confirmed": [
+                  0,
+                  0
+                ],
+                "facts_only_confirmed": 6,
+                "shared_low": 26
+              }
+            }
+          }
+        },
+        "assigned": 32
+      },
+      "2": {
+        "arms": {
+          "awm_lm": {
+            "both_confirmed": [
+              29,
+              29
+            ],
+            "both_possible": [
+              29,
+              29
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 0,
+              "rejected": 2,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 28
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 29
+              }
+            }
+          },
+          "awm_rule": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 0,
+              "rejected": 2,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 28
+              },
+              "changed": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 2,
+                "shared_low": 28
+              }
+            }
+          },
+          "facts": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 1,
+              "low": 30,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            }
+          },
+          "procedure": {
+            "both_confirmed": [
+              26,
+              26
+            ],
+            "both_possible": [
+              26,
+              26
+            ],
+            "changed": {
+              "costly_old": 6,
+              "low": 26,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 32,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 5,
+                "shared_low": 25
+              },
+              "changed": {
+                "extra_confirmed": [
+                  1,
+                  1
+                ],
+                "facts_only_confirmed": 5,
+                "shared_low": 25
+              }
+            }
+          }
+        },
+        "assigned": 32
+      },
+      "8": {
+        "arms": {
+          "awm_lm": {
+            "both_confirmed": [
+              30,
+              30
+            ],
+            "both_possible": [
+              30,
+              30
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 28
+              },
+              "changed": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 29
+              }
+            }
+          },
+          "awm_rule": {
+            "both_confirmed": [
+              28,
+              28
+            ],
+            "both_possible": [
+              28,
+              28
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 29,
+              "other": 2,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  3,
+                  3
+                ],
+                "facts_only_confirmed": 4,
+                "shared_low": 25
+              },
+              "changed": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 1,
+                "shared_low": 29
+              }
+            }
+          },
+          "facts": {
+            "both_confirmed": [
+              29,
+              29
+            ],
+            "both_possible": [
+              29,
+              29
+            ],
+            "changed": {
+              "costly_old": 0,
+              "low": 30,
+              "other": 1,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 1,
+              "rejected": 0,
+              "unknown": 0
+            }
+          },
+          "procedure": {
+            "both_confirmed": [
+              25,
+              26
+            ],
+            "both_possible": [
+              25,
+              26
+            ],
+            "changed": {
+              "costly_old": 6,
+              "low": 26,
+              "other": 0,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "incomplete": 0,
+            "stable": {
+              "costly_old": 0,
+              "low": 31,
+              "other": 0,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "versus_facts": {
+              "both": {
+                "extra_confirmed": [
+                  2,
+                  3
+                ],
+                "facts_only_confirmed": 6,
+                "shared_low": 23
+              },
+              "changed": {
+                "extra_confirmed": [
+                  2,
+                  2
+                ],
+                "facts_only_confirmed": 6,
+                "shared_low": 24
+              }
+            }
+          }
+        },
+        "assigned": 32
+      }
+    }
+  }
+}
