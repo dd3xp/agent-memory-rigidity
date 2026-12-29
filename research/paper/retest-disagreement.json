@@ -1,0 +1,164 @@
+{
+  "contrasts": {
+    "awm_rule_vs_facts": {
+      "all_without_low_delivery": {
+        "comparison_slots": 64,
+        "cross": 5,
+        "cross_material_disagreements": [
+          2,
+          3
+        ],
+        "histories": 32,
+        "net_left_excess_under_arbitrary_answer_selection": [
+          -1,
+          2
+        ],
+        "persistently_left_only": 1,
+        "persistently_right_only": 0,
+        "rate_difference": "1/32",
+        "reversed": 0,
+        "same_material_disagreements": [
+          1,
+          2
+        ],
+        "within": 3
+      },
+      "common_expensive": {
+        "comparison_slots": 54,
+        "cross": 1,
+        "cross_material_disagreements": [
+          0,
+          1
+        ],
+        "histories": 27,
+        "net_fee_under_arbitrary_answer_selection": [
+          -12,
+          0
+        ],
+        "net_left_excess_under_arbitrary_answer_selection": [
+          -1,
+          0
+        ],
+        "persistently_left_only": 0,
+        "persistently_right_only": 0,
+        "rate_difference": "0",
+        "reversed": 0,
+        "same_material_disagreements": [
+          0,
+          1
+        ],
+        "within": 1
+      },
+      "pair_eligible": 27
+    },
+    "procedure_vs_awm_rule": {
+      "all_without_low_delivery": {
+        "comparison_slots": 64,
+        "cross": 20,
+        "cross_material_disagreements": [
+          7,
+          13
+        ],
+        "histories": 32,
+        "net_left_excess_under_arbitrary_answer_selection": [
+          4,
+          10
+        ],
+        "persistently_left_only": 6,
+        "persistently_right_only": 1,
+        "rate_difference": "7/32",
+        "reversed": 0,
+        "same_material_disagreements": [
+          5,
+          1
+        ],
+        "within": 6
+      },
+      "common_expensive": {
+        "comparison_slots": 54,
+        "cross": 17,
+        "cross_material_disagreements": [
+          6,
+          11
+        ],
+        "histories": 27,
+        "net_fee_under_arbitrary_answer_selection": [
+          72,
+          132
+        ],
+        "net_left_excess_under_arbitrary_answer_selection": [
+          6,
+          11
+        ],
+        "persistently_left_only": 6,
+        "persistently_right_only": 0,
+        "rate_difference": "2/9",
+        "reversed": 0,
+        "same_material_disagreements": [
+          5,
+          0
+        ],
+        "within": 5
+      },
+      "pair_eligible": 29
+    },
+    "procedure_vs_facts": {
+      "all_without_low_delivery": {
+        "comparison_slots": 64,
+        "cross": 17,
+        "cross_material_disagreements": [
+          6,
+          11
+        ],
+        "histories": 32,
+        "net_left_excess_under_arbitrary_answer_selection": [
+          4,
+          11
+        ],
+        "persistently_left_only": 5,
+        "persistently_right_only": 0,
+        "rate_difference": "5/32",
+        "reversed": 0,
+        "same_material_disagreements": [
+          5,
+          2
+        ],
+        "within": 7
+      },
+      "common_expensive": {
+        "comparison_slots": 54,
+        "cross": 16,
+        "cross_material_disagreements": [
+          6,
+          10
+        ],
+        "histories": 27,
+        "net_fee_under_arbitrary_answer_selection": [
+          60,
+          132
+        ],
+        "net_left_excess_under_arbitrary_answer_selection": [
+          5,
+          11
+        ],
+        "persistently_left_only": 5,
+        "persistently_right_only": 0,
+        "rate_difference": "5/27",
+        "reversed": 0,
+        "same_material_disagreements": [
+          5,
+          1
+        ],
+        "within": 6
+      },
+      "pair_eligible": 30
+    }
+  },
+  "control_eligibility": {
+    "awm_rule": 29,
+    "facts": 30
+  },
+  "histories": 32,
+  "identical_input_pairs": 192,
+  "kind": "v64_v65_repeated_input_disagreement"
+}
