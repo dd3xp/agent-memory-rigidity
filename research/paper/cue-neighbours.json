@@ -1,0 +1,480 @@
+{
+  "all_labels": 8,
+  "histories": 32,
+  "procedure_overlap": {
+    "name_only": {
+      "both": 5,
+      "both_labels": 4,
+      "v65_labels": 5,
+      "v66_labels": 6
+    },
+    "other_only": {
+      "both": 0,
+      "both_labels": 0,
+      "v65_labels": 0,
+      "v66_labels": 1
+    }
+  },
+  "strict_overlap": {
+    "name_only": {
+      "both": 3,
+      "both_labels": 3,
+      "v65_labels": 5,
+      "v66_labels": 5
+    },
+    "other_only": {
+      "both": 0,
+      "both_labels": 0,
+      "v65_labels": 0,
+      "v66_labels": 1
+    }
+  },
+  "v65": {
+    "procedure": {
+      "original": {
+        "aligned": {
+          "name_only": 6,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 5,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 8,
+        "histories": {
+          "both": 5,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 3,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 11
+      },
+      "pooled": {
+        "aligned": {
+          "name_only": 18,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 12,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 18,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 15,
+        "histories": {
+          "both": 10,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 30
+      },
+      "repriced": {
+        "aligned": {
+          "name_only": 12,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 7,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 12,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 13,
+        "histories": {
+          "both": 7,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 19
+      }
+    },
+    "same_starts": {
+      "original": {
+        "aligned": {
+          "name_only": 6,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 4,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 7,
+        "histories": {
+          "both": 4,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 3,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 10
+      },
+      "pooled": {
+        "aligned": {
+          "name_only": 18,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 11,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 18,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 15,
+        "histories": {
+          "both": 10,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 29
+      },
+      "repriced": {
+        "aligned": {
+          "name_only": 12,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 7,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 12,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 13,
+        "histories": {
+          "both": 7,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 19
+      }
+    },
+    "strict": {
+      "original": {
+        "aligned": {
+          "name_only": 6,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 4,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 7,
+        "histories": {
+          "both": 4,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 3,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 10
+      },
+      "pooled": {
+        "aligned": {
+          "name_only": 18,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 11,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 18,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 15,
+        "histories": {
+          "both": 10,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 29
+      },
+      "repriced": {
+        "aligned": {
+          "name_only": 12,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 7,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 12,
+          "neither": 0,
+          "other_only": 0
+        },
+        "distinct_histories": 13,
+        "histories": {
+          "both": 7,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 6,
+          "neither": 0,
+          "other_only": 0
+        },
+        "origins": 19
+      }
+    }
+  },
+  "v66": {
+    "procedure": {
+      "original": {
+        "aligned": {
+          "name_only": 9,
+          "other_only": 1
+        },
+        "cells": {
+          "both": 6,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 9,
+          "neither": 1,
+          "other_only": 1
+        },
+        "distinct_histories": 11,
+        "histories": {
+          "both": 6,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 5,
+          "neither": 1,
+          "other_only": 1
+        },
+        "origins": 17
+      },
+      "pooled": {
+        "aligned": {
+          "name_only": 18,
+          "other_only": 2
+        },
+        "cells": {
+          "both": 12,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 18,
+          "neither": 2,
+          "other_only": 2
+        },
+        "distinct_histories": 15,
+        "histories": {
+          "both": 10,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 8,
+          "neither": 2,
+          "other_only": 2
+        },
+        "origins": 35
+      },
+      "repriced": {
+        "aligned": {
+          "name_only": 9,
+          "other_only": 1
+        },
+        "cells": {
+          "both": 6,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 9,
+          "neither": 1,
+          "other_only": 1
+        },
+        "distinct_histories": 12,
+        "histories": {
+          "both": 6,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 5,
+          "neither": 1,
+          "other_only": 1
+        },
+        "origins": 18
+      }
+    },
+    "same_starts": {
+      "original": {
+        "aligned": {
+          "name_only": 7,
+          "other_only": 1
+        },
+        "cells": {
+          "both": 4,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 7,
+          "neither": 1,
+          "other_only": 1
+        },
+        "distinct_histories": 9,
+        "histories": {
+          "both": 4,
+          "control_costly": 0,
+          "incomplete": 0,
+          "name_only": 5,
+          "neither": 1,
+          "other_only": 1
+        },
+        "origins": 13
+      },
+      "pooled": {
+        "aligned": {
+          "name_only": 15,
+          "other_only": 2
+        },
+        "cells": {
+          "both": 9,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 15,
+          "neither": 2,
+          "other_only": 2
+        },
+        "distinct_histories": 13,
+        "histories": {
+          "both": 8,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 8,
+          "neither": 2,
+          "other_only": 2
+        },
+        "origins": 29
+      },
+      "repriced": {
+        "aligned": {
+          "name_only": 8,
+          "other_only": 1
+        },
+        "cells": {
+          "both": 5,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 8,
+          "neither": 1,
+          "other_only": 1
+        },
+        "distinct_histories": 11,
+        "histories": {
+          "both": 5,
+          "control_costly": 0,
+          "incomplete": 1,
+          "name_only": 5,
+          "neither": 1,
+          "other_only": 1
+        },
+        "origins": 16
+      }
+    },
+    "strict": {
+      "original": {
+        "aligned": {
+          "name_only": 5,
+          "other_only": 1
+        },
+        "cells": {
+          "both": 1,
+          "control_costly": 0,
+          "incomplete": 5,
+          "name_only": 5,
+          "neither": 1,
+          "other_only": 1
+        },
+        "distinct_histories": 9,
+        "histories": {
+          "both": 1,
+          "control_costly": 0,
+          "incomplete": 5,
+          "name_only": 3,
+          "neither": 1,
+          "other_only": 1
+        },
+        "origins": 13
+      },
+      "pooled": {
+        "aligned": {
+          "name_only": 9,
+          "other_only": 1
+        },
+        "cells": {
+          "both": 5,
+          "control_costly": 2,
+          "incomplete": 10,
+          "name_only": 9,
+          "neither": 2,
+          "other_only": 1
+        },
+        "distinct_histories": 13,
+        "histories": {
+          "both": 5,
+          "control_costly": 2,
+          "incomplete": 7,
+          "name_only": 5,
+          "neither": 2,
+          "other_only": 1
+        },
+        "origins": 29
+      },
+      "repriced": {
+        "aligned": {
+          "name_only": 4,
+          "other_only": 0
+        },
+        "cells": {
+          "both": 4,
+          "control_costly": 2,
+          "incomplete": 5,
+          "name_only": 4,
+          "neither": 1,
+          "other_only": 0
+        },
+        "distinct_histories": 11,
+        "histories": {
+          "both": 4,
+          "control_costly": 2,
+          "incomplete": 4,
+          "name_only": 3,
+          "neither": 1,
+          "other_only": 0
+        },
+        "origins": 16
+      }
+    }
+  }
+}
