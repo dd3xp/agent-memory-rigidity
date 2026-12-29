@@ -44,7 +44,7 @@ def _profile(v):
     return (*sorted(v[:2]), *sorted(v[2:4]), *v[4:])
 
 
-def _jobs(rng):
+def _jobs(rng, count=HISTORIES):
     original = replica()["schedule"]
     seen = {tuple(sorted(v)) for g in original for v in (g["amounts"], *g["old"])}
     targets = {_target(g["amounts"]) for g in original}
@@ -53,7 +53,7 @@ def _jobs(rng):
     for values in amount_pairs(original):
         if _target(values) not in targets:
             choices[_target(values)].append(values)
-    for target in rng.sample(sorted(choices), HISTORIES):
+    for target in rng.sample(sorted(choices), count):
         amounts = rng.choice(choices[target])
         # Filter only public task geometry, never a memory or a model answer.
         while True:
