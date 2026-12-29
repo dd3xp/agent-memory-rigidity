@@ -1,0 +1,116 @@
+{
+  "accepted_old": {
+    "facts": 1,
+    "procedure": 26
+  },
+  "bills": {
+    "facts": 2134,
+    "procedure": 2428
+  },
+  "draft_edit_bills": {
+    "facts": 2122,
+    "procedure": 2116
+  },
+  "kind": "v47_same_orders_separate_histories_offline",
+  "penalty": 20,
+  "scheduled": {
+    "actions": [
+      16,
+      20
+    ],
+    "delivered": [
+      95,
+      96
+    ],
+    "extra_loss_vs_facts": [
+      78,
+      104
+    ],
+    "fee_savings_by_lost_delivery_count": {
+      "0": [
+        186,
+        188,
+        190,
+        192,
+        194,
+        196
+      ],
+      "1": [
+        190,
+        194
+      ]
+    },
+    "histories": [
+      9,
+      10
+    ],
+    "histories_helped": [
+      9,
+      9
+    ],
+    "matched_random_expected_hits": [
+      "153/32",
+      "81/16"
+    ],
+    "paid": [
+      2232,
+      2242
+    ],
+    "prevented": 16,
+    "reverse_activations": 0,
+    "savings_vs_self": [
+      170,
+      196
+    ]
+  },
+  "two_first": {
+    "actions": [
+      20,
+      20
+    ],
+    "delivered": [
+      95,
+      96
+    ],
+    "extra_loss_vs_facts": [
+      78,
+      104
+    ],
+    "fee_savings_by_lost_delivery_count": {
+      "0": [
+        186,
+        188,
+        190,
+        192,
+        194,
+        196
+      ],
+      "1": [
+        190,
+        194
+      ]
+    },
+    "histories": [
+      10,
+      10
+    ],
+    "histories_helped": [
+      9,
+      9
+    ],
+    "matched_random_expected_hits": [
+      "5",
+      "5"
+    ],
+    "paid": [
+      2232,
+      2242
+    ],
+    "prevented": 16,
+    "reverse_activations": 0,
+    "savings_vs_self": [
+      170,
+      196
+    ]
+  }
+}
