@@ -1,0 +1,69 @@
+{
+  "changed": {
+    "16": {
+      "greedy_all_ties": 32,
+      "greedy_never": 0,
+      "greedy_some_tie_only": 0,
+      "no_descent_to_optimum": 0,
+      "observed_joint_gap": 72,
+      "orders": 32,
+      "residual_bounds": [
+        0,
+        0
+      ],
+      "savings_bounds": [
+        72,
+        72
+      ],
+      "shortest_to_optimum": {
+        "3": 32
+      },
+      "strict_switches": 6
+    },
+    "2": {
+      "greedy_all_ties": 0,
+      "greedy_never": 32,
+      "greedy_some_tie_only": 0,
+      "no_descent_to_optimum": 32,
+      "observed_joint_gap": 60,
+      "orders": 32,
+      "residual_bounds": [
+        60,
+        60
+      ],
+      "savings_bounds": [
+        0,
+        0
+      ],
+      "shortest_to_optimum": {},
+      "strict_switches": 5
+    },
+    "8": {
+      "greedy_all_ties": 20,
+      "greedy_never": 10,
+      "greedy_some_tie_only": 2,
+      "no_descent_to_optimum": 10,
+      "observed_joint_gap": 70,
+      "orders": 32,
+      "residual_bounds": [
+        -2,
+        46
+      ],
+      "savings_bounds": [
+        24,
+        72
+      ],
+      "shortest_to_optimum": {
+        "3": 11,
+        "4": 11
+      },
+      "strict_switches": 6
+    }
+  },
+  "design": "Offline repeated greedy one-swap edits of old proposals",
+  "joint_gap": 202,
+  "residual_bounds": [
+    58,
+    106
+  ]
+}
