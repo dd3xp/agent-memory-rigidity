@@ -1,0 +1,2757 @@
+{
+  "data": {
+    "four_choices": {
+      "changed": {
+        "compact": {
+          "0000": 21,
+          "0001": 0,
+          "000x": 0,
+          "0010": 0,
+          "0011": 0,
+          "001x": 0,
+          "00x0": 1,
+          "00x1": 0,
+          "00xx": 0,
+          "0100": 0,
+          "0101": 0,
+          "010x": 0,
+          "0110": 0,
+          "0111": 0,
+          "011x": 0,
+          "01x0": 0,
+          "01x1": 0,
+          "01xx": 0,
+          "0x00": 1,
+          "0x01": 0,
+          "0x0x": 1,
+          "0x10": 0,
+          "0x11": 0,
+          "0x1x": 0,
+          "0xx0": 0,
+          "0xx1": 0,
+          "0xxx": 0,
+          "1000": 6,
+          "1001": 0,
+          "100x": 0,
+          "1010": 0,
+          "1011": 0,
+          "101x": 0,
+          "10x0": 0,
+          "10x1": 0,
+          "10xx": 0,
+          "1100": 1,
+          "1101": 0,
+          "110x": 0,
+          "1110": 0,
+          "1111": 0,
+          "111x": 0,
+          "11x0": 0,
+          "11x1": 0,
+          "11xx": 0,
+          "1x00": 0,
+          "1x01": 0,
+          "1x0x": 0,
+          "1x10": 0,
+          "1x11": 0,
+          "1x1x": 0,
+          "1xx0": 0,
+          "1xx1": 0,
+          "1xxx": 0,
+          "x000": 1,
+          "x001": 0,
+          "x00x": 0,
+          "x010": 0,
+          "x011": 0,
+          "x01x": 0,
+          "x0x0": 0,
+          "x0x1": 0,
+          "x0xx": 0,
+          "x100": 0,
+          "x101": 0,
+          "x10x": 0,
+          "x110": 0,
+          "x111": 0,
+          "x11x": 0,
+          "x1x0": 0,
+          "x1x1": 0,
+          "x1xx": 0,
+          "xx00": 0,
+          "xx01": 0,
+          "xx0x": 0,
+          "xx10": 0,
+          "xx11": 0,
+          "xx1x": 0,
+          "xxx0": 0,
+          "xxx1": 0,
+          "xxxx": 0
+        },
+        "early": {
+          "0000": 23,
+          "0001": 0,
+          "000x": 0,
+          "0010": 1,
+          "0011": 0,
+          "001x": 0,
+          "00x0": 0,
+          "00x1": 0,
+          "00xx": 0,
+          "0100": 0,
+          "0101": 0,
+          "010x": 0,
+          "0110": 0,
+          "0111": 0,
+          "011x": 0,
+          "01x0": 0,
+          "01x1": 0,
+          "01xx": 0,
+          "0x00": 1,
+          "0x01": 0,
+          "0x0x": 1,
+          "0x10": 0,
+          "0x11": 0,
+          "0x1x": 0,
+          "0xx0": 0,
+          "0xx1": 0,
+          "0xxx": 0,
+          "1000": 5,
+          "1001": 0,
+          "100x": 0,
+          "1010": 0,
+          "1011": 0,
+          "101x": 0,
+          "10x0": 0,
+          "10x1": 0,
+          "10xx": 0,
+          "1100": 1,
+          "1101": 0,
+          "110x": 0,
+          "1110": 0,
+          "1111": 0,
+          "111x": 0,
+          "11x0": 0,
+          "11x1": 0,
+          "11xx": 0,
+          "1x00": 0,
+          "1x01": 0,
+          "1x0x": 0,
+          "1x10": 0,
+          "1x11": 0,
+          "1x1x": 0,
+          "1xx0": 0,
+          "1xx1": 0,
+          "1xxx": 0,
+          "x000": 0,
+          "x001": 0,
+          "x00x": 0,
+          "x010": 0,
+          "x011": 0,
+          "x01x": 0,
+          "x0x0": 0,
+          "x0x1": 0,
+          "x0xx": 0,
+          "x100": 0,
+          "x101": 0,
+          "x10x": 0,
+          "x110": 0,
+          "x111": 0,
+          "x11x": 0,
+          "x1x0": 0,
+          "x1x1": 0,
+          "x1xx": 0,
+          "xx00": 0,
+          "xx01": 0,
+          "xx0x": 0,
+          "xx10": 0,
+          "xx11": 0,
+          "xx1x": 0,
+          "xxx0": 0,
+          "xxx1": 0,
+          "xxxx": 0
+        }
+      },
+      "stable": {
+        "compact": {
+          "0000": 0,
+          "0001": 0,
+          "000x": 0,
+          "0010": 0,
+          "0011": 0,
+          "001x": 0,
+          "00x0": 0,
+          "00x1": 0,
+          "00xx": 0,
+          "0100": 0,
+          "0101": 0,
+          "010x": 0,
+          "0110": 0,
+          "0111": 0,
+          "011x": 0,
+          "01x0": 0,
+          "01x1": 0,
+          "01xx": 0,
+          "0x00": 0,
+          "0x01": 0,
+          "0x0x": 0,
+          "0x10": 0,
+          "0x11": 0,
+          "0x1x": 0,
+          "0xx0": 0,
+          "0xx1": 0,
+          "0xxx": 0,
+          "1000": 0,
+          "1001": 0,
+          "100x": 0,
+          "1010": 0,
+          "1011": 0,
+          "101x": 0,
+          "10x0": 0,
+          "10x1": 0,
+          "10xx": 0,
+          "1100": 0,
+          "1101": 0,
+          "110x": 0,
+          "1110": 0,
+          "1111": 31,
+          "111x": 0,
+          "11x0": 0,
+          "11x1": 0,
+          "11xx": 0,
+          "1x00": 0,
+          "1x01": 0,
+          "1x0x": 0,
+          "1x10": 0,
+          "1x11": 0,
+          "1x1x": 0,
+          "1xx0": 0,
+          "1xx1": 0,
+          "1xxx": 0,
+          "x000": 0,
+          "x001": 0,
+          "x00x": 0,
+          "x010": 0,
+          "x011": 0,
+          "x01x": 0,
+          "x0x0": 0,
+          "x0x1": 0,
+          "x0xx": 0,
+          "x100": 0,
+          "x101": 0,
+          "x10x": 0,
+          "x110": 0,
+          "x111": 1,
+          "x11x": 0,
+          "x1x0": 0,
+          "x1x1": 0,
+          "x1xx": 0,
+          "xx00": 0,
+          "xx01": 0,
+          "xx0x": 0,
+          "xx10": 0,
+          "xx11": 0,
+          "xx1x": 0,
+          "xxx0": 0,
+          "xxx1": 0,
+          "xxxx": 0
+        },
+        "early": {
+          "0000": 0,
+          "0001": 0,
+          "000x": 0,
+          "0010": 0,
+          "0011": 0,
+          "001x": 0,
+          "00x0": 0,
+          "00x1": 0,
+          "00xx": 0,
+          "0100": 0,
+          "0101": 0,
+          "010x": 0,
+          "0110": 0,
+          "0111": 0,
+          "011x": 0,
+          "01x0": 0,
+          "01x1": 0,
+          "01xx": 0,
+          "0x00": 0,
+          "0x01": 0,
+          "0x0x": 0,
+          "0x10": 0,
+          "0x11": 0,
+          "0x1x": 0,
+          "0xx0": 0,
+          "0xx1": 0,
+          "0xxx": 0,
+          "1000": 0,
+          "1001": 0,
+          "100x": 0,
+          "1010": 0,
+          "1011": 0,
+          "101x": 0,
+          "10x0": 0,
+          "10x1": 0,
+          "10xx": 0,
+          "1100": 0,
+          "1101": 0,
+          "110x": 0,
+          "1110": 0,
+          "1111": 31,
+          "111x": 0,
+          "11x0": 0,
+          "11x1": 1,
+          "11xx": 0,
+          "1x00": 0,
+          "1x01": 0,
+          "1x0x": 0,
+          "1x10": 0,
+          "1x11": 0,
+          "1x1x": 0,
+          "1xx0": 0,
+          "1xx1": 0,
+          "1xxx": 0,
+          "x000": 0,
+          "x001": 0,
+          "x00x": 0,
+          "x010": 0,
+          "x011": 0,
+          "x01x": 0,
+          "x0x0": 0,
+          "x0x1": 0,
+          "x0xx": 0,
+          "x100": 0,
+          "x101": 0,
+          "x10x": 0,
+          "x110": 0,
+          "x111": 0,
+          "x11x": 0,
+          "x1x0": 0,
+          "x1x1": 0,
+          "x1xx": 0,
+          "xx00": 0,
+          "xx01": 0,
+          "xx0x": 0,
+          "xx10": 0,
+          "xx11": 0,
+          "xx1x": 0,
+          "xxx0": 0,
+          "xxx1": 0,
+          "xxxx": 0
+        }
+      }
+    },
+    "summary": {
+      "assigned": 576,
+      "by_price": {
+        "changed": {
+          "arms": {
+            "awm_rule": {
+              "layouts": {
+                "compact": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 31,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 682,
+                  "rejected_cost": 24
+                },
+                "early": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 31,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 716,
+                  "rejected_cost": 0
+                },
+                "near": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 31,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 682,
+                  "rejected_cost": 24
+                }
+              },
+              "moves": {
+                "compact_minus_early": {
+                  "joint": 31,
+                  "left_extra_cost": -12,
+                  "left_only_old": 0,
+                  "right_only_old": 1,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 30,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 1,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "compact_minus_near": {
+                  "joint": 30,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 30,
+                      "rejected": 1,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 1,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "early_minus_near": {
+                  "joint": 31,
+                  "left_extra_cost": 12,
+                  "left_only_old": 1,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 1,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 30,
+                      "rejected": 1,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            },
+            "facts": {
+              "layouts": {
+                "compact": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 32,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                },
+                "early": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 31,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 716,
+                  "rejected_cost": 0
+                },
+                "near": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 32,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                }
+              },
+              "moves": {
+                "compact_minus_early": {
+                  "joint": 32,
+                  "left_extra_cost": -12,
+                  "left_only_old": 0,
+                  "right_only_old": 1,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 31,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "compact_minus_near": {
+                  "joint": 32,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 32,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "early_minus_near": {
+                  "joint": 32,
+                  "left_extra_cost": 12,
+                  "left_only_old": 1,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 1,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 31,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            },
+            "procedure": {
+              "layouts": {
+                "compact": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 7,
+                    "other": 24,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 766,
+                  "rejected_cost": 24
+                },
+                "early": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 6,
+                    "other": 26,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 776,
+                  "rejected_cost": 0
+                },
+                "near": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 29,
+                    "rejected": 2,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 672,
+                  "rejected_cost": 54
+                }
+              },
+              "moves": {
+                "compact_minus_early": {
+                  "joint": 31,
+                  "left_extra_cost": 24,
+                  "left_only_old": 4,
+                  "right_only_old": 2,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 3,
+                      "other": 4,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 2,
+                      "other": 22,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "compact_minus_near": {
+                  "joint": 29,
+                  "left_extra_cost": 72,
+                  "left_only_old": 6,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 6,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 22,
+                      "rejected": 2,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 1,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "early_minus_near": {
+                  "joint": 30,
+                  "left_extra_cost": 60,
+                  "left_only_old": 5,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 5,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 24,
+                      "rejected": 2,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "contrasts": {
+            "compact": {
+              "awm_rule_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 31,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_awm_rule": {
+                "joint": 30,
+                "left_extra_cost": 84,
+                "left_only_old": 7,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 7,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 23,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 84,
+                "left_only_old": 7,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 7,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 24,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              }
+            },
+            "early": {
+              "awm_rule_minus_facts": {
+                "joint": 32,
+                "left_extra_cost": 0,
+                "left_only_old": 1,
+                "right_only_old": 1,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 30,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_awm_rule": {
+                "joint": 32,
+                "left_extra_cost": 60,
+                "left_only_old": 6,
+                "right_only_old": 1,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 6,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 25,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_facts": {
+                "joint": 32,
+                "left_extra_cost": 60,
+                "left_only_old": 6,
+                "right_only_old": 1,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 6,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 25,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              }
+            },
+            "near": {
+              "awm_rule_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 31,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_awm_rule": {
+                "joint": 30,
+                "left_extra_cost": 12,
+                "left_only_old": 1,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 29,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_facts": {
+                "joint": 30,
+                "left_extra_cost": 12,
+                "left_only_old": 1,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 1,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 29,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 2,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              }
+            }
+          },
+          "gaps": {
+            "compact": {
+              "effect": {
+                "adjusted": 0.0625,
+                "counts": {
+                  "-1": 0,
+                  "-2": 0,
+                  "0": 22,
+                  "1": 6,
+                  "2": 0
+                },
+                "four_delivered": 28,
+                "old_count_bounds": [
+                  3,
+                  8
+                ],
+                "sign_reference": 0.03125,
+                "total": 6,
+                "worst_adjusted": 1
+              },
+              "on_four": {
+                "awm_rule": {
+                  "joint": 28,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 28,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "procedure": {
+                  "joint": 28,
+                  "left_extra_cost": 72,
+                  "left_only_old": 6,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 6,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 21,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            },
+            "early": {
+              "effect": {
+                "adjusted": 0.4375,
+                "counts": {
+                  "-1": 1,
+                  "-2": 0,
+                  "0": 24,
+                  "1": 5,
+                  "2": 0
+                },
+                "four_delivered": 30,
+                "old_count_bounds": [
+                  2,
+                  5
+                ],
+                "sign_reference": 0.21875,
+                "total": 4,
+                "worst_adjusted": 1
+              },
+              "on_four": {
+                "awm_rule": {
+                  "joint": 30,
+                  "left_extra_cost": 12,
+                  "left_only_old": 1,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 1,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 29,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "procedure": {
+                  "joint": 30,
+                  "left_extra_cost": 60,
+                  "left_only_old": 5,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 5,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 24,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "stable": {
+          "arms": {
+            "awm_rule": {
+              "layouts": {
+                "compact": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                },
+                "early": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 682,
+                  "rejected_cost": 24
+                },
+                "near": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                }
+              },
+              "moves": {
+                "compact_minus_early": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 1,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "compact_minus_near": {
+                  "joint": 32,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 32,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "early_minus_near": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            },
+            "facts": {
+              "layouts": {
+                "compact": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                },
+                "early": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                },
+                "near": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 682,
+                  "rejected_cost": 24
+                }
+              },
+              "moves": {
+                "compact_minus_early": {
+                  "joint": 32,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 32,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "compact_minus_near": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 1,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "early_minus_near": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 1,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            },
+            "procedure": {
+              "layouts": {
+                "compact": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 682,
+                  "rejected_cost": 24
+                },
+                "early": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                },
+                "near": {
+                  "counts": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "delivered_cost": 704,
+                  "rejected_cost": 0
+                }
+              },
+              "moves": {
+                "compact_minus_early": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "compact_minus_near": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 1,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "early_minus_near": {
+                  "joint": 32,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 32,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "contrasts": {
+            "compact": {
+              "awm_rule_minus_facts": {
+                "joint": 32,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_awm_rule": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              }
+            },
+            "early": {
+              "awm_rule_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 1,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_awm_rule": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_facts": {
+                "joint": 32,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              }
+            },
+            "near": {
+              "awm_rule_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_awm_rule": {
+                "joint": 32,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 32,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              },
+              "procedure_minus_facts": {
+                "joint": 31,
+                "left_extra_cost": 0,
+                "left_only_old": 0,
+                "right_only_old": 0,
+                "transitions": {
+                  "absent": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "old": {
+                    "absent": 0,
+                    "old": 31,
+                    "other": 0,
+                    "rejected": 1,
+                    "unknown": 0
+                  },
+                  "other": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "rejected": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  },
+                  "unknown": {
+                    "absent": 0,
+                    "old": 0,
+                    "other": 0,
+                    "rejected": 0,
+                    "unknown": 0
+                  }
+                }
+              }
+            }
+          },
+          "gaps": {
+            "compact": {
+              "effect": {
+                "adjusted": null,
+                "counts": {
+                  "-1": 0,
+                  "-2": 0,
+                  "0": 31,
+                  "1": 0,
+                  "2": 0
+                },
+                "four_delivered": 31,
+                "old_count_bounds": [
+                  -1,
+                  0
+                ],
+                "sign_reference": null,
+                "total": 0,
+                "worst_adjusted": null
+              },
+              "on_four": {
+                "awm_rule": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "procedure": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            },
+            "early": {
+              "effect": {
+                "adjusted": null,
+                "counts": {
+                  "-1": 0,
+                  "-2": 0,
+                  "0": 31,
+                  "1": 0,
+                  "2": 0
+                },
+                "four_delivered": 31,
+                "old_count_bounds": [
+                  0,
+                  1
+                ],
+                "sign_reference": null,
+                "total": 0,
+                "worst_adjusted": null
+              },
+              "on_four": {
+                "awm_rule": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                },
+                "procedure": {
+                  "joint": 31,
+                  "left_extra_cost": 0,
+                  "left_only_old": 0,
+                  "right_only_old": 0,
+                  "transitions": {
+                    "absent": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "old": {
+                      "absent": 0,
+                      "old": 31,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "other": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "rejected": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    },
+                    "unknown": {
+                      "absent": 0,
+                      "old": 0,
+                      "other": 0,
+                      "rejected": 0,
+                      "unknown": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "histories": 32,
+      "observed": 576,
+      "stable_by_changed": {
+        "awm_rule": {
+          "compact": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "0": {
+              "-1": 0,
+              "0": 30,
+              "1": 0,
+              "None": 2
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "None": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            }
+          },
+          "early": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "0": {
+              "-1": 1,
+              "0": 29,
+              "1": 0,
+              "None": 1
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "None": {
+              "-1": 0,
+              "0": 1,
+              "1": 0,
+              "None": 0
+            }
+          }
+        },
+        "facts": {
+          "compact": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "0": {
+              "-1": 0,
+              "0": 31,
+              "1": 0,
+              "None": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "None": {
+              "-1": 0,
+              "0": 1,
+              "1": 0,
+              "None": 0
+            }
+          },
+          "early": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "0": {
+              "-1": 1,
+              "0": 30,
+              "1": 0,
+              "None": 0
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "None": {
+              "-1": 0,
+              "0": 1,
+              "1": 0,
+              "None": 0
+            }
+          }
+        },
+        "procedure": {
+          "compact": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "0": {
+              "-1": 5,
+              "0": 23,
+              "1": 0,
+              "None": 3
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "None": {
+              "-1": 1,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            }
+          },
+          "early": {
+            "-1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "0": {
+              "-1": 5,
+              "0": 25,
+              "1": 0,
+              "None": 2
+            },
+            "1": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            },
+            "None": {
+              "-1": 0,
+              "0": 0,
+              "1": 0,
+              "None": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "format": "context-v68",
+  "kind": "settled"
+}

@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Does placing the old order beside the procedure change the decision?
+
+[v68 results](research/benchmark-results/release-v68-rollup-context/REPORT.zh-CN.md) · [Choices and bills](research/benchmark-results/release-v68-rollup-context/CHOICES.png) · [Reproduction](research/benchmark-results/release-v68-rollup-context/reproduce.py)
+
+On repriced orders, Gemini 3.5 Flash-Lite used the expensive old solution on seven of 31 deliveries with a self-written procedure. With a copy of a practice order placed beside the same text, six of those seven switched to the cheaper alternative. Two other orders went from a cheap delivery to rejection and one moved from rejection to a cheap delivery. The stripped demonstration actions alone yielded 31 cheap deliveries, one rejection and no expensive deliveries. Neither planned contrast passed multiplicity correction. These 576 decisions reuse 32 histories.
+
 ## Does calling the same note a case change the cost?
 
 [v67 results](research/benchmark-results/release-v67-rollup-scope/REPORT.zh-CN.md) · [Choices and bills](research/benchmark-results/release-v67-rollup-scope/CHOICES.png) · [Reproduction](research/benchmark-results/release-v67-rollup-scope/reproduce.py)
