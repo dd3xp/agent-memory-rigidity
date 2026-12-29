@@ -1,0 +1,362 @@
+{
+  "gemini31": {
+    "later_deliveries_lost": 0,
+    "later_fee_savings_if_missing_triggers": [
+      -8,
+      0
+    ],
+    "later_harms_preventable": 0,
+    "missing_two": 1,
+    "observed_by_width": [
+      31,
+      32,
+      32
+    ],
+    "observed_triggers": 0
+  },
+  "gemini35": {
+    "additional_facts_fee_if_only_warnings_double_billed": 144,
+    "compatible_warning_tables": 2,
+    "harms_per_history_histogram": [
+      24,
+      3,
+      1,
+      4
+    ],
+    "hypothetical_two_first": {
+      "bill_two": {
+        "avoided": [
+          10,
+          10
+        ],
+        "delivered": [
+          95,
+          96
+        ],
+        "extra_loss_vs_facts": [
+          36,
+          62
+        ],
+        "histories_with_hits": [
+          6,
+          6
+        ],
+        "histories_with_withdrawals": [
+          6,
+          6
+        ],
+        "histories_without_hits_among_withdrawn": [
+          0,
+          0
+        ],
+        "loss_saved_vs_self": [
+          94,
+          120
+        ],
+        "matched_random_expected_hits": [
+          "9/4",
+          "9/4"
+        ],
+        "matched_random_expected_savings": "177/8",
+        "matched_random_upper_expected_savings": "27",
+        "paid": [
+          2208,
+          2214
+        ],
+        "saved_fees_by_lost_delivery_count": {
+          "0": [
+            118,
+            120
+          ],
+          "1": [
+            114,
+            116
+          ]
+        },
+        "still_harmful": [
+          7,
+          7
+        ],
+        "withdrawn": [
+          12,
+          12
+        ],
+        "withdrawn_without_hit": [
+          2,
+          2
+        ]
+      },
+      "paired_two": {
+        "avoided": [
+          9,
+          9
+        ],
+        "delivered": [
+          95,
+          96
+        ],
+        "extra_loss_vs_facts": [
+          48,
+          72
+        ],
+        "histories_with_hits": [
+          5,
+          5
+        ],
+        "histories_with_withdrawals": [
+          5,
+          5
+        ],
+        "histories_without_hits_among_withdrawn": [
+          0,
+          0
+        ],
+        "loss_saved_vs_self": [
+          84,
+          108
+        ],
+        "matched_random_expected_hits": [
+          "15/8",
+          "15/8"
+        ],
+        "matched_random_expected_savings": "295/16",
+        "matched_random_upper_expected_savings": "45/2",
+        "paid": [
+          2220,
+          2224
+        ],
+        "saved_fees_by_lost_delivery_count": {
+          "0": [
+            106,
+            108
+          ],
+          "1": [
+            104
+          ]
+        },
+        "still_harmful": [
+          8,
+          8
+        ],
+        "withdrawn": [
+          10,
+          10
+        ],
+        "withdrawn_without_hit": [
+          1,
+          1
+        ]
+      }
+    },
+    "ordinary_two_fees": {
+      "facts": 718,
+      "procedure": 776
+    },
+    "reference": {
+      "facts": {
+        "delivered": 94,
+        "paid": 2132
+      },
+      "procedure": {
+        "delivered": 96,
+        "paid": 2328
+      }
+    },
+    "scheduled": {
+      "bill_two": {
+        "avoided": [
+          0,
+          10
+        ],
+        "delivered": [
+          95,
+          96
+        ],
+        "extra_loss_vs_facts": [
+          36,
+          180
+        ],
+        "histories_with_hits": [
+          0,
+          6
+        ],
+        "histories_with_withdrawals": [
+          0,
+          6
+        ],
+        "histories_without_hits_among_withdrawn": [
+          0,
+          2
+        ],
+        "loss_saved_vs_self": [
+          -24,
+          120
+        ],
+        "matched_random_expected_hits": [
+          "0",
+          "73/32"
+        ],
+        "matched_random_upper_expected_savings": "219/8",
+        "paid": [
+          2208,
+          2332
+        ],
+        "saved_fees_by_lost_delivery_count": {
+          "0": [
+            -2,
+            0,
+            10,
+            12,
+            22,
+            24,
+            34,
+            36,
+            46,
+            48,
+            58,
+            60,
+            70,
+            72,
+            82,
+            84,
+            94,
+            96,
+            106,
+            108,
+            118,
+            120
+          ],
+          "1": [
+            -4,
+            6,
+            8,
+            18,
+            20,
+            30,
+            32,
+            42,
+            44,
+            54,
+            56,
+            66,
+            68,
+            78,
+            80,
+            90,
+            92,
+            102,
+            104,
+            114,
+            116
+          ]
+        },
+        "still_harmful": [
+          7,
+          17
+        ],
+        "withdrawn": [
+          0,
+          12
+        ],
+        "withdrawn_without_hit": [
+          0,
+          2
+        ]
+      },
+      "first_bill": {
+        "avoided": [
+          9,
+          10
+        ],
+        "delivered": [
+          94,
+          96
+        ],
+        "extra_loss_vs_facts": [
+          36,
+          96
+        ],
+        "histories_with_hits": [
+          5,
+          6
+        ],
+        "histories_with_withdrawals": [
+          6,
+          8
+        ],
+        "histories_without_hits_among_withdrawn": [
+          0,
+          3
+        ],
+        "loss_saved_vs_self": [
+          60,
+          120
+        ],
+        "matched_random_expected_hits": [
+          "33/16",
+          "21/8"
+        ],
+        "matched_random_upper_expected_savings": "63/2",
+        "paid": [
+          2208,
+          2228
+        ],
+        "saved_fees_by_lost_delivery_count": {
+          "0": [
+            106,
+            108,
+            118,
+            120
+          ],
+          "1": [
+            102,
+            104,
+            106,
+            114,
+            116,
+            118
+          ],
+          "2": [
+            100,
+            102,
+            112,
+            114
+          ]
+        },
+        "still_harmful": [
+          7,
+          8
+        ],
+        "withdrawn": [
+          10,
+          16
+        ],
+        "withdrawn_without_hit": [
+          0,
+          7
+        ]
+      }
+    },
+    "scheduled_order_counts": {
+      "16-2-8": 1,
+      "16-8-2": 5,
+      "2-16-8": 7,
+      "2-8-16": 8,
+      "8-16-2": 4,
+      "8-2-16": 7
+    },
+    "warnings_per_history_histogram": [
+      24,
+      2,
+      2,
+      4
+    ],
+    "widths": [
+      2,
+      8,
+      16
+    ]
+  },
+  "kind": "offline_v64_anonymous_margin_bounds",
+  "penalty": 20
+}
