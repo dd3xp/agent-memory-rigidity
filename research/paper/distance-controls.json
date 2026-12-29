@@ -1,0 +1,258 @@
+{
+  "kind": "v64_offline_draft_repair_and_synthetic_price_controls",
+  "ordinary_fees": {
+    "3.1": {
+      "facts": {
+        "avoidable_bills": 0,
+        "delivered": 125,
+        "edited": 3196,
+        "expected_optima_uniform": "0",
+        "expected_savings_uniform": [
+          "0",
+          "0"
+        ],
+        "extra_candidate_checks": 116,
+        "failed_fees": 90,
+        "forced_bills": 29,
+        "missing": 0,
+        "multi_delivered": 96,
+        "multi_edited": 2120,
+        "multi_paid": 2120,
+        "observed": 128,
+        "paid": 3196
+      },
+      "procedure": {
+        "avoidable_bills": 0,
+        "delivered": 127,
+        "edited": 3178,
+        "expected_optima_uniform": "0",
+        "expected_savings_uniform": [
+          "0",
+          "0"
+        ],
+        "extra_candidate_checks": 128,
+        "failed_fees": 0,
+        "forced_bills": 32,
+        "missing": 1,
+        "multi_delivered": 95,
+        "multi_edited": 2090,
+        "multi_paid": 2090,
+        "observed": 127,
+        "paid": 3178
+      }
+    },
+    "3.5": {
+      "facts": {
+        "avoidable_bills": 1,
+        "delivered": 125,
+        "edited": 3206,
+        "expected_optima_uniform": "2/17",
+        "expected_savings_uniform": [
+          "24/17",
+          "24/17"
+        ],
+        "extra_candidate_checks": 128,
+        "failed_fees": 82,
+        "forced_bills": 31,
+        "missing": 0,
+        "multi_delivered": 94,
+        "multi_edited": 2120,
+        "multi_paid": 2132,
+        "observed": 128,
+        "paid": 3218
+      },
+      "procedure": {
+        "avoidable_bills": 18,
+        "delivered": 127,
+        "edited": 3194,
+        "expected_optima_uniform": "36/17",
+        "expected_savings_uniform": [
+          "904279/11594",
+          "919459/11594"
+        ],
+        "extra_candidate_checks": 196,
+        "failed_fees": 28,
+        "forced_bills": 31,
+        "missing": 0,
+        "multi_delivered": 96,
+        "multi_edited": 2112,
+        "multi_paid": 2328,
+        "observed": 128,
+        "paid": 3410
+      }
+    }
+  },
+  "ordinary_jobs": 128,
+  "synthetic": {
+    "best_single_swap": {
+      "after": {
+        "disjoint": {
+          "24": 8
+        },
+        "distance": {
+          "2": 8
+        },
+        "greedy_worst": {
+          "22": 8
+        },
+        "one_swap": {
+          "26": 8
+        },
+        "shortest_descent": {
+          "2": 8
+        }
+      },
+      "before": {
+        "disjoint": {
+          "22": 8
+        },
+        "distance": {
+          "3": 8
+        },
+        "greedy_worst": {
+          "22": 4,
+          "28": 2,
+          "30": 2
+        },
+        "one_swap": {
+          "30": 8
+        },
+        "shortest_descent": {
+          "4": 4,
+          "unreachable": 4
+        }
+      },
+      "jobs": 8
+    },
+    "changed_distance": {
+      "after": {
+        "disjoint": {
+          "24": 15
+        },
+        "distance": {
+          "2": 15
+        },
+        "greedy_worst": {
+          "22": 15
+        },
+        "one_swap": {
+          "26": 15
+        },
+        "shortest_descent": {
+          "2": 15
+        }
+      },
+      "before": {
+        "disjoint": {
+          "22": 15
+        },
+        "distance": {
+          "3": 15
+        },
+        "greedy_worst": {
+          "22": 11,
+          "28": 2,
+          "30": 2
+        },
+        "one_swap": {
+          "30": 15
+        },
+        "shortest_descent": {
+          "4": 11,
+          "unreachable": 4
+        }
+      },
+      "jobs": 15
+    },
+    "common_to_all": 1,
+    "distinct_menus": 420,
+    "old_charge_fixed": 36,
+    "swapped_rows_one_based": [
+      5,
+      7
+    ],
+    "table_support": [
+      8,
+      3,
+      2,
+      1,
+      1
+    ],
+    "widths": {
+      "16": {
+        "common_menus": 1,
+        "job_menu_pairs": 36,
+        "jobs": 32,
+        "movable": 0,
+        "original": {
+          "disjoint": {
+            "22": 32
+          },
+          "distance": {
+            "3": 32
+          },
+          "greedy_worst": {
+            "22": 32
+          },
+          "one_swap": {
+            "30": 32
+          },
+          "shortest_descent": {
+            "3": 32
+          }
+        }
+      },
+      "2": {
+        "common_menus": 9,
+        "job_menu_pairs": 288,
+        "jobs": 32,
+        "movable": 0,
+        "original": {
+          "disjoint": {
+            "22": 32
+          },
+          "distance": {
+            "3": 32
+          },
+          "greedy_worst": {
+            "34": 32
+          },
+          "one_swap": {
+            "34": 32
+          },
+          "shortest_descent": {
+            "unreachable": 32
+          }
+        }
+      },
+      "8": {
+        "common_menus": 1,
+        "job_menu_pairs": 86,
+        "jobs": 32,
+        "movable": 15,
+        "original": {
+          "disjoint": {
+            "22": 32
+          },
+          "distance": {
+            "3": 32
+          },
+          "greedy_worst": {
+            "22": 20,
+            "28": 2,
+            "30": 10
+          },
+          "one_swap": {
+            "30": 32
+          },
+          "shortest_descent": {
+            "3": 11,
+            "4": 11,
+            "unreachable": 10
+          }
+        }
+      }
+    }
+  },
+  "uniform_optimum_probability": "2/17"
+}
