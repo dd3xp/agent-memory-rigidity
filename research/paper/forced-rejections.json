@@ -1,0 +1,83 @@
+{
+  "changed_31": {
+    "charge": 90,
+    "common_and_union_extrema_equal": true,
+    "ranges": {
+      "also_valid_at_8_and_16": [
+        0,
+        3
+      ],
+      "amount_ok": [
+        0,
+        3
+      ],
+      "chosen_b": [
+        0,
+        1
+      ],
+      "edits_from_a": [
+        3,
+        15
+      ],
+      "edits_from_b": [
+        6,
+        19
+      ]
+    },
+    "rejected": 3
+  },
+  "checks_35": {
+    "1-changed": {
+      "charge": 32,
+      "gains": 1,
+      "losses": 1,
+      "ranges": {
+        "amount_ok": [
+          0,
+          1
+        ],
+        "chosen_b": [
+          0,
+          0
+        ],
+        "edits_from_a": [
+          1,
+          4
+        ],
+        "edits_from_b": [
+          3,
+          6
+        ]
+      },
+      "rejected": 1
+    },
+    "1-stable": {
+      "charge": 20,
+      "gains": 1,
+      "losses": 0,
+      "ranges": {
+        "amount_ok": [
+          0,
+          0
+        ],
+        "chosen_b": [
+          0,
+          0
+        ],
+        "edits_from_a": [
+          1,
+          2
+        ],
+        "edits_from_b": [
+          5,
+          6
+        ]
+      },
+      "rejected": 1
+    }
+  },
+  "condition": "facts",
+  "kind": "public_bounds_not_action_estimates",
+  "sheets_per_price": 32,
+  "source": "v64"
+}
