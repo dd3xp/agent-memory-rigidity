@@ -1,0 +1,1062 @@
+{
+  "all_three_reversal": {
+    "example_penalty": 20,
+    "penalty_at_equal_widths": [
+      "14",
+      "96"
+    ],
+    "single_share_at_example": [
+      "13/85",
+      "10/37"
+    ],
+    "strict_endpoints": true
+  },
+  "assigned_widths": [
+    1,
+    2,
+    8,
+    16
+  ],
+  "best_equal_widths_35": {
+    "changed": [
+      {
+        "at": [
+          "awm_rule"
+        ],
+        "penalty": "0",
+        "until_next": [
+          "awm_rule"
+        ]
+      },
+      {
+        "at": [
+          "awm_lm",
+          "awm_rule"
+        ],
+        "penalty": "2",
+        "until_next": [
+          "awm_lm"
+        ]
+      },
+      {
+        "at": [
+          "awm_lm",
+          "facts"
+        ],
+        "penalty": "14",
+        "until_next": [
+          "facts"
+        ]
+      },
+      {
+        "at": [
+          "facts",
+          "procedure"
+        ],
+        "penalty": "96",
+        "until_next": [
+          "procedure"
+        ]
+      }
+    ],
+    "stable": [
+      {
+        "at": [
+          "facts"
+        ],
+        "penalty": "0",
+        "until_next": [
+          "facts"
+        ]
+      }
+    ]
+  },
+  "gaps_vs_facts": {
+    "3.1": {
+      "changed": {
+        "all": {
+          "example_gap": {
+            "awm_lm": [
+              -30,
+              -30
+            ],
+            "awm_rule": [
+              -56,
+              -56
+            ],
+            "procedure": [
+              -58,
+              -22
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 10,
+                "unfilled": -2
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 4,
+                "unfilled": -3
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 18,
+                "unfilled": -2
+              }
+            ]
+          }
+        },
+        "multi": {
+          "example_gap": {
+            "awm_lm": [
+              18,
+              18
+            ],
+            "awm_rule": [
+              -8,
+              -8
+            ],
+            "procedure": [
+              -10,
+              26
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": -2,
+                "unfilled": 1
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": -8,
+                "unfilled": 0
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 6,
+                "unfilled": 1
+              }
+            ]
+          }
+        },
+        "single": {
+          "example_gap": {
+            "awm_lm": [
+              -48,
+              -48
+            ],
+            "awm_rule": [
+              -48,
+              -48
+            ],
+            "procedure": [
+              -48,
+              -48
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 12,
+                "unfilled": -3
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 12,
+                "unfilled": -3
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 12,
+                "unfilled": -3
+              }
+            ]
+          }
+        }
+      },
+      "stable": {
+        "all": {
+          "example_gap": {
+            "awm_lm": [
+              -44,
+              -8
+            ],
+            "awm_rule": [
+              -20,
+              -20
+            ],
+            "procedure": [
+              -36,
+              -36
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 12,
+                "unfilled": -1
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 0,
+                "unfilled": -1
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 4,
+                "unfilled": -2
+              }
+            ]
+          }
+        },
+        "multi": {
+          "example_gap": {
+            "awm_lm": [
+              -44,
+              -8
+            ],
+            "awm_rule": [
+              -20,
+              -20
+            ],
+            "procedure": [
+              -36,
+              -36
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 12,
+                "unfilled": -1
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 0,
+                "unfilled": -1
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 4,
+                "unfilled": -2
+              }
+            ]
+          }
+        },
+        "single": {
+          "example_gap": {
+            "awm_lm": [
+              0,
+              0
+            ],
+            "awm_rule": [
+              0,
+              0
+            ],
+            "procedure": [
+              0,
+              0
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 0,
+                "unfilled": 0
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 0,
+                "unfilled": 0
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 0,
+                "unfilled": 0
+              }
+            ]
+          }
+        }
+      }
+    },
+    "3.5": {
+      "changed": {
+        "all": {
+          "example_gap": {
+            "awm_lm": [
+              6,
+              6
+            ],
+            "awm_rule": [
+              24,
+              24
+            ],
+            "procedure": [
+              152,
+              152
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": -14,
+                "unfilled": 1
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": -16,
+                "unfilled": 2
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 192,
+                "unfilled": -2
+              }
+            ]
+          }
+        },
+        "multi": {
+          "example_gap": {
+            "awm_lm": [
+              12,
+              12
+            ],
+            "awm_rule": [
+              26,
+              26
+            ],
+            "procedure": [
+              156,
+              156
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": -8,
+                "unfilled": 1
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": -14,
+                "unfilled": 2
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 196,
+                "unfilled": -2
+              }
+            ]
+          }
+        },
+        "single": {
+          "example_gap": {
+            "awm_lm": [
+              -6,
+              -6
+            ],
+            "awm_rule": [
+              -2,
+              -2
+            ],
+            "procedure": [
+              -4,
+              -4
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": -6,
+                "unfilled": 0
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": -2,
+                "unfilled": 0
+              }
+            ],
+            "procedure": [
+              {
+                "bill": -4,
+                "unfilled": 0
+              }
+            ]
+          }
+        }
+      },
+      "stable": {
+        "all": {
+          "example_gap": {
+            "awm_lm": [
+              60,
+              60
+            ],
+            "awm_rule": [
+              40,
+              40
+            ],
+            "procedure": [
+              2,
+              2
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 20,
+                "unfilled": 2
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 20,
+                "unfilled": 1
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 2,
+                "unfilled": 0
+              }
+            ]
+          }
+        },
+        "multi": {
+          "example_gap": {
+            "awm_lm": [
+              54,
+              54
+            ],
+            "awm_rule": [
+              58,
+              58
+            ],
+            "procedure": [
+              20,
+              20
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 14,
+                "unfilled": 2
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 18,
+                "unfilled": 2
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 0,
+                "unfilled": 1
+              }
+            ]
+          }
+        },
+        "single": {
+          "example_gap": {
+            "awm_lm": [
+              6,
+              6
+            ],
+            "awm_rule": [
+              -18,
+              -18
+            ],
+            "procedure": [
+              -18,
+              -18
+            ]
+          },
+          "worst_gap_max_of": {
+            "awm_lm": [
+              {
+                "bill": 6,
+                "unfilled": 0
+              }
+            ],
+            "awm_rule": [
+              {
+                "bill": 2,
+                "unfilled": -1
+              }
+            ],
+            "procedure": [
+              {
+                "bill": 2,
+                "unfilled": -1
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "induction_31_changed": {
+    "equal_widths_break_even": "5",
+    "multi_break_even": "2",
+    "single_share_break_even_at_example": "1/9"
+  },
+  "kind": "descriptive_environment_costs",
+  "ledgers": {
+    "3.1": {
+      "changed": {
+        "multi": {
+          "assigned": 96,
+          "observed": {
+            "awm_lm": {
+              "delivered": 95,
+              "failed_bill": 24,
+              "observed": 96,
+              "paid": 2118
+            },
+            "awm_rule": {
+              "delivered": 96,
+              "failed_bill": 0,
+              "observed": 96,
+              "paid": 2112
+            },
+            "facts": {
+              "delivered": 96,
+              "failed_bill": 0,
+              "observed": 96,
+              "paid": 2120
+            },
+            "procedure": {
+              "delivered": 95,
+              "failed_bill": 0,
+              "observed": 95,
+              "paid": 2090
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 95,
+              "gained": 0,
+              "joint_gap": -4,
+              "lost": 1,
+              "one_sided_gap": -22,
+              "paired": 96,
+              "rejection_gap": 24
+            },
+            "awm_rule": {
+              "both": 96,
+              "gained": 0,
+              "joint_gap": -8,
+              "lost": 0,
+              "one_sided_gap": 0,
+              "paired": 96,
+              "rejection_gap": 0
+            },
+            "procedure": {
+              "both": 95,
+              "gained": 0,
+              "joint_gap": -8,
+              "lost": 0,
+              "one_sided_gap": 0,
+              "paired": 95,
+              "rejection_gap": 0
+            }
+          }
+        },
+        "single": {
+          "assigned": 32,
+          "observed": {
+            "awm_lm": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 1088
+            },
+            "awm_rule": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 1088
+            },
+            "facts": {
+              "delivered": 29,
+              "failed_bill": 90,
+              "observed": 32,
+              "paid": 1076
+            },
+            "procedure": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 1088
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 29,
+              "gained": 3,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 102,
+              "paired": 32,
+              "rejection_gap": -90
+            },
+            "awm_rule": {
+              "both": 29,
+              "gained": 3,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 102,
+              "paired": 32,
+              "rejection_gap": -90
+            },
+            "procedure": {
+              "both": 29,
+              "gained": 3,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 102,
+              "paired": 32,
+              "rejection_gap": -90
+            }
+          }
+        }
+      },
+      "stable": {
+        "multi": {
+          "assigned": 96,
+          "observed": {
+            "awm_lm": {
+              "delivered": 95,
+              "failed_bill": 0,
+              "observed": 95,
+              "paid": 2092
+            },
+            "awm_rule": {
+              "delivered": 95,
+              "failed_bill": 22,
+              "observed": 96,
+              "paid": 2116
+            },
+            "facts": {
+              "delivered": 94,
+              "failed_bill": 48,
+              "observed": 96,
+              "paid": 2116
+            },
+            "procedure": {
+              "delivered": 96,
+              "failed_bill": 0,
+              "observed": 96,
+              "paid": 2120
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 93,
+              "gained": 2,
+              "joint_gap": 2,
+              "lost": 0,
+              "one_sided_gap": 44,
+              "paired": 95,
+              "rejection_gap": -48
+            },
+            "awm_rule": {
+              "both": 93,
+              "gained": 2,
+              "joint_gap": 4,
+              "lost": 1,
+              "one_sided_gap": 22,
+              "paired": 96,
+              "rejection_gap": -26
+            },
+            "procedure": {
+              "both": 94,
+              "gained": 2,
+              "joint_gap": 8,
+              "lost": 0,
+              "one_sided_gap": 44,
+              "paired": 96,
+              "rejection_gap": -48
+            }
+          }
+        },
+        "single": {
+          "assigned": 32,
+          "observed": {
+            "awm_lm": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 704
+            },
+            "awm_rule": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 704
+            },
+            "facts": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 704
+            },
+            "procedure": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 704
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 32,
+              "gained": 0,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": 0
+            },
+            "awm_rule": {
+              "both": 32,
+              "gained": 0,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": 0
+            },
+            "procedure": {
+              "both": 32,
+              "gained": 0,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": 0
+            }
+          }
+        }
+      }
+    },
+    "3.5": {
+      "changed": {
+        "multi": {
+          "assigned": 96,
+          "observed": {
+            "awm_lm": {
+              "delivered": 93,
+              "failed_bill": 78,
+              "observed": 96,
+              "paid": 2124
+            },
+            "awm_rule": {
+              "delivered": 92,
+              "failed_bill": 94,
+              "observed": 96,
+              "paid": 2118
+            },
+            "facts": {
+              "delivered": 94,
+              "failed_bill": 50,
+              "observed": 96,
+              "paid": 2132
+            },
+            "procedure": {
+              "delivered": 96,
+              "failed_bill": 0,
+              "observed": 96,
+              "paid": 2328
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 91,
+              "gained": 2,
+              "joint_gap": -2,
+              "lost": 3,
+              "one_sided_gap": -34,
+              "paired": 96,
+              "rejection_gap": 28
+            },
+            "awm_rule": {
+              "both": 90,
+              "gained": 2,
+              "joint_gap": -14,
+              "lost": 4,
+              "one_sided_gap": -44,
+              "paired": 96,
+              "rejection_gap": 44
+            },
+            "procedure": {
+              "both": 94,
+              "gained": 2,
+              "joint_gap": 202,
+              "lost": 0,
+              "one_sided_gap": 44,
+              "paired": 96,
+              "rejection_gap": -50
+            }
+          }
+        },
+        "single": {
+          "assigned": 32,
+          "observed": {
+            "awm_lm": {
+              "delivered": 31,
+              "failed_bill": 26,
+              "observed": 32,
+              "paid": 1080
+            },
+            "awm_rule": {
+              "delivered": 31,
+              "failed_bill": 30,
+              "observed": 32,
+              "paid": 1084
+            },
+            "facts": {
+              "delivered": 31,
+              "failed_bill": 32,
+              "observed": 32,
+              "paid": 1086
+            },
+            "procedure": {
+              "delivered": 31,
+              "failed_bill": 28,
+              "observed": 32,
+              "paid": 1082
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 30,
+              "gained": 1,
+              "joint_gap": 0,
+              "lost": 1,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": -6
+            },
+            "awm_rule": {
+              "both": 31,
+              "gained": 0,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": -2
+            },
+            "procedure": {
+              "both": 30,
+              "gained": 1,
+              "joint_gap": 0,
+              "lost": 1,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": -4
+            }
+          }
+        }
+      },
+      "stable": {
+        "multi": {
+          "assigned": 96,
+          "observed": {
+            "awm_lm": {
+              "delivered": 94,
+              "failed_bill": 56,
+              "observed": 96,
+              "paid": 2128
+            },
+            "awm_rule": {
+              "delivered": 94,
+              "failed_bill": 48,
+              "observed": 96,
+              "paid": 2132
+            },
+            "facts": {
+              "delivered": 96,
+              "failed_bill": 0,
+              "observed": 96,
+              "paid": 2114
+            },
+            "procedure": {
+              "delivered": 95,
+              "failed_bill": 24,
+              "observed": 96,
+              "paid": 2114
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 94,
+              "gained": 0,
+              "joint_gap": 2,
+              "lost": 2,
+              "one_sided_gap": -44,
+              "paired": 96,
+              "rejection_gap": 56
+            },
+            "awm_rule": {
+              "both": 94,
+              "gained": 0,
+              "joint_gap": 14,
+              "lost": 2,
+              "one_sided_gap": -44,
+              "paired": 96,
+              "rejection_gap": 48
+            },
+            "procedure": {
+              "both": 95,
+              "gained": 0,
+              "joint_gap": -2,
+              "lost": 1,
+              "one_sided_gap": -22,
+              "paired": 96,
+              "rejection_gap": 24
+            }
+          }
+        },
+        "single": {
+          "assigned": 32,
+          "observed": {
+            "awm_lm": {
+              "delivered": 31,
+              "failed_bill": 26,
+              "observed": 32,
+              "paid": 708
+            },
+            "awm_rule": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 704
+            },
+            "facts": {
+              "delivered": 31,
+              "failed_bill": 20,
+              "observed": 32,
+              "paid": 702
+            },
+            "procedure": {
+              "delivered": 32,
+              "failed_bill": 0,
+              "observed": 32,
+              "paid": 704
+            }
+          },
+          "paired_vs_facts": {
+            "awm_lm": {
+              "both": 30,
+              "gained": 1,
+              "joint_gap": 0,
+              "lost": 1,
+              "one_sided_gap": 0,
+              "paired": 32,
+              "rejection_gap": 6
+            },
+            "awm_rule": {
+              "both": 31,
+              "gained": 1,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 22,
+              "paired": 32,
+              "rejection_gap": -20
+            },
+            "procedure": {
+              "both": 31,
+              "gained": 1,
+              "joint_gap": 0,
+              "lost": 0,
+              "one_sided_gap": 22,
+              "paired": 32,
+              "rejection_gap": -20
+            }
+          }
+        }
+      }
+    }
+  },
+  "missing_support": {
+    "16-stable": {
+      "0": [
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34
+      ],
+      "1": [
+        0,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36
+      ]
+    },
+    "2-changed": {
+      "0": [
+        22,
+        34
+      ],
+      "1": [
+        0,
+        20,
+        22,
+        24,
+        26,
+        28,
+        30,
+        32,
+        34,
+        36
+      ]
+    }
+  },
+  "missing_support_key": "number of missed deliveries in a hypothetical scored answer",
+  "model_family": "Gemini Flash-Lite",
+  "procedure_reversal": {
+    "example_penalty": 20,
+    "penalty_at_equal_widths": [
+      "9",
+      "96"
+    ],
+    "single_share_at_example": [
+      "13/85",
+      "10/37"
+    ],
+    "strict_endpoints": true
+  },
+  "source": "v64"
+}
