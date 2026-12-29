@@ -1,0 +1,39 @@
+{
+  "gemini31": {
+    "max_if_completed": 1,
+    "max_in_two_or_more_widths": 0,
+    "missing": 1,
+    "observed": 95,
+    "observed_switches": 0
+  },
+  "gemini35": {
+    "distinct_histories": {
+      "draws": 29760,
+      "strictly_worse_count_bounds": [
+        2180,
+        2200
+      ],
+      "triple": 114
+    },
+    "independent_draws": {
+      "draws": 32768,
+      "strictly_worse": 2616,
+      "tied": 30,
+      "triple": 180
+    },
+    "loss_saved_before_extra_shows": 22,
+    "mean_loss_added_all_three": "39/8",
+    "mean_loss_relative_to_facts_all_three": "-137/8",
+    "same_history": {
+      "draws": 32,
+      "strictly_worse_count_bounds": [
+        4,
+        5
+      ],
+      "triple": 4
+    },
+    "shared_over_independent_triple_ratio": "1024/45"
+  },
+  "kind": "v64_reweighting_no_new_responses",
+  "penalty": 20
+}
