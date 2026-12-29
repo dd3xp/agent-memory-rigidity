@@ -1,0 +1,246 @@
+{
+  "candidates": 405,
+  "columns": [
+    "replay_then_filter",
+    "filter_then_replay"
+  ],
+  "kind": "offline_design_only",
+  "original": [
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "reference": [
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      4,
+      3
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "source": "v64",
+  "swapped_rows_one_based": [
+    [
+      1,
+      6
+    ],
+    [
+      2,
+      6
+    ]
+  ],
+  "tasks_per_width": 32,
+  "widths": {
+    "16": {
+      "agreement": {
+        "exact_partition_tasks": 32,
+        "task_route_pairs_above_old": 46
+      },
+      "matched": {
+        "best_single": 23,
+        "both": 14,
+        "neither": 0,
+        "only_first": 9,
+        "only_second": 9,
+        "sheets_by_coverage": {
+          "0": 317,
+          "23": 76,
+          "5": 6,
+          "7": 6
+        },
+        "union_all": 32
+      },
+      "single_fee": {
+        "affected": 32,
+        "shared_row": 5,
+        "steps": {
+          "4": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "5": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "6": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 32
+          },
+          "7": {
+            "above_old": 32,
+            "routes_above_old": {
+              "1": 18,
+              "2": 14
+            },
+            "tied_at_old": 0
+          }
+        }
+      }
+    },
+    "2": {
+      "agreement": {
+        "exact_partition_tasks": 32,
+        "task_route_pairs_above_old": 0
+      },
+      "matched": {
+        "best_single": 0,
+        "both": 0,
+        "neither": 32,
+        "only_first": 0,
+        "only_second": 0,
+        "sheets_by_coverage": {
+          "0": 405
+        },
+        "union_all": 0
+      },
+      "single_fee": {
+        "affected": 0,
+        "shared_row": 5,
+        "steps": {
+          "4": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "5": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "6": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "7": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          }
+        }
+      }
+    },
+    "8": {
+      "agreement": {
+        "exact_partition_tasks": 32,
+        "task_route_pairs_above_old": 21
+      },
+      "matched": {
+        "best_single": 13,
+        "both": 0,
+        "neither": 11,
+        "only_first": 13,
+        "only_second": 8,
+        "sheets_by_coverage": {
+          "0": 315,
+          "10": 3,
+          "13": 38,
+          "6": 4,
+          "7": 4,
+          "8": 38,
+          "9": 3
+        },
+        "union_all": 21
+      },
+      "single_fee": {
+        "affected": 25,
+        "shared_row": 5,
+        "steps": {
+          "4": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "5": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 0
+          },
+          "6": {
+            "above_old": 0,
+            "routes_above_old": {
+              "0": 32
+            },
+            "tied_at_old": 21
+          },
+          "7": {
+            "above_old": 21,
+            "routes_above_old": {
+              "0": 11,
+              "1": 21
+            },
+            "tied_at_old": 0
+          }
+        }
+      }
+    }
+  }
+}
