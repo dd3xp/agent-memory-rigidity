@@ -4,6 +4,19 @@
 
 以下是作者核数入口。计费单位均来自任务环境。未特别标注时，模型为 Gemini 3.5 Flash-Lite。所有分析沿用已发布的匿名汇总。AI 辅助研究记录供核查数据使用，作者须独立判断并撰写投稿正文。
 
+## 从四份公开输入复算主线
+
+在仓库根目录运行 `python -B -S -m research.paper.verify_core`。用 Python 3.12 标准库即可。[程序](verify_core.py)只在终端输出 JSON。它从[公开题单](../benchmark-results/release-v47-openness/plan.json)重建可行解图，从 [3.5 主汇总](../benchmark-results/release-v64-awm-main/main-aggregates.json)、[3.1 三段汇总](../benchmark-results/release-v64-awm-main/three-window-aggregates.json)和[独立新经历](../benchmark-results/release-v69-rollup-order/summary.json)核对答卷计数与费用。v47 只提供题目。计算无需联网、绘图库或本地实验档案。
+
+| 问题 | 输出位置 | 核对方法 |
+| --- | --- | --- |
+| 成功交付还损失多少 | `v64.repriced35`、`v64.switches35`、`v64.fees35` | 先看全体 96 单，再看改价共同交付与原价共同最低的交集。全体出现 17 次有害切换，交集 92 单中有 16 次。费用差均为自写减事实。 |
+| 换材料、换模型还成立吗 | `v64.repriced35`、`v64.three_windows31` | 分开读 `delivered`、`optimal` 和 `old`。3.1 的两处缺答中只有一处涉及改价自写，贵旧解为已见 0/95，全体 96 单的次数范围为 0 至 1。 |
+| 有单项降价路径时还沿用吗 | `v64.widths35` | 2、8、16 解各 32 单中，能从 A 经单项交换逐步降价到 B 的分别有 0、22、32 单。三档各 6 次交出贵旧解，其中同题有害切换各 5、6、6 次。图给出机会，实际观测只有最终提交。 |
+| 移动相同旧订单副本有用吗 | `v69` | 主检验只比较题前 `early` 与记忆栏中流程前 `near`。每份新经历一票，9 正 1 反 26 平。`after` 仅供描述。省去流程的同位置对照限于 18 份。 |
+
+[回归测试](../../tests/test_verify_core.py)可用 `python -B -S -m unittest discover -s tests -p test_verify_core.py` 运行。该入口从匿名计数核对结论，无法验证原始答卷的采集过程。下方的换名、字段和策略对照另有数据来源，按各自链接复核。
+
 ## 五个问题，五次核对
 
 | 要判断什么 | 先核对的数 | 如何解释 |

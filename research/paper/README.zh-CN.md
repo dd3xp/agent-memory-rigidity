@@ -1,6 +1,6 @@
 # 论文进度与证据边界
 
-[当前核数入口](WORKFLOW-EVIDENCE.zh-CN.md) · [3.5 主实验](../benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [新经历验证](../benchmark-results/release-v69-rollup-order/REPORT.zh-CN.md) · [省去流程的同题对照](PLACEMENT-CHOICE.zh-CN.md)
+[主线四问与离线复算](WORKFLOW-EVIDENCE.zh-CN.md) · [3.5 主实验](../benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [新经历验证](../benchmark-results/release-v69-rollup-order/REPORT.zh-CN.md) · [省去流程的同题对照](PLACEMENT-CHOICE.zh-CN.md)
 
 下方保留早期研究的索引和复算方法。
 
