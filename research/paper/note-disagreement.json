@@ -1,0 +1,130 @@
+{
+  "blocks": 10,
+  "disagreements": {
+    "all_blocks": {
+      "16": {
+        "different_notes": [
+          12,
+          80
+        ],
+        "gap": [
+          8,
+          80
+        ],
+        "same_note": [
+          2,
+          40
+        ]
+      },
+      "8": {
+        "different_notes": [
+          12,
+          80
+        ],
+        "gap": [
+          0,
+          80
+        ],
+        "same_note": [
+          6,
+          40
+        ]
+      }
+    },
+    "both_widths_only_endpoints": {
+      "16": {
+        "different_notes": [
+          12,
+          64
+        ],
+        "gap": [
+          8,
+          64
+        ],
+        "same_note": [
+          2,
+          32
+        ]
+      },
+      "8": {
+        "different_notes": [
+          12,
+          64
+        ],
+        "gap": [
+          0,
+          64
+        ],
+        "same_note": [
+          6,
+          32
+        ]
+      }
+    },
+    "endpoints_without_perfect_contrast": {
+      "16": {
+        "different_notes": [
+          4,
+          56
+        ],
+        "gap": [
+          0,
+          56
+        ],
+        "same_note": [
+          2,
+          28
+        ]
+      },
+      "8": {
+        "different_notes": [
+          8,
+          56
+        ],
+        "gap": [
+          0,
+          56
+        ],
+        "same_note": [
+          4,
+          28
+        ]
+      }
+    },
+    "without_perfect_contrast": {
+      "16": {
+        "different_notes": [
+          4,
+          72
+        ],
+        "gap": [
+          0,
+          72
+        ],
+        "same_note": [
+          2,
+          36
+        ]
+      },
+      "8": {
+        "different_notes": [
+          8,
+          72
+        ],
+        "gap": [
+          0,
+          72
+        ],
+        "same_note": [
+          4,
+          36
+        ]
+      }
+    }
+  },
+  "repriced_workflow_old": [
+    6,
+    6
+  ],
+  "study": "release-v48-crossed-notes"
+}
