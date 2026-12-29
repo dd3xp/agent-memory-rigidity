@@ -1,0 +1,63 @@
+{
+  "constraints": {
+    "earlier_high": 6,
+    "intersection": 3,
+    "row_flips": 12,
+    "sizes": [
+      11,
+      6,
+      8,
+      5
+    ],
+    "union": 15,
+    "x_in_y_or_u": 8,
+    "xv": 4,
+    "yu": 3
+  },
+  "fixed_moved_rows_renamed_break_even_changed_share": "5/13",
+  "helped_at_both_prices": 0,
+  "helped_repriced_hurt_original": [
+    5,
+    6
+  ],
+  "helped_repriced_only": [
+    5,
+    6
+  ],
+  "histories": 32,
+  "hurt_at_both_prices": 0,
+  "hurt_original_only": [
+    0,
+    1
+  ],
+  "kind": "v65_aggregate_name_price_intersection",
+  "neither": [
+    20,
+    21
+  ],
+  "retest_from_original_display": {
+    "moved_original_saved": 0,
+    "moved_repriced_saved": [
+      -24,
+      36
+    ],
+    "renamed_break_even_changed_share": [
+      "6/17",
+      "1/2"
+    ],
+    "renamed_equal_counts_saved": [
+      0,
+      60
+    ],
+    "renamed_original_saved": -72,
+    "renamed_repriced_saved": [
+      72,
+      132
+    ]
+  },
+  "with_equal_price_counts": {
+    "moved_saved": 36,
+    "renamed_saved": 60,
+    "renamed_saved_at_moved_rows": 36
+  }
+}
