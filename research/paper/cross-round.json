@@ -1,0 +1,195 @@
+{
+  "controls": {
+    "both_practices_min_sheets": 30,
+    "min_also_both_practices": [
+      1,
+      0,
+      1
+    ],
+    "min_also_both_practices_and_both_stable_A": [
+      1,
+      0,
+      0
+    ],
+    "min_procedure_A_to_B_facts_B": [
+      3,
+      0,
+      3
+    ],
+    "min_sheets_changed_with_both_practices": 3,
+    "min_sheets_flipped_both_ends_facts_B": 1,
+    "min_sheets_lost_both_ends_with_both_practices": 1,
+    "v64_both_best": [
+      25,
+      24,
+      26
+    ]
+  },
+  "coupling": {
+    "distinct_tables": 1250,
+    "lower_by_shared_triples": {
+      "0": {
+        "changed_jobs": 23,
+        "changed_sheets": 11,
+        "new_jobs": 7
+      },
+      "1": {
+        "changed_jobs": 17,
+        "changed_sheets": 9,
+        "new_jobs": 4
+      },
+      "2": {
+        "changed_jobs": 13,
+        "changed_sheets": 7,
+        "new_jobs": 2
+      },
+      "3": {
+        "changed_jobs": 11,
+        "changed_sheets": 6,
+        "new_jobs": 1
+      },
+      "4": {
+        "changed_jobs": 9,
+        "changed_sheets": 5,
+        "new_jobs": 0
+      }
+    },
+    "no_new_jobs": {
+      "changed_sheets": [
+        5,
+        6
+      ],
+      "shared_triples": [
+        4,
+        4
+      ],
+      "triple_to_mid_only": [
+        2,
+        2
+      ]
+    },
+    "ranges": {
+      "affected_with_new_pattern": [
+        3,
+        8
+      ],
+      "changed_jobs": [
+        9,
+        43
+      ],
+      "changed_sheets": [
+        5,
+        18
+      ],
+      "lost_both_ends": [
+        3,
+        9
+      ],
+      "lost_jobs": [
+        9,
+        26
+      ],
+      "new_jobs": [
+        0,
+        17
+      ],
+      "retained_jobs": [
+        0,
+        17
+      ],
+      "shared_affected": [
+        0,
+        8
+      ],
+      "shared_double_ends": [
+        0,
+        5
+      ],
+      "shared_multi": [
+        0,
+        5
+      ],
+      "shared_triples": [
+        0,
+        4
+      ],
+      "triple_to_mid_only": [
+        0,
+        2
+      ]
+    }
+  },
+  "design": {
+    "arms": [
+      2,
+      4
+    ],
+    "changed_multi": 96,
+    "held_out": 256,
+    "model": "gemini-3.5-flash-lite",
+    "order_histogram_sorted": [
+      1,
+      4,
+      5,
+      7,
+      7,
+      8
+    ],
+    "practices": 64,
+    "sheets": 32
+  },
+  "harm_by_width": [
+    [
+      10,
+      7,
+      9
+    ],
+    [
+      5,
+      6,
+      6
+    ]
+  ],
+  "harm_patterns": {
+    "000": [
+      22,
+      24
+    ],
+    "001": [
+      0,
+      1
+    ],
+    "010": [
+      0,
+      2
+    ],
+    "100": [
+      1,
+      0
+    ],
+    "101": [
+      2,
+      1
+    ],
+    "111": [
+      7,
+      4
+    ]
+  },
+  "two_solution_retest": {
+    "harm_v47_v64_v65": [
+      10,
+      5,
+      11
+    ],
+    "new_from_both_A": 1,
+    "new_from_both_B": 5,
+    "persisted": 5,
+    "width": 2
+  },
+  "widths": [
+    2,
+    8,
+    16
+  ]
+}
