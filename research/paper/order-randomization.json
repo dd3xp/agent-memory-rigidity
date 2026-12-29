@@ -1,0 +1,56 @@
+{
+  "conditional_on_third_slot": {
+    "ignoring_order_margins": {
+      "extreme": [
+        128000,
+        2240000
+      ],
+      "total": 64000000,
+      "two_sided": [
+        0.002,
+        0.035
+      ]
+    },
+    "including_order_margins": {
+      "extreme": [
+        128000,
+        2240000
+      ],
+      "total": 64000000,
+      "two_sided": [
+        0.002,
+        0.035
+      ]
+    },
+    "upper_count_discordances_only": 2240000
+  },
+  "dispatch": {
+    "early_sent_first": [
+      6,
+      1,
+      11
+    ],
+    "near_sent_first": [
+      3,
+      0,
+      15
+    ]
+  },
+  "net": 8,
+  "primary_sign_test": [
+    22,
+    1024
+  ],
+  "strata": {
+    "awm_rule": [
+      4,
+      1,
+      13
+    ],
+    "facts": [
+      5,
+      0,
+      13
+    ]
+  }
+}
