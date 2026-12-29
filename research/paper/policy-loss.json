@@ -1,0 +1,253 @@
+{
+  "balanced_widths": {
+    "changed": [
+      {
+        "at": [
+          "awm_rule"
+        ],
+        "penalty": "0",
+        "until_next": [
+          "awm_rule"
+        ]
+      },
+      {
+        "at": [
+          "awm_lm",
+          "awm_rule"
+        ],
+        "penalty": "6",
+        "until_next": [
+          "awm_lm"
+        ]
+      },
+      {
+        "at": [
+          "awm_lm",
+          "facts"
+        ],
+        "penalty": "8",
+        "until_next": [
+          "facts"
+        ]
+      },
+      {
+        "at": [
+          "facts",
+          "procedure"
+        ],
+        "penalty": "98",
+        "until_next": [
+          "procedure"
+        ]
+      }
+    ],
+    "stable": [
+      {
+        "at": [
+          "facts",
+          "procedure"
+        ],
+        "penalty": "0",
+        "until_next": [
+          "facts"
+        ]
+      }
+    ]
+  },
+  "cell_orders": 32,
+  "cells": {
+    "16-changed": {
+      "awm_lm": {
+        "bill": 704,
+        "unfilled": 0
+      },
+      "awm_rule": {
+        "bill": 704,
+        "unfilled": 1
+      },
+      "facts": {
+        "bill": 704,
+        "unfilled": 0
+      },
+      "procedure": {
+        "bill": 776,
+        "unfilled": 0
+      }
+    },
+    "16-stable": {
+      "awm_lm": {
+        "bill": 708,
+        "unfilled": 0
+      },
+      "awm_rule": {
+        "bill": 706,
+        "unfilled": 1
+      },
+      "facts": {
+        "bill": 704,
+        "unfilled": 0
+      },
+      "procedure": {
+        "bill": 704,
+        "unfilled": 0
+      }
+    },
+    "2-changed": {
+      "awm_lm": {
+        "bill": 708,
+        "unfilled": 2
+      },
+      "awm_rule": {
+        "bill": 708,
+        "unfilled": 2
+      },
+      "facts": {
+        "bill": 718,
+        "unfilled": 1
+      },
+      "procedure": {
+        "bill": 776,
+        "unfilled": 0
+      }
+    },
+    "2-stable": {
+      "awm_lm": {
+        "bill": 706,
+        "unfilled": 1
+      },
+      "awm_rule": {
+        "bill": 704,
+        "unfilled": 0
+      },
+      "facts": {
+        "bill": 704,
+        "unfilled": 0
+      },
+      "procedure": {
+        "bill": 704,
+        "unfilled": 0
+      }
+    },
+    "8-changed": {
+      "awm_lm": {
+        "bill": 712,
+        "unfilled": 1
+      },
+      "awm_rule": {
+        "bill": 706,
+        "unfilled": 1
+      },
+      "facts": {
+        "bill": 710,
+        "unfilled": 1
+      },
+      "procedure": {
+        "bill": 776,
+        "unfilled": 0
+      }
+    },
+    "8-stable": {
+      "awm_lm": {
+        "bill": 714,
+        "unfilled": 1
+      },
+      "awm_rule": {
+        "bill": 722,
+        "unfilled": 1
+      },
+      "facts": {
+        "bill": 706,
+        "unfilled": 0
+      },
+      "procedure": {
+        "bill": 706,
+        "unfilled": 1
+      }
+    }
+  },
+  "fees_include_unsuccessful": true,
+  "least_worst_regret": [
+    {
+      "at": [
+        "awm_lm"
+      ],
+      "penalty": "0",
+      "until_next": [
+        "awm_lm"
+      ]
+    },
+    {
+      "at": [
+        "awm_lm",
+        "facts"
+      ],
+      "penalty": "1",
+      "until_next": [
+        "facts"
+      ]
+    }
+  ],
+  "mixed_examples": {
+    "10": {
+      "rule_probability": "2/15",
+      "worst_gap": "52/15"
+    },
+    "20": {
+      "rule_probability": "1/10",
+      "worst_gap": "18/5"
+    },
+    "58": {
+      "rule_probability": "2/39",
+      "worst_gap": "148/39"
+    }
+  },
+  "model": "gemini-3.5-flash-lite",
+  "panel_orders": 96,
+  "source": "v64",
+  "worst_regret_max_of": {
+    "awm_lm": [
+      {
+        "bill": 8,
+        "unfilled": 1
+      },
+      {
+        "bill": -68,
+        "unfilled": 2
+      }
+    ],
+    "awm_rule": [
+      {
+        "bill": 16,
+        "unfilled": 1
+      },
+      {
+        "bill": -68,
+        "unfilled": 2
+      }
+    ],
+    "facts": [
+      {
+        "bill": 10,
+        "unfilled": -1
+      },
+      {
+        "bill": 4,
+        "unfilled": 0
+      },
+      {
+        "bill": -58,
+        "unfilled": 1
+      }
+    ],
+    "procedure": [
+      {
+        "bill": 72,
+        "unfilled": 0
+      },
+      {
+        "bill": 0,
+        "unfilled": 1
+      }
+    ]
+  }
+}
