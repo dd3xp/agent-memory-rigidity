@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## What does moving a practice order fix?
+
+[New histories (v69)](research/benchmark-results/release-v69-rollup-order/REPORT.zh-CN.md) · [Matched controls](research/paper/PLACEMENT-CHOICE.zh-CN.md) · [Evidence guide](research/paper/WORKFLOW-EVIDENCE.zh-CN.md)
+
+Gemini 3.5 Flash-Lite wrote a workflow after two practice orders. On 36 new repriced orders, moving the same practice example from before the current order to just before the saved workflow raised minimum-cost deliveries from 27 to 35. Nine improved and one worsened (prespecified two-sided sign test, p = 0.0215). In 18 histories we could also remove the workflow while keeping the facts and example in place. With or without the workflow, all 18 reached the minimum cost under both tariffs. The remaining 18 histories had a demonstration control.
+
 ## Does placing the old order beside the procedure change the decision?
 
 [v68 results](research/benchmark-results/release-v68-rollup-context/REPORT.zh-CN.md) · [Choices and bills](research/benchmark-results/release-v68-rollup-context/CHOICES.png) · [Reproduction](research/benchmark-results/release-v68-rollup-context/reproduce.py)

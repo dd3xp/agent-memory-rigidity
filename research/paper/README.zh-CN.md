@@ -1,5 +1,9 @@
 # 论文进度与证据边界
 
+[当前核数入口](WORKFLOW-EVIDENCE.zh-CN.md) · [3.5 主实验](../benchmark-results/release-v64-awm-main/REPORT.zh-CN.md) · [新经历验证](../benchmark-results/release-v69-rollup-order/REPORT.zh-CN.md) · [省去流程的同题对照](PLACEMENT-CHOICE.zh-CN.md)
+
+下方保留早期研究的索引和复算方法。
+
 [13 项研究的结论、分母和反例](EVIDENCE-GUIDE.zh-CN.md) · [同一路径上的加工参数](../benchmark-results/identification-controls/opposed-workflows/README.zh-CN.md)
 
 [作者核对单与数值表](AUTHOR-CHECKLIST.zh-CN.md) · [AI 生成的内部研究记录](manuscript.md) · [相关工作核对](related-work.md) · [文献库](references.bib) · [定价试点](../protocols/priced-rollup-v44.json) · [独立复现预登记](../protocols/price-replication-v45.json) · [解空间对照](../benchmark-results/identification-controls/rollup-tolerance/README.zh-CN.md)
