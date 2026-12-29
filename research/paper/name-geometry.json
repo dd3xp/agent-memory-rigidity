@@ -1,0 +1,435 @@
+{
+  "bank": {
+    "eight": {
+      "both_differ": 8,
+      "both_match": 18,
+      "families": 46,
+      "pairs_differ": 28,
+      "vertices_differ": 8
+    },
+    "same_map_across_widths": {
+      "best_fixed": 24,
+      "feasibility": {
+        "eight_only": 8,
+        "incompatible": 8,
+        "joint": 46,
+        "neither": 24,
+        "sixteen_only": 32
+      },
+      "fixed_by_matching": [
+        24,
+        24
+      ],
+      "fixed_v65": 24,
+      "individually_chosen": 46,
+      "least_combined_loss": {
+        "0": 46,
+        "2": 48,
+        "4": 16,
+        "6": 8
+      },
+      "pairs": 118
+    },
+    "sixteen": {
+      "both_differ": 0,
+      "both_match": 6,
+      "families": 8,
+      "pairs_differ": 0,
+      "vertices_differ": 2
+    }
+  },
+  "frozen": {
+    "1": {
+      "distinct_families": 1,
+      "lost_v65": {
+        "1": 32
+      },
+      "old_accepted_per_sheet": 144,
+      "old_only": {
+        "fewest_swaps_to_save": {
+          "unreachable": 32
+        },
+        "lowest_bill": {
+          "34": 32
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "unreachable": 32
+          },
+          "24": {
+            "unreachable": 32
+          },
+          "26": {
+            "unreachable": 32
+          },
+          "28": {
+            "unreachable": 32
+          },
+          "30": {
+            "unreachable": 32
+          },
+          "32": {
+            "unreachable": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserve_all": {
+        "fewest_swaps_to_save": {
+          "unreachable": 32
+        },
+        "lowest_bill": {
+          "34": 32
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "unreachable": 32
+          },
+          "24": {
+            "unreachable": 32
+          },
+          "26": {
+            "unreachable": 32
+          },
+          "28": {
+            "unreachable": 32
+          },
+          "30": {
+            "unreachable": 32
+          },
+          "32": {
+            "unreachable": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserving_per_sheet": {
+        "144": 32
+      },
+      "preserving_to_B_per_sheet": {
+        "0": 32
+      },
+      "sheets": 32,
+      "v65_old_bill": "rejected"
+    },
+    "16": {
+      "distinct_families": 7,
+      "least_lost_to_B": {
+        "0": 30,
+        "2": 2
+      },
+      "lost_v65": {
+        "0": 22,
+        "2": 2,
+        "4": 8
+      },
+      "old_accepted_per_sheet": 2304,
+      "old_only": {
+        "fewest_swaps_to_save": {
+          "1": 32
+        },
+        "lowest_bill": {
+          "22": 32
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "3": 32
+          },
+          "24": {
+            "3": 32
+          },
+          "26": {
+            "2": 32
+          },
+          "28": {
+            "2": 32
+          },
+          "30": {
+            "1": 32
+          },
+          "32": {
+            "1": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserve_all": {
+        "fewest_swaps_to_save": {
+          "1": 30,
+          "unreachable": 2
+        },
+        "lowest_bill": {
+          "22": 30,
+          "34": 2
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "3": 30,
+            "unreachable": 2
+          },
+          "24": {
+            "unreachable": 32
+          },
+          "26": {
+            "2": 30,
+            "unreachable": 2
+          },
+          "28": {
+            "unreachable": 32
+          },
+          "30": {
+            "1": 30,
+            "unreachable": 2
+          },
+          "32": {
+            "unreachable": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserving_per_sheet": {
+        "12": 2,
+        "16": 12,
+        "8": 18
+      },
+      "preserving_to_B_per_sheet": {
+        "0": 2,
+        "1": 18,
+        "2": 12
+      },
+      "sheets": 32,
+      "signature_check": {
+        "both_differ": 0,
+        "both_match": 30,
+        "families": 32,
+        "pairs_differ": 0,
+        "vertices_differ": 2
+      },
+      "v65_old_bill": 22
+    },
+    "2": {
+      "distinct_families": 1,
+      "least_lost_to_B": {
+        "0": 32
+      },
+      "lost_v65": {
+        "0": 32
+      },
+      "old_accepted_per_sheet": 288,
+      "old_only": {
+        "fewest_swaps_to_save": {
+          "3": 32
+        },
+        "lowest_bill": {
+          "22": 32
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "3": 32
+          },
+          "24": {
+            "unreachable": 32
+          },
+          "26": {
+            "unreachable": 32
+          },
+          "28": {
+            "unreachable": 32
+          },
+          "30": {
+            "unreachable": 32
+          },
+          "32": {
+            "unreachable": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserve_all": {
+        "fewest_swaps_to_save": {
+          "3": 32
+        },
+        "lowest_bill": {
+          "22": 32
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "3": 32
+          },
+          "24": {
+            "unreachable": 32
+          },
+          "26": {
+            "unreachable": 32
+          },
+          "28": {
+            "unreachable": 32
+          },
+          "30": {
+            "unreachable": 32
+          },
+          "32": {
+            "unreachable": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserving_per_sheet": {
+        "72": 32
+      },
+      "preserving_to_B_per_sheet": {
+        "36": 32
+      },
+      "sheets": 32,
+      "signature_check": {
+        "both_differ": 0,
+        "both_match": 32,
+        "families": 32,
+        "pairs_differ": 0,
+        "vertices_differ": 0
+      },
+      "v65_old_bill": 22
+    },
+    "8": {
+      "distinct_families": 24,
+      "least_lost_to_B": {
+        "0": 18,
+        "2": 14
+      },
+      "lost_v65": {
+        "0": 8,
+        "2": 10,
+        "4": 11,
+        "6": 3
+      },
+      "old_accepted_per_sheet": 1152,
+      "old_only": {
+        "fewest_swaps_to_save": {
+          "1": 32
+        },
+        "lowest_bill": {
+          "22": 32
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "3": 32
+          },
+          "24": {
+            "3": 21,
+            "unreachable": 11
+          },
+          "26": {
+            "2": 32
+          },
+          "28": {
+            "2": 19,
+            "unreachable": 13
+          },
+          "30": {
+            "1": 32
+          },
+          "32": {
+            "1": 21,
+            "unreachable": 11
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserve_all": {
+        "fewest_swaps_to_save": {
+          "1": 24,
+          "2": 4,
+          "3": 4
+        },
+        "lowest_bill": {
+          "22": 18,
+          "30": 14
+        },
+        "minimum_swaps_by_bill": {
+          "22": {
+            "3": 18,
+            "unreachable": 14
+          },
+          "24": {
+            "unreachable": 32
+          },
+          "26": {
+            "2": 14,
+            "unreachable": 18
+          },
+          "28": {
+            "unreachable": 32
+          },
+          "30": {
+            "1": 24,
+            "2": 4,
+            "unreachable": 4
+          },
+          "32": {
+            "unreachable": 32
+          },
+          "34": {
+            "0": 32
+          }
+        }
+      },
+      "preserving_per_sheet": {
+        "2": 8,
+        "4": 23,
+        "48": 1
+      },
+      "preserving_to_B_per_sheet": {
+        "0": 14,
+        "1": 17,
+        "6": 1
+      },
+      "sheets": 32,
+      "signature_check": {
+        "both_differ": 0,
+        "both_match": 18,
+        "families": 32,
+        "pairs_differ": 14,
+        "vertices_differ": 0
+      },
+      "v65_old_bill": 22
+    }
+  },
+  "kind": "public_rollup_name_permutations_no_model_responses",
+  "permutations": 5040,
+  "same_map_across_widths": {
+    "best_fixed": 11,
+    "feasibility": {
+      "joint": 18,
+      "neither": 2,
+      "sixteen_only": 12
+    },
+    "fixed_by_matching": [
+      7,
+      11
+    ],
+    "fixed_v65": 7,
+    "individually_chosen": 18,
+    "least_combined_loss": {
+      "0": 18,
+      "2": 12,
+      "4": 2
+    },
+    "pairs": 32
+  },
+  "to_B": 144,
+  "to_B_three_pairs": 6
+}
