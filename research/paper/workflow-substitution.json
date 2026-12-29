@@ -1,0 +1,348 @@
+{
+  "bounds": {
+    "double_rejection": [
+      0,
+      0
+    ],
+    "harm_in_screen": [
+      15,
+      16
+    ],
+    "harm_low_both": [
+      15,
+      17
+    ],
+    "harm_low_either": [
+      17,
+      17
+    ],
+    "harm_low_lm": [
+      16,
+      17
+    ],
+    "harm_low_rule": [
+      16,
+      17
+    ],
+    "harm_missing_in_screen": [
+      0,
+      1
+    ],
+    "harm_outside_screen": [
+      1,
+      2
+    ],
+    "joint_low_lost_both": [
+      0,
+      0
+    ],
+    "joint_low_lost_lm": [
+      1,
+      2
+    ],
+    "joint_low_lost_rule": [
+      3,
+      4
+    ],
+    "old_low_lm": [
+      16,
+      17
+    ],
+    "old_low_rule": [
+      17,
+      18
+    ]
+  },
+  "bounds_without_practice_subtotals": {
+    "double_rejection": [
+      0,
+      1
+    ],
+    "harm_in_screen": [
+      15,
+      16
+    ],
+    "harm_low_both": [
+      15,
+      17
+    ],
+    "harm_low_either": [
+      17,
+      17
+    ],
+    "harm_low_lm": [
+      16,
+      17
+    ],
+    "harm_low_rule": [
+      15,
+      17
+    ],
+    "harm_missing_in_screen": [
+      0,
+      1
+    ],
+    "harm_outside_screen": [
+      1,
+      2
+    ],
+    "joint_low_lost_both": [
+      0,
+      1
+    ],
+    "joint_low_lost_lm": [
+      1,
+      2
+    ],
+    "joint_low_lost_rule": [
+      2,
+      4
+    ],
+    "old_low_lm": [
+      16,
+      17
+    ],
+    "old_low_rule": [
+      16,
+      18
+    ]
+  },
+  "counts": {
+    "all_low_lm": 93,
+    "all_low_rule": 92,
+    "facts_low_missed_lm": 2,
+    "facts_low_missed_rule": 4,
+    "facts_other": 1,
+    "facts_rejected": 2,
+    "harm": 17,
+    "isolated": 15,
+    "joint_low": 75,
+    "joint_old": 1,
+    "joint_old_low_lm": 0,
+    "joint_old_low_rule": 1,
+    "orders": 96,
+    "pair_screen_harm": 16,
+    "screen": 84
+  },
+  "widths": {
+    "16": {
+      "bounds": {
+        "double_rejection": [
+          0,
+          0
+        ],
+        "harm_in_screen": [
+          5,
+          6
+        ],
+        "harm_low_both": [
+          5,
+          6
+        ],
+        "harm_low_either": [
+          6,
+          6
+        ],
+        "harm_low_lm": [
+          6,
+          6
+        ],
+        "harm_low_rule": [
+          5,
+          6
+        ],
+        "harm_missing_in_screen": [
+          0,
+          1
+        ],
+        "harm_outside_screen": [
+          0,
+          1
+        ],
+        "joint_low_lost_both": [
+          0,
+          0
+        ],
+        "joint_low_lost_lm": [
+          0,
+          0
+        ],
+        "joint_low_lost_rule": [
+          0,
+          1
+        ],
+        "old_low_lm": [
+          6,
+          6
+        ],
+        "old_low_rule": [
+          5,
+          6
+        ]
+      },
+      "counts": {
+        "all_low_lm": 32,
+        "all_low_rule": 31,
+        "facts_low_missed_lm": 0,
+        "facts_low_missed_rule": 1,
+        "facts_other": 0,
+        "facts_rejected": 0,
+        "harm": 6,
+        "isolated": 5,
+        "joint_low": 26,
+        "joint_old": 0,
+        "joint_old_low_lm": 0,
+        "joint_old_low_rule": 0,
+        "orders": 32,
+        "pair_screen_harm": 6,
+        "screen": 30
+      }
+    },
+    "2": {
+      "bounds": {
+        "double_rejection": [
+          0,
+          0
+        ],
+        "harm_in_screen": [
+          5,
+          5
+        ],
+        "harm_low_both": [
+          5,
+          5
+        ],
+        "harm_low_either": [
+          5,
+          5
+        ],
+        "harm_low_lm": [
+          5,
+          5
+        ],
+        "harm_low_rule": [
+          5,
+          5
+        ],
+        "harm_missing_in_screen": [
+          0,
+          0
+        ],
+        "harm_outside_screen": [
+          0,
+          0
+        ],
+        "joint_low_lost_both": [
+          0,
+          0
+        ],
+        "joint_low_lost_lm": [
+          1,
+          1
+        ],
+        "joint_low_lost_rule": [
+          2,
+          2
+        ],
+        "old_low_lm": [
+          5,
+          5
+        ],
+        "old_low_rule": [
+          6,
+          6
+        ]
+      },
+      "counts": {
+        "all_low_lm": 30,
+        "all_low_rule": 30,
+        "facts_low_missed_lm": 1,
+        "facts_low_missed_rule": 2,
+        "facts_other": 0,
+        "facts_rejected": 1,
+        "harm": 5,
+        "isolated": 5,
+        "joint_low": 25,
+        "joint_old": 1,
+        "joint_old_low_lm": 0,
+        "joint_old_low_rule": 1,
+        "orders": 32,
+        "pair_screen_harm": 5,
+        "screen": 29
+      }
+    },
+    "8": {
+      "bounds": {
+        "double_rejection": [
+          0,
+          0
+        ],
+        "harm_in_screen": [
+          5,
+          5
+        ],
+        "harm_low_both": [
+          5,
+          6
+        ],
+        "harm_low_either": [
+          6,
+          6
+        ],
+        "harm_low_lm": [
+          5,
+          6
+        ],
+        "harm_low_rule": [
+          6,
+          6
+        ],
+        "harm_missing_in_screen": [
+          0,
+          0
+        ],
+        "harm_outside_screen": [
+          1,
+          1
+        ],
+        "joint_low_lost_both": [
+          0,
+          0
+        ],
+        "joint_low_lost_lm": [
+          0,
+          1
+        ],
+        "joint_low_lost_rule": [
+          1,
+          1
+        ],
+        "old_low_lm": [
+          5,
+          6
+        ],
+        "old_low_rule": [
+          6,
+          6
+        ]
+      },
+      "counts": {
+        "all_low_lm": 31,
+        "all_low_rule": 31,
+        "facts_low_missed_lm": 1,
+        "facts_low_missed_rule": 1,
+        "facts_other": 1,
+        "facts_rejected": 1,
+        "harm": 6,
+        "isolated": 5,
+        "joint_low": 24,
+        "joint_old": 0,
+        "joint_old_low_lm": 0,
+        "joint_old_low_rule": 0,
+        "orders": 32,
+        "pair_screen_harm": 5,
+        "screen": 25
+      }
+    }
+  }
+}
