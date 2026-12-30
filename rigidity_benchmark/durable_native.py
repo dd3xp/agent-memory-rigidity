@@ -21,7 +21,7 @@ class NoRedirect(request.HTTPRedirectHandler):
         return None
 
 
-def send(url,body,key,kind):
+def send(url,body,key,kind,*,timeout=180):
     if parse.urlsplit(url).scheme!="https":
         raise ValueError("Native research routes require HTTPS")
     headers={"Content-Type":"application/json"}
@@ -30,7 +30,7 @@ def send(url,body,key,kind):
     opener=request.build_opener(NoRedirect(),request.HTTPSHandler(context=ssl.create_default_context()))
     chunks=[];status=None;selected={};failure=None
     try:
-        with opener.open(request.Request(url,data=body,headers=headers),timeout=180) as stream:
+        with opener.open(request.Request(url,data=body,headers=headers),timeout=timeout) as stream:
             status=stream.status
             selected={k:stream.headers[k] for k in ("Retry-After","Content-Type") if k in stream.headers}
             while True:
@@ -186,6 +186,9 @@ class DurableNative:
         self.lock=Lock();self.next_allowed={"google":0,"responses":0}
         for name in ("requests","attempts","results"):(self.root/name).mkdir(parents=True,exist_ok=True)
 
+    def retry_after(self, provider, headers, ordinal):
+        return retry_delay(provider, headers, self.clock(), ordinal)
+
     def _wait(self,kind,earliest,first):
         with self.lock:self.next_allowed[kind]=max(earliest,self.next_allowed[kind])
         while True:
@@ -231,7 +234,7 @@ class DurableNative:
                                decoder=getattr(req, "decode_response", decode))
             raw_name=f"{req.slot}.attempt-{ordinal}.response"
             write_bytes_once(self.root/"attempts"/raw_name,raw)
-            delay=retry_delay(provider,headers,self.clock(),ordinal)
+            delay=self.retry_after(provider,headers,ordinal)
             retry_at=self.clock()+delay if delay is not None else None
             save(target,{"slot":req.slot,"ordinal":ordinal,"model":req.model,"kind":req.kind,
                          "request_sha256":req.sha256,"payload_sha256":req.payload_sha256,

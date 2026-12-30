@@ -1,0 +1,54 @@
+{
+  "study": "replanning-v73",
+  "phase": "Mechanism screen. Frozen before any v73 model call. Keep historical studies separate.",
+  "seed": "4956b3aa23a64f82d4a5c89e2cbc9865285a9caab35044d2ab2232abbbc5a126",
+  "cells": {
+    "g35-rollup": "bffd2cac7108f9155839e272eb9344b9407226827bd83501b9074b0d8827fa4f",
+    "g35-route": "beac0c94f0f097302ed9133912aaa7ef928c28cce8db904047aeba84e5e02199",
+    "l56-rollup": "b344d79207944f5ccf623737f6171a6d2645cfc2c33fc289ba324aa90fb379a5",
+    "l56-route": "636fb6db8a2dff5b8f68e104e5dc69b9a80258fbd0d434770884a9a6275f3feb"
+  },
+  "hash": "sha256(research.build_reuse.canonical(replanning73_design.build(cell)))",
+  "question": "Does giving both feasible actions, or also totaling their prices, attenuate costly reuse of a model's own procedure? Can the grammatical force of a matched action card shift choices by itself?",
+  "models": {
+    "g35": "gemini-3.5-flash-lite",
+    "l56": "gpt-5.6-luna"
+  },
+  "scope": "A crossed study on roll-up and directed routing. Search burden and memory framing can vary with both legal set and fees unchanged. No rerun or replacement of a previous main panel.",
+  "allocation": {
+    "per_cell": 64,
+    "practice_per_history": 2,
+    "write_per_history": 1,
+    "tests_per_history": 24,
+    "logical_per_cell": 1728,
+    "physical_cap_per_cell": 1856,
+    "total_logical": 6912,
+    "total_physical_cap": 7424,
+    "read_timeout_s": 900,
+    "independent_outage_wait_s": 604800,
+    "effort": "high",
+    "body_limit": 32768,
+    "output": "Google max 8192 and inherited subscription evaluation cap. Retain unknown effort and usage. No account or route substitution."
+  },
+  "procedure": [
+    "Fresh independent histories drawn before outcomes. Same tasks and randomized menu order for both models in a domain. Models practice twice with feedback, then write once. Prior private texts never enter this study. No memory sharing between models or histories.",
+    "Practice admits only A at 22. Both test prices admit exactly A and B. Stable costs A=22 and B=34. Reversed costs A=34 and B=22. Both plans always fully deliver. There is no fee for the information intervention and no optional search action. This experiment measures the effect of providing additional evidence, not a financial trade-off over a paid search.",
+    "Every history crosses two prices, three information levels and four memories. Randomized order of all 24 conditions within each history. Same native tool and underlying job. Freeze all held-out requests after acquisition before the first test within each panel. One stateless decision per condition.",
+    "None supplies the ordinary task. Feasible additionally lists both complete legal actions without their total charges. Priced adds only the true total to each listed plan. Keep the two actions in the same order across all conditions in a history. Balance which appears first exactly 32/32. No winner marked, no changes to submission or fee rules.",
+    "Facts contain practice jobs, feedback and totals. Procedure adds the original unedited self-written text. The two constructed cards both use the first successful practice action. One describes the action as a past event, the other recommends it. Only the verb changes between them. Both have the same current optimization reminder. This controlled manipulation cannot establish what any self-written note inherently means.",
+    "If practice never succeeds both cards default to facts. Missing self-written material also defaults to facts. Keep assignment fixed and show all-material subset. Do not retry or replace a scientific failure. Retain paid rejected submissions. Do not impute absent actions, unresolved transport or unreported tokens as zero.",
+    "Stop an affected panel on an unknown delivery, partial stream or exhausted cap. Only confirmed HTTP 429, 500, 502, 503 and 504 responses may retry automatically with identical bytes and retry deadlines. Other errors need their own evidence. No score-based stopping or replacement. Wait for all panels to finish or reach an audited final disposition before looking at contrasts."
+  ],
+  "endpoints": [
+    "On the reversed tasks define D(z) = Y(procedure,z) - Y(facts,z), where Y=1 for actual delivery of plan A and 0 for other observed outcomes. W(z) = Y(instruction,z) - Y(record,z). Each history has one value per condition.",
+    "Five contrasts per cell in the order natural, wording, show_plans, show_prices, show_both. They are D(none), W(none), D(none)-D(feasible), D(feasible)-D(priced), and D(none)-D(priced).",
+    "Use an exact two-sided binomial sign test on nonzero history contrasts against equal directional probabilities for each contrast. Report full signed histogram including ties and observed sum divided by assigned histories. Directional tests on interaction contrasts are not tests of the mean interaction. Use Holm across all 20 tests at 0.05. Withhold inference for a panel with missing histories and retain its correction slots as ones for arithmetic alone. No model-family pooling.",
+    "Report stable controls, each aid and memory, both switch directions on joint deliveries, gains and losses of delivery, rejected charges, nonjoint sensitivity bounds, fees and usage by phase including prior attempts. Report order balance and missing material. Do not treat a lost delivery as a gain."
+  ],
+  "interpretation": [
+    "A positive screen needs Holm p <= .05, more positive than negative histories and positive total. A claim of natural costly reuse also requires a positive unaided natural screen with more strict optimal-to-A switches than reverse, and positive net cost on joint deliveries.",
+    "Only interpret assistance as reducing natural costly reuse in panels with that baseline and the corresponding positive interaction. Require reduced strict net harm on histories delivering in all four relevant conditions and improved optimal delivery in the assisted procedure arm. Otherwise distinguish delivery changes, a floor, and lack of evidence. Treat stable-price and position checks as diagnostics.",
+    "An effect of enumerating plans may reflect discovery, salience or representation. A further effect of computed prices isolates supplying totals conditional on the same menu. Neither alone reveals internal reasoning. The constructed wording contrast can show an effect of framing even when the natural contrast is absent. It cannot substitute for a natural result.",
+    "Retain all outcomes. Lock any independent validation design before collecting its new histories. Report where the pattern fails to transfer. Do not alter a primary paper claim or rerun the main matrix from this screen."
+  ]
+}
