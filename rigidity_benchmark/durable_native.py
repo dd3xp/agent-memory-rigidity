@@ -84,6 +84,15 @@ def normalize(kind,status,headers,raw,failure,*,decoder=decode):
     return decoder(kind,raw)
 
 
+def receipt_deadline(root,meta):
+    provider=meta["provider"]
+    if provider.get("error")=="error":
+        from .stream_overload import reviewed_deadline
+        return reviewed_deadline(root,meta)
+    delay=retry_delay(provider,meta["headers"],meta["completed_unix"],meta["ordinal"])
+    return meta.get("retry_at_unix") if delay is not None else None
+
+
 def attempt_binding(root,req,meta):
     if (meta["request_sha256"],meta["payload_sha256"])==(req.sha256,req.payload_sha256):
         return "current"
@@ -142,9 +151,8 @@ class NativeArchive:
                 if "error" not in final:
                     raise ValueError("A completed call was charged again")
                 if not (previous_binding=="operator_format_v1" and binding=="current"):
-                    previous_delay=retry_delay(final,previous_meta["headers"],previous_meta["completed_unix"],ordinal-1)
-                    not_before=previous_meta.get("retry_at_unix")
-                    if previous_delay is None or not_before is None or meta["started_unix"] < not_before:
+                    not_before=receipt_deadline(self.root,previous_meta)
+                    if not_before is None or meta["started_unix"] < not_before:
                         raise ValueError("Retry does not honor the original known-error/backoff boundary")
             final=provider
             previous_meta=meta
@@ -209,7 +217,7 @@ class DurableNative:
                 names.append(name);first=min(first,previous["started_unix"])
                 if not previous["provider"].get("error"):
                     provider=previous["provider"];break
-                earliest=previous.get("retry_at_unix") or 0
+                earliest=receipt_deadline(self.root,previous) or 0
                 if binding=="operator_format_v1":earliest=self.clock()
                 if not earliest:raise InfrastructurePause("Historical unknown transport error requires diagnosis")
                 ordinal+=1;continue
