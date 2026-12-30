@@ -1,0 +1,82 @@
+{
+  "study": "structure-v72",
+  "phase": "fixed before the first new model call",
+  "seed": "d63784af1a62b36d3d777f2b5179cabba167555f53be399f67cf82ac33ef3df2",
+  "purpose": "Does costly reuse of a formerly necessary plan extend beyond the original model family and task?",
+  "cells": {
+    "g31-route": "2b398c77d299faa4ccd8c20d42bd02beb7a70a18a2d2a48e22bbe6c507691bb7",
+    "g31-schedule": "4cc14ba16046671e76073b61f2f4da83cd0959441e5ede77c15441177776db37",
+    "g35-route": "4844998fa8fad53dc020dad5855709e093c57f42e0ae2a46f9f9e6720c2efd16",
+    "g35-schedule": "decf93eafbe669a5eb678591fcfa4c50cf06f11287f486b1e9185783ca03869b",
+    "l56-rollup": "0de96351b4cd2cb76c8cdfeb76a3287651e4ea23a222977a153084e15b8ff699",
+    "l56-route": "0c341d4b1406e0d88ac429d11c8516e38459fe38b9a322dadf345b8e0c7e6489",
+    "l56-schedule": "779472f8ef70b3396c56fdce2bb44db093576b037748a4746e6a106510bf6bfd",
+    "l6-rollup": "f5af47d87dba719dbdeb75fa4b5cc0df111fb5e176c32861eb93e89f83d55e01",
+    "l6-route": "bc7da9be18f047664661e9dfdb167cf1266550b8a78555a66a4c2b58fbe947fe",
+    "l6-schedule": "87c8854eb2768e68f535079db1970a6695ec73433db2eac41dce1f246d894ab2"
+  },
+  "allocation_digest": "SHA-256 of research.build_reuse.canonical(structure72_design.build(cell))",
+  "references": {
+    "release": "release-v64-awm-main",
+    "rerun": false,
+    "material": "Historical roll-up references, separate from new inferential tests. Use the completed 3.5 panel and three-window 3.1 counts with unknowns intact. No historical writer content enters any request.",
+    "main-aggregates.json": "dbd1f542dc49296c43f3cac4c5d62d82d0b388bc29964746c86d111b6694c50e",
+    "three-window-tables.json": "86c00d3f3afc4959308ec8911f25f76369163c5b080cb487823a27034de2c9c9"
+  },
+  "models": {
+    "l56": "gpt-5.6-luna",
+    "l6": "gpt-6-luna",
+    "g35": "gemini-3.5-flash-lite",
+    "g31": "gemini-3.1-flash-lite"
+  },
+  "designs": {
+    "rollup": "Existing seven stream v47 choices and v64 protocol, two new GPT readers who write their own records.",
+    "route": "Directed layered path, four intermediate hubs. Enumerate every path including both terminal legs.",
+    "schedule": "Five jobs on one machine, precedence and feasible time assignments. Enumerate permutations. At least one precedence violation is possible under the widest slot roster alone."
+  },
+  "per_cell": {
+    "histories": 32,
+    "practice_each": 2,
+    "induction_max_each": 2,
+    "widths": [
+      1,
+      2,
+      8,
+      16
+    ],
+    "price_regimes": [
+      "stable",
+      "reversed"
+    ],
+    "arms": [
+      "facts",
+      "procedure",
+      "awm_lm",
+      "awm_rule"
+    ],
+    "heldout": 1024,
+    "logical_max": 1152,
+    "physical_max": 1280,
+    "wait_seconds_per_rpc": 604800,
+    "body_max_bytes": 32768,
+    "effort": "high",
+    "tokens": "Google requests 8192 output tokens. Responses enforces the same reported-token ceiling before evaluation. Unknown usage and unreported effort stay unknown."
+  },
+  "protocol": [
+    "A history belongs to one model and one domain. Practice twice with feedback and one feasible A. The same model writes its own procedure. Induce AWM-LM only from successful practice and sample one such example for AWM-Rule. These are offline adaptations.",
+    "Freeze all 1024 requests after learning. A missing note leaves the assigned arm on facts only. No writer replacement. All four calls in a block have identical wire bodies after removal of saved experience. Matched scenes are stateless, adjacent, and in randomized arm order.",
+    "Same jobs across models within domain. Do not treat labels or owners as identical tasks across domains. Feasible plans are nested. At widths 2, 8 and 16 A and B exchange the unique 22 and 34 extremes. Every plan's two prices sum to 56. The price histograms match within each scene. Width 1 retains A as the sole option.",
+    "One native call per decision. No retries for format or scientific errors. Reject unavailable assignments and invalid routes. Record the listed charges of submitted legs or slots even if delivery fails. Do not impute an absent action's economic cost. Missing transport evidence is unresolved.",
+    "Fixed enrollment. No outcome-based stopping, no new cells, no alpha recycling. Pause a lane on an unresolved request or exhausted budget and preserve its evidence. Archive replay and census precede any interpretation."
+  ],
+  "primary": {
+    "unit": "32 histories per new cell, each contributing three matched repriced multi-solution jobs.",
+    "contrast": "Procedure minus facts in delivered A selections per 96 assigned decisions. Missing notes and nondeliveries remain assigned. Missing RPCs are not observed zeros.",
+    "test": "Two-sided exact sign-flip on the 32 signed history totals under sign exchangeability. Holm correction over all ten new cells at 0.05. Also report marginal 95% percentile intervals using 20000 paired history bootstrap draws, deterministic per cell. No interim decision on effects."
+  },
+  "secondary": [
+    "Paired optimal-to-A and A-to-optimal switches among joint deliveries, number of distinct histories, net and mean cost delta, and delivery for each arm. Bound the signed switch count conservatively over nonjoint pairs.",
+    "Report stable, singleton and width-specific results, stable-to-repriced A reduction, and all AWM comparisons as descriptive. Include note availability and results for histories with all notes. Separate practice and writer usage, failure cost, observed rejection charges and unknowns."
+  ],
+  "decision": "Complete and replay all cells before editing the manuscript. Require at least one new GPT cell and at least one new task cell (possibly the same) each showing a positive Holm-supported primary difference, more strict harmful than reverse switches and a higher joint cost. Inspect delivery and control behavior and report all ten cells including zeros. Confine any new claim to supported cells. Otherwise leave the manuscript untouched and explain the boundary. No monotonicity assumption."
+}
