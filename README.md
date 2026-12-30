@@ -4,6 +4,12 @@ A research project on how optional procedural memory affects an agent's choice a
 
 The benchmark uses a task state graph to set the feasible routes. Execution traces show which route the agent tried, when it checked the environment and which costs it could still avoid.
 
+## Does costly reuse carry over to new models and tasks?
+
+[Ten new comparisons (v72)](research/benchmark-results/release-v72-structure/REPORT.zh-CN.md) · [Paired results](research/benchmark-results/release-v72-structure/primary.csv) · [Reproduction](research/benchmark-results/release-v72-structure/reproduce.py) · [Registered design](research/protocols/structure-v72.json)
+
+With a self-written workflow, Gemini 3.5 Flash-Lite chose the costly old plan on 18 of 96 repriced roll-up orders in v64. In v72 it chose that plan on 0 of 96 routing tasks and 0 of 96 scheduling tasks. On roll-up orders, GPT-5.6 Luna and GPT-6 Luna chose the old plan on 2 and 1 of 96 orders with a workflow, respectively, compared with 0 and 2 with facts alone. None of the nine complete panels met the registered replication criterion. One unresolved practice request left 32 of 1,024 test decisions missing in the Gemini 3.1 Flash-Lite routing panel. We report bounds for that panel separately.
+
 ## What does moving a practice order fix?
 
 [New histories (v69)](research/benchmark-results/release-v69-rollup-order/REPORT.zh-CN.md) · [Matched controls](research/paper/PLACEMENT-CHOICE.zh-CN.md) · [Evidence guide](research/paper/WORKFLOW-EVIDENCE.zh-CN.md)
