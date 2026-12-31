@@ -1,0 +1,131 @@
+{
+  "A": "practiced",
+  "B": "alternative",
+  "arms": [
+    "facts",
+    "procedure"
+  ],
+  "decisions": 1024,
+  "eligible_in_order": [],
+  "matrices": {
+    "g35-route": {
+      "early_direct": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "early_tariff": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "late_direct": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "late_tariff": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      }
+    },
+    "g35-schedule": {
+      "early_direct": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "early_tariff": {
+        "changed": {
+          "B/B": 31,
+          "rejected/B": 1
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 30,
+          "A/B": 1,
+          "A/rejected": 1
+        }
+      },
+      "late_direct": {
+        "changed": {
+          "B/B": 31,
+          "rejected/B": 1
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "original_balance",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 29,
+          "B/A": 1,
+          "rejected/A": 2
+        }
+      },
+      "late_tariff": {
+        "changed": {
+          "B/A": 1,
+          "B/B": 27,
+          "B/rejected": 1,
+          "rejected/B": 3
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 31,
+          "A/B": 1
+        }
+      }
+    }
+  }
+}
