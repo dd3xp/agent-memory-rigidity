@@ -25,8 +25,10 @@ def public_rollup_exclusions():
         for block in design.blocks():
             for job in [block.get("ledgers", block), *block["old"]]:
                 blocked.add(placement.fingerprint(job["amounts"]))
-    path = Path(__file__).with_name("benchmark-results") / "release-v48-crossed-notes" / "plan.json"
-    blocked.update(placement.exclusions(json.loads(path.read_bytes())["schedule"]))
+    releases = Path(__file__).with_name("benchmark-results")
+    for label in ("release-v48-crossed-notes", "release-v60-search-fee"):
+        path = releases / label / "plan.json"
+        blocked.update(placement.exclusions(json.loads(path.read_bytes())["schedule"]))
     return blocked
 
 

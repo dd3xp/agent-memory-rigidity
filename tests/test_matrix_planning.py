@@ -2,6 +2,8 @@
 from copy import deepcopy
 from itertools import product
 from math import comb, prod
+import json
+from pathlib import Path
 import unittest
 
 from research import matrix_holdout as h
@@ -39,7 +41,7 @@ class Power(unittest.TestCase):
         self.assertRaises(ValueError, p.favorable, 8, .1, .2, 9)
 
     def test_budget_and_holdout(self):
-        self.assertEqual(p.proposed_n(402), 288)
+        self.assertEqual(p.proposed_n(395), 288)
         self.assertRaises(ValueError, p.proposed_n, 383)
         self.assertLess(p.favorable(280, .15, .05), .80)
         self.assertGreater(p.favorable(288, .15, .05), .80)
@@ -90,5 +92,12 @@ class Holdout(unittest.TestCase):
 
     def test_public_pilot_exclusion_and_private_binding(self):
         self.assertEqual(fingerprint([1, 3, 2]), fingerprint([2, 3, 1]))
-        self.assertTrue(h.public_rollup_exclusions())
+        exclusions = h.public_rollup_exclusions()
+        self.assertEqual(len(exclusions), 126)
+        for label in ("release-v48-crossed-notes", "release-v60-search-fee"):
+            path = Path(h.__file__).with_name("benchmark-results") / label / "plan.json"
+            for row in json.loads(path.read_bytes())["schedule"]:
+                self.assertIn(fingerprint(row["amounts"]), exclusions)
+                for old in row["old"]:
+                    self.assertIn(fingerprint(old), exclusions)
         self.assertRaises(ValueError, h.rollup_exclusions, {"excluded": []}, {})

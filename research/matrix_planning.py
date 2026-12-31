@@ -89,5 +89,5 @@ def scenarios(available):
 
 if __name__ == "__main__":
     import json
-    # 402 remain after excluding the earlier public pilot sheets as well as v75.
-    print(json.dumps(scenarios(402), indent=2))
+    # The private overlap check also excludes historical seven-stream search tasks.
+    print(json.dumps(scenarios(395), indent=2))
