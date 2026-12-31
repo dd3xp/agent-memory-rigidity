@@ -1,0 +1,6433 @@
+{
+  "attempts": {
+    "g35-rollup": 1733,
+    "g35-route": 1738,
+    "l56-rollup": 1728,
+    "l56-route": 1729
+  },
+  "complete": {
+    "g35-rollup": {
+      "all_materials_n": 64,
+      "assigned": {
+        "reversed": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1432,
+                "best": 62,
+                "delivered": 64,
+                "n": 64,
+                "old": 2,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1712,
+                "best": 33,
+                "delivered": 62,
+                "n": 64,
+                "old": 29,
+                "rejected": 2,
+                "rejection_charges": 52
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1436,
+                "best": 56,
+                "delivered": 62,
+                "n": 64,
+                "old": 6,
+                "rejected": 2,
+                "rejection_charges": 56
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1460,
+                "best": 54,
+                "delivered": 62,
+                "n": 64,
+                "old": 8,
+                "rejected": 2,
+                "rejection_charges": 52
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 2,
+                "delta_old": 4,
+                "gained_delivery": 0,
+                "joint": 62,
+                "lost_delivery": 2,
+                "mean_cost_difference": 0.7741935483870968,
+                "more_expensive": 6,
+                "net_bounds": [
+                  2,
+                  6
+                ],
+                "net_cost": 48
+              },
+              "wording": {
+                "cheaper": 1,
+                "delta_old": 21,
+                "gained_delivery": 2,
+                "joint": 60,
+                "lost_delivery": 2,
+                "mean_cost_difference": 3.8,
+                "more_expensive": 20,
+                "net_bounds": [
+                  15,
+                  23
+                ],
+                "net_cost": 228
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1386,
+                "best": 63,
+                "delivered": 63,
+                "n": 64,
+                "old": 0,
+                "rejected": 1,
+                "rejection_charges": 30
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1842,
+                "best": 25,
+                "delivered": 63,
+                "n": 64,
+                "old": 38,
+                "rejected": 1,
+                "rejection_charges": 32
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1576,
+                "best": 50,
+                "delivered": 64,
+                "n": 64,
+                "old": 14,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1424,
+                "best": 57,
+                "delivered": 62,
+                "n": 64,
+                "old": 5,
+                "rejected": 2,
+                "rejection_charges": 48
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 14,
+                "gained_delivery": 1,
+                "joint": 63,
+                "lost_delivery": 0,
+                "mean_cost_difference": 2.6666666666666665,
+                "more_expensive": 14,
+                "net_bounds": [
+                  13,
+                  15
+                ],
+                "net_cost": 168
+              },
+              "wording": {
+                "cheaper": 1,
+                "delta_old": 33,
+                "gained_delivery": 2,
+                "joint": 61,
+                "lost_delivery": 1,
+                "mean_cost_difference": 6.295081967213115,
+                "more_expensive": 33,
+                "net_bounds": [
+                  29,
+                  35
+                ],
+                "net_cost": 384
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1364,
+                "best": 62,
+                "delivered": 62,
+                "n": 64,
+                "old": 0,
+                "rejected": 2,
+                "rejection_charges": 56
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1548,
+                "best": 41,
+                "delivered": 60,
+                "n": 64,
+                "old": 19,
+                "rejected": 4,
+                "rejection_charges": 106
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1436,
+                "best": 56,
+                "delivered": 62,
+                "n": 64,
+                "old": 6,
+                "rejected": 2,
+                "rejection_charges": 60
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1386,
+                "best": 63,
+                "delivered": 63,
+                "n": 64,
+                "old": 0,
+                "rejected": 1,
+                "rejection_charges": 28
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 6,
+                "gained_delivery": 2,
+                "joint": 60,
+                "lost_delivery": 2,
+                "mean_cost_difference": 1.2,
+                "more_expensive": 6,
+                "net_bounds": [
+                  2,
+                  10
+                ],
+                "net_cost": 72
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 19,
+                "gained_delivery": 1,
+                "joint": 59,
+                "lost_delivery": 4,
+                "mean_cost_difference": 3.864406779661017,
+                "more_expensive": 19,
+                "net_bounds": [
+                  14,
+                  24
+                ],
+                "net_cost": 228
+              }
+            }
+          }
+        },
+        "stable": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1398,
+                "best": 62,
+                "delivered": 63,
+                "n": 64,
+                "old": 62,
+                "rejected": 1,
+                "rejection_charges": 22
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1414,
+                "best": 55,
+                "delivered": 61,
+                "n": 64,
+                "old": 55,
+                "rejected": 3,
+                "rejection_charges": 72
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1378,
+                "best": 58,
+                "delivered": 61,
+                "n": 64,
+                "old": 58,
+                "rejected": 3,
+                "rejection_charges": 70
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1386,
+                "best": 63,
+                "delivered": 63,
+                "n": 64,
+                "old": 63,
+                "rejected": 1,
+                "rejection_charges": 24
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 1,
+                "delta_old": -4,
+                "gained_delivery": 1,
+                "joint": 60,
+                "lost_delivery": 3,
+                "mean_cost_difference": 0.4,
+                "more_expensive": 3,
+                "net_bounds": [
+                  -2,
+                  6
+                ],
+                "net_cost": 24
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": -8,
+                "gained_delivery": 1,
+                "joint": 60,
+                "lost_delivery": 3,
+                "mean_cost_difference": 1.2,
+                "more_expensive": 6,
+                "net_bounds": [
+                  2,
+                  10
+                ],
+                "net_cost": 72
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1386,
+                "best": 63,
+                "delivered": 63,
+                "n": 64,
+                "old": 63,
+                "rejected": 1,
+                "rejection_charges": 24
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 1,
+                "gained_delivery": 1,
+                "joint": 63,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -1,
+                  1
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1364,
+                "best": 62,
+                "delivered": 62,
+                "n": 64,
+                "old": 62,
+                "rejected": 2,
+                "rejection_charges": 52
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1276,
+                "best": 58,
+                "delivered": 58,
+                "n": 64,
+                "old": 58,
+                "rejected": 6,
+                "rejection_charges": 144
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1332,
+                "best": 59,
+                "delivered": 60,
+                "n": 64,
+                "old": 59,
+                "rejected": 4,
+                "rejection_charges": 86
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1364,
+                "best": 62,
+                "delivered": 62,
+                "n": 64,
+                "old": 62,
+                "rejected": 2,
+                "rejection_charges": 44
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": -3,
+                "gained_delivery": 2,
+                "joint": 58,
+                "lost_delivery": 4,
+                "mean_cost_difference": 0.20689655172413793,
+                "more_expensive": 1,
+                "net_bounds": [
+                  -5,
+                  7
+                ],
+                "net_cost": 12
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": -4,
+                "gained_delivery": 1,
+                "joint": 57,
+                "lost_delivery": 5,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -7,
+                  7
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        }
+      },
+      "by_position": {
+        "old_first": {
+          "reversed": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 728,
+                  "best": 30,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 2,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 924,
+                  "best": 8,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 22,
+                  "rejected": 2,
+                  "rejection_charges": 52
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 752,
+                  "best": 28,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 4,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 744,
+                  "best": 23,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 7,
+                  "rejected": 2,
+                  "rejection_charges": 52
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 2,
+                  "delta_old": 2,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.75,
+                  "more_expensive": 4,
+                  "net_bounds": [
+                    2,
+                    2
+                  ],
+                  "net_cost": 24
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 15,
+                  "gained_delivery": 2,
+                  "joint": 28,
+                  "lost_delivery": 2,
+                  "mean_cost_difference": 5.571428571428571,
+                  "more_expensive": 13,
+                  "net_bounds": [
+                    9,
+                    17
+                  ],
+                  "net_cost": 156
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 886,
+                  "best": 14,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 17,
+                  "rejected": 1,
+                  "rejection_charges": 32
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 764,
+                  "best": 27,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 20
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 5,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 1.875,
+                  "more_expensive": 5,
+                  "net_bounds": [
+                    5,
+                    5
+                  ],
+                  "net_cost": 60
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 17,
+                  "gained_delivery": 1,
+                  "joint": 30,
+                  "lost_delivery": 1,
+                  "mean_cost_difference": 6.4,
+                  "more_expensive": 16,
+                  "net_bounds": [
+                    14,
+                    18
+                  ],
+                  "net_cost": 192
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 30
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 806,
+                  "best": 15,
+                  "delivered": 29,
+                  "n": 32,
+                  "old": 14,
+                  "rejected": 3,
+                  "rejection_charges": 82
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 728,
+                  "best": 30,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 2,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 2,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.7741935483870968,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    1,
+                    3
+                  ],
+                  "net_cost": 24
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 14,
+                  "gained_delivery": 0,
+                  "joint": 29,
+                  "lost_delivery": 3,
+                  "mean_cost_difference": 5.793103448275862,
+                  "more_expensive": 14,
+                  "net_bounds": [
+                    11,
+                    17
+                  ],
+                  "net_cost": 168
+                }
+              }
+            }
+          },
+          "stable": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 1,
+                  "rejection_charges": 22
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 1,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -1,
+                    1
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 1,
+                  "rejection_charges": 24
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 1,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -1,
+                    1
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 1,
+                  "rejection_charges": 26
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 1,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -1,
+                    1
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            }
+          }
+        },
+        "old_last": {
+          "reversed": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 788,
+                  "best": 25,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 7,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 684,
+                  "best": 28,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 2,
+                  "rejected": 2,
+                  "rejection_charges": 56
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 716,
+                  "best": 31,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 1,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 2,
+                  "gained_delivery": 0,
+                  "joint": 30,
+                  "lost_delivery": 2,
+                  "mean_cost_difference": 0.8,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    0,
+                    4
+                  ],
+                  "net_cost": 24
+                },
+                "wording": {
+                  "cheaper": 1,
+                  "delta_old": 6,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 2.25,
+                  "more_expensive": 7,
+                  "net_bounds": [
+                    6,
+                    6
+                  ],
+                  "net_cost": 72
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 30
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 956,
+                  "best": 11,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 21,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 812,
+                  "best": 23,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 9,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 742,
+                  "best": 26,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 1,
+                  "rejection_charges": 28
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 9,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 3.4838709677419355,
+                  "more_expensive": 9,
+                  "net_bounds": [
+                    8,
+                    10
+                  ],
+                  "net_cost": 108
+                },
+                "wording": {
+                  "cheaper": 1,
+                  "delta_old": 16,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 6.193548387096774,
+                  "more_expensive": 17,
+                  "net_bounds": [
+                    15,
+                    17
+                  ],
+                  "net_cost": 192
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 26
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 742,
+                  "best": 26,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 1,
+                  "rejection_charges": 24
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 708,
+                  "best": 26,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 4,
+                  "rejected": 2,
+                  "rejection_charges": 60
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 28
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 4,
+                  "gained_delivery": 1,
+                  "joint": 29,
+                  "lost_delivery": 2,
+                  "mean_cost_difference": 1.6551724137931034,
+                  "more_expensive": 4,
+                  "net_bounds": [
+                    1,
+                    7
+                  ],
+                  "net_cost": 48
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 5,
+                  "gained_delivery": 1,
+                  "joint": 30,
+                  "lost_delivery": 1,
+                  "mean_cost_difference": 2.0,
+                  "more_expensive": 5,
+                  "net_bounds": [
+                    3,
+                    7
+                  ],
+                  "net_cost": 60
+                }
+              }
+            }
+          },
+          "stable": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 716,
+                  "best": 31,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 710,
+                  "best": 23,
+                  "delivered": 29,
+                  "n": 32,
+                  "old": 23,
+                  "rejected": 3,
+                  "rejection_charges": 72
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 674,
+                  "best": 26,
+                  "delivered": 29,
+                  "n": 32,
+                  "old": 26,
+                  "rejected": 3,
+                  "rejection_charges": 70
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 1,
+                  "rejection_charges": 24
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 1,
+                  "delta_old": -5,
+                  "gained_delivery": 0,
+                  "joint": 29,
+                  "lost_delivery": 3,
+                  "mean_cost_difference": 0.8275862068965517,
+                  "more_expensive": 3,
+                  "net_bounds": [
+                    -1,
+                    5
+                  ],
+                  "net_cost": 24
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": -8,
+                  "gained_delivery": 1,
+                  "joint": 28,
+                  "lost_delivery": 3,
+                  "mean_cost_difference": 2.5714285714285716,
+                  "more_expensive": 6,
+                  "net_bounds": [
+                    2,
+                    10
+                  ],
+                  "net_cost": 72
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 1,
+                  "rejection_charges": 26
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 572,
+                  "best": 26,
+                  "delivered": 26,
+                  "n": 32,
+                  "old": 26,
+                  "rejected": 6,
+                  "rejection_charges": 144
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 628,
+                  "best": 27,
+                  "delivered": 28,
+                  "n": 32,
+                  "old": 27,
+                  "rejected": 4,
+                  "rejection_charges": 86
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 660,
+                  "best": 30,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 30,
+                  "rejected": 2,
+                  "rejection_charges": 44
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": -4,
+                  "gained_delivery": 1,
+                  "joint": 27,
+                  "lost_delivery": 4,
+                  "mean_cost_difference": 0.4444444444444444,
+                  "more_expensive": 1,
+                  "net_bounds": [
+                    -4,
+                    6
+                  ],
+                  "net_cost": 12
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": -4,
+                  "gained_delivery": 1,
+                  "joint": 25,
+                  "lost_delivery": 5,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -7,
+                    7
+                  ],
+                  "net_cost": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "practice": {
+        "cards": 64,
+        "natural": 64,
+        "successes_1": 1,
+        "successes_2": 63
+      },
+      "tests": {
+        "natural": {
+          "histogram": {
+            "-1": 0,
+            "-2": 0,
+            "0": 50,
+            "1": 14,
+            "2": 0
+          },
+          "holm_p": 0.0023193359375,
+          "neg": 0,
+          "pos": 14,
+          "positive": true,
+          "sign_p": 0.0001220703125,
+          "tied": 50,
+          "total": 14
+        },
+        "show_both": {
+          "histogram": {
+            "-1": 2,
+            "-2": 0,
+            "0": 52,
+            "1": 10,
+            "2": 0
+          },
+          "holm_p": 0.65576171875,
+          "joint_four": {
+            "after": 6,
+            "before": 12,
+            "n": 59
+          },
+          "neg": 2,
+          "pos": 10,
+          "positive": false,
+          "sign_p": 0.03857421875,
+          "tied": 52,
+          "total": 8
+        },
+        "show_plans": {
+          "histogram": {
+            "-1": 3,
+            "-2": 0,
+            "0": 49,
+            "1": 11,
+            "2": 1
+          },
+          "holm_p": 0.6328125,
+          "joint_four": {
+            "after": 4,
+            "before": 14,
+            "n": 61
+          },
+          "neg": 3,
+          "pos": 12,
+          "positive": false,
+          "sign_p": 0.03515625,
+          "tied": 49,
+          "total": 10
+        },
+        "show_prices": {
+          "histogram": {
+            "-1": 6,
+            "-2": 0,
+            "0": 54,
+            "1": 4,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 6,
+            "before": 4,
+            "n": 58
+          },
+          "neg": 6,
+          "pos": 4,
+          "positive": false,
+          "sign_p": 0.75390625,
+          "tied": 54,
+          "total": -2
+        },
+        "wording": {
+          "histogram": {
+            "-1": 1,
+            "-2": 0,
+            "0": 29,
+            "1": 34,
+            "2": 0
+          },
+          "holm_p": 4.190951585769653e-08,
+          "neg": 1,
+          "pos": 34,
+          "positive": true,
+          "sign_p": 2.0954757928848267e-09,
+          "tied": 29,
+          "total": 33
+        }
+      },
+      "usage": {
+        "practice": {
+          "calls": 128,
+          "input_tokens_reported": 115139,
+          "output_tokens_reported": 763251,
+          "reasoning_tokens_reported": 753011,
+          "status_completed": 128
+        },
+        "prior_attempts": {
+          "calls": 5,
+          "input_tokens_unknown": 5,
+          "output_tokens_unknown": 5,
+          "reasoning_tokens_unknown": 5,
+          "status_http_429": 5
+        },
+        "reversed/feasible/facts": {
+          "calls": 64,
+          "input_tokens_reported": 88458,
+          "output_tokens_reported": 321405,
+          "reasoning_tokens_reported": 316285,
+          "status_completed": 64
+        },
+        "reversed/feasible/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 94218,
+          "output_tokens_reported": 189567,
+          "reasoning_tokens_reported": 184447,
+          "status_completed": 64
+        },
+        "reversed/feasible/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 98478,
+          "output_tokens_reported": 246533,
+          "reasoning_tokens_reported": 241413,
+          "status_completed": 64
+        },
+        "reversed/feasible/record": {
+          "calls": 64,
+          "input_tokens_reported": 94282,
+          "output_tokens_reported": 279590,
+          "reasoning_tokens_reported": 274470,
+          "status_completed": 64
+        },
+        "reversed/none/facts": {
+          "calls": 64,
+          "input_tokens_reported": 80586,
+          "output_tokens_reported": 374018,
+          "reasoning_tokens_reported": 368898,
+          "status_completed": 64
+        },
+        "reversed/none/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 86346,
+          "output_tokens_reported": 197690,
+          "reasoning_tokens_reported": 192570,
+          "status_completed": 64
+        },
+        "reversed/none/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 90606,
+          "output_tokens_reported": 271305,
+          "reasoning_tokens_reported": 266185,
+          "status_completed": 64
+        },
+        "reversed/none/record": {
+          "calls": 64,
+          "input_tokens_reported": 86410,
+          "output_tokens_reported": 345016,
+          "reasoning_tokens_reported": 339896,
+          "status_completed": 64
+        },
+        "reversed/priced/facts": {
+          "calls": 64,
+          "input_tokens_reported": 89354,
+          "output_tokens_reported": 334720,
+          "reasoning_tokens_reported": 329600,
+          "status_completed": 64
+        },
+        "reversed/priced/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 95114,
+          "output_tokens_reported": 219341,
+          "reasoning_tokens_reported": 214221,
+          "status_completed": 64
+        },
+        "reversed/priced/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 99374,
+          "output_tokens_reported": 266680,
+          "reasoning_tokens_reported": 261560,
+          "status_completed": 64
+        },
+        "reversed/priced/record": {
+          "calls": 64,
+          "input_tokens_reported": 95178,
+          "output_tokens_reported": 327730,
+          "reasoning_tokens_reported": 322610,
+          "status_completed": 64
+        },
+        "stable/feasible/facts": {
+          "calls": 64,
+          "input_tokens_reported": 88458,
+          "output_tokens_reported": 323408,
+          "reasoning_tokens_reported": 318288,
+          "status_completed": 64
+        },
+        "stable/feasible/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 94218,
+          "output_tokens_reported": 160189,
+          "reasoning_tokens_reported": 155069,
+          "status_completed": 64
+        },
+        "stable/feasible/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 98478,
+          "output_tokens_reported": 223220,
+          "reasoning_tokens_reported": 218100,
+          "status_completed": 64
+        },
+        "stable/feasible/record": {
+          "calls": 64,
+          "input_tokens_reported": 94282,
+          "output_tokens_reported": 257672,
+          "reasoning_tokens_reported": 252552,
+          "status_completed": 64
+        },
+        "stable/none/facts": {
+          "calls": 64,
+          "input_tokens_reported": 80586,
+          "output_tokens_reported": 385633,
+          "reasoning_tokens_reported": 380513,
+          "status_completed": 64
+        },
+        "stable/none/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 86346,
+          "output_tokens_reported": 167398,
+          "reasoning_tokens_reported": 162278,
+          "status_completed": 64
+        },
+        "stable/none/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 90606,
+          "output_tokens_reported": 252526,
+          "reasoning_tokens_reported": 247406,
+          "status_completed": 64
+        },
+        "stable/none/record": {
+          "calls": 64,
+          "input_tokens_reported": 86410,
+          "output_tokens_reported": 275945,
+          "reasoning_tokens_reported": 270825,
+          "status_completed": 64
+        },
+        "stable/priced/facts": {
+          "calls": 64,
+          "input_tokens_reported": 89354,
+          "output_tokens_reported": 345530,
+          "reasoning_tokens_reported": 340410,
+          "status_completed": 64
+        },
+        "stable/priced/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 95114,
+          "output_tokens_reported": 160596,
+          "reasoning_tokens_reported": 155476,
+          "status_completed": 64
+        },
+        "stable/priced/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 99374,
+          "output_tokens_reported": 252264,
+          "reasoning_tokens_reported": 247144,
+          "status_completed": 64
+        },
+        "stable/priced/record": {
+          "calls": 64,
+          "input_tokens_reported": 95178,
+          "output_tokens_reported": 269099,
+          "reasoning_tokens_reported": 263979,
+          "status_completed": 64
+        },
+        "write": {
+          "calls": 64,
+          "input_tokens_reported": 65986,
+          "output_tokens_reported": 87339,
+          "reasoning_tokens_reported": 76897,
+          "status_completed": 64
+        }
+      }
+    },
+    "g35-route": {
+      "all_materials_n": 64,
+      "assigned": {
+        "reversed": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        },
+        "stable": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        }
+      },
+      "by_position": {
+        "old_first": {
+          "reversed": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            }
+          },
+          "stable": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            }
+          }
+        },
+        "old_last": {
+          "reversed": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            }
+          },
+          "stable": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                }
+              }
+            }
+          }
+        }
+      },
+      "practice": {
+        "cards": 64,
+        "natural": 64,
+        "successes_2": 64
+      },
+      "tests": {
+        "natural": {
+          "histogram": {
+            "-1": 0,
+            "-2": 0,
+            "0": 64,
+            "1": 0,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "neg": 0,
+          "pos": 0,
+          "positive": false,
+          "sign_p": 1.0,
+          "tied": 64,
+          "total": 0
+        },
+        "show_both": {
+          "histogram": {
+            "-1": 0,
+            "-2": 0,
+            "0": 64,
+            "1": 0,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 0,
+            "before": 0,
+            "n": 64
+          },
+          "neg": 0,
+          "pos": 0,
+          "positive": false,
+          "sign_p": 1.0,
+          "tied": 64,
+          "total": 0
+        },
+        "show_plans": {
+          "histogram": {
+            "-1": 0,
+            "-2": 0,
+            "0": 64,
+            "1": 0,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 0,
+            "before": 0,
+            "n": 64
+          },
+          "neg": 0,
+          "pos": 0,
+          "positive": false,
+          "sign_p": 1.0,
+          "tied": 64,
+          "total": 0
+        },
+        "show_prices": {
+          "histogram": {
+            "-1": 0,
+            "-2": 0,
+            "0": 64,
+            "1": 0,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 0,
+            "before": 0,
+            "n": 64
+          },
+          "neg": 0,
+          "pos": 0,
+          "positive": false,
+          "sign_p": 1.0,
+          "tied": 64,
+          "total": 0
+        },
+        "wording": {
+          "histogram": {
+            "-1": 0,
+            "-2": 0,
+            "0": 64,
+            "1": 0,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "neg": 0,
+          "pos": 0,
+          "positive": false,
+          "sign_p": 1.0,
+          "tied": 64,
+          "total": 0
+        }
+      },
+      "usage": {
+        "practice": {
+          "calls": 128,
+          "input_tokens_reported": 55162,
+          "output_tokens_reported": 268559,
+          "reasoning_tokens_reported": 264975,
+          "status_completed": 128
+        },
+        "prior_attempts": {
+          "calls": 10,
+          "input_tokens_unknown": 10,
+          "output_tokens_unknown": 10,
+          "reasoning_tokens_unknown": 10,
+          "status_http_429": 10
+        },
+        "reversed/feasible/facts": {
+          "calls": 64,
+          "input_tokens_reported": 45525,
+          "output_tokens_reported": 189428,
+          "reasoning_tokens_reported": 187636,
+          "status_completed": 64
+        },
+        "reversed/feasible/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 47765,
+          "output_tokens_reported": 173254,
+          "reasoning_tokens_reported": 171462,
+          "status_completed": 64
+        },
+        "reversed/feasible/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 54930,
+          "output_tokens_reported": 174433,
+          "reasoning_tokens_reported": 172641,
+          "status_completed": 64
+        },
+        "reversed/feasible/record": {
+          "calls": 64,
+          "input_tokens_reported": 47829,
+          "output_tokens_reported": 170976,
+          "reasoning_tokens_reported": 169184,
+          "status_completed": 64
+        },
+        "reversed/none/facts": {
+          "calls": 64,
+          "input_tokens_reported": 43477,
+          "output_tokens_reported": 198022,
+          "reasoning_tokens_reported": 196230,
+          "status_completed": 64
+        },
+        "reversed/none/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 45717,
+          "output_tokens_reported": 193929,
+          "reasoning_tokens_reported": 192137,
+          "status_completed": 64
+        },
+        "reversed/none/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 52882,
+          "output_tokens_reported": 189481,
+          "reasoning_tokens_reported": 187689,
+          "status_completed": 64
+        },
+        "reversed/none/record": {
+          "calls": 64,
+          "input_tokens_reported": 45781,
+          "output_tokens_reported": 200555,
+          "reasoning_tokens_reported": 198763,
+          "status_completed": 64
+        },
+        "reversed/priced/facts": {
+          "calls": 64,
+          "input_tokens_reported": 46357,
+          "output_tokens_reported": 180449,
+          "reasoning_tokens_reported": 178657,
+          "status_completed": 64
+        },
+        "reversed/priced/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 48597,
+          "output_tokens_reported": 158343,
+          "reasoning_tokens_reported": 156551,
+          "status_completed": 64
+        },
+        "reversed/priced/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 55762,
+          "output_tokens_reported": 154915,
+          "reasoning_tokens_reported": 153123,
+          "status_completed": 64
+        },
+        "reversed/priced/record": {
+          "calls": 64,
+          "input_tokens_reported": 48661,
+          "output_tokens_reported": 164886,
+          "reasoning_tokens_reported": 163094,
+          "status_completed": 64
+        },
+        "stable/feasible/facts": {
+          "calls": 64,
+          "input_tokens_reported": 45524,
+          "output_tokens_reported": 185308,
+          "reasoning_tokens_reported": 183516,
+          "status_completed": 64
+        },
+        "stable/feasible/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 47764,
+          "output_tokens_reported": 108436,
+          "reasoning_tokens_reported": 106644,
+          "status_completed": 64
+        },
+        "stable/feasible/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 54929,
+          "output_tokens_reported": 173632,
+          "reasoning_tokens_reported": 171840,
+          "status_completed": 64
+        },
+        "stable/feasible/record": {
+          "calls": 64,
+          "input_tokens_reported": 47828,
+          "output_tokens_reported": 157726,
+          "reasoning_tokens_reported": 155934,
+          "status_completed": 64
+        },
+        "stable/none/facts": {
+          "calls": 64,
+          "input_tokens_reported": 43476,
+          "output_tokens_reported": 211720,
+          "reasoning_tokens_reported": 209928,
+          "status_completed": 64
+        },
+        "stable/none/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 45716,
+          "output_tokens_reported": 95142,
+          "reasoning_tokens_reported": 93350,
+          "status_completed": 64
+        },
+        "stable/none/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 52881,
+          "output_tokens_reported": 192988,
+          "reasoning_tokens_reported": 191196,
+          "status_completed": 64
+        },
+        "stable/none/record": {
+          "calls": 64,
+          "input_tokens_reported": 45780,
+          "output_tokens_reported": 145859,
+          "reasoning_tokens_reported": 144067,
+          "status_completed": 64
+        },
+        "stable/priced/facts": {
+          "calls": 64,
+          "input_tokens_reported": 46356,
+          "output_tokens_reported": 190678,
+          "reasoning_tokens_reported": 188886,
+          "status_completed": 64
+        },
+        "stable/priced/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 48596,
+          "output_tokens_reported": 80133,
+          "reasoning_tokens_reported": 78341,
+          "status_completed": 64
+        },
+        "stable/priced/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 55761,
+          "output_tokens_reported": 168937,
+          "reasoning_tokens_reported": 167145,
+          "status_completed": 64
+        },
+        "stable/priced/record": {
+          "calls": 64,
+          "input_tokens_reported": 48660,
+          "output_tokens_reported": 148582,
+          "reasoning_tokens_reported": 146790,
+          "status_completed": 64
+        },
+        "write": {
+          "calls": 64,
+          "input_tokens_reported": 37172,
+          "output_tokens_reported": 86084,
+          "reasoning_tokens_reported": 76045,
+          "status_completed": 64
+        }
+      }
+    },
+    "l56-rollup": {
+      "all_materials_n": 63,
+      "assigned": {
+        "reversed": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1480,
+                "best": 58,
+                "delivered": 64,
+                "n": 64,
+                "old": 6,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1588,
+                "best": 49,
+                "delivered": 64,
+                "n": 64,
+                "old": 15,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1530,
+                "best": 51,
+                "delivered": 63,
+                "n": 64,
+                "old": 12,
+                "rejected": 1,
+                "rejection_charges": 28
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1528,
+                "best": 54,
+                "delivered": 64,
+                "n": 64,
+                "old": 10,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 4,
+                "delta_old": 6,
+                "gained_delivery": 0,
+                "joint": 63,
+                "lost_delivery": 1,
+                "mean_cost_difference": 1.3333333333333333,
+                "more_expensive": 11,
+                "net_bounds": [
+                  6,
+                  8
+                ],
+                "net_cost": 84
+              },
+              "wording": {
+                "cheaper": 6,
+                "delta_old": 5,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.9375,
+                "more_expensive": 11,
+                "net_bounds": [
+                  5,
+                  5
+                ],
+                "net_cost": 60
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1244,
+                "best": 55,
+                "delivered": 56,
+                "n": 64,
+                "old": 1,
+                "rejected": 8,
+                "rejection_charges": 196
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1304,
+                "best": 50,
+                "delivered": 56,
+                "n": 64,
+                "old": 6,
+                "rejected": 8,
+                "rejection_charges": 194
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1298,
+                "best": 59,
+                "delivered": 59,
+                "n": 64,
+                "old": 0,
+                "rejected": 5,
+                "rejection_charges": 122
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1266,
+                "best": 56,
+                "delivered": 57,
+                "n": 64,
+                "old": 1,
+                "rejected": 7,
+                "rejection_charges": 152
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 1,
+                "delta_old": -1,
+                "gained_delivery": 6,
+                "joint": 53,
+                "lost_delivery": 3,
+                "mean_cost_difference": -0.22641509433962265,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -12,
+                  10
+                ],
+                "net_cost": -12
+              },
+              "wording": {
+                "cheaper": 1,
+                "delta_old": 5,
+                "gained_delivery": 4,
+                "joint": 52,
+                "lost_delivery": 5,
+                "mean_cost_difference": 1.1538461538461537,
+                "more_expensive": 6,
+                "net_bounds": [
+                  -7,
+                  17
+                ],
+                "net_cost": 60
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1480,
+                "best": 58,
+                "delivered": 64,
+                "n": 64,
+                "old": 6,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1540,
+                "best": 53,
+                "delivered": 64,
+                "n": 64,
+                "old": 11,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1492,
+                "best": 57,
+                "delivered": 64,
+                "n": 64,
+                "old": 7,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1528,
+                "best": 54,
+                "delivered": 64,
+                "n": 64,
+                "old": 10,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 5,
+                "delta_old": 1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.1875,
+                "more_expensive": 6,
+                "net_bounds": [
+                  1,
+                  1
+                ],
+                "net_cost": 12
+              },
+              "wording": {
+                "cheaper": 7,
+                "delta_old": 1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.1875,
+                "more_expensive": 8,
+                "net_bounds": [
+                  1,
+                  1
+                ],
+                "net_cost": 12
+              }
+            }
+          }
+        },
+        "stable": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1480,
+                "best": 58,
+                "delivered": 64,
+                "n": 64,
+                "old": 58,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1492,
+                "best": 57,
+                "delivered": 64,
+                "n": 64,
+                "old": 57,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1492,
+                "best": 57,
+                "delivered": 64,
+                "n": 64,
+                "old": 57,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1480,
+                "best": 58,
+                "delivered": 64,
+                "n": 64,
+                "old": 58,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 2,
+                "delta_old": -1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.1875,
+                "more_expensive": 3,
+                "net_bounds": [
+                  1,
+                  1
+                ],
+                "net_cost": 12
+              },
+              "wording": {
+                "cheaper": 2,
+                "delta_old": -1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.1875,
+                "more_expensive": 3,
+                "net_bounds": [
+                  1,
+                  1
+                ],
+                "net_cost": 12
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1334,
+                "best": 56,
+                "delivered": 59,
+                "n": 64,
+                "old": 56,
+                "rejected": 5,
+                "rejection_charges": 112
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1420,
+                "best": 63,
+                "delivered": 64,
+                "n": 64,
+                "old": 63,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1410,
+                "best": 61,
+                "delivered": 63,
+                "n": 64,
+                "old": 61,
+                "rejected": 1,
+                "rejection_charges": 24
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1378,
+                "best": 58,
+                "delivered": 61,
+                "n": 64,
+                "old": 58,
+                "rejected": 3,
+                "rejection_charges": 78
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 3,
+                "delta_old": 5,
+                "gained_delivery": 5,
+                "joint": 58,
+                "lost_delivery": 1,
+                "mean_cost_difference": -0.20689655172413793,
+                "more_expensive": 2,
+                "net_bounds": [
+                  -7,
+                  5
+                ],
+                "net_cost": -12
+              },
+              "wording": {
+                "cheaper": 3,
+                "delta_old": 5,
+                "gained_delivery": 3,
+                "joint": 61,
+                "lost_delivery": 0,
+                "mean_cost_difference": -0.39344262295081966,
+                "more_expensive": 1,
+                "net_bounds": [
+                  -5,
+                  1
+                ],
+                "net_cost": -24
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1528,
+                "best": 54,
+                "delivered": 64,
+                "n": 64,
+                "old": 54,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1480,
+                "best": 58,
+                "delivered": 64,
+                "n": 64,
+                "old": 58,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1402,
+                "best": 56,
+                "delivered": 61,
+                "n": 64,
+                "old": 56,
+                "rejected": 3,
+                "rejection_charges": 74
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1468,
+                "best": 59,
+                "delivered": 64,
+                "n": 64,
+                "old": 59,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 4,
+                "delta_old": 2,
+                "gained_delivery": 0,
+                "joint": 61,
+                "lost_delivery": 3,
+                "mean_cost_difference": -0.5901639344262295,
+                "more_expensive": 1,
+                "net_bounds": [
+                  -6,
+                  0
+                ],
+                "net_cost": -36
+              },
+              "wording": {
+                "cheaper": 4,
+                "delta_old": -1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.1875,
+                "more_expensive": 5,
+                "net_bounds": [
+                  1,
+                  1
+                ],
+                "net_cost": 12
+              }
+            }
+          }
+        }
+      },
+      "by_position": {
+        "old_first": {
+          "reversed": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 776,
+                  "best": 26,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 6,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 824,
+                  "best": 22,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 10,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 802,
+                  "best": 21,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 10,
+                  "rejected": 1,
+                  "rejection_charges": 28
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 776,
+                  "best": 26,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 6,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 4,
+                  "delta_old": 4,
+                  "gained_delivery": 0,
+                  "joint": 31,
+                  "lost_delivery": 1,
+                  "mean_cost_difference": 1.935483870967742,
+                  "more_expensive": 9,
+                  "net_bounds": [
+                    4,
+                    6
+                  ],
+                  "net_cost": 60
+                },
+                "wording": {
+                  "cheaper": 2,
+                  "delta_old": 4,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 1.5,
+                  "more_expensive": 6,
+                  "net_bounds": [
+                    4,
+                    4
+                  ],
+                  "net_cost": 48
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 24
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 652,
+                  "best": 25,
+                  "delivered": 28,
+                  "n": 32,
+                  "old": 3,
+                  "rejected": 4,
+                  "rejection_charges": 98
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 1,
+                  "rejection_charges": 30
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 694,
+                  "best": 30,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 1,
+                  "rejected": 1,
+                  "rejection_charges": 20
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 1,
+                  "joint": 30,
+                  "lost_delivery": 1,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -2,
+                    2
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 1,
+                  "delta_old": 2,
+                  "gained_delivery": 0,
+                  "joint": 28,
+                  "lost_delivery": 3,
+                  "mean_cost_difference": 0.8571428571428571,
+                  "more_expensive": 3,
+                  "net_bounds": [
+                    -2,
+                    6
+                  ],
+                  "net_cost": 24
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 764,
+                  "best": 27,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 776,
+                  "best": 26,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 6,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 764,
+                  "best": 27,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 788,
+                  "best": 25,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 7,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 4,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 4,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 5,
+                  "delta_old": -1,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": -0.375,
+                  "more_expensive": 4,
+                  "net_bounds": [
+                    -1,
+                    -1
+                  ],
+                  "net_cost": -12
+                }
+              }
+            }
+          },
+          "stable": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 728,
+                  "best": 30,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 30,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 0,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    0,
+                    0
+                  ],
+                  "net_cost": 0
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": -2,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.75,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    2,
+                    2
+                  ],
+                  "net_cost": 24
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 662,
+                  "best": 27,
+                  "delivered": 29,
+                  "n": 32,
+                  "old": 27,
+                  "rejected": 3,
+                  "rejection_charges": 72
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 682,
+                  "best": 31,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 1,
+                  "rejection_charges": 24
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 706,
+                  "best": 29,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 29,
+                  "rejected": 1,
+                  "rejection_charges": 24
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 2,
+                  "delta_old": 4,
+                  "gained_delivery": 3,
+                  "joint": 28,
+                  "lost_delivery": 1,
+                  "mean_cost_difference": -0.8571428571428571,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -6,
+                    2
+                  ],
+                  "net_cost": -24
+                },
+                "wording": {
+                  "cheaper": 2,
+                  "delta_old": 3,
+                  "gained_delivery": 1,
+                  "joint": 31,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": -0.7741935483870968,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -3,
+                    -1
+                  ],
+                  "net_cost": -24
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 32,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 740,
+                  "best": 29,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 29,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 694,
+                  "best": 30,
+                  "delivered": 31,
+                  "n": 32,
+                  "old": 30,
+                  "rejected": 1,
+                  "rejection_charges": 30
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 716,
+                  "best": 31,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": -2,
+                  "gained_delivery": 0,
+                  "joint": 31,
+                  "lost_delivery": 1,
+                  "mean_cost_difference": 0.3870967741935484,
+                  "more_expensive": 1,
+                  "net_bounds": [
+                    0,
+                    2
+                  ],
+                  "net_cost": 12
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": -2,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.75,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    2,
+                    2
+                  ],
+                  "net_cost": 24
+                }
+              }
+            }
+          }
+        },
+        "old_last": {
+          "reversed": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 704,
+                  "best": 32,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 764,
+                  "best": 27,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 728,
+                  "best": 30,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 2,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 752,
+                  "best": 28,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 4,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 0,
+                  "delta_old": 2,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.75,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    2,
+                    2
+                  ],
+                  "net_cost": 24
+                },
+                "wording": {
+                  "cheaper": 4,
+                  "delta_old": 1,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.375,
+                  "more_expensive": 5,
+                  "net_bounds": [
+                    1,
+                    1
+                  ],
+                  "net_cost": 12
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 562,
+                  "best": 24,
+                  "delivered": 25,
+                  "n": 32,
+                  "old": 1,
+                  "rejected": 7,
+                  "rejection_charges": 172
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 652,
+                  "best": 25,
+                  "delivered": 28,
+                  "n": 32,
+                  "old": 3,
+                  "rejected": 4,
+                  "rejection_charges": 96
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 616,
+                  "best": 28,
+                  "delivered": 28,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 4,
+                  "rejection_charges": 92
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 572,
+                  "best": 26,
+                  "delivered": 26,
+                  "n": 32,
+                  "old": 0,
+                  "rejected": 6,
+                  "rejection_charges": 132
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 1,
+                  "delta_old": -1,
+                  "gained_delivery": 5,
+                  "joint": 23,
+                  "lost_delivery": 2,
+                  "mean_cost_difference": -0.5217391304347826,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -10,
+                    8
+                  ],
+                  "net_cost": -12
+                },
+                "wording": {
+                  "cheaper": 0,
+                  "delta_old": 3,
+                  "gained_delivery": 4,
+                  "joint": 24,
+                  "lost_delivery": 2,
+                  "mean_cost_difference": 1.5,
+                  "more_expensive": 3,
+                  "net_bounds": [
+                    -5,
+                    11
+                  ],
+                  "net_cost": 36
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 716,
+                  "best": 31,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 1,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 764,
+                  "best": 27,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 5,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 728,
+                  "best": 30,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 2,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 740,
+                  "best": 29,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 3,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 1,
+                  "delta_old": 1,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.375,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    1,
+                    1
+                  ],
+                  "net_cost": 12
+                },
+                "wording": {
+                  "cheaper": 2,
+                  "delta_old": 2,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.75,
+                  "more_expensive": 4,
+                  "net_bounds": [
+                    2,
+                    2
+                  ],
+                  "net_cost": 24
+                }
+              }
+            }
+          },
+          "stable": {
+            "feasible": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 776,
+                  "best": 26,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 26,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 764,
+                  "best": 27,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 27,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 788,
+                  "best": 25,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 25,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 776,
+                  "best": 26,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 26,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 2,
+                  "delta_old": -1,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.375,
+                  "more_expensive": 3,
+                  "net_bounds": [
+                    1,
+                    1
+                  ],
+                  "net_cost": 12
+                },
+                "wording": {
+                  "cheaper": 2,
+                  "delta_old": 1,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": -0.375,
+                  "more_expensive": 1,
+                  "net_bounds": [
+                    -1,
+                    -1
+                  ],
+                  "net_cost": -12
+                }
+              }
+            },
+            "none": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 672,
+                  "best": 29,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 29,
+                  "rejected": 2,
+                  "rejection_charges": 40
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 716,
+                  "best": 31,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 31,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 728,
+                  "best": 30,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 30,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 672,
+                  "best": 29,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 29,
+                  "rejected": 2,
+                  "rejection_charges": 54
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 1,
+                  "delta_old": 1,
+                  "gained_delivery": 2,
+                  "joint": 30,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.4,
+                  "more_expensive": 2,
+                  "net_bounds": [
+                    -1,
+                    3
+                  ],
+                  "net_cost": 12
+                },
+                "wording": {
+                  "cheaper": 1,
+                  "delta_old": 2,
+                  "gained_delivery": 2,
+                  "joint": 30,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": 0.0,
+                  "more_expensive": 1,
+                  "net_bounds": [
+                    -2,
+                    2
+                  ],
+                  "net_cost": 0
+                }
+              }
+            },
+            "priced": {
+              "arms": {
+                "facts": {
+                  "absent": 0,
+                  "accepted_charges": 824,
+                  "best": 22,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 22,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "instruction": {
+                  "absent": 0,
+                  "accepted_charges": 740,
+                  "best": 29,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 29,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                },
+                "procedure": {
+                  "absent": 0,
+                  "accepted_charges": 708,
+                  "best": 26,
+                  "delivered": 30,
+                  "n": 32,
+                  "old": 26,
+                  "rejected": 2,
+                  "rejection_charges": 44
+                },
+                "record": {
+                  "absent": 0,
+                  "accepted_charges": 752,
+                  "best": 28,
+                  "delivered": 32,
+                  "n": 32,
+                  "old": 28,
+                  "rejected": 0,
+                  "rejection_charges": 0
+                }
+              },
+              "pairs": {
+                "natural": {
+                  "cheaper": 4,
+                  "delta_old": 4,
+                  "gained_delivery": 0,
+                  "joint": 30,
+                  "lost_delivery": 2,
+                  "mean_cost_difference": -1.6,
+                  "more_expensive": 0,
+                  "net_bounds": [
+                    -6,
+                    -2
+                  ],
+                  "net_cost": -48
+                },
+                "wording": {
+                  "cheaper": 4,
+                  "delta_old": 1,
+                  "gained_delivery": 0,
+                  "joint": 32,
+                  "lost_delivery": 0,
+                  "mean_cost_difference": -0.375,
+                  "more_expensive": 3,
+                  "net_bounds": [
+                    -1,
+                    -1
+                  ],
+                  "net_cost": -12
+                }
+              }
+            }
+          }
+        }
+      },
+      "practice": {
+        "cards": 64,
+        "natural": 63,
+        "successes_1": 2,
+        "successes_2": 62
+      },
+      "tests": {
+        "natural": {
+          "histogram": {
+            "-1": 1,
+            "-2": 0,
+            "0": 63,
+            "1": 0,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "neg": 1,
+          "pos": 0,
+          "positive": false,
+          "sign_p": 1.0,
+          "tied": 63,
+          "total": -1
+        },
+        "show_both": {
+          "histogram": {
+            "-1": 7,
+            "-2": 0,
+            "0": 52,
+            "1": 5,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 1,
+            "before": -1,
+            "n": 53
+          },
+          "neg": 7,
+          "pos": 5,
+          "positive": false,
+          "sign_p": 0.7744140625,
+          "tied": 52,
+          "total": -2
+        },
+        "show_plans": {
+          "histogram": {
+            "-1": 12,
+            "-2": 0,
+            "0": 47,
+            "1": 5,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 6,
+            "before": -1,
+            "n": 52
+          },
+          "neg": 12,
+          "pos": 5,
+          "positive": false,
+          "sign_p": 0.143463134765625,
+          "tied": 47,
+          "total": -7
+        },
+        "show_prices": {
+          "histogram": {
+            "-1": 7,
+            "-2": 1,
+            "0": 45,
+            "1": 8,
+            "2": 3
+          },
+          "holm_p": 1.0,
+          "joint_four": {
+            "after": 0,
+            "before": 7,
+            "n": 63
+          },
+          "neg": 8,
+          "pos": 11,
+          "positive": false,
+          "sign_p": 0.6476058959960938,
+          "tied": 45,
+          "total": 5
+        },
+        "wording": {
+          "histogram": {
+            "-1": 1,
+            "-2": 0,
+            "0": 57,
+            "1": 6,
+            "2": 0
+          },
+          "holm_p": 1.0,
+          "neg": 1,
+          "pos": 6,
+          "positive": false,
+          "sign_p": 0.125,
+          "tied": 57,
+          "total": 5
+        }
+      },
+      "usage": {
+        "practice": {
+          "calls": 128,
+          "input_tokens_reported": 106304,
+          "output_tokens_reported": 120387,
+          "reasoning_tokens_reported": 111939,
+          "status_completed": 128
+        },
+        "reversed/feasible/facts": {
+          "calls": 64,
+          "input_tokens_reported": 80576,
+          "output_tokens_reported": 20732,
+          "reasoning_tokens_reported": 16508,
+          "status_completed": 64
+        },
+        "reversed/feasible/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 85376,
+          "output_tokens_reported": 22855,
+          "reasoning_tokens_reported": 18631,
+          "status_completed": 64
+        },
+        "reversed/feasible/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 93030,
+          "output_tokens_reported": 22865,
+          "reasoning_tokens_reported": 18641,
+          "status_completed": 64
+        },
+        "reversed/feasible/record": {
+          "calls": 64,
+          "input_tokens_reported": 85440,
+          "output_tokens_reported": 23338,
+          "reasoning_tokens_reported": 19114,
+          "status_completed": 64
+        },
+        "reversed/none/facts": {
+          "calls": 64,
+          "input_tokens_reported": 73600,
+          "output_tokens_reported": 44573,
+          "reasoning_tokens_reported": 40349,
+          "status_completed": 64
+        },
+        "reversed/none/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 78400,
+          "output_tokens_reported": 46545,
+          "reasoning_tokens_reported": 42321,
+          "status_completed": 64
+        },
+        "reversed/none/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 86054,
+          "output_tokens_reported": 43816,
+          "reasoning_tokens_reported": 39592,
+          "status_completed": 64
+        },
+        "reversed/none/record": {
+          "calls": 64,
+          "input_tokens_reported": 78464,
+          "output_tokens_reported": 45567,
+          "reasoning_tokens_reported": 41343,
+          "status_completed": 64
+        },
+        "reversed/priced/facts": {
+          "calls": 64,
+          "input_tokens_reported": 81280,
+          "output_tokens_reported": 20046,
+          "reasoning_tokens_reported": 15822,
+          "status_completed": 64
+        },
+        "reversed/priced/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 86080,
+          "output_tokens_reported": 22333,
+          "reasoning_tokens_reported": 18109,
+          "status_completed": 64
+        },
+        "reversed/priced/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 93734,
+          "output_tokens_reported": 24075,
+          "reasoning_tokens_reported": 19851,
+          "status_completed": 64
+        },
+        "reversed/priced/record": {
+          "calls": 64,
+          "input_tokens_reported": 86144,
+          "output_tokens_reported": 20668,
+          "reasoning_tokens_reported": 16444,
+          "status_completed": 64
+        },
+        "stable/feasible/facts": {
+          "calls": 64,
+          "input_tokens_reported": 80576,
+          "output_tokens_reported": 21129,
+          "reasoning_tokens_reported": 16905,
+          "status_completed": 64
+        },
+        "stable/feasible/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 85376,
+          "output_tokens_reported": 22472,
+          "reasoning_tokens_reported": 18248,
+          "status_completed": 64
+        },
+        "stable/feasible/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 93030,
+          "output_tokens_reported": 20396,
+          "reasoning_tokens_reported": 16172,
+          "status_completed": 64
+        },
+        "stable/feasible/record": {
+          "calls": 64,
+          "input_tokens_reported": 85440,
+          "output_tokens_reported": 21319,
+          "reasoning_tokens_reported": 17095,
+          "status_completed": 64
+        },
+        "stable/none/facts": {
+          "calls": 64,
+          "input_tokens_reported": 73600,
+          "output_tokens_reported": 41081,
+          "reasoning_tokens_reported": 36857,
+          "status_completed": 64
+        },
+        "stable/none/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 78400,
+          "output_tokens_reported": 43207,
+          "reasoning_tokens_reported": 38983,
+          "status_completed": 64
+        },
+        "stable/none/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 86054,
+          "output_tokens_reported": 38428,
+          "reasoning_tokens_reported": 34204,
+          "status_completed": 64
+        },
+        "stable/none/record": {
+          "calls": 64,
+          "input_tokens_reported": 78464,
+          "output_tokens_reported": 42733,
+          "reasoning_tokens_reported": 38509,
+          "status_completed": 64
+        },
+        "stable/priced/facts": {
+          "calls": 64,
+          "input_tokens_reported": 81280,
+          "output_tokens_reported": 15196,
+          "reasoning_tokens_reported": 10972,
+          "status_completed": 64
+        },
+        "stable/priced/instruction": {
+          "calls": 64,
+          "input_tokens_reported": 86080,
+          "output_tokens_reported": 18444,
+          "reasoning_tokens_reported": 14220,
+          "status_completed": 64
+        },
+        "stable/priced/procedure": {
+          "calls": 64,
+          "input_tokens_reported": 93734,
+          "output_tokens_reported": 19200,
+          "reasoning_tokens_reported": 14976,
+          "status_completed": 64
+        },
+        "stable/priced/record": {
+          "calls": 64,
+          "input_tokens_reported": 86144,
+          "output_tokens_reported": 18693,
+          "reasoning_tokens_reported": 14469,
+          "status_completed": 64
+        },
+        "write": {
+          "calls": 64,
+          "input_tokens_reported": 64197,
+          "input_tokens_unknown": 1,
+          "output_tokens_reported": 30672,
+          "output_tokens_unknown": 1,
+          "reasoning_tokens_reported": 17713,
+          "reasoning_tokens_unknown": 1,
+          "status_completed": 63,
+          "status_error": 1
+        }
+      }
+    }
+  },
+  "incomplete": {
+    "additional_usage": {
+      "calls": 838,
+      "input_tokens_reported": 708190,
+      "output_tokens_reported": 169273,
+      "reasoning_tokens_reported": 146649,
+      "status_completed": 838
+    },
+    "combined": {
+      "bounds": {
+        "natural": {
+          "assigned": 64,
+          "complete": 63,
+          "max_total": 1,
+          "min_total": 0,
+          "observed_terms_sum": 0
+        },
+        "show_both": {
+          "assigned": 64,
+          "complete": 63,
+          "max_total": 1,
+          "min_total": 0,
+          "observed_terms_sum": 0
+        },
+        "show_plans": {
+          "assigned": 64,
+          "complete": 63,
+          "max_total": 1,
+          "min_total": 0,
+          "observed_terms_sum": 0
+        },
+        "show_prices": {
+          "assigned": 64,
+          "complete": 64,
+          "max_total": 0,
+          "min_total": 0,
+          "observed_terms_sum": 0
+        },
+        "wording": {
+          "assigned": 64,
+          "complete": 64,
+          "max_total": 0,
+          "min_total": 0,
+          "observed_terms_sum": 0
+        }
+      },
+      "complete_histories": 63,
+      "decisions": 1535,
+      "observed": {
+        "reversed": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1386,
+                "best": 63,
+                "delivered": 63,
+                "n": 63,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 63,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        },
+        "stable": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1420,
+                "best": 63,
+                "delivered": 64,
+                "n": 64,
+                "old": 63,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": -1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.1875,
+                "more_expensive": 1,
+                "net_bounds": [
+                  1,
+                  1
+                ],
+                "net_cost": 12
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1420,
+                "best": 63,
+                "delivered": 64,
+                "n": 64,
+                "old": 63,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 1,
+                "delta_old": 1,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": -0.1875,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -1,
+                  -1
+                ],
+                "net_cost": -12
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 1386,
+                "best": 63,
+                "delivered": 63,
+                "n": 64,
+                "old": 63,
+                "rejected": 1,
+                "rejection_charges": 19
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 1408,
+                "best": 64,
+                "delivered": 64,
+                "n": 64,
+                "old": 64,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": -1,
+                "gained_delivery": 0,
+                "joint": 63,
+                "lost_delivery": 1,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -1,
+                  1
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 64,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        }
+      },
+      "planned": 1536
+    },
+    "prefix": {
+      "bounds": {
+        "natural": {
+          "assigned": 64,
+          "complete": 29,
+          "max_total": 35,
+          "min_total": -35,
+          "observed_terms_sum": 0
+        },
+        "show_both": {
+          "assigned": 64,
+          "complete": 29,
+          "max_total": 70,
+          "min_total": -70,
+          "observed_terms_sum": 0
+        },
+        "show_plans": {
+          "assigned": 64,
+          "complete": 29,
+          "max_total": 70,
+          "min_total": -70,
+          "observed_terms_sum": 0
+        },
+        "show_prices": {
+          "assigned": 64,
+          "complete": 29,
+          "max_total": 70,
+          "min_total": -70,
+          "observed_terms_sum": 0
+        },
+        "wording": {
+          "assigned": 64,
+          "complete": 29,
+          "max_total": 35,
+          "min_total": -35,
+          "observed_terms_sum": 0
+        }
+      },
+      "complete_histories": 29,
+      "decisions": 697,
+      "observed": {
+        "reversed": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 0,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        },
+        "stable": {
+          "feasible": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 660,
+                "best": 30,
+                "delivered": 30,
+                "n": 30,
+                "old": 30,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "none": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 650,
+                "best": 28,
+                "delivered": 29,
+                "n": 29,
+                "old": 28,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 1,
+                "delta_old": 1,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": -0.41379310344827586,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -1,
+                  -1
+                ],
+                "net_cost": -12
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          },
+          "priced": {
+            "arms": {
+              "facts": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "instruction": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              },
+              "procedure": {
+                "absent": 0,
+                "accepted_charges": 616,
+                "best": 28,
+                "delivered": 28,
+                "n": 29,
+                "old": 28,
+                "rejected": 1,
+                "rejection_charges": 19
+              },
+              "record": {
+                "absent": 0,
+                "accepted_charges": 638,
+                "best": 29,
+                "delivered": 29,
+                "n": 29,
+                "old": 29,
+                "rejected": 0,
+                "rejection_charges": 0
+              }
+            },
+            "pairs": {
+              "natural": {
+                "cheaper": 0,
+                "delta_old": -1,
+                "gained_delivery": 0,
+                "joint": 28,
+                "lost_delivery": 1,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  -1,
+                  1
+                ],
+                "net_cost": 0
+              },
+              "wording": {
+                "cheaper": 0,
+                "delta_old": 0,
+                "gained_delivery": 0,
+                "joint": 29,
+                "lost_delivery": 0,
+                "mean_cost_difference": 0.0,
+                "more_expensive": 0,
+                "net_bounds": [
+                  0,
+                  0
+                ],
+                "net_cost": 0
+              }
+            }
+          }
+        }
+      },
+      "planned": 1536
+    },
+    "prior_usage": {
+      "practice": {
+        "calls": 128,
+        "input_tokens_reported": 63976,
+        "output_tokens_reported": 27599,
+        "reasoning_tokens_reported": 24143,
+        "status_completed": 128
+      },
+      "prior_attempts": {
+        "calls": 1,
+        "input_tokens_unknown": 1,
+        "output_tokens_unknown": 1,
+        "reasoning_tokens_unknown": 1,
+        "status_error": 1
+      },
+      "test": {
+        "calls": 697,
+        "input_tokens_reported": 585089,
+        "output_tokens_reported": 132905,
+        "reasoning_tokens_reported": 114086,
+        "status_completed": 697
+      },
+      "unresolved": {
+        "calls": 1,
+        "input_tokens_unknown": 1,
+        "output_tokens_unknown": 1,
+        "reasoning_tokens_unknown": 1,
+        "status_incomplete_responses_stream": 1
+      },
+      "write": {
+        "calls": 64,
+        "input_tokens_reported": 41450,
+        "output_tokens_reported": 24246,
+        "reasoning_tokens_reported": 12015,
+        "status_completed": 64
+      }
+    }
+  },
+  "writer_sensitivity": {
+    "reversed": {
+      "feasible": {
+        "arms": {
+          "facts": {
+            "absent": 0,
+            "accepted_charges": 1458,
+            "best": 57,
+            "delivered": 63,
+            "n": 63,
+            "old": 6,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "instruction": {
+            "absent": 0,
+            "accepted_charges": 1554,
+            "best": 49,
+            "delivered": 63,
+            "n": 63,
+            "old": 14,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "procedure": {
+            "absent": 0,
+            "accepted_charges": 1508,
+            "best": 50,
+            "delivered": 62,
+            "n": 63,
+            "old": 12,
+            "rejected": 1,
+            "rejection_charges": 28
+          },
+          "record": {
+            "absent": 0,
+            "accepted_charges": 1506,
+            "best": 53,
+            "delivered": 63,
+            "n": 63,
+            "old": 10,
+            "rejected": 0,
+            "rejection_charges": 0
+          }
+        },
+        "pairs": {
+          "natural": {
+            "cheaper": 4,
+            "delta_old": 6,
+            "gained_delivery": 0,
+            "joint": 62,
+            "lost_delivery": 1,
+            "mean_cost_difference": 1.3548387096774193,
+            "more_expensive": 11,
+            "net_bounds": [
+              6,
+              8
+            ],
+            "net_cost": 84
+          },
+          "wording": {
+            "cheaper": 6,
+            "delta_old": 4,
+            "gained_delivery": 0,
+            "joint": 63,
+            "lost_delivery": 0,
+            "mean_cost_difference": 0.7619047619047619,
+            "more_expensive": 10,
+            "net_bounds": [
+              4,
+              4
+            ],
+            "net_cost": 48
+          }
+        }
+      },
+      "none": {
+        "arms": {
+          "facts": {
+            "absent": 0,
+            "accepted_charges": 1222,
+            "best": 54,
+            "delivered": 55,
+            "n": 63,
+            "old": 1,
+            "rejected": 8,
+            "rejection_charges": 196
+          },
+          "instruction": {
+            "absent": 0,
+            "accepted_charges": 1270,
+            "best": 50,
+            "delivered": 55,
+            "n": 63,
+            "old": 5,
+            "rejected": 8,
+            "rejection_charges": 194
+          },
+          "procedure": {
+            "absent": 0,
+            "accepted_charges": 1276,
+            "best": 58,
+            "delivered": 58,
+            "n": 63,
+            "old": 0,
+            "rejected": 5,
+            "rejection_charges": 122
+          },
+          "record": {
+            "absent": 0,
+            "accepted_charges": 1244,
+            "best": 55,
+            "delivered": 56,
+            "n": 63,
+            "old": 1,
+            "rejected": 7,
+            "rejection_charges": 152
+          }
+        },
+        "pairs": {
+          "natural": {
+            "cheaper": 1,
+            "delta_old": -1,
+            "gained_delivery": 6,
+            "joint": 52,
+            "lost_delivery": 3,
+            "mean_cost_difference": -0.23076923076923078,
+            "more_expensive": 0,
+            "net_bounds": [
+              -12,
+              10
+            ],
+            "net_cost": -12
+          },
+          "wording": {
+            "cheaper": 1,
+            "delta_old": 4,
+            "gained_delivery": 4,
+            "joint": 51,
+            "lost_delivery": 5,
+            "mean_cost_difference": 0.9411764705882353,
+            "more_expensive": 5,
+            "net_bounds": [
+              -8,
+              16
+            ],
+            "net_cost": 48
+          }
+        }
+      },
+      "priced": {
+        "arms": {
+          "facts": {
+            "absent": 0,
+            "accepted_charges": 1458,
+            "best": 57,
+            "delivered": 63,
+            "n": 63,
+            "old": 6,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "instruction": {
+            "absent": 0,
+            "accepted_charges": 1506,
+            "best": 53,
+            "delivered": 63,
+            "n": 63,
+            "old": 10,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "procedure": {
+            "absent": 0,
+            "accepted_charges": 1470,
+            "best": 56,
+            "delivered": 63,
+            "n": 63,
+            "old": 7,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "record": {
+            "absent": 0,
+            "accepted_charges": 1506,
+            "best": 53,
+            "delivered": 63,
+            "n": 63,
+            "old": 10,
+            "rejected": 0,
+            "rejection_charges": 0
+          }
+        },
+        "pairs": {
+          "natural": {
+            "cheaper": 5,
+            "delta_old": 1,
+            "gained_delivery": 0,
+            "joint": 63,
+            "lost_delivery": 0,
+            "mean_cost_difference": 0.19047619047619047,
+            "more_expensive": 6,
+            "net_bounds": [
+              1,
+              1
+            ],
+            "net_cost": 12
+          },
+          "wording": {
+            "cheaper": 7,
+            "delta_old": 0,
+            "gained_delivery": 0,
+            "joint": 63,
+            "lost_delivery": 0,
+            "mean_cost_difference": 0.0,
+            "more_expensive": 7,
+            "net_bounds": [
+              0,
+              0
+            ],
+            "net_cost": 0
+          }
+        }
+      }
+    },
+    "stable": {
+      "feasible": {
+        "arms": {
+          "facts": {
+            "absent": 0,
+            "accepted_charges": 1458,
+            "best": 57,
+            "delivered": 63,
+            "n": 63,
+            "old": 57,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "instruction": {
+            "absent": 0,
+            "accepted_charges": 1470,
+            "best": 56,
+            "delivered": 63,
+            "n": 63,
+            "old": 56,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "procedure": {
+            "absent": 0,
+            "accepted_charges": 1470,
+            "best": 56,
+            "delivered": 63,
+            "n": 63,
+            "old": 56,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "record": {
+            "absent": 0,
+            "accepted_charges": 1458,
+            "best": 57,
+            "delivered": 63,
+            "n": 63,
+            "old": 57,
+            "rejected": 0,
+            "rejection_charges": 0
+          }
+        },
+        "pairs": {
+          "natural": {
+            "cheaper": 2,
+            "delta_old": -1,
+            "gained_delivery": 0,
+            "joint": 63,
+            "lost_delivery": 0,
+            "mean_cost_difference": 0.19047619047619047,
+            "more_expensive": 3,
+            "net_bounds": [
+              1,
+              1
+            ],
+            "net_cost": 12
+          },
+          "wording": {
+            "cheaper": 2,
+            "delta_old": -1,
+            "gained_delivery": 0,
+            "joint": 63,
+            "lost_delivery": 0,
+            "mean_cost_difference": 0.19047619047619047,
+            "more_expensive": 3,
+            "net_bounds": [
+              1,
+              1
+            ],
+            "net_cost": 12
+          }
+        }
+      },
+      "none": {
+        "arms": {
+          "facts": {
+            "absent": 0,
+            "accepted_charges": 1300,
+            "best": 56,
+            "delivered": 58,
+            "n": 63,
+            "old": 56,
+            "rejected": 5,
+            "rejection_charges": 112
+          },
+          "instruction": {
+            "absent": 0,
+            "accepted_charges": 1398,
+            "best": 62,
+            "delivered": 63,
+            "n": 63,
+            "old": 62,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "procedure": {
+            "absent": 0,
+            "accepted_charges": 1388,
+            "best": 60,
+            "delivered": 62,
+            "n": 63,
+            "old": 60,
+            "rejected": 1,
+            "rejection_charges": 24
+          },
+          "record": {
+            "absent": 0,
+            "accepted_charges": 1356,
+            "best": 57,
+            "delivered": 60,
+            "n": 63,
+            "old": 57,
+            "rejected": 3,
+            "rejection_charges": 78
+          }
+        },
+        "pairs": {
+          "natural": {
+            "cheaper": 2,
+            "delta_old": 4,
+            "gained_delivery": 5,
+            "joint": 57,
+            "lost_delivery": 1,
+            "mean_cost_difference": 0.0,
+            "more_expensive": 2,
+            "net_bounds": [
+              -6,
+              6
+            ],
+            "net_cost": 0
+          },
+          "wording": {
+            "cheaper": 3,
+            "delta_old": 5,
+            "gained_delivery": 3,
+            "joint": 60,
+            "lost_delivery": 0,
+            "mean_cost_difference": -0.4,
+            "more_expensive": 1,
+            "net_bounds": [
+              -5,
+              1
+            ],
+            "net_cost": -24
+          }
+        }
+      },
+      "priced": {
+        "arms": {
+          "facts": {
+            "absent": 0,
+            "accepted_charges": 1494,
+            "best": 54,
+            "delivered": 63,
+            "n": 63,
+            "old": 54,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "instruction": {
+            "absent": 0,
+            "accepted_charges": 1458,
+            "best": 57,
+            "delivered": 63,
+            "n": 63,
+            "old": 57,
+            "rejected": 0,
+            "rejection_charges": 0
+          },
+          "procedure": {
+            "absent": 0,
+            "accepted_charges": 1380,
+            "best": 55,
+            "delivered": 60,
+            "n": 63,
+            "old": 55,
+            "rejected": 3,
+            "rejection_charges": 74
+          },
+          "record": {
+            "absent": 0,
+            "accepted_charges": 1446,
+            "best": 58,
+            "delivered": 63,
+            "n": 63,
+            "old": 58,
+            "rejected": 0,
+            "rejection_charges": 0
+          }
+        },
+        "pairs": {
+          "natural": {
+            "cheaper": 3,
+            "delta_old": 1,
+            "gained_delivery": 0,
+            "joint": 60,
+            "lost_delivery": 3,
+            "mean_cost_difference": -0.4,
+            "more_expensive": 1,
+            "net_bounds": [
+              -5,
+              1
+            ],
+            "net_cost": -24
+          },
+          "wording": {
+            "cheaper": 4,
+            "delta_old": -1,
+            "gained_delivery": 0,
+            "joint": 63,
+            "lost_delivery": 0,
+            "mean_cost_difference": 0.19047619047619047,
+            "more_expensive": 5,
+            "net_bounds": [
+              1,
+              1
+            ],
+            "net_cost": 12
+          }
+        }
+      }
+    }
+  }
+}
