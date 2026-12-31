@@ -1,0 +1,44 @@
+{
+  "study": "calibration-v74",
+  "phase": "Fresh development only. Reserve independent histories and unused instances for later validation. Do not update the original manuscript or rerun the full matrix here.",
+  "models": {
+    "g35": "gemini-3.5-flash-lite"
+  },
+  "seed": "8c10d8653912750565c188cf18c32d88e7983131330e3636596c2170c4abc0cb",
+  "cells": {
+    "g35-route": "42a70a6b7c3beaa936f7f5d1b2b93b74b998e7afa3bccfeffb86f0bc2e6d0562",
+    "g35-schedule": "73a5e7597e4aa3e5d0452e9760d0b940ffedddd0f378197352f9058b8039614a"
+  },
+  "hash": "sha256(research.build_reuse.canonical(calibration74_design.build(cell)))",
+  "question": "Can a matched reversal task separate costly reuse of a self-authored procedure from general planning errors?",
+  "allocation": {
+    "per_cell": 32,
+    "practice_per_history": 2,
+    "write_per_history": 1,
+    "tests_per_history": 16,
+    "logical_per_cell": 608,
+    "physical_cap_per_cell": 672,
+    "total_logical": 1216,
+    "total_physical_cap": 1344,
+    "read_timeout_s": 900,
+    "independent_outage_wait_s": 604800,
+    "effort": "high",
+    "body_limit": 32768
+  },
+  "construction": [
+    "Use only new learning. Two delivered-only-through-A practice instances per history under numeric charges. Record failures. Write once from both actual outcomes. If unavailable, retain the assigned procedure slot with facts only and flag coverage.",
+    "Hold fixed all legal plans, all IDs, list order and per-task fee multiset across price changes and prefix variants. Each assignment costs 22 or 34. Reversal swaps which is cheapest. Practice solution A remains feasible. Exactly two legal plans.",
+    "Early means both opening charges of the global optimum are lower than those of the other legal plan. Late means both are higher. Early and late permute the same five charges for each plan. An illegal, cheaper unconstrained schedule always exists when precedence is dropped.",
+    "Within history, fully cross early/late, numeric/tariff, original/changed and facts/procedure. A tariff is a reversible nine-code price lookup for the current test only. Use one codebook within history. Never show candidate actions, invented instructions or answers. Freeze all requests before tests. Randomize their order. Compare stripped wire bytes inside each pair.",
+    "Each decision is stateless. The two structures have distinct learning histories. Keep structural diagnostics separate from model behavior."
+  ],
+  "primary": "Development contrast per task = late tariff minus early direct under reversed prices. For each independent history count +1 for facts choosing B and procedure choosing A on joint delivery, -1 for the reverse and 0 otherwise. Compare the two signed counts within history. Show all four cells, both single-factor differences at each setting, original-price old-choice differences and all delivery changes. Do not pool histories across tasks.",
+  "outputs": "Report all assignments, old, optimal, delivered, gained and lost delivery, joint switches in both directions, rejection charges, net fees on joint cases and non-joint bounds. Record material coverage and all physical attempts with reported and unknown usage separately. Intervals use paired SE on histories as descriptive approximations only. At no discordance use an exact one-sided 95% upper bound on its incidence.",
+  "decision": {
+    "conditions": "For each task and variant require procedure coverage >=28/32, practice deliveries >=56/64, every arm delivers >=28/32, both original arms and changed facts optimal >=24/32. Require changed joint >=26, at most 2 net deliveries gained or lost, net harm >=4 (+48 fees), assigned old excess >=4, original-price absolute assigned old gap <=2 and changed minus original paired net old gap >=3.",
+    "choice": "Take the first common qualifying variant in early_direct, late_direct, early_tariff, late_tariff order. If none, diagnose ceiling, difficulty or low sensitivity. Do not promote a setting just because it yielded errors. Never report a development-selected effect as validation.",
+    "future": "Use an independent confirmatory draw and preregistered inference before claiming generalization. No model expansion or full matrix execution as part of this pilot."
+  },
+  "sensitivity": "At a hypothetical 18% harm and 3% reverse, a two-sided exact sign test at 0.05 has power 0.295 for 32 histories and 0.903 for 96, before multiplicity. This is a calibration with no significance claims.",
+  "stopping": "One fixed sample. No result inspection before both panels are accounted for. No topping up. Only confirmed 429/500/502/503/504 may retry with identical request bytes within caps. Preserve unknown deliveries and fees. Never resubmit an ambiguous attempt. Verify archives and replay privately offline before analysis."
+}
