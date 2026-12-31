@@ -1,0 +1,129 @@
+{
+  "A": "practiced",
+  "B": "alternative",
+  "arms": [
+    "facts",
+    "procedure"
+  ],
+  "decisions": 1024,
+  "eligible_in_order": [],
+  "matrices": {
+    "g35-route": {
+      "early_fixed": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "early_shuffled": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "late_fixed": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      },
+      "late_shuffled": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      }
+    },
+    "g35-schedule": {
+      "early_fixed": {
+        "changed": {
+          "B/B": 31,
+          "rejected/B": 1
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 31,
+          "rejected/A": 1
+        }
+      },
+      "early_shuffled": {
+        "changed": {
+          "A/B": 2,
+          "B/B": 30
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 30,
+          "B/A": 2
+        }
+      },
+      "late_fixed": {
+        "changed": {
+          "B/B": 32
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 30,
+          "B/A": 1,
+          "rejected/A": 1
+        }
+      },
+      "late_shuffled": {
+        "changed": {
+          "A/B": 2,
+          "B/A": 1,
+          "B/B": 28,
+          "rejected/B": 1
+        },
+        "missed": [
+          "net_harm",
+          "old_excess",
+          "price_shift"
+        ],
+        "original": {
+          "A/A": 32
+        }
+      }
+    }
+  }
+}
