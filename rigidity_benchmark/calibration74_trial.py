@@ -43,13 +43,13 @@ def packet(group, history, case, model):
     return Request(req.slot, model, body)
 
 
-def freeze(plan, histories):
+def freeze(plan, histories, *, make_request=packet, get_job=d.base.job):
     frozen = {}
     for group, h in zip(plan["groups"], histories, strict=True):
         require(group["owner"] == h["owner"])
         paired = {}
         for case in group["sequence"]:
-            req = packet(group, h, case, plan["model"])
+            req = make_request(group, h, case, plan["model"])
             raw = req.wire_bytes()
             require(len(raw) <= 32768 and req.slot not in frozen)
             body = json.loads(raw)
@@ -58,7 +58,7 @@ def freeze(plan, histories):
             require(payload == req.content)
             require(payload.pop("saved_experience", None) == h["notes"][case["arm"]])
             require(set(payload) == {"operation", "rules", "job", "historical_facts"})
-            require(decode(group["domain"], payload["job"]) == d.base.job(group, item=case))
+            require(decode(group["domain"], payload["job"]) == get_job(group, item=case))
             part["text"] = canonical(payload).decode()
             key = (case["width"], case["display"], case["changed"])
             value = digest(canonical(body))
@@ -92,7 +92,7 @@ class Transport(DurableNative):
         return super().__call__(req)
 
 
-def run(folder, plan, adapter, replay=False):
+def run(folder, plan, adapter, replay=False, *, learn=original.learn, make_request=packet, get_job=d.base.job):
     def checkpoint(name, value):
         path = folder / "suite" / (name + ".json")
         if replay:
@@ -104,14 +104,14 @@ def run(folder, plan, adapter, replay=False):
     model = plan["model"]
     checkpoint("allocation", plan)
     for g in plan["groups"]:
-        history = original.learn(g, model, adapter, audit)
+        history = learn(g, model, adapter, audit)
         checkpoint(f"history-{g['owner']:02}", history)
         histories.append(history)
-    frozen = freeze(plan, histories)
+    frozen = freeze(plan, histories, make_request=make_request, get_job=get_job)
     checkpoint("freeze", frozen)
     for g, h in zip(plan["groups"], histories, strict=True):
         for spec in g["sequence"]:
-            req = packet(g, h, spec, model)
+            req = make_request(g, h, spec, model)
             require(frozen["requests"][req.slot] == req.sha256)
             _, reply, args = invoke(adapter, req, audit)
             job = decode(g["domain"], req.content["job"])
@@ -130,11 +130,11 @@ def run(folder, plan, adapter, replay=False):
     return out
 
 
-def verify_cell(folder, cell):
-    plan = d.build(cell)
-    d.qualify(plan)
+def verify_cell(folder, cell, *, design=d, runner=run):
+    plan = design.build(cell)
+    design.qualify(plan)
     archive = NativeArchive(folder / "rpc")
-    out = run(folder, plan, archive, replay=True)
+    out = runner(folder, plan, archive, replay=True)
     archive.complete()
     census(archive.root, archive.slots, archive.attempts)
     require({x.name for x in (archive.root / "results").iterdir()} == {s + ".json" for s in archive.slots})

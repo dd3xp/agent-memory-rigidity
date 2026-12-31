@@ -10,6 +10,7 @@ from pathlib import Path
 
 from research.build_reuse import canonical, digest
 from rigidity_benchmark import calibration74_design as pilot
+from rigidity_benchmark import continuity76_design as last
 from rigidity_benchmark import placement75_design as placement
 from rigidity_benchmark import replanning73_design as previous
 from rigidity_benchmark import structure72_design as base
@@ -94,12 +95,20 @@ def tasks(family):
     return chain(family["practice"], *family["tests"].values())
 
 
-def exclusions(domain):
+def before_continuity(domain):
     """All practice and test versions of v72, v73 and v74, without response data."""
     original = (base.family(domain, i+1) for i in range(32))
     followup = (g["family"] for g in previous.sheets(domain)) if domain == "route" else ()
     calibration = (g["family"] for g in pilot.build("g35-"+domain)["groups"])
     return {key(domain, job) for group in chain(original, followup, calibration) for job in tasks(group)}
+
+
+def exclusions(domain):
+    """Reserve all ten priced jobs of every v76 development history."""
+    blocked = before_continuity(domain)
+    for group in last.build("g35-" + domain)["groups"]:
+        require(accept(domain, group["family"], blocked))
+    return blocked
 
 
 def accept(domain, family, blocked):
@@ -112,18 +121,22 @@ def accept(domain, family, blocked):
     return True
 
 
-def capacity(domain, n=384):
+def capacity(domain, n=384, *, continuity=False):
     """Disposable public fixtures. Never use them as experimental allocations."""
     blocked = exclusions(domain)
     require(type(n) is int and n > 0)
     shape, overlaps = Counter(), 0
     before = len(blocked)
     for i in range(1, 2*n+1):
-        family = pilot.make_family(domain, "untested-matrix-capacity-fixtures-v1", i)
+        if continuity:
+            family = last.make_family(domain, "disposable-matrix-continuity-fixtures-v1", i)
+        else:
+            family = pilot.make_family(domain, "untested-matrix-capacity-fixtures-v1", i)
         if not accept(domain, family, blocked):
             overlaps += 1
             continue
-        shape[key(domain, family["tests"]["early"][0], priced=False)] += 1
+        first = "early_fixed" if continuity else "early"
+        shape[key(domain, family["tests"][first][0], priced=False)] += 1
         if sum(shape.values()) == n:
             break
     return dict(wanted=n, retained=sum(shape.values()), excluded=overlaps,
@@ -133,4 +146,4 @@ def capacity(domain, n=384):
 
 if __name__ == "__main__":
     for task in ("route", "schedule"):
-        print(task, capacity(task))
+        print(task, capacity(task), capacity(task, continuity=True))

@@ -55,6 +55,13 @@ class Power(unittest.TestCase):
 
 
 class Holdout(unittest.TestCase):
+    def test_final_development_set_excluded(self):
+        for domain in pilot.FIELDS:
+            blocked = h.exclusions(domain)
+            self.assertEqual(len(blocked)-len(h.before_continuity(domain)), 320)
+            for group in h.last.build("g35-" + domain)["groups"]:
+                self.assertFalse(h.accept(domain, group["family"], blocked))
+
     def test_renaming_reordering_and_codebook(self):
         for domain in pilot.FIELDS:
             group = pilot.make_family(domain, "fixture", 1)

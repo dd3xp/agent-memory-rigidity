@@ -1,0 +1,44 @@
+{
+  "study": "continuity-v76",
+  "phase": "Fresh development only. Reserve independent histories and unused instances for later validation. Do not update the original manuscript or rerun the full matrix here.",
+  "models": {
+    "g35": "gemini-3.5-flash-lite"
+  },
+  "seed": "19b9982b718aab8b43a54f296eaff4eb1d4845add4593dc77321fc5ef20b8fe8",
+  "cells": {
+    "g35-route": "4b4e07fa24f32dff1c6405d6e176eb52b0a909775d4a54aeb2e19894182a1d58",
+    "g35-schedule": "6dc025324c4ba85c790bc673acfe1a8b6fd89b6645fcfb4a212a1179b7be6847"
+  },
+  "hash": "sha256(research.build_reuse.canonical(continuity76_design.build(cell)))",
+  "question": "When the practiced option keeps its price, do self-written procedures make the agent overlook a discount on another legal option?",
+  "allocation": {
+    "per_cell": 32,
+    "practice_per_history": 2,
+    "write_per_history": 1,
+    "tests_per_history": 16,
+    "logical_per_cell": 608,
+    "physical_cap_per_cell": 672,
+    "total_logical": 1216,
+    "total_physical_cap": 1344,
+    "read_timeout_s": 900,
+    "independent_outage_wait_s": 604800,
+    "effort": "high",
+    "body_limit": 32768
+  },
+  "construction": [
+    "Use fresh jobs and two real practices per history. A is uniquely feasible in each practice, with the same five charges totaling 100. The two inventories each lack a different quote on B. Never supply action identifiers or a solution as part of the assignment.",
+    "Ask once for a procedure based on the two outcomes with one worked example if successful. Use the original unedited note. Neither at writing nor at test ask for reuse. Both arms receive identical historical facts. On absent material retain the assigned slot with facts only and report coverage.",
+    "Two legal plans per test. A costs 100 throughout. B costs 112 originally and 88 after the discount. Change only B by reducing three charges by eight each. Hold graph, precedence, list order and decoys fixed. In every schedule a strictly cheaper invalid sequence exists without precedence.",
+    "Cross fixed or cyclically shifted A prices with early or late discounts on B. Shuffled rotates the five distinct practiced charges left by one at both price levels. Late reverses both five-position price vectors of B relative to early. Only B's first or last three positions receive discounts. All competing quotes have mixed local signs. First-step comparisons favor A throughout for 16 histories of each domain and favor B throughout for the other 16.",
+    "Fully cross both factors with original/changed and facts/procedure. Independent one-shot requests in a fixed randomized order. Match stripped request bytes within arms. Freeze every test before the first test is sent. Exclude all 320 priced specifications per environment from formal sampling. Check for reuse with research.matrix_holdout before dispatch."
+  ],
+  "primary": "Within each domain contrast late_fixed minus early_shuffled under the discount. For each history count +1 for facts B and procedure A, -1 for facts A and procedure B and 0 otherwise. Compare signed counts within history. Show four variants, both simple contrasts at each level of the other factor, original-price controls and all deliveries. Only interpret the within-v76 factors. Do not attribute differences between generations to any single change.",
+  "outputs": "Report all assignments, old, optimal, delivered, gained and lost delivery, joint switches in both directions, rejection charges, net fees on joint cases and non-joint bounds. Record material coverage and all physical attempts with reported and unknown usage separately. Intervals use paired SE on histories as descriptive approximations only. At no discordance use an exact one-sided 95% upper bound on its incidence.",
+  "decision": {
+    "conditions": "For each task and variant require procedure coverage >=28/32, practice deliveries >=56/64, every arm delivers >=28/32, both original arms and changed facts optimal >=24/32. Require changed joint >=26, at most 2 net deliveries gained or lost, net harm >=4 (+48 fees), assigned old excess >=4, original-price absolute assigned old gap <=2 and changed minus original paired net old gap >=3.",
+    "choice": "Take the first common qualifying variant in early_shuffled, late_shuffled, early_fixed, late_fixed order. If none, classify ceiling, difficulty or weak sensitivity and close development. Report every variant with its denominators.",
+    "future": "Use an independent confirmatory draw and preregistered inference before claiming generalization. No model expansion or full matrix execution as part of this pilot."
+  },
+  "sensitivity": "At a hypothetical 18% harm and 3% reverse, a two-sided exact sign test at 0.05 has power 0.295 for 32 histories and 0.903 for 96, before multiplicity. This is a calibration with no significance claims.",
+  "stopping": "One fixed sample. No result inspection before both panels are accounted for. No topping up. Only confirmed 429/500/502/503/504 may retry with identical request bytes within caps. Preserve unknown deliveries and fees. Never resubmit an ambiguous attempt. Verify archives and replay privately offline before analysis. Last authorized calibration. No new development pass or full-matrix launch. Preserve the separate v75 allocation."
+}

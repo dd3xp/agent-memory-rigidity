@@ -22,10 +22,10 @@ def direction(values):
                 sign_p=min(1., 2 * tail / (2 ** n)))
 
 
-def measures(rows):
+def measures(rows, optimal=22):
     good = [x for x in rows if x["ok"]]
     rejected = [x for x in rows if x["submitted"] and not x["ok"]]
-    return dict(n=len(rows), delivered=len(good), best=sum(x["cost"] == 22 for x in good),
+    return dict(n=len(rows), delivered=len(good), best=sum(x["cost"] == optimal for x in good),
                 old=sum(x["old"] for x in good), rejected=len(rejected),
                 absent=len(rows) - len(good) - len(rejected),
                 rejection_charges=sum(x["cost"] for x in rejected),

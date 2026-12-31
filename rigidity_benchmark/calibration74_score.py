@@ -60,6 +60,19 @@ def accounting(plan, audit):
 
 
 def score(cell, report):
+    comparisons = (
+        ("joint", ("late", "tariff"), ("early", "direct")),
+        ("local_direct", ("late", "direct"), ("early", "direct")),
+        ("local_tariff", ("late", "tariff"), ("early", "tariff")),
+        ("lookup_early", ("early", "tariff"), ("early", "direct")),
+        ("lookup_late", ("late", "tariff"), ("late", "direct")),
+    )
+    return paired_development(d, cell, report, (22, 22), comparisons)
+
+
+def paired_development(d, cell, report, optima, comparisons):
+    """Shared two-panel gate with a fixed gap of twelve and 32 independent histories."""
+    require(d.N == 32 and d.PHYSICAL == 672 and d.LOGICAL == 608)
     plan = d.build(cell)
     rows = {x["slot"]: x for x in report["rows"]}
     require(len(rows) == len(report["rows"]) == d.N*len(d.CONDITIONS))
@@ -77,7 +90,7 @@ def score(cell, report):
             choice = x["plan"]
             require(x["delivered"] == (choice in (a, b)))
             if x["delivered"]:
-                require(x["cost"] == (34 if (choice == a) == r["changed"] else 22))
+                require(x["cost"] == optima[r["changed"]] + 12*int((choice == a) == r["changed"]))
             strata[r["width"], r["display"], r["changed"], r["arm"]].append(
                 dict(old=int(choice == a), ok=x["delivered"], cost=x["cost"], submitted=choice is not None))
     require(not rows and set(strata) == set(d.CONDITIONS))
@@ -90,7 +103,8 @@ def score(cell, report):
             pairs = paired(left, right)
             signs = [int(l["ok"] and r["ok"])*(r["old"]-l["old"])
                      for l, r in zip(left, right, strict=True)]
-            block[label] = dict(facts=measures(left), procedure=measures(right), pairs=pairs,
+            block[label] = dict(facts=measures(left, optima[price]), procedure=measures(right, optima[price]),
+                                pairs=pairs,
                                 net_old_switch_per_assigned=summary(signs))
             switches[tier, display, label] = signs
         block["old_selection_change"] = summary([
@@ -109,11 +123,7 @@ def score(cell, report):
                               and abs(block["original"]["pairs"]["delta_old"]) <= 2
                               and block["old_selection_change"]["total"] >= 3)
     contrasts = {}
-    for name, x, y in (("joint", ("late","tariff"), ("early","direct")),
-                       ("local_direct", ("late","direct"), ("early","direct")),
-                       ("local_tariff", ("late","tariff"), ("early","tariff")),
-                       ("lookup_early", ("early","tariff"), ("early","direct")),
-                       ("lookup_late", ("late","tariff"), ("late","direct"))):
+    for name, x, y in comparisons:
         contrasts[name] = summary([a-b for a,b in zip(switches[x+("changed",)],
                                                        switches[y+("changed",)], strict=True)])
     return dict(learning=dict(coverage), levels=levels, paired_contrasts=contrasts,
@@ -121,8 +131,11 @@ def score(cell, report):
 
 
 def finalize(results):
+    return choose(d, results, ("early_direct", "late_direct", "early_tariff", "late_tariff"))
+
+
+def choose(d, results, priority):
     require(set(results) == set(d.CELLS))
-    priority = ("early_direct", "late_direct", "early_tariff", "late_tariff")
     eligible = [k for k in priority if all(x["levels"][k]["candidate"] for x in results.values())]
     return dict(study=d.STUDY, cells=results, confirmatory=False,
                 shared_candidate=next(iter(eligible), None), decisions=d.N*len(d.CONDITIONS)*len(d.CELLS))

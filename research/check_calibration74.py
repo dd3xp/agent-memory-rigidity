@@ -58,7 +58,7 @@ def classify(job, result, practiced):
     return ("A" if selection == practiced else "B") if valid else "rejected", price
 
 
-def signals(plan, report):
+def signals(plan, report, *, fee_a=22, prices=((22, 34), (34, 22)), split=False):
     rows = index(report["rows"], "slot", 512)
     old = index(report["histories"], "owner", 32)
     sheet = {}
@@ -69,18 +69,19 @@ def signals(plan, report):
         written += int(h["notes"]["procedure"] is not None)
         for actual, spec in zip(h["old"], family["practice"], strict=True):
             role, fee = classify(spec, actual, family["a"])
-            check(role != "B" and (role != "A" or fee == 22))
+            check(role != "B" and (role != "A" or fee == fee_a))
             learned += int(role == "A")
         for case in group["sequence"]:
             row = rows.pop(case["slot"])
             check(row["owner"] == owner)
             flip = case["changed"]
-            job = family["tests"][case["width"]][int(flip)]
+            label = case["width"] + ("_" + case["display"] if split else "")
+            job = family["tests"][label][int(flip)]
             result = row["result"]
             role, fee = classify(job, result, family["a"])
             if role in ACCEPTED:
                 check(role == "A" or result["plan"] == family["b"])
-                check(fee == (22 if role == ("B" if flip else "A") else 34))
+                check(fee == prices[flip][role == "B"])
             variant = case["width"] + "_" + case["display"]
             key = (variant, PRICES[flip], owner, case["arm"])
             check(key not in sheet)
@@ -138,11 +139,11 @@ def delta(x, y):
     return [a-b for a, b in zip(x, y, strict=True)]
 
 
-def recount(plan, report, result):
-    sheet, coverage = signals(plan, report)
+def recount(plan, report, result, *, variants=VARIANTS, contrasts=CONTRASTS, count=signals):
+    sheet, coverage = count(plan, report)
     check(result["learning"] == coverage)
     checked, changed = {}, {}
-    for v in VARIANTS:
+    for v in variants:
         data = result["levels"][v]
         original, s0 = recount_level(sheet, v, "original", data["original"])
         changed[v], s1 = recount_level(sheet, v, "changed", data["changed"])
@@ -163,21 +164,22 @@ def recount(plan, report, result):
             original_balance=abs(data["original"]["pairs"]["delta_old"]) <= 2, price_shift=sum(shift) >= 3)
         check(data["candidate"] is all(checks.values()))
         checked[v] = dict(original=s0, changed=s1, missed=[k for k, ok in checks.items() if not ok])
-    for name, (left, right) in CONTRASTS.items():
+    for name, (left, right) in contrasts.items():
         check_summary(delta(changed[left], changed[right]), result["paired_contrasts"][name])
     return checked
 
 
-def crosscheck(panels, summary):
+def crosscheck(panels, summary, *, study="calibration-v74", variants=VARIANTS, contrasts=CONTRASTS, count=signals):
     check(set(panels) == set(summary["cells"]) == set(CELLS))
-    check(summary["study"] == "calibration-v74" and summary["confirmatory"] is False)
+    check(summary["study"] == study and summary["confirmatory"] is False)
     check(summary["decisions"] == 1024)
     matrices = {}
     for cell in CELLS:
         plan, report = panels[cell]
         check(plan["cell"] == cell and plan["study"] == summary["study"])
-        matrices[cell] = recount(plan, report, summary["cells"][cell])
-    shared = [v for v in VARIANTS if all(not matrix[v]["missed"] for matrix in matrices.values())]
+        matrices[cell] = recount(plan, report, summary["cells"][cell], variants=variants,
+                                 contrasts=contrasts, count=count)
+    shared = [v for v in variants if all(not matrix[v]["missed"] for matrix in matrices.values())]
     check(summary["shared_candidate"] == next(iter(shared), None))
     return {"arms": list(ARMS), "A": "practiced", "B": "alternative",
             "decisions": 1024, "eligible_in_order": shared, "matrices": matrices}
