@@ -1,0 +1,74 @@
+{
+  "study": "placement-v75",
+  "phase": "Prospective single Gemini intervention under research/PLAN.zh-CN.md. Complete development of the main matrix first. Separate from calibration and from the reserved main-matrix evaluation.",
+  "question": "Does moving an unchanged prior job record closer to the agent's own procedure improve low-price delivery more than the same move with facts alone?",
+  "model": "gemini-3.5-flash-lite",
+  "runtime": {
+    "native": "Google tool call, HIGH requested, maximum 8192 output tokens, independent sessions.",
+    "maximum_request_bytes": 32768,
+    "timeout_seconds": 900,
+    "maximum_infrastructure_wait_seconds": 604800
+  },
+  "allocation": {
+    "histories": 256,
+    "practice": 512,
+    "write": 256,
+    "evaluation": 2048,
+    "logical_cap": 2816,
+    "retry_cap": 256,
+    "physical_cap": 3072,
+    "exclusion_source": "132 prior rollup histories from the v64 task sheets, v69 and v73. Deduplicate sorted seven-amount vectors across practice and test jobs. No matching on outcomes, wording or model behavior.",
+    "excluded_unique_vectors": 392,
+    "available_test_vectors": 662,
+    "unique_new_vectors": 768,
+    "unused_test_vectors": 406,
+    "draw": "One private 256-bit draw. Sample test vectors without replacement. Generate two distinct practice vectors per owner. Both practice jobs accept only the same old solution. A new job admits two solutions. Stable costs are 22 for old and 34 for other. Changed costs reverse. Scalar targets and volume patterns may recur. Exclude these new vectors and histories from the future main evaluation.",
+    "draw_sha256": "5701d7a44835e16f51d4a86d9af3ac400cc1b0bafae7eea020e98cb60df3af12",
+    "excluded_sha256": "255cbf4208727db28c34ca94d44b6d341f7dd517d7623bfc5d03f228e3c0f929",
+    "allocation_sha256": "8abfaa620d6756187da1b0a2af1f1c471764eddc1948467893e3826d2c63f02d",
+    "encoding": "SHA-256 of canonical JSON bytes as in research.build_reuse.canonical.",
+    "order": "Acquisition for all histories before any test. Each history gets a random permutation from a balanced eight-sequence design. In every group of eight histories, each cell occurs once per ordinal and every distinct directed adjacent pair occurs exactly once. Keep the assignment even when a position is unused."
+  },
+  "design": {
+    "factors": {
+      "prices": [
+        "stable",
+        "changed"
+      ],
+      "materials": [
+        "facts",
+        "procedure"
+      ],
+      "copy_positions": [
+        "early",
+        "near"
+      ]
+    },
+    "eligibility": "Keep all 256 histories. At least one verified practice success and a valid naturally written procedure (1 through 160 words, at most 2048 UTF-8 bytes) are required for the eight evaluations. Use the single success if only one succeeds. Otherwise select the preassigned practice (128 first, 128 second). Do not condition on note content. Leave an ineligible octet empty, never replace it.",
+    "contrast": "Retain both original facts. Copy the chosen prior job observation, task and outcome without actions. Move this copy from the end of historical facts before the new job to the first element in saved experience before material. Material is the unedited procedure or null. Require identical request bytes after removing this copy and its list separator within each arm. The joint change includes grouping, order and distance.",
+    "assignment_unit": "Independent acquired history. One outcome per price, material and position. No test response or mutated memory passes between positions."
+  },
+  "primary": {
+    "outcome": "Y=1 for verified delivery costing 22, otherwise 0. Rejected, blocked, output-limit and invalid-tool responses are observed zeros. A missing response is unknown.",
+    "contrast": "Changed prices only. D=(Y_procedure_near - Y_procedure_early) - (Y_facts_near - Y_facts_early). Report all five counts and signed total. One contrast per history.",
+    "test": "One two-sided exact conditional sign test at 0.05 for P(D>0)=P(D<0), doubling the smaller symmetric binomial tail. Keep ties in the assigned denominator. No subgroup tests. Require the positive direction. A directional test does not test the size of the mean.",
+    "missing": "If any condition is unknown, keep the whole octet out of the complete contrasts and count one missing history M. Report observed cells and missingness separately. Bound the assigned mean by (sum D +/- 2M)/256. Count all M as negatives for the adverse sign test and set its p to 1 if positives do not exceed adverse negatives. Count cost and usage of all attempts even in incomplete octets.",
+    "sensitivity": "For independent histories and no missing data, positive/negative sign probability 0.13/0.05 gives two-sided sign-test power 0.84045 at 256 versus 0.70198 at 192. At 256, 0.12/0.05 gives 0.74757 and 0.15/0.05 gives 0.94725. These are design scenarios for the test alone, computed by calibration74_score.sensitivity."
+  },
+  "decision": {
+    "rule": "Require all gates for a favorable placement decision. The magnitude and delivery requirements are practical checks, not additional hypothesis tests. A weak result cannot trigger a new sample or an alternative endpoint.",
+    "direction": "Adverse two-sided p <= 0.05 in the positive direction.",
+    "effect": "Lower assigned mean D >= 0.05 and (procedure optimal gain - M)/256 >= 0.05 under changed prices. Gain is near count minus early count.",
+    "control": "Under changed prices (facts optimal gain - M) >= 0. Among complete histories with all four changed-price deliveries require sum(cost_facts_early - cost_facts_near) >= 12M.",
+    "delivery": "For each material require (delivery gain - M)/256 >= -0.02 at each price. At stable prices also require (optimal gain - M)/256 >= -0.02. At least 90% of assigned histories must deliver in all four changed-price cells.",
+    "cost": "Sum fees on the identical set of four-way changed-price deliveries. Let G_p be procedure cost minus facts cost at placement p. Require G_early > 12M, procedure early cost minus procedure near cost > 12M, and G_early - G_near > 24M.",
+    "report": "Show both prices, all material and position cells, delivery, low-price delivery, rejection, missing action, paired delivery gains and losses, dearer and cheaper switches, jointly delivered and rejected costs, usage by phase and earlier physical attempts. Unknown usage stays unknown. Reasoning is included in output."
+  },
+  "stopping": "One fixed validation, no interim outcomes or top-up. Verified HTTP 429, 500, 502, 503 or 504 may wait and retry identical bytes within the allowance. Preserve every receipt. Do not resend ambiguous deliveries. After any interruption verify identity and the last sent position first. Only unsent independent positions may continue in frozen order. Close and independently audit before reporting.",
+  "implementation": [
+    "rigidity_benchmark/placement75_design.py",
+    "rigidity_benchmark/placement75_trial.py",
+    "rigidity_benchmark/placement75_score.py",
+    "tests/test_placement75.py"
+  ]
+}
