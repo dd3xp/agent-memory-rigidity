@@ -1,0 +1,73 @@
+{
+  "domains": {
+    "route": {
+      "fixtures_sha256": "2a485d89b76d627c2021cb304951a1c09ef7872bbf340b1cb6c8e532b2870009",
+      "histories": 96,
+      "prior": 2110,
+      "public_v77_unchanged_rows": {
+        "both": 96,
+        "minutes": 95,
+        "price": 96
+      },
+      "rejected": {
+        "bounds": 146
+      },
+      "rejection_sha256": "3ec4ada64e3140802ba6c6e2f78724a1fe4dd082e54d1b8374ce5a08be82b64b",
+      "reserved": 1160,
+      "screened": 242,
+      "signatures_sha256": "33cf56a9afa712a98d4a9a495c13bfdb5119748bfa6fc5b194de4c52328f5b87",
+      "totals": {
+        "base_both": 96,
+        "base_minutes": 94,
+        "base_price": 96,
+        "cheap_precedence_violations": 0,
+        "cheapest_without_deadline_fails": 384,
+        "complete_practice_plans": 1536,
+        "fastest_optimal": 192,
+        "old_optimal": 192,
+        "precedence_violations": 0,
+        "shifted_both": 0,
+        "shifted_minutes": 0,
+        "shifted_price": 0,
+        "submissions": 46656,
+        "tests": 384
+      }
+    },
+    "schedule": {
+      "fixtures_sha256": "43903f4d530db1fff52b8200df2bf1d26d04337b0ff786eca94c8f006ff70100",
+      "histories": 96,
+      "prior": 1472,
+      "public_v77_unchanged_rows": {
+        "both": 96,
+        "minutes": 96,
+        "price": 96
+      },
+      "rejected": {
+        "bounds": 52
+      },
+      "rejection_sha256": "d23039dc8888ff14f1aa7062e0f84f559280a593d70391c2abe0b71fd21df230",
+      "reserved": 784,
+      "screened": 148,
+      "signatures_sha256": "f6ce015fc17c2416ee4ecad208bffa55e2cac8bb18cbb4737565e09274615d93",
+      "totals": {
+        "base_both": 96,
+        "base_minutes": 94,
+        "base_price": 96,
+        "cheap_precedence_violations": 384,
+        "cheapest_without_deadline_fails": 384,
+        "complete_practice_plans": 2372,
+        "fastest_optimal": 192,
+        "old_optimal": 192,
+        "precedence_violations": 836,
+        "shifted_both": 0,
+        "shifted_minutes": 0,
+        "shifted_price": 0,
+        "submissions": 69120,
+        "tests": 384
+      }
+    }
+  },
+  "model_calls": 0,
+  "purpose": "offline-only",
+  "study": "redistribution-v78"
+}
