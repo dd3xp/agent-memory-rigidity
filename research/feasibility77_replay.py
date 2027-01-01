@@ -88,6 +88,10 @@ def reconstruct(domain, family, records):
         check(item["job"] == digest(canonical(tests[key[0]][key[1]])), "wrong task")
         entries[key] = item["entry"]
     check(len(entries) == 8, "all slots including missing")
+    if "unknown" in learned:
+        check(learned[0] != "unknown" or learned[1] == "unknown", "practice without previous receipt")
+        check(not records["workflow"] and all(v is None for v in entries.values()),
+              "missing practice cannot supply a workflow or facts")
     keep, switch, rivals = [], [], []
     for i, row in enumerate(tests):
         prices, alternatives = [], []
