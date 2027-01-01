@@ -1,0 +1,39 @@
+{
+  "commitment": "4bed64c61dbbc3a5991499ff3ef66de21645b36e",
+  "domains": {
+    "route": {
+      "allocation_sha256": "e1c331d7434259f80fea2cd9cea4443013ce79e1a564b04321ab2f8f06b15a5a",
+      "checked_jobs": 384,
+      "domain": "route",
+      "histories": 64,
+      "paired_jobs": 256,
+      "prior": 3270,
+      "prior_sha256": "6c2ab27aa184b5f28e17e928c96aec7fd55f09cbe847ce92f8e59733af8c7988",
+      "rejected": {
+        "bounds": 72
+      },
+      "reserved": 672,
+      "screened": 136,
+      "signatures_sha256": "9259f2a6e02c9d43e89fea7f02cdd1edbdc5f4bd0dc7cf061e86a5b1dad5f5e9"
+    },
+    "schedule": {
+      "allocation_sha256": "ddef04b4c2a6132a33c47e0bff9b23d5cd79116971584abed4c05e286f074ce8",
+      "checked_jobs": 384,
+      "domain": "schedule",
+      "histories": 64,
+      "paired_jobs": 256,
+      "prior": 2256,
+      "prior_sha256": "9e17b5708264cd052a22c007f7462e87bdb8b37d6db3e8c1ff1ed059e849ae58",
+      "rejected": {
+        "bounds": 41
+      },
+      "reserved": 548,
+      "screened": 105,
+      "signatures_sha256": "d0b8bca6b943e5daaf4c19b6bb7a3bfecb9f43d5a0096e35cb70e3ff130cd33a"
+    }
+  },
+  "formal_holdout_drawn": false,
+  "registration": "298f7a3ddb2cbc1dd6b97f6a5f0827b97819fed8",
+  "stage": "calibration assignments, prior to calls",
+  "utc_frozen": "2027-01-01T23:43:54.412266+00:00"
+}
