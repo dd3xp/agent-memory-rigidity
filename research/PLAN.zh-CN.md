@@ -2,7 +2,7 @@
 
 **主问题**　在任务依然能完成时，什么模型在什么环境中会因为沿用旧流程多付代价？怎样从同题对照中测出来？跨模型、跨环境矩阵是主实验。原因和缓解共用一条 Gemini 支线。
 
-**当前接续**　[v77 双环境校准](benchmark-results/release-v77-feasibility/REPORT.zh-CN.md)两项均低于预登记门槛。按 [v78 方案](protocols/redistribution-v78.zh-CN.md)去掉两次练习间靠相同报价行找回旧解的线索，保留新题和判断标准，先穷举验算。Gemini 位置干预 v75 继续按原分配盲测。两项独立记账，校准与正式矩阵分别确认。
+**当前接续**　[v77 双环境校准](benchmark-results/release-v77-feasibility/REPORT.zh-CN.md)两项均低于预登记门槛。[v78](protocols/redistribution-v78.zh-CN.md) 已通过[开发题离线验算](protocols/redistribution-v78-readiness.zh-CN.md)，消除了借相同报价行唯一找回旧解的线索。新题和判断标准保持不变。模型校准待单独确认，尚未抽取实测题。正式矩阵另行确认。[v75 位置干预](benchmark-results/release-v75-placement/REPORT.zh-CN.md)已结题。操作组合中自写组在改价后明显节省费用，事实组和交付要求未全部通过，暂不采用。
 
 ## 1　优先让主实验有辨别力
 

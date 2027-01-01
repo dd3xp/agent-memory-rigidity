@@ -1,0 +1,282 @@
+{
+  "changed": {
+    "arms": {
+      "facts": {
+        "early": {
+          "counts": {
+            "absent": 0,
+            "old": 0,
+            "other": 251,
+            "rejected": 2,
+            "unknown": 0
+          },
+          "delivered": 251,
+          "delivered_cost": 5522,
+          "optimal": 251,
+          "rejected_cost": 68
+        },
+        "near": {
+          "counts": {
+            "absent": 0,
+            "old": 2,
+            "other": 250,
+            "rejected": 1,
+            "unknown": 0
+          },
+          "delivered": 252,
+          "delivered_cost": 5568,
+          "optimal": 250,
+          "rejected_cost": 24
+        }
+      },
+      "procedure": {
+        "early": {
+          "counts": {
+            "absent": 0,
+            "old": 58,
+            "other": 194,
+            "rejected": 1,
+            "unknown": 0
+          },
+          "delivered": 252,
+          "delivered_cost": 6240,
+          "optimal": 194,
+          "rejected_cost": 24
+        },
+        "near": {
+          "counts": {
+            "absent": 0,
+            "old": 14,
+            "other": 235,
+            "rejected": 4,
+            "unknown": 0
+          },
+          "delivered": 249,
+          "delivered_cost": 5646,
+          "optimal": 235,
+          "rejected_cost": 106
+        }
+      }
+    },
+    "joint_four": {
+      "early_gap": 684,
+      "facts_saving": -24,
+      "n": 245,
+      "near_gap": 144,
+      "self_saving": 516
+    },
+    "move_early_to_near": {
+      "facts": {
+        "cheaper": 0,
+        "dearer": 2,
+        "delivery_gain": 1,
+        "extra_cost": 24,
+        "gain": 2,
+        "joint": 250,
+        "loss": 1,
+        "optimal_gain": -1
+      },
+      "procedure": {
+        "cheaper": 46,
+        "dearer": 3,
+        "delivery_gain": -3,
+        "extra_cost": -516,
+        "gain": 1,
+        "joint": 248,
+        "loss": 4,
+        "optimal_gain": 41
+      }
+    },
+    "optimal_interaction_total": 42,
+    "procedure_minus_facts": {
+      "early": {
+        "cheaper": 0,
+        "dearer": 58,
+        "extra_cost": 696,
+        "gain": 2,
+        "joint": 250,
+        "loss": 1
+      },
+      "near": {
+        "cheaper": 2,
+        "dearer": 14,
+        "extra_cost": 144,
+        "gain": 1,
+        "joint": 248,
+        "loss": 4
+      }
+    }
+  },
+  "coverage": {
+    "successful_practices": 503,
+    "unknown_practices": 3,
+    "withheld_practices": 2,
+    "withheld_writes": 3,
+    "written": 253
+  },
+  "gates": {
+    "completion": false,
+    "cost": true,
+    "direction": true,
+    "facts_not_worse": false,
+    "interaction": true,
+    "joint": true,
+    "reuse": true,
+    "self_gain": true,
+    "unchanged_prices": false
+  },
+  "primary": {
+    "adverse_sign_p": 4.588831219506234e-07,
+    "bounds": [
+      0.140625,
+      0.1875
+    ],
+    "by_value": {
+      "-1": 8,
+      "-2": 0,
+      "0": 195,
+      "1": 50,
+      "2": 0
+    },
+    "complete": 253,
+    "complete_sign_p": 1.5702617754687065e-08,
+    "missing": 3,
+    "negative": 8,
+    "positive": 50,
+    "tied": 195
+  },
+  "stable": {
+    "arms": {
+      "facts": {
+        "early": {
+          "counts": {
+            "absent": 0,
+            "old": 251,
+            "other": 1,
+            "rejected": 1,
+            "unknown": 0
+          },
+          "delivered": 252,
+          "delivered_cost": 5556,
+          "optimal": 251,
+          "rejected_cost": 30
+        },
+        "near": {
+          "counts": {
+            "absent": 0,
+            "old": 249,
+            "other": 0,
+            "rejected": 4,
+            "unknown": 0
+          },
+          "delivered": 249,
+          "delivered_cost": 5478,
+          "optimal": 249,
+          "rejected_cost": 98
+        }
+      },
+      "procedure": {
+        "early": {
+          "counts": {
+            "absent": 0,
+            "old": 252,
+            "other": 0,
+            "rejected": 1,
+            "unknown": 0
+          },
+          "delivered": 252,
+          "delivered_cost": 5544,
+          "optimal": 252,
+          "rejected_cost": 26
+        },
+        "near": {
+          "counts": {
+            "absent": 0,
+            "old": 252,
+            "other": 0,
+            "rejected": 1,
+            "unknown": 0
+          },
+          "delivered": 252,
+          "delivered_cost": 5544,
+          "optimal": 252,
+          "rejected_cost": 20
+        }
+      }
+    },
+    "joint_four": {
+      "early_gap": -12,
+      "facts_saving": 12,
+      "n": 246,
+      "near_gap": 0,
+      "self_saving": 0
+    },
+    "move_early_to_near": {
+      "facts": {
+        "cheaper": 1,
+        "dearer": 0,
+        "delivery_gain": -3,
+        "extra_cost": -12,
+        "gain": 1,
+        "joint": 248,
+        "loss": 4,
+        "optimal_gain": -2
+      },
+      "procedure": {
+        "cheaper": 0,
+        "dearer": 0,
+        "delivery_gain": 0,
+        "extra_cost": 0,
+        "gain": 1,
+        "joint": 251,
+        "loss": 1,
+        "optimal_gain": 0
+      }
+    },
+    "optimal_interaction_total": 2,
+    "procedure_minus_facts": {
+      "early": {
+        "cheaper": 1,
+        "dearer": 0,
+        "extra_cost": -12,
+        "gain": 1,
+        "joint": 251,
+        "loss": 1
+      },
+      "near": {
+        "cheaper": 0,
+        "dearer": 0,
+        "extra_cost": 0,
+        "gain": 4,
+        "joint": 248,
+        "loss": 1
+      }
+    }
+  },
+  "study": "placement-v75",
+  "supported": false,
+  "synthetic": false,
+  "usage": {
+    "practice": {
+      "attempts": 510,
+      "input_tokens_reported": 455886,
+      "input_tokens_unreported": 3,
+      "output_tokens_reported": 3068808,
+      "output_tokens_unreported": 3,
+      "reasoning_tokens_reported": 3028248,
+      "reasoning_tokens_unreported": 3
+    },
+    "test": {
+      "attempts": 2024,
+      "input_tokens_reported": 3254116,
+      "output_tokens_reported": 10023892,
+      "reasoning_tokens_reported": 9861972
+    },
+    "write": {
+      "attempts": 253,
+      "input_tokens_reported": 260854,
+      "output_tokens_reported": 352354,
+      "reasoning_tokens_reported": 312097
+    }
+  }
+}
