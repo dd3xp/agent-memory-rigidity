@@ -1,0 +1,56 @@
+{
+  "decision": "Apply screen and fee_interval from the pinned decision module separately to all 64 assigned histories per environment. Require all seven gates in both environments before proposing this design for confirmation. Primary outcome is excess fees among jointly delivered switch pairs. Report delivery, directional counts, all-assignment contrasts, unknowns and conservative bounds.",
+  "domains": [
+    "route",
+    "schedule"
+  ],
+  "histories_each": 64,
+  "interruption": "Only known recoverable statuses may retry with identical request bytes. No retry on ambiguous delivery. Keep costs and missing outcomes. Withhold dependent positions when practice evidence is incomplete. Do not backfill or transfer unused calls.",
+  "max_output_tokens": 8192,
+  "model": "gemini-3.5-flash-lite",
+  "order": "Acquire each domain in sequence. Freeze all test requests for both domains before testing. Use the pinned balanced 8-position template per domain. Never inspect effects before both ledgers close.",
+  "per_environment": {
+    "acquisition": 192,
+    "logical": 704,
+    "physical": 768,
+    "retries": 64,
+    "tests": 512
+  },
+  "prior_exclusion_counts": {
+    "route": 1854,
+    "schedule": 1216
+  },
+  "purpose": "Calibration only. A separate decision and independent holdout are required for the main matrix.",
+  "reasoning": "high",
+  "registered_utc": "2027-01-01T01:55:23.960006+00:00",
+  "retry_http": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "selection": "Before sampling, commit independent private 256-bit seeds for each domain and its order. Use lowercase hex seeds and candidate indices from 1. Take the first 64 structurally valid, non-overlapping families in order per domain. Keep rejection counts. Abort on any audit disagreement. Permanently exclude all calibration price signatures from confirmation.",
+  "source": "39d9f4ad90e8a0628b03348108567b396290e082",
+  "source_sha256": {
+    "research/check_feasibility77.py": "8493a50da8522c04861b40ad0a36407f73e85c6f66e8ba0efaddcfc814ca6100",
+    "research/feasibility77_decision.py": "e63809e0523328e090a8015bbdba523357df816f959f2cee65a6f8ea2afe7b23",
+    "research/feasibility77_holdout.py": "f7a05d5c0dccc51ce104b86a2c277d3503c9a9a6ed5098abb15187f196cfdbce",
+    "research/feasibility77_order.py": "b11f56432053b08613cbbccb7fdc572f08258f05778230493d585d2b431ac0d5",
+    "research/feasibility77_recovery.py": "345ace2ada44df77438b2eec1274f95a71591fb1c559653d9cb98e2ecaa31507",
+    "research/feasibility77_replay.py": "a265f9f169cba020374a980a77e375dcdce755718a5b27aabf6f943fb19798f9",
+    "research/matrix_holdout.py": "c8b1b33f2af5b0fe311bc6f205d52c5b1df74c54f9e7075f68aa540ee09fa75f",
+    "research/protocols/feasibility-v77-readiness.zh-CN.md": "fb1f2f724a1af7fcf24b64bbec213a324997a0326e62bf3616125025055b8024",
+    "research/protocols/feasibility-v77.zh-CN.md": "8db14265bb6b27c9a164238a79d50463e0104cc5dc20bd1666291ad64234af05",
+    "research/rehearse_feasibility77.py": "d7936eaa0187497ed1c0643d54682b98e472eb5817de99eba7eb1d7afc1fa97e",
+    "rigidity_benchmark/feasibility77_design.py": "1604c899665362ce41c9933dce750214562d0a31aafe522847ab31e0b83f9141",
+    "rigidity_benchmark/feasibility77_pairs.py": "b6d050bce2ef5f5ff8bafb398e493d6015a4bce53553157f32e09be690f63639",
+    "rigidity_benchmark/feasibility77_request.py": "9f1e5ccd98c324cb30a3b42f56764613dc55cb9c83ad3203fae52a58f961f195"
+  },
+  "study": "feasibility-v77",
+  "total": {
+    "logical": 1408,
+    "physical": 1536
+  },
+  "unit": "One history contains two independent practice assignments, one workflow, then four matched tariffs and clocks crossed with facts and self. Reuse facts for both arms when no valid workflow is available. Never share a response between arms."
+}
