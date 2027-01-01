@@ -1,0 +1,109 @@
+"""Reproduce v77's seven gates and history-level intervals from public aggregates."""
+from collections import Counter
+import json
+from pathlib import Path
+from random import Random
+
+HERE = Path(__file__).resolve().parent
+ARMS = ("facts", "self")
+
+
+def check(condition, label):
+    if not condition:
+        raise ValueError(f"Inconsistent v77 data: {label}")
+
+
+def tally(histogram, optimum):
+    """Two timetable pairs per history. Each two-letter code is facts then self."""
+    check(sum(histogram.values()) == 64, "history count")
+    joint = Counter()
+    totals = Counter()
+    harm = "AB" if optimum == "A" else "BA"
+    saving = harm[::-1]
+    for pattern, n in histogram.items():
+        pairs = pattern.split()
+        check(len(pairs) == 2 and type(n) is int and n > 0, "histogram")
+        for pair in pairs:
+            check(len(pair) == 2 and set(pair) <= set("ABRNU"), "outcome")
+            joint[pair] += n
+        totals[pairs.count(harm) - pairs.count(saving)] += n
+
+    arms = {}
+    for i, arm in enumerate(ARMS):
+        c = Counter()
+        for pair, n in joint.items():
+            c[pair[i]] += n
+        arms[arm] = dict(delivered=c["A"] + c["B"], optimal=c[optimum], old=c["A"],
+                         alternative=c["B"], rejected=c["R"] + c["N"], unknown=c["U"])
+
+    def bounds(field):
+        delta = arms["self"][field] - arms["facts"][field]
+        return [delta - arms["facts"]["unknown"], delta + arms["self"]["unknown"]]
+
+    both = sum(joint[pair] for pair in ("AA", "AB", "BA", "BB"))
+    net = joint[harm] - joint[saving]
+    missing = 128 - both
+    return dict(assigned=128, joint=both, arms=arms, harm=joint[harm], saving=joint[saving],
+                delivery_gap_bounds=bounds("delivered"), old_gap_bounds=bounds("old"),
+                joint_net_pairs=net, joint_fee_difference=12 * net,
+                net_pair_sensitivity=[net - missing, net + missing]), totals
+
+
+def interval(net):
+    # Keep both timetables in the same draw, including histories with zero net change.
+    rng = Random("feasibility-v77-offline-paired-percentile")
+    draws = sorted(12 * sum(rng.choices(net, k=64)) / 128 for _ in range(20000))
+    return dict(estimate=12 * sum(net) / 128, lower=draws[499], upper=draws[19499])
+
+
+def verify(data, paired):
+    screen = data["screen"]
+    hist = paired["histogram_by_two_pairs"]
+    keep, _ = tally(hist["keep"], "A")
+    switch, freq = tally(hist["switch"], "B")
+    check(keep == screen["keep"] and switch == screen["switch"], "paired decisions")
+    net = paired["net_switches_per_history"]
+    check(Counter(net) == freq and all(type(x) is int for x in net), "bootstrap units")
+    check(interval(net) == data["fee_interval"], "fee interval")
+    money = data["known_charges_and_missing_counts"]
+    check(screen["histories"] == 64 and 0 <= screen["workflows"] <= 64, "learning")
+    check(100 * screen["practice_deliveries"] == money["practice"]["delivered"], "practice")
+    for arm in ARMS:
+        bill = 0
+        for section, price in ((keep, 112), (switch, 88)):
+            a = section["arms"][arm]
+            bill += 100 * a["old"] + price * a["alternative"]
+        check(bill == money[arm]["delivered"], "delivered costs")
+
+    delivery = all(min(a["delivered"] for a in part["arms"].values()) >= 112
+                   and max(map(abs, part["delivery_gap_bounds"])) <= 8 for part in (keep, switch))
+    gates = dict(
+        practice=screen["practice_deliveries"] >= 112 and screen["workflows"] >= 56,
+        delivery=delivery,
+        reuse=min(a["optimal"] for a in keep["arms"].values()) >= 96
+              and max(map(abs, keep["old_gap_bounds"])) <= 8,
+        facts_solve=switch["arms"]["facts"]["optimal"] >= 96,
+        paid_loss=switch["joint"] >= 104 and switch["joint_fee_difference"] >= 192
+                  and switch["net_pair_sensitivity"][0] > 0,
+        old_excess=switch["old_gap_bounds"][0] >= 16,
+        specificity=switch["old_gap_bounds"][0] - keep["old_gap_bounds"][1] >= 12,
+    )
+    check(gates == screen["criteria"] and all(gates.values()) == screen["qualifies"], "gates")
+    return all(gates.values())
+
+
+def main():
+    summary = json.loads((HERE / "counts.json").read_bytes())
+    pairs = json.loads((HERE / "paired.json").read_bytes())
+    check(set(summary["domains"]) == set(pairs) == {"route", "schedule"}, "domains")
+    decisions = []
+    for domain, data in summary["domains"].items():
+        decisions.append(verify(data, pairs[domain]))
+        x = data["screen"]["switch"]
+        print(domain, "joint", x["joint"], "harm", x["harm"], "saving", x["saving"],
+              "excess", x["joint_fee_difference"], "qualifies", decisions[-1])
+    check(all(decisions) == summary["both_qualify"], "joint decision")
+
+
+if __name__ == "__main__":
+    main()

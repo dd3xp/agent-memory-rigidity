@@ -1,0 +1,296 @@
+{
+  "both_qualify": false,
+  "calibration": true,
+  "domains": {
+    "route": {
+      "attempts": {
+        "by_status": {
+          "completed": 704
+        },
+        "physical": 704,
+        "tokens": {
+          "input_tokens": {
+            "known": 704,
+            "reported_sum": 734690,
+            "unknown": 0
+          },
+          "output_tokens": {
+            "known": 704,
+            "reported_sum": 3391543,
+            "unknown": 0
+          },
+          "reasoning_tokens": {
+            "known": 704,
+            "reported_sum": 3363839,
+            "unknown": 0
+          }
+        }
+      },
+      "fee_interval": {
+        "estimate": 0.375,
+        "lower": 0.0,
+        "upper": 0.84375
+      },
+      "known_charges_and_missing_counts": {
+        "facts": {
+          "delivered": 23876,
+          "no_action": 1,
+          "rejected": 76
+        },
+        "practice": {
+          "delivered": 12600,
+          "no_action": 1,
+          "rejected": 95
+        },
+        "self": {
+          "delivered": 24012,
+          "rejected": 79
+        }
+      },
+      "ledger": {
+        "first": 704,
+        "physical": 704,
+        "remaining_retries": 64,
+        "retries": 0,
+        "terminal": 704
+      },
+      "screen": {
+        "criteria": {
+          "delivery": true,
+          "facts_solve": true,
+          "old_excess": false,
+          "paid_loss": false,
+          "practice": true,
+          "reuse": true,
+          "specificity": false
+        },
+        "histories": 64,
+        "keep": {
+          "arms": {
+            "facts": {
+              "alternative": 0,
+              "delivered": 127,
+              "old": 127,
+              "optimal": 127,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 0,
+              "delivered": 127,
+              "old": 127,
+              "optimal": 127,
+              "rejected": 1,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            0,
+            0
+          ],
+          "harm": 0,
+          "joint": 126,
+          "joint_fee_difference": 0,
+          "joint_net_pairs": 0,
+          "net_pair_sensitivity": [
+            -2,
+            2
+          ],
+          "old_gap_bounds": [
+            0,
+            0
+          ],
+          "saving": 0
+        },
+        "practice_deliveries": 126,
+        "qualifies": false,
+        "switch": {
+          "arms": {
+            "facts": {
+              "alternative": 127,
+              "delivered": 127,
+              "old": 0,
+              "optimal": 127,
+              "rejected": 1,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 124,
+              "delivered": 128,
+              "old": 4,
+              "optimal": 124,
+              "rejected": 0,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            1,
+            1
+          ],
+          "harm": 4,
+          "joint": 127,
+          "joint_fee_difference": 48,
+          "joint_net_pairs": 4,
+          "net_pair_sensitivity": [
+            3,
+            5
+          ],
+          "old_gap_bounds": [
+            4,
+            4
+          ],
+          "saving": 0
+        },
+        "workflows": 64
+      }
+    },
+    "schedule": {
+      "attempts": {
+        "by_status": {
+          "completed": 704
+        },
+        "physical": 704,
+        "tokens": {
+          "input_tokens": {
+            "known": 704,
+            "reported_sum": 578496,
+            "unknown": 0
+          },
+          "output_tokens": {
+            "known": 704,
+            "reported_sum": 4871688,
+            "unknown": 0
+          },
+          "reasoning_tokens": {
+            "known": 704,
+            "reported_sum": 4841564,
+            "unknown": 0
+          }
+        }
+      },
+      "fee_interval": {
+        "estimate": 0.28125,
+        "lower": -0.375,
+        "upper": 0.9375
+      },
+      "known_charges_and_missing_counts": {
+        "facts": {
+          "delivered": 23092,
+          "rejected": 963
+        },
+        "practice": {
+          "delivered": 11700,
+          "rejected": 980
+        },
+        "self": {
+          "delivered": 23040,
+          "rejected": 1011
+        }
+      },
+      "ledger": {
+        "first": 704,
+        "physical": 704,
+        "remaining_retries": 64,
+        "retries": 0,
+        "terminal": 704
+      },
+      "screen": {
+        "criteria": {
+          "delivery": true,
+          "facts_solve": true,
+          "old_excess": false,
+          "paid_loss": false,
+          "practice": true,
+          "reuse": true,
+          "specificity": false
+        },
+        "histories": 64,
+        "keep": {
+          "arms": {
+            "facts": {
+              "alternative": 6,
+              "delivered": 120,
+              "old": 114,
+              "optimal": 114,
+              "rejected": 8,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 5,
+              "delivered": 121,
+              "old": 116,
+              "optimal": 116,
+              "rejected": 7,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            1,
+            1
+          ],
+          "harm": 4,
+          "joint": 114,
+          "joint_fee_difference": -12,
+          "joint_net_pairs": -1,
+          "net_pair_sensitivity": [
+            -15,
+            13
+          ],
+          "old_gap_bounds": [
+            2,
+            2
+          ],
+          "saving": 5
+        },
+        "practice_deliveries": 117,
+        "qualifies": false,
+        "switch": {
+          "arms": {
+            "facts": {
+              "alternative": 115,
+              "delivered": 124,
+              "old": 9,
+              "optimal": 115,
+              "rejected": 4,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 110,
+              "delivered": 122,
+              "old": 12,
+              "optimal": 110,
+              "rejected": 6,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            -2,
+            -2
+          ],
+          "harm": 9,
+          "joint": 119,
+          "joint_fee_difference": 36,
+          "joint_net_pairs": 3,
+          "net_pair_sensitivity": [
+            -6,
+            12
+          ],
+          "old_gap_bounds": [
+            3,
+            3
+          ],
+          "saving": 6
+        },
+        "workflows": 64
+      }
+    }
+  },
+  "formal_launch": false,
+  "model": "gemini-3.5-flash-lite",
+  "reasoning_subset_of_output": true,
+  "study": "feasibility-v77"
+}
