@@ -2,7 +2,7 @@
 
 **主问题**　在任务依然能完成时，什么模型在什么环境中会因为沿用旧流程多付代价？怎样从同题对照中测出来？跨模型、跨环境矩阵是主实验。原因和缓解共用一条 Gemini 支线。
 
-**当前接续**　[v77 双环境校准](benchmark-results/release-v77-feasibility/REPORT.zh-CN.md)两项均低于预登记门槛。[v78](protocols/redistribution-v78.zh-CN.md) 已通过[开发题离线验算](protocols/redistribution-v78-readiness.zh-CN.md)，消除了借相同报价行唯一找回旧解的线索。新题和判断标准保持不变。模型校准已获准，先[登记抽样与顺序种子的摘要](protocols/redistribution-v78-commitment.json)，再抽取独立实测题。正式矩阵另行确认。[v75 位置干预](benchmark-results/release-v75-placement/REPORT.zh-CN.md)已结题。操作组合中自写组在改价后明显节省费用，事实组和交付要求未全部通过，暂不采用。
+**当前接续**　[v77 双环境校准](benchmark-results/release-v77-feasibility/REPORT.zh-CN.md)两项均低于预登记门槛。[v78](protocols/redistribution-v78.zh-CN.md) 已通过[开发题离线验算](protocols/redistribution-v78-readiness.zh-CN.md)，消除了借相同报价行唯一找回旧解的线索。新题和判断标准保持不变。在[登记种子摘要](protocols/redistribution-v78-commitment.json)后，路径与调度各[锁定 64 份新经历](protocols/redistribution-v78-frozen.json)，已开始实测。两种环境都封存后再对比事实组与自写组。后续抽样用[排除清单](redistribution78_confirmation.py)隔离所有筛过的报价表。正式矩阵另行确认。[v75 位置干预](benchmark-results/release-v75-placement/REPORT.zh-CN.md)已结题。操作组合中自写组在改价后明显节省费用，事实组和交付要求未全部通过，暂不采用。
 
 ## 1　优先让主实验有辨别力
 
