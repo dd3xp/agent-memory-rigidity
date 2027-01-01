@@ -1,0 +1,46 @@
+{
+  "commitment": "307ccf27fd939df012be8c8a4cc6611be60b3ade",
+  "domains": {
+    "route": {
+      "allocation_sha256": "5e15c7d048b507e4fcedb447ccf74b5878a40add2e5b4414b63a24fe47d388a8",
+      "checked_jobs": 384,
+      "generator_attempts": {
+        "accepted": 64,
+        "attempted": 1984,
+        "clocks": 1899,
+        "practice": 5,
+        "structure": 16
+      },
+      "histories": 64,
+      "paired_jobs": 256,
+      "prior": 1854,
+      "prior_sha256": "3172f2e24d1d2ba44167bf4828b200404a732b3971e7f8308390b897eb92a3e4",
+      "rejected_overlap": 0,
+      "reserved": 256,
+      "signatures_sha256": "c10903ba49054121c31b6b04303609a1ce1d26bc060b7baddb29db5807173e59"
+    },
+    "schedule": {
+      "allocation_sha256": "4f3eb4c7741ebef9e1532f3fcf8a5ad44786b60458200dd0bbf93fa0cc70ee9f",
+      "checked_jobs": 384,
+      "generator_attempts": {
+        "accepted": 64,
+        "attempted": 12722,
+        "clocks": 7659,
+        "practice": 15,
+        "prices": 121,
+        "structure": 4863
+      },
+      "histories": 64,
+      "paired_jobs": 256,
+      "prior": 1216,
+      "prior_sha256": "8c620a92c2477de22ca76605b82b52883bc8ff840d7da12718492ef52fcabfa0",
+      "rejected_overlap": 0,
+      "reserved": 256,
+      "signatures_sha256": "28ab369c3eeefc9907e620b0a2a43e3429962e156084a150e1e05e63590e61ba"
+    }
+  },
+  "formal_holdout_drawn": false,
+  "registration": "a8fa98aa987cd5d2a2f1e43a750b9890e8db74ef",
+  "stage": "calibration assignments, prior to calls",
+  "utc_frozen": "2027-01-01T02:05:26.664208+00:00"
+}
