@@ -1,0 +1,76 @@
+{
+  "decision": "Apply screen and fee_interval from the pinned decision module separately to all 64 assigned histories per environment. Require all seven gates in both environments before proposing this design for confirmation. Primary outcome is excess fees among jointly delivered switch pairs. Report delivery, directional counts, all-assignment contrasts, unknowns and conservative bounds.",
+  "design": "Redistribute practice fees and minutes within each job by five stage offsets summing to zero per column. Verify complete quoted totals, delivery and the four unchanged test jobs against the generated base. Compare facts and self within the new panel. No between-version attribution.",
+  "domains": [
+    "route",
+    "schedule"
+  ],
+  "histories_each": 64,
+  "interruption": "Only known recoverable statuses may retry with identical request bytes. No retry on ambiguous delivery. Keep costs and missing outcomes. Withhold dependent positions when practice evidence is incomplete. Do not backfill or transfer unused calls.",
+  "max_output_tokens": 8192,
+  "model": "gemini-3.5-flash-lite",
+  "order": "Acquire each domain in sequence. Freeze all test requests for both domains before testing. Use the pinned balanced 8-position template per domain. Never inspect effects before both ledgers close.",
+  "per_environment": {
+    "acquisition": 192,
+    "logical": 704,
+    "physical": 768,
+    "retries": 64,
+    "tests": 512
+  },
+  "prior_exclusion_counts": {
+    "route": 3270,
+    "schedule": 2256
+  },
+  "prior_sha256": {
+    "route": "6c2ab27aa184b5f28e17e928c96aec7fd55f09cbe847ce92f8e59733af8c7988",
+    "schedule": "9e17b5708264cd052a22c007f7462e87bdb8b37d6db3e8c1ff1ed059e849ae58"
+  },
+  "purpose": "Conditional calibration protocol only. Enrollment and model use require separate authorization. Confirmation requires its own independent holdout and decision.",
+  "reasoning": "high",
+  "registered_utc": "2027-01-01T13:47:00.156836+00:00",
+  "reserve": "Exclude all screened base price sheets and every generated shifted price sheet, including rejected candidates. Commit both index hashes and canonical allocation hashes before any model call. Never use these sheets for confirmation.",
+  "retry_http": [
+    429,
+    500,
+    502,
+    503,
+    504
+  ],
+  "review": "Each independently sampled history contributes two keep and two switch pairs. Report the seven fixed checks, paired harm and savings at equal delivery, fee interval by history and sensitivity to missing assignments. Rehearsal and development examples contribute no outcomes.",
+  "selection": "After authorization commit hashes of four independent private 256-bit seeds before drawing or assigning. Use lowercase hex seeds, one sampling and one order seed per domain. Run redistribution78_cohort.assign with exclusions(domain). Start at candidate 1. Take the first 64 panels admitting both sets of shifts and no prior price overlap, within 1280 candidates. Keep the full screening log. Abort on audit mismatch or insufficient panels. No redraw.",
+  "source": "63021b2af93a488514c0efbb8e72950aa6eba739",
+  "source_sha256": {
+    "research/check_feasibility77.py": "8493a50da8522c04861b40ad0a36407f73e85c6f66e8ba0efaddcfc814ca6100",
+    "research/check_redistribution78.py": "f7b38b1ab59be2a327c4abad5e5d15bb5eb7c2a52a28b2756a27232132091584",
+    "research/check_redistribution78_fixtures.py": "c4dc841106d64f08845ac833de6c0bfaaf097d4076f6b5a0bacbd53fb064e610",
+    "research/feasibility77_confirmation.py": "d5de630e08d61611fe545aa14f6debaf3e8aeea1d889f5f36005ebc61ed7c8e0",
+    "research/feasibility77_decision.py": "e63809e0523328e090a8015bbdba523357df816f959f2cee65a6f8ea2afe7b23",
+    "research/feasibility77_holdout.py": "f7a05d5c0dccc51ce104b86a2c277d3503c9a9a6ed5098abb15187f196cfdbce",
+    "research/feasibility77_order.py": "b11f56432053b08613cbbccb7fdc572f08258f05778230493d585d2b431ac0d5",
+    "research/feasibility77_recovery.py": "345ace2ada44df77438b2eec1274f95a71591fb1c559653d9cb98e2ecaa31507",
+    "research/feasibility77_rehearsal.py": "aaf30fed7973cfd7f4e79658a10b0b4543aabbc672beb58cea75a0eb6f51cf39",
+    "research/feasibility77_replay.py": "a265f9f169cba020374a980a77e375dcdce755718a5b27aabf6f943fb19798f9",
+    "research/feasibility77_run.py": "518f825e234c1de9d5bbd45de6b9507ecdd1dc0f97fa5673a56bf2e3559a1c7d",
+    "research/matrix_holdout.py": "c8b1b33f2af5b0fe311bc6f205d52c5b1df74c54f9e7075f68aa540ee09fa75f",
+    "research/protocols/redistribution-v78-offline.json": "9dda888eabf67fd9c3f4874dcb486e941213dc27c6fe909154a29d10af840d03",
+    "research/protocols/redistribution-v78-readiness.zh-CN.md": "130178bda045dbb3dd5b2464e68c89373d225156948056e3079ebced29615cea",
+    "research/protocols/redistribution-v78-route.sha256": "33cf56a9afa712a98d4a9a495c13bfdb5119748bfa6fc5b194de4c52328f5b87",
+    "research/protocols/redistribution-v78-schedule.sha256": "f6ce015fc17c2416ee4ecad208bffa55e2cac8bb18cbb4737565e09274615d93",
+    "research/protocols/redistribution-v78.zh-CN.md": "00f070fc18c25f9b7212c448764cde8ff4019a272e2e26405e0761b1f6f0924c",
+    "research/redistribution78_cohort.py": "6dc74e025333ceb44d7562e09aaa44c77e2e207080aa7253bfdf8e87344fce73",
+    "research/redistribution78_rehearsal.py": "d94cba3cc130b961162b28d433c5656d6be4977393a35141079d758235cc0460",
+    "research/redistribution78_validate.py": "1ea4f72aa4ec6c224da224d936a1273e8763ca6c7e64165b3afbd942a0fdf6d8",
+    "rigidity_benchmark/durable_native.py": "2032cc75949c8054c4291abd02bd9e4386dbfd6cac0e5749e5389f1b81159999",
+    "rigidity_benchmark/feasibility77_design.py": "1604c899665362ce41c9933dce750214562d0a31aafe522847ab31e0b83f9141",
+    "rigidity_benchmark/feasibility77_pairs.py": "b6d050bce2ef5f5ff8bafb398e493d6015a4bce53553157f32e09be690f63639",
+    "rigidity_benchmark/feasibility77_request.py": "9f1e5ccd98c324cb30a3b42f56764613dc55cb9c83ad3203fae52a58f961f195",
+    "rigidity_benchmark/prepared_https.py": "778078819dd5fd8109607c735c05856c5512dfc63b240d65ba29cde8daadf596",
+    "rigidity_benchmark/redistribution78_design.py": "7a68e1fe44023d7ef4c8c00e92f42fd19742bca615390cb915391c9bd62924e7"
+  },
+  "study": "redistribution-v78",
+  "total": {
+    "logical": 1408,
+    "physical": 1536
+  },
+  "unit": "One history contains two independent practice assignments, one workflow, then four matched tariffs and clocks crossed with facts and self. Reuse facts for both arms when no valid workflow is available. Never share a response between arms."
+}
