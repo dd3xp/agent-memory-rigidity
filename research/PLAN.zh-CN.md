@@ -2,7 +2,7 @@
 
 **主问题**　在任务依然能完成时，什么模型在什么环境中会因为沿用旧流程多付代价？怎样从同题对照中测出来？跨模型、跨环境矩阵是主实验。原因和缓解共用一条 Gemini 支线。
 
-**当前接续**　[v78 复算](benchmark-results/release-v78-redistribution/REPORT.zh-CN.md)已结束。路径改价时两组都 128/128 选优，调度多付 5 对、节省 6 对。两边都不进入正式矩阵。下一轮 [v79](protocols/record-v79.zh-CN.md) 只调整自写流程的首行格式，核对模型有没有把自己成功过的完整顺序记下来。保留原七项判定，另加记录是否到位的检查。先用开发题穷举并核对成对请求，预登记后独立抽样，排除 v78 及以前所有筛过的报价。
+**当前接续**　[v78 复算](benchmark-results/release-v78-redistribution/REPORT.zh-CN.md)已结束。改价时路径两组均 128/128 选优，调度多付 5 对、节省 6 对。两个环境均未入选。[v79](protocols/record-v79.zh-CN.md) 只改自写流程的记录格式，要求模型在首行写下本人成功提交过的顺序。按[预登记](protocols/record-v79-registration.json)，保留原七项要求，另核对每个环境 64 份记录中至少 56 份与实际成功顺序一致。两个环境各[锁定 64 份新经历](protocols/record-v79-frozen.json)，已开始实测。两边共同冻结后才发测试，封存后共同复算。后续用[排除清单](record79_confirmation.py)隔离所有筛过的报价。正式矩阵另行确认。
 
 ## 1　优先让主实验有辨别力
 
