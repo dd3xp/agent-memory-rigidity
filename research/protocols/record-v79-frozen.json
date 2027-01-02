@@ -1,0 +1,35 @@
+{
+  "commitment": "98b5e5ed997c35b46a74e1567ca7b19e127357bd",
+  "domains": {
+    "route": {
+      "allocation_sha256": "f8ffd68ed10d83ecb4f4183b5553640c3b2aa7ebbe718fc4b23525cdd7a51a90",
+      "checked_jobs": 384,
+      "domain": "route",
+      "histories": 64,
+      "paired_jobs": 256,
+      "prior": 4370,
+      "prior_sha256": "5e09548f43ee4c5b1d19764ae184a7b2d19e2e37586ee120cd9b7a5a14a877ea",
+      "rejected": 73,
+      "reserved": 676,
+      "screened": 137,
+      "signatures_sha256": "c9f5787d1fbc0605230607662d256269e24e9f1cfa16809fc47559e071941b50"
+    },
+    "schedule": {
+      "allocation_sha256": "1df3fd18b075b6552e0b416d2d56ff8f14ad2de51b70e6971edb82c0d9bcd8cb",
+      "checked_jobs": 384,
+      "domain": "schedule",
+      "histories": 64,
+      "paired_jobs": 256,
+      "prior": 3072,
+      "prior_sha256": "66220743f148e360c1c4a0c3a339d81574d9e6a52c89845af5feb859a84bedf7",
+      "rejected": 30,
+      "reserved": 504,
+      "screened": 94,
+      "signatures_sha256": "264433519f9f4ce4d6c945e4f2ba3273b7d0e7283a8500eda4d35cdbc3e352fa"
+    }
+  },
+  "formal_holdout_drawn": false,
+  "registration": "ec0655ca1d4be01b359a010d3c281905737355ee",
+  "stage": "record-v79",
+  "utc_frozen": "2027-01-02T05:01:58.913074+00:00"
+}
