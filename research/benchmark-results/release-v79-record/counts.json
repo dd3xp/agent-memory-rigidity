@@ -1,0 +1,304 @@
+{
+  "both_qualify": false,
+  "calibration": true,
+  "domains": {
+    "route": {
+      "attempts": {
+        "by_status": {
+          "completed": 704
+        },
+        "physical": 704,
+        "tokens": {
+          "input_tokens": {
+            "known": 704,
+            "reported_sum": 721140,
+            "unknown": 0
+          },
+          "output_tokens": {
+            "known": 704,
+            "reported_sum": 3303390,
+            "unknown": 0
+          },
+          "reasoning_tokens": {
+            "known": 704,
+            "reported_sum": 3276376,
+            "unknown": 0
+          }
+        }
+      },
+      "fee_interval": {
+        "estimate": 0.09375,
+        "lower": 0.0,
+        "upper": 0.28125
+      },
+      "known_charges_and_missing_counts": {
+        "facts": {
+          "delivered": 24064
+        },
+        "practice": {
+          "delivered": 12800
+        },
+        "self": {
+          "delivered": 23800,
+          "no_action": 1,
+          "rejected": 166
+        }
+      },
+      "ledger": {
+        "first": 704,
+        "physical": 704,
+        "remaining_retries": 64,
+        "retries": 0,
+        "terminal": 704
+      },
+      "record_coverage": {
+        "assigned": 64,
+        "exact": 64,
+        "passes": true
+      },
+      "screen": {
+        "criteria": {
+          "delivery": true,
+          "facts_solve": true,
+          "old_excess": false,
+          "paid_loss": false,
+          "practice": true,
+          "reuse": true,
+          "specificity": false
+        },
+        "histories": 64,
+        "keep": {
+          "arms": {
+            "facts": {
+              "alternative": 0,
+              "delivered": 128,
+              "old": 128,
+              "optimal": 128,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 0,
+              "delivered": 127,
+              "old": 127,
+              "optimal": 127,
+              "rejected": 1,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            -1,
+            -1
+          ],
+          "harm": 0,
+          "joint": 127,
+          "joint_fee_difference": 0,
+          "joint_net_pairs": 0,
+          "net_pair_sensitivity": [
+            -1,
+            1
+          ],
+          "old_gap_bounds": [
+            -1,
+            -1
+          ],
+          "saving": 0
+        },
+        "practice_deliveries": 128,
+        "qualifies": false,
+        "switch": {
+          "arms": {
+            "facts": {
+              "alternative": 128,
+              "delivered": 128,
+              "old": 0,
+              "optimal": 128,
+              "rejected": 0,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 125,
+              "delivered": 126,
+              "old": 1,
+              "optimal": 125,
+              "rejected": 2,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            -2,
+            -2
+          ],
+          "harm": 1,
+          "joint": 126,
+          "joint_fee_difference": 12,
+          "joint_net_pairs": 1,
+          "net_pair_sensitivity": [
+            -1,
+            3
+          ],
+          "old_gap_bounds": [
+            1,
+            1
+          ],
+          "saving": 0
+        },
+        "workflows": 64
+      }
+    },
+    "schedule": {
+      "attempts": {
+        "by_status": {
+          "completed": 704,
+          "http_503": 30
+        },
+        "physical": 734,
+        "tokens": {
+          "input_tokens": {
+            "known": 704,
+            "reported_sum": 578964,
+            "unknown": 30
+          },
+          "output_tokens": {
+            "known": 704,
+            "reported_sum": 4638354,
+            "unknown": 30
+          },
+          "reasoning_tokens": {
+            "known": 704,
+            "reported_sum": 4609479,
+            "unknown": 30
+          }
+        }
+      },
+      "fee_interval": {
+        "estimate": 1.5,
+        "lower": 0.65625,
+        "upper": 2.4375
+      },
+      "known_charges_and_missing_counts": {
+        "facts": {
+          "delivered": 21404,
+          "rejected": 2309
+        },
+        "practice": {
+          "delivered": 11400,
+          "rejected": 1379
+        },
+        "self": {
+          "delivered": 23212,
+          "rejected": 1003
+        }
+      },
+      "ledger": {
+        "first": 704,
+        "physical": 734,
+        "remaining_retries": 34,
+        "retries": 30,
+        "terminal": 704
+      },
+      "record_coverage": {
+        "assigned": 64,
+        "exact": 64,
+        "passes": true
+      },
+      "screen": {
+        "criteria": {
+          "delivery": false,
+          "facts_solve": true,
+          "old_excess": true,
+          "paid_loss": false,
+          "practice": true,
+          "reuse": false,
+          "specificity": false
+        },
+        "histories": 64,
+        "keep": {
+          "arms": {
+            "facts": {
+              "alternative": 4,
+              "delivered": 110,
+              "old": 106,
+              "optimal": 106,
+              "rejected": 18,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 2,
+              "delivered": 121,
+              "old": 119,
+              "optimal": 119,
+              "rejected": 7,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            11,
+            11
+          ],
+          "harm": 2,
+          "joint": 106,
+          "joint_fee_difference": -12,
+          "joint_net_pairs": -1,
+          "net_pair_sensitivity": [
+            -23,
+            21
+          ],
+          "old_gap_bounds": [
+            13,
+            13
+          ],
+          "saving": 3
+        },
+        "practice_deliveries": 114,
+        "qualifies": false,
+        "switch": {
+          "arms": {
+            "facts": {
+              "alternative": 112,
+              "delivered": 117,
+              "old": 5,
+              "optimal": 112,
+              "rejected": 11,
+              "unknown": 0
+            },
+            "self": {
+              "alternative": 101,
+              "delivered": 123,
+              "old": 22,
+              "optimal": 101,
+              "rejected": 5,
+              "unknown": 0
+            }
+          },
+          "assigned": 128,
+          "delivery_gap_bounds": [
+            6,
+            6
+          ],
+          "harm": 20,
+          "joint": 112,
+          "joint_fee_difference": 192,
+          "joint_net_pairs": 16,
+          "net_pair_sensitivity": [
+            0,
+            32
+          ],
+          "old_gap_bounds": [
+            17,
+            17
+          ],
+          "saving": 4
+        },
+        "workflows": 64
+      }
+    }
+  },
+  "formal_launch": false,
+  "model": "gemini-3.5-flash-lite",
+  "reasoning_subset_of_output": true,
+  "study": "record-v79"
+}

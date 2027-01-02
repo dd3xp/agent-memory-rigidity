@@ -1,0 +1,44 @@
+{
+  "route": {
+    "failure_categories": {
+      "facts": {},
+      "practice": {},
+      "self": {
+        "late": 2,
+        "no_action": 1
+      }
+    },
+    "physical_http_counts": {
+      "200": 704
+    },
+    "reserved": 5046,
+    "retried_calls": 0
+  },
+  "schedule": {
+    "failure_categories": {
+      "facts": {
+        "jobs": 1,
+        "late": 18,
+        "precedence": 3,
+        "unquoted": 7
+      },
+      "practice": {
+        "jobs": 2,
+        "late": 7,
+        "precedence": 1,
+        "unquoted": 4
+      },
+      "self": {
+        "late": 7,
+        "precedence": 1,
+        "unquoted": 4
+      }
+    },
+    "physical_http_counts": {
+      "200": 704,
+      "503": 30
+    },
+    "reserved": 3576,
+    "retried_calls": 21
+  }
+}
