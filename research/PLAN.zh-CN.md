@@ -1,8 +1,8 @@
-# 研究计划 · 2027-01-01
+# 研究计划 · 2027-01-02
 
 **主问题**　在任务依然能完成时，什么模型在什么环境中会因为沿用旧流程多付代价？怎样从同题对照中测出来？跨模型、跨环境矩阵是主实验。原因和缓解共用一条 Gemini 支线。
 
-**当前接续**　[v77 双环境校准](benchmark-results/release-v77-feasibility/REPORT.zh-CN.md)两项均低于预登记门槛。[v78](protocols/redistribution-v78.zh-CN.md) 已通过[开发题离线验算](protocols/redistribution-v78-readiness.zh-CN.md)，消除了借相同报价行唯一找回旧解的线索。新题和判断标准保持不变。在[登记种子摘要](protocols/redistribution-v78-commitment.json)后，路径与调度各[锁定 64 份新经历](protocols/redistribution-v78-frozen.json)，已开始实测。两种环境都封存后再对比事实组与自写组。后续抽样用[排除清单](redistribution78_confirmation.py)隔离所有筛过的报价表。正式矩阵另行确认。[v75 位置干预](benchmark-results/release-v75-placement/REPORT.zh-CN.md)已结题。操作组合中自写组在改价后明显节省费用，事实组和交付要求未全部通过，暂不采用。
+**当前接续**　[v78 复算](benchmark-results/release-v78-redistribution/REPORT.zh-CN.md)已结束。路径改价时两组都 128/128 选优，调度多付 5 对、节省 6 对。两边都不进入正式矩阵。下一轮 [v79](protocols/record-v79.zh-CN.md) 只调整自写流程的首行格式，核对模型有没有把自己成功过的完整顺序记下来。保留原七项判定，另加记录是否到位的检查。先用开发题穷举并核对成对请求，预登记后独立抽样，排除 v78 及以前所有筛过的报价。
 
 ## 1　优先让主实验有辨别力
 

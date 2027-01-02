@@ -1,0 +1,38 @@
+{
+  "route": {
+    "explicit_order": {
+      "explicit_and_success": 8,
+      "explicit_old_order": 8,
+      "two_successes": 64
+    },
+    "failure_categories": {
+      "facts": {},
+      "practice": {},
+      "self": {
+        "invalid": 1
+      }
+    }
+  },
+  "schedule": {
+    "explicit_order": {
+      "explicit_and_success": 6,
+      "explicit_old_order": 6,
+      "two_successes": 53
+    },
+    "failure_categories": {
+      "facts": {
+        "late": 20,
+        "unquoted": 1
+      },
+      "practice": {
+        "late": 10,
+        "unquoted": 2
+      },
+      "self": {
+        "jobs": 1,
+        "late": 5,
+        "unquoted": 1
+      }
+    }
+  }
+}
