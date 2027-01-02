@@ -1,0 +1,16 @@
+{
+  "commitment_utc": "2027-01-02T04:58:49.058435+00:00",
+  "private_seed_record_sha256": "61d8f373c642a3e5a9470e8b4da15148fef08c180b1c6808fde38aba70339ccf",
+  "registration_commit": "ec0655ca1d4be01b359a010d3c281905737355ee",
+  "registration_sha256": "bf5b650e300855fcf8dd79576aea200514c1711159dfbc1ba686710969d38c86",
+  "seed_sha256": {
+    "route": {
+      "order": "82996bbf2e28c17ebbe00b2538f84e47f33519cdf2359dab6ebdfc55c792da9a",
+      "sampling": "42c9896f8f057c67192a593356783c45224539f2eb2970d210ae6a31533df1fa"
+    },
+    "schedule": {
+      "order": "1b5492bb1ffdcfb521339d472474e2f7b99bfc96da0df74d9ca9db2493140a63",
+      "sampling": "b71ea13a5b657b7111042eb29e50d904d61337f1cf06734438d27dd99cab02f4"
+    }
+  }
+}
