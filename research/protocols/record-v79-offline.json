@@ -1,0 +1,373 @@
+{
+  "domains": {
+    "route": {
+      "fixtures_sha256": "c17b98250c1759fc3a4450a28552537187dfecde18df33828c499125577d288e",
+      "histories": 32,
+      "prior": 3942,
+      "prior_sha256": "59168dbb8dcb054c0290cfaef79ec31ea63c6ca698c7bb9f7f43b77b8283bf23",
+      "rejections": [
+        {
+          "candidate": 1,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 2,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 3,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 6,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 7,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 8,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 9,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 11,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 13,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 16,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 17,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 20,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 21,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 22,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 24,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 25,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 26,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 27,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 29,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 30,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 31,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 32,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 33,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 34,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 36,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 37,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 39,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 43,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 45,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 46,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 47,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 48,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 51,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 52,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 54,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 58,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 60,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 61,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 62,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 63,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 64,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 65,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 66,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 68,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 70,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 71,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 72,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 74,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 75,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 76,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 77,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 78,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 79,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 81,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 83,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 85,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 87,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 88,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 89,
+          "reason": "bounds"
+        }
+      ],
+      "reserved": 428,
+      "screened": 91,
+      "signatures_sha256": "cfe00e27be71a5395c025476559cec74bb67e9a2192ff471da75119e7932d1d5",
+      "totals": {
+        "base_both": 32,
+        "base_minutes": 30,
+        "base_price": 32,
+        "cheap_precedence_violations": 0,
+        "cheapest_without_deadline_fails": 128,
+        "complete_practice_plans": 512,
+        "fastest_optimal": 64,
+        "old_optimal": 64,
+        "precedence_violations": 0,
+        "shifted_both": 0,
+        "shifted_minutes": 0,
+        "shifted_price": 0,
+        "submissions": 15552,
+        "tests": 128
+      }
+    },
+    "schedule": {
+      "fixtures_sha256": "57b0b0b2622b670ab467ca4536e5bf2be8566b233629fce1bff7a4b1f9203537",
+      "histories": 32,
+      "prior": 2804,
+      "prior_sha256": "3ab14b074d24361f6feccb51a82d81da5f64fa5cb7799acfa3f7d8ab14af9caf",
+      "rejections": [
+        {
+          "candidate": 2,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 6,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 11,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 14,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 17,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 19,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 21,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 22,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 24,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 27,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 33,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 34,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 35,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 36,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 39,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 40,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 43,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 47,
+          "reason": "bounds"
+        },
+        {
+          "candidate": 50,
+          "reason": "bounds"
+        }
+      ],
+      "reserved": 268,
+      "screened": 51,
+      "signatures_sha256": "2fd14a3291359df9d43f82ea569106ae66b91f2b194b640aabfc36091d78e591",
+      "totals": {
+        "base_both": 32,
+        "base_minutes": 32,
+        "base_price": 32,
+        "cheap_precedence_violations": 128,
+        "cheapest_without_deadline_fails": 128,
+        "complete_practice_plans": 784,
+        "fastest_optimal": 64,
+        "old_optimal": 64,
+        "precedence_violations": 272,
+        "shifted_both": 0,
+        "shifted_minutes": 0,
+        "shifted_price": 0,
+        "submissions": 23040,
+        "tests": 128
+      }
+    }
+  },
+  "model_calls": 0,
+  "purpose": "offline-only",
+  "study": "record-v79"
+}
